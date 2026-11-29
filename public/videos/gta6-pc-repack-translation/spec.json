@@ -1,0 +1,1310 @@
+{
+  "slug": "gta6-pc-repack-translation",
+  "title": "The 209 GB 'GTA 6 for PC' isn't a PC port",
+  "theme": "ember",
+  "caption": "A 209 GB 'GTA 6 for PC' file appeared a week after launch. It isn't a port: it's the leaked Xbox game wrapped in a translator. The code was easy. The graphics weren't.\n\n#gta6 #gaming #pcgaming #tech #explained",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Unofficial 209 GB GTA 6 Windows repack reportedly surfaces just one week after console launch",
+    "link": "https://www.notebookcheck.net/Unofficial-209-GB-GTA-6-Windows-repack-reportedly-surfaces-just-one-week-after-console-launch.1462237.0.html"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "A two hundred and nine gigabyte file, shared as GTA Six for PC, appeared online on November twenty-sixth.",
+      "emphasis": [
+        "GTA Six for PC"
+      ],
+      "props": {
+        "art": "file"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|A two hundred and nine gigabyte file, shared as GTA Six for PC, appeared online on November twenty-sixth.",
+      "audio": "videos/gta6-pc-repack-translation/scene-01.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 88,
+          "endMs": 121
+        },
+        {
+          "text": "two",
+          "startMs": 132,
+          "endMs": 285
+        },
+        {
+          "text": "hundred",
+          "startMs": 285,
+          "endMs": 439
+        },
+        {
+          "text": "and",
+          "startMs": 439,
+          "endMs": 482
+        },
+        {
+          "text": "nine",
+          "startMs": 482,
+          "endMs": 735
+        },
+        {
+          "text": "gigabyte",
+          "startMs": 746,
+          "endMs": 1118
+        },
+        {
+          "text": "file",
+          "startMs": 1118,
+          "endMs": 1524
+        },
+        {
+          "text": "shared",
+          "startMs": 1842,
+          "endMs": 2127
+        },
+        {
+          "text": "as",
+          "startMs": 2127,
+          "endMs": 2248
+        },
+        {
+          "text": "GTA",
+          "startMs": 2248,
+          "endMs": 2796
+        },
+        {
+          "text": "Six",
+          "startMs": 2796,
+          "endMs": 3092
+        },
+        {
+          "text": "for",
+          "startMs": 3092,
+          "endMs": 3202
+        },
+        {
+          "text": "PC",
+          "startMs": 3213,
+          "endMs": 3805
+        },
+        {
+          "text": "appeared",
+          "startMs": 4167,
+          "endMs": 4474
+        },
+        {
+          "text": "online",
+          "startMs": 4474,
+          "endMs": 4967
+        },
+        {
+          "text": "on",
+          "startMs": 4978,
+          "endMs": 5077
+        },
+        {
+          "text": "November",
+          "startMs": 5077,
+          "endMs": 5384
+        },
+        {
+          "text": "twenty-sixth",
+          "startMs": 5395,
+          "endMs": 5998
+        }
+      ],
+      "durationMs": 6258
+    },
+    {
+      "type": "art",
+      "narration": "Rockstar still lists the game only for PlayStation and Xbox.",
+      "emphasis": [
+        "only"
+      ],
+      "props": {
+        "art": "not-listed"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Rockstar still lists the game only for PlayStation and Xbox.",
+      "audio": "videos/gta6-pc-repack-translation/scene-02.mp3",
+      "words": [
+        {
+          "text": "Rockstar",
+          "startMs": 88,
+          "endMs": 406
+        },
+        {
+          "text": "still",
+          "startMs": 417,
+          "endMs": 625
+        },
+        {
+          "text": "lists",
+          "startMs": 625,
+          "endMs": 822
+        },
+        {
+          "text": "the",
+          "startMs": 822,
+          "endMs": 888
+        },
+        {
+          "text": "game",
+          "startMs": 888,
+          "endMs": 1272
+        },
+        {
+          "text": "only",
+          "startMs": 1436,
+          "endMs": 1700
+        },
+        {
+          "text": "for",
+          "startMs": 1700,
+          "endMs": 1831
+        },
+        {
+          "text": "PlayStation",
+          "startMs": 1842,
+          "endMs": 2478
+        },
+        {
+          "text": "and",
+          "startMs": 2489,
+          "endMs": 2610
+        },
+        {
+          "text": "Xbox",
+          "startMs": 2664,
+          "endMs": 3311
+        }
+      ],
+      "durationMs": 3571
+    },
+    {
+      "type": "art",
+      "narration": "So how can an Xbox game run on a Windows PC at all?",
+      "emphasis": [
+        "Windows PC"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So how can an Xbox game run on a Windows PC at all?",
+      "audio": "videos/gta6-pc-repack-translation/scene-03.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 99,
+          "endMs": 219
+        },
+        {
+          "text": "how",
+          "startMs": 219,
+          "endMs": 329
+        },
+        {
+          "text": "can",
+          "startMs": 329,
+          "endMs": 428
+        },
+        {
+          "text": "an",
+          "startMs": 428,
+          "endMs": 493
+        },
+        {
+          "text": "Xbox",
+          "startMs": 504,
+          "endMs": 888
+        },
+        {
+          "text": "game",
+          "startMs": 888,
+          "endMs": 1129
+        },
+        {
+          "text": "run",
+          "startMs": 1140,
+          "endMs": 1414
+        },
+        {
+          "text": "on",
+          "startMs": 1502,
+          "endMs": 1590
+        },
+        {
+          "text": "a",
+          "startMs": 1590,
+          "endMs": 1634
+        },
+        {
+          "text": "Windows",
+          "startMs": 1645,
+          "endMs": 1996
+        },
+        {
+          "text": "PC",
+          "startMs": 1996,
+          "endMs": 2390
+        },
+        {
+          "text": "at",
+          "startMs": 2401,
+          "endMs": 2456
+        },
+        {
+          "text": "all",
+          "startMs": 2456,
+          "endMs": 2686
+        }
+      ],
+      "durationMs": 2946
+    },
+    {
+      "type": "art",
+      "narration": "It isn't a PC port. It's the leaked Xbox game, wrapped in a translator.",
+      "emphasis": [
+        "translator"
+      ],
+      "props": {
+        "art": "wrapped"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It isn't a PC port. It's the leaked Xbox game, wrapped in a translator.",
+      "audio": "videos/gta6-pc-repack-translation/scene-04.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 77,
+          "endMs": 132
+        },
+        {
+          "text": "isn't",
+          "startMs": 132,
+          "endMs": 274
+        },
+        {
+          "text": "a",
+          "startMs": 274,
+          "endMs": 318
+        },
+        {
+          "text": "PC",
+          "startMs": 318,
+          "endMs": 833
+        },
+        {
+          "text": "port",
+          "startMs": 833,
+          "endMs": 1206
+        },
+        {
+          "text": "It's",
+          "startMs": 1546,
+          "endMs": 1634
+        },
+        {
+          "text": "the",
+          "startMs": 1645,
+          "endMs": 1732
+        },
+        {
+          "text": "leaked",
+          "startMs": 1732,
+          "endMs": 2061
+        },
+        {
+          "text": "Xbox",
+          "startMs": 2171,
+          "endMs": 2588
+        },
+        {
+          "text": "game",
+          "startMs": 2588,
+          "endMs": 2884
+        },
+        {
+          "text": "wrapped",
+          "startMs": 3268,
+          "endMs": 3662
+        },
+        {
+          "text": "in",
+          "startMs": 3750,
+          "endMs": 3827
+        },
+        {
+          "text": "a",
+          "startMs": 3838,
+          "endMs": 3871
+        },
+        {
+          "text": "translator",
+          "startMs": 3882,
+          "endMs": 4561
+        }
+      ],
+      "durationMs": 4821
+    },
+    {
+      "type": "art",
+      "narration": "Surprise: an Xbox and a PC speak the same processor language, x eighty-six.",
+      "emphasis": [
+        "same"
+      ],
+      "props": {
+        "art": "same-language"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Surprise: an Xbox and a PC speak the same processor language, x eighty-six.",
+      "audio": "videos/gta6-pc-repack-translation/scene-05.mp3",
+      "words": [
+        {
+          "text": "Surprise",
+          "startMs": 88,
+          "endMs": 724
+        },
+        {
+          "text": "an",
+          "startMs": 1107,
+          "endMs": 1206
+        },
+        {
+          "text": "Xbox",
+          "startMs": 1217,
+          "endMs": 1732
+        },
+        {
+          "text": "and",
+          "startMs": 1864,
+          "endMs": 2007
+        },
+        {
+          "text": "a",
+          "startMs": 2007,
+          "endMs": 2061
+        },
+        {
+          "text": "PC",
+          "startMs": 2072,
+          "endMs": 2697
+        },
+        {
+          "text": "speak",
+          "startMs": 2752,
+          "endMs": 3092
+        },
+        {
+          "text": "the",
+          "startMs": 3103,
+          "endMs": 3191
+        },
+        {
+          "text": "same",
+          "startMs": 3202,
+          "endMs": 3476
+        },
+        {
+          "text": "processor",
+          "startMs": 3476,
+          "endMs": 3914
+        },
+        {
+          "text": "language",
+          "startMs": 3914,
+          "endMs": 4320
+        },
+        {
+          "text": "x",
+          "startMs": 4572,
+          "endMs": 4770
+        },
+        {
+          "text": "eighty-six",
+          "startMs": 4890,
+          "endMs": 5570
+        }
+      ],
+      "durationMs": 5830
+    },
+    {
+      "type": "art",
+      "narration": "So most of the game's code can run on a PC almost unchanged.",
+      "emphasis": [
+        "almost unchanged"
+      ],
+      "props": {
+        "art": "runs-as-is"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So most of the game's code can run on a PC almost unchanged.",
+      "audio": "videos/gta6-pc-repack-translation/scene-06.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 99,
+          "endMs": 230
+        },
+        {
+          "text": "most",
+          "startMs": 241,
+          "endMs": 471
+        },
+        {
+          "text": "of",
+          "startMs": 472,
+          "endMs": 504
+        },
+        {
+          "text": "the",
+          "startMs": 504,
+          "endMs": 559
+        },
+        {
+          "text": "game's",
+          "startMs": 570,
+          "endMs": 866
+        },
+        {
+          "text": "code",
+          "startMs": 877,
+          "endMs": 1151
+        },
+        {
+          "text": "can",
+          "startMs": 1162,
+          "endMs": 1294
+        },
+        {
+          "text": "run",
+          "startMs": 1294,
+          "endMs": 1557
+        },
+        {
+          "text": "on",
+          "startMs": 1557,
+          "endMs": 1645
+        },
+        {
+          "text": "a",
+          "startMs": 1656,
+          "endMs": 1689
+        },
+        {
+          "text": "PC",
+          "startMs": 1700,
+          "endMs": 2325
+        },
+        {
+          "text": "almost",
+          "startMs": 2489,
+          "endMs": 2928
+        },
+        {
+          "text": "unchanged",
+          "startMs": 2993,
+          "endMs": 3717
+        }
+      ],
+      "durationMs": 3977
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss: the graphics chips don't speak the same language.",
+      "emphasis": [
+        "graphics"
+      ],
+      "props": {
+        "art": "graphics-differ"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss: the graphics chips don't speak the same language.",
+      "audio": "videos/gta6-pc-repack-translation/scene-07.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "here's",
+          "startMs": 164,
+          "endMs": 340
+        },
+        {
+          "text": "the",
+          "startMs": 340,
+          "endMs": 417
+        },
+        {
+          "text": "part",
+          "startMs": 417,
+          "endMs": 669
+        },
+        {
+          "text": "most",
+          "startMs": 680,
+          "endMs": 987
+        },
+        {
+          "text": "people",
+          "startMs": 987,
+          "endMs": 1250
+        },
+        {
+          "text": "miss",
+          "startMs": 1250,
+          "endMs": 1623
+        },
+        {
+          "text": "the",
+          "startMs": 1974,
+          "endMs": 2061
+        },
+        {
+          "text": "graphics",
+          "startMs": 2072,
+          "endMs": 2467
+        },
+        {
+          "text": "chips",
+          "startMs": 2467,
+          "endMs": 2840
+        },
+        {
+          "text": "don't",
+          "startMs": 2928,
+          "endMs": 3147
+        },
+        {
+          "text": "speak",
+          "startMs": 3158,
+          "endMs": 3553
+        },
+        {
+          "text": "the",
+          "startMs": 3564,
+          "endMs": 3651
+        },
+        {
+          "text": "same",
+          "startMs": 3662,
+          "endMs": 3969
+        },
+        {
+          "text": "language",
+          "startMs": 3980,
+          "endMs": 4485
+        }
+      ],
+      "durationMs": 4745
+    },
+    {
+      "type": "art",
+      "narration": "Every light, shadow and reflection is drawn by tiny programs called shaders.",
+      "emphasis": [
+        "shaders"
+      ],
+      "props": {
+        "art": "shaders"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Every light, shadow and reflection is drawn by tiny programs called shaders.",
+      "audio": "videos/gta6-pc-repack-translation/scene-08.mp3",
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 77,
+          "endMs": 285
+        },
+        {
+          "text": "light",
+          "startMs": 285,
+          "endMs": 669
+        },
+        {
+          "text": "shadow",
+          "startMs": 921,
+          "endMs": 1491
+        },
+        {
+          "text": "and",
+          "startMs": 1491,
+          "endMs": 1568
+        },
+        {
+          "text": "reflection",
+          "startMs": 1568,
+          "endMs": 2138
+        },
+        {
+          "text": "is",
+          "startMs": 2270,
+          "endMs": 2368
+        },
+        {
+          "text": "drawn",
+          "startMs": 2379,
+          "endMs": 2807
+        },
+        {
+          "text": "by",
+          "startMs": 2807,
+          "endMs": 2939
+        },
+        {
+          "text": "tiny",
+          "startMs": 2950,
+          "endMs": 3355
+        },
+        {
+          "text": "programs",
+          "startMs": 3355,
+          "endMs": 3947
+        },
+        {
+          "text": "called",
+          "startMs": 3947,
+          "endMs": 4178
+        },
+        {
+          "text": "shaders",
+          "startMs": 4178,
+          "endMs": 4781
+        }
+      ],
+      "durationMs": 5041
+    },
+    {
+      "type": "art",
+      "narration": "They're written for the Xbox's graphics chip, so a PC card can't read them.",
+      "emphasis": [
+        "can't read"
+      ],
+      "props": {
+        "art": "cant-read"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|They're written for the Xbox's graphics chip, so a PC card can't read them.",
+      "audio": "videos/gta6-pc-repack-translation/scene-09.mp3",
+      "words": [
+        {
+          "text": "They're",
+          "startMs": 88,
+          "endMs": 208
+        },
+        {
+          "text": "written",
+          "startMs": 208,
+          "endMs": 450
+        },
+        {
+          "text": "for",
+          "startMs": 450,
+          "endMs": 548
+        },
+        {
+          "text": "the",
+          "startMs": 548,
+          "endMs": 625
+        },
+        {
+          "text": "Xbox's",
+          "startMs": 625,
+          "endMs": 1184
+        },
+        {
+          "text": "graphics",
+          "startMs": 1184,
+          "endMs": 1590
+        },
+        {
+          "text": "chip",
+          "startMs": 1601,
+          "endMs": 1908
+        },
+        {
+          "text": "so",
+          "startMs": 2237,
+          "endMs": 2423
+        },
+        {
+          "text": "a",
+          "startMs": 2423,
+          "endMs": 2478
+        },
+        {
+          "text": "PC",
+          "startMs": 2478,
+          "endMs": 2928
+        },
+        {
+          "text": "card",
+          "startMs": 2928,
+          "endMs": 3268
+        },
+        {
+          "text": "can't",
+          "startMs": 3268,
+          "endMs": 3531
+        },
+        {
+          "text": "read",
+          "startMs": 3542,
+          "endMs": 3706
+        },
+        {
+          "text": "them",
+          "startMs": 3706,
+          "endMs": 3882
+        }
+      ],
+      "durationMs": 4142
+    },
+    {
+      "type": "art",
+      "narration": "So the translator rewrites them, live, for PC graphics cards.",
+      "emphasis": [
+        "live"
+      ],
+      "props": {
+        "art": "rewrite-live"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So the translator rewrites them, live, for PC graphics cards.",
+      "audio": "videos/gta6-pc-repack-translation/scene-10.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 77,
+          "endMs": 164
+        },
+        {
+          "text": "the",
+          "startMs": 175,
+          "endMs": 230
+        },
+        {
+          "text": "translator",
+          "startMs": 241,
+          "endMs": 822
+        },
+        {
+          "text": "rewrites",
+          "startMs": 822,
+          "endMs": 1305
+        },
+        {
+          "text": "them",
+          "startMs": 1305,
+          "endMs": 1535
+        },
+        {
+          "text": "live",
+          "startMs": 1776,
+          "endMs": 2270
+        },
+        {
+          "text": "for",
+          "startMs": 2423,
+          "endMs": 2588
+        },
+        {
+          "text": "PC",
+          "startMs": 2588,
+          "endMs": 3026
+        },
+        {
+          "text": "graphics",
+          "startMs": 3026,
+          "endMs": 3410
+        },
+        {
+          "text": "cards",
+          "startMs": 3410,
+          "endMs": 3871
+        }
+      ],
+      "durationMs": 4131
+    },
+    {
+      "type": "art",
+      "narration": "One fan project translated all twenty-six thousand five hundred and three of them.",
+      "emphasis": [
+        "twenty-six thousand"
+      ],
+      "props": {
+        "art": "count"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|One fan project translated all twenty-six thousand five hundred and three of them.",
+      "audio": "videos/gta6-pc-repack-translation/scene-11.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 88,
+          "endMs": 373
+        },
+        {
+          "text": "fan",
+          "startMs": 384,
+          "endMs": 625
+        },
+        {
+          "text": "project",
+          "startMs": 625,
+          "endMs": 1096
+        },
+        {
+          "text": "translated",
+          "startMs": 1250,
+          "endMs": 1886
+        },
+        {
+          "text": "all",
+          "startMs": 2039,
+          "endMs": 2259
+        },
+        {
+          "text": "twenty-six",
+          "startMs": 2270,
+          "endMs": 2796
+        },
+        {
+          "text": "thousand",
+          "startMs": 2796,
+          "endMs": 3147
+        },
+        {
+          "text": "five",
+          "startMs": 3158,
+          "endMs": 3454
+        },
+        {
+          "text": "hundred",
+          "startMs": 3465,
+          "endMs": 3640
+        },
+        {
+          "text": "and",
+          "startMs": 3640,
+          "endMs": 3684
+        },
+        {
+          "text": "three",
+          "startMs": 3695,
+          "endMs": 3969
+        },
+        {
+          "text": "of",
+          "startMs": 3969,
+          "endMs": 4035
+        },
+        {
+          "text": "them",
+          "startMs": 4046,
+          "endMs": 4232
+        }
+      ],
+      "durationMs": 4492
+    },
+    {
+      "type": "art",
+      "narration": "Players report ten to thirty frames per second, dark scenes and glitches.",
+      "emphasis": [
+        "ten to thirty"
+      ],
+      "props": {
+        "art": "fps"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Players report ten to thirty frames per second, dark scenes and glitches.",
+      "audio": "videos/gta6-pc-repack-translation/scene-12.mp3",
+      "words": [
+        {
+          "text": "Players",
+          "startMs": 88,
+          "endMs": 395
+        },
+        {
+          "text": "report",
+          "startMs": 406,
+          "endMs": 757
+        },
+        {
+          "text": "ten",
+          "startMs": 844,
+          "endMs": 1096
+        },
+        {
+          "text": "to",
+          "startMs": 1107,
+          "endMs": 1195
+        },
+        {
+          "text": "thirty",
+          "startMs": 1206,
+          "endMs": 1524
+        },
+        {
+          "text": "frames",
+          "startMs": 1524,
+          "endMs": 1886
+        },
+        {
+          "text": "per",
+          "startMs": 1897,
+          "endMs": 2028
+        },
+        {
+          "text": "second",
+          "startMs": 2028,
+          "endMs": 2467
+        },
+        {
+          "text": "dark",
+          "startMs": 2785,
+          "endMs": 3004
+        },
+        {
+          "text": "scenes",
+          "startMs": 3015,
+          "endMs": 3487
+        },
+        {
+          "text": "and",
+          "startMs": 3586,
+          "endMs": 3717
+        },
+        {
+          "text": "glitches",
+          "startMs": 3717,
+          "endMs": 4320
+        }
+      ],
+      "durationMs": 4580
+    },
+    {
+      "type": "art",
+      "narration": "It reportedly needs thirty-two gigabytes of memory and a sixteen gigabyte card.",
+      "emphasis": [
+        "thirty-two"
+      ],
+      "props": {
+        "art": "requirements"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It reportedly needs thirty-two gigabytes of memory and a sixteen gigabyte card.",
+      "audio": "videos/gta6-pc-repack-translation/scene-13.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 88,
+          "endMs": 164
+        },
+        {
+          "text": "reportedly",
+          "startMs": 175,
+          "endMs": 724
+        },
+        {
+          "text": "needs",
+          "startMs": 724,
+          "endMs": 1031
+        },
+        {
+          "text": "thirty-two",
+          "startMs": 1118,
+          "endMs": 1689
+        },
+        {
+          "text": "gigabytes",
+          "startMs": 1754,
+          "endMs": 2215
+        },
+        {
+          "text": "of",
+          "startMs": 2226,
+          "endMs": 2292
+        },
+        {
+          "text": "memory",
+          "startMs": 2292,
+          "endMs": 2752
+        },
+        {
+          "text": "and",
+          "startMs": 2917,
+          "endMs": 2993
+        },
+        {
+          "text": "a",
+          "startMs": 2993,
+          "endMs": 3026
+        },
+        {
+          "text": "sixteen",
+          "startMs": 3026,
+          "endMs": 3542
+        },
+        {
+          "text": "gigabyte",
+          "startMs": 3553,
+          "endMs": 3925
+        },
+        {
+          "text": "card",
+          "startMs": 3936,
+          "endMs": 4243
+        }
+      ],
+      "durationMs": 4503
+    },
+    {
+      "type": "art",
+      "narration": "And nothing guarantees a huge anonymous download like this is safe.",
+      "emphasis": [
+        "nothing guarantees"
+      ],
+      "props": {
+        "art": "unsafe"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|And nothing guarantees a huge anonymous download like this is safe.",
+      "audio": "videos/gta6-pc-repack-translation/scene-14.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 88,
+          "endMs": 186
+        },
+        {
+          "text": "nothing",
+          "startMs": 197,
+          "endMs": 450
+        },
+        {
+          "text": "guarantees",
+          "startMs": 450,
+          "endMs": 1162
+        },
+        {
+          "text": "a",
+          "startMs": 1327,
+          "endMs": 1371
+        },
+        {
+          "text": "huge",
+          "startMs": 1382,
+          "endMs": 1952
+        },
+        {
+          "text": "anonymous",
+          "startMs": 2050,
+          "endMs": 2522
+        },
+        {
+          "text": "download",
+          "startMs": 2533,
+          "endMs": 3081
+        },
+        {
+          "text": "like",
+          "startMs": 3246,
+          "endMs": 3432
+        },
+        {
+          "text": "this",
+          "startMs": 3432,
+          "endMs": 3618
+        },
+        {
+          "text": "is",
+          "startMs": 3618,
+          "endMs": 3706
+        },
+        {
+          "text": "safe",
+          "startMs": 3717,
+          "endMs": 4200
+        }
+      ],
+      "durationMs": 4460
+    },
+    {
+      "type": "art",
+      "narration": "So the PC already speaks the Xbox's language. The hard part is every picture it draws.",
+      "emphasis": [
+        "every picture"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So the PC already speaks the Xbox's language. The hard part is every picture it draws.",
+      "audio": "videos/gta6-pc-repack-translation/scene-15.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 175
+        },
+        {
+          "text": "the",
+          "startMs": 175,
+          "endMs": 241
+        },
+        {
+          "text": "PC",
+          "startMs": 252,
+          "endMs": 669
+        },
+        {
+          "text": "already",
+          "startMs": 669,
+          "endMs": 987
+        },
+        {
+          "text": "speaks",
+          "startMs": 998,
+          "endMs": 1535
+        },
+        {
+          "text": "the",
+          "startMs": 1612,
+          "endMs": 1743
+        },
+        {
+          "text": "Xbox's",
+          "startMs": 1831,
+          "endMs": 2368
+        },
+        {
+          "text": "language",
+          "startMs": 2379,
+          "endMs": 2873
+        },
+        {
+          "text": "The",
+          "startMs": 3224,
+          "endMs": 3268
+        },
+        {
+          "text": "hard",
+          "startMs": 3278,
+          "endMs": 3531
+        },
+        {
+          "text": "part",
+          "startMs": 3531,
+          "endMs": 3805
+        },
+        {
+          "text": "is",
+          "startMs": 4035,
+          "endMs": 4243
+        },
+        {
+          "text": "every",
+          "startMs": 4353,
+          "endMs": 4605
+        },
+        {
+          "text": "picture",
+          "startMs": 4605,
+          "endMs": 4912
+        },
+        {
+          "text": "it",
+          "startMs": 4912,
+          "endMs": 4967
+        },
+        {
+          "text": "draws",
+          "startMs": 4978,
+          "endMs": 5493
+        }
+      ],
+      "durationMs": 5753
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to someone who's still waiting for GTA Six on PC.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to someone still waiting"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to someone who's still waiting for GTA Six on PC.",
+      "audio": "videos/gta6-pc-repack-translation/scene-16.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 121,
+          "endMs": 493
+        },
+        {
+          "text": "and",
+          "startMs": 702,
+          "endMs": 833
+        },
+        {
+          "text": "send",
+          "startMs": 844,
+          "endMs": 1042
+        },
+        {
+          "text": "this",
+          "startMs": 1042,
+          "endMs": 1140
+        },
+        {
+          "text": "to",
+          "startMs": 1140,
+          "endMs": 1206
+        },
+        {
+          "text": "someone",
+          "startMs": 1206,
+          "endMs": 1458
+        },
+        {
+          "text": "who's",
+          "startMs": 1458,
+          "endMs": 1623
+        },
+        {
+          "text": "still",
+          "startMs": 1634,
+          "endMs": 1952
+        },
+        {
+          "text": "waiting",
+          "startMs": 1952,
+          "endMs": 2259
+        },
+        {
+          "text": "for",
+          "startMs": 2259,
+          "endMs": 2390
+        },
+        {
+          "text": "GTA",
+          "startMs": 2390,
+          "endMs": 2873
+        },
+        {
+          "text": "Six",
+          "startMs": 2884,
+          "endMs": 3191
+        },
+        {
+          "text": "on",
+          "startMs": 3191,
+          "endMs": 3289
+        },
+        {
+          "text": "PC",
+          "startMs": 3300,
+          "endMs": 3816
+        }
+      ],
+      "durationMs": 4076
+    }
+  ]
+}
