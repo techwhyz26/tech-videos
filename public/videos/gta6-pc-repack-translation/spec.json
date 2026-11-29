@@ -3,7 +3,7 @@
   "title": "The 209 GB 'GTA 6 for PC' isn't a PC port",
   "theme": "ember",
   "caption": "A 209 GB 'GTA 6 for PC' file appeared a week after launch. It isn't a port: it's the leaked Xbox game wrapped in a translator. The code was easy. The graphics weren't.\n\n#gta6 #gaming #pcgaming #tech #explained",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1306,5 +1306,9 @@
       ],
       "durationMs": 4076
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "https://www.instagram.com/reel/DgUd6e6zFTc/",
+    "youtube": "by hand"
+  }
 }
