@@ -1,0 +1,1280 @@
+{
+  "slug": "dwarf-planet-50-billion-orbits",
+  "title": "They found a possible dwarf planet by guessing 50 billion orbits",
+  "theme": "violet",
+  "caption": "A small team and an AI found a possible dwarf planet hiding in Rubin Observatory images. To prove it was real, they tested fifty billion orbits against old telescope photos, and exactly one matched.\n\n#space #astronomy #dwarfplanet #tech #science",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Claude and I found a dwarf planet candidate",
+    "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "A small team and an AI just found a possible dwarf planet in our solar system.",
+      "emphasis": [
+        "dwarf"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|A small team and an AI just found a possible dwarf planet in our solar system.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-01.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "small",
+          "startMs": 143,
+          "endMs": 461
+        },
+        {
+          "text": "team",
+          "startMs": 461,
+          "endMs": 844
+        },
+        {
+          "text": "and",
+          "startMs": 987,
+          "endMs": 1042
+        },
+        {
+          "text": "an",
+          "startMs": 1042,
+          "endMs": 1129
+        },
+        {
+          "text": "AI",
+          "startMs": 1140,
+          "endMs": 1754
+        },
+        {
+          "text": "just",
+          "startMs": 1897,
+          "endMs": 2083
+        },
+        {
+          "text": "found",
+          "startMs": 2094,
+          "endMs": 2303
+        },
+        {
+          "text": "a",
+          "startMs": 2303,
+          "endMs": 2346
+        },
+        {
+          "text": "possible",
+          "startMs": 2357,
+          "endMs": 2873
+        },
+        {
+          "text": "dwarf",
+          "startMs": 2873,
+          "endMs": 3191
+        },
+        {
+          "text": "planet",
+          "startMs": 3191,
+          "endMs": 3531
+        },
+        {
+          "text": "in",
+          "startMs": 3542,
+          "endMs": 3618
+        },
+        {
+          "text": "our",
+          "startMs": 3629,
+          "endMs": 3717
+        },
+        {
+          "text": "solar",
+          "startMs": 3717,
+          "endMs": 4013
+        },
+        {
+          "text": "system",
+          "startMs": 4013,
+          "endMs": 4375
+        }
+      ],
+      "durationMs": 4635
+    },
+    {
+      "type": "art",
+      "narration": "So how did a whole world sit unnoticed in old photos for twelve years?",
+      "emphasis": [
+        "twelve"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So how did a whole world sit unnoticed in old photos for twelve years?",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 208
+        },
+        {
+          "text": "how",
+          "startMs": 208,
+          "endMs": 285
+        },
+        {
+          "text": "did",
+          "startMs": 285,
+          "endMs": 362
+        },
+        {
+          "text": "a",
+          "startMs": 362,
+          "endMs": 406
+        },
+        {
+          "text": "whole",
+          "startMs": 417,
+          "endMs": 746
+        },
+        {
+          "text": "world",
+          "startMs": 757,
+          "endMs": 1042
+        },
+        {
+          "text": "sit",
+          "startMs": 1053,
+          "endMs": 1371
+        },
+        {
+          "text": "unnoticed",
+          "startMs": 1480,
+          "endMs": 2050
+        },
+        {
+          "text": "in",
+          "startMs": 2061,
+          "endMs": 2127
+        },
+        {
+          "text": "old",
+          "startMs": 2182,
+          "endMs": 2379
+        },
+        {
+          "text": "photos",
+          "startMs": 2379,
+          "endMs": 2873
+        },
+        {
+          "text": "for",
+          "startMs": 2873,
+          "endMs": 2982
+        },
+        {
+          "text": "twelve",
+          "startMs": 2982,
+          "endMs": 3257
+        },
+        {
+          "text": "years",
+          "startMs": 3257,
+          "endMs": 3739
+        }
+      ],
+      "durationMs": 3999
+    },
+    {
+      "type": "art",
+      "narration": "They guessed its path. Fifty billion times.",
+      "emphasis": [
+        "billion"
+      ],
+      "props": {
+        "art": "answer"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|They guessed its path. Fifty billion times.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-03.mp3",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "guessed",
+          "startMs": 154,
+          "endMs": 362
+        },
+        {
+          "text": "its",
+          "startMs": 362,
+          "endMs": 450
+        },
+        {
+          "text": "path",
+          "startMs": 461,
+          "endMs": 877
+        },
+        {
+          "text": "Fifty",
+          "startMs": 1294,
+          "endMs": 1513
+        },
+        {
+          "text": "billion",
+          "startMs": 1513,
+          "endMs": 1842
+        },
+        {
+          "text": "times",
+          "startMs": 1853,
+          "endMs": 2467
+        }
+      ],
+      "durationMs": 2727
+    },
+    {
+      "type": "art",
+      "narration": "It started with the Rubin Observatory in Chile, and the largest camera ever built.",
+      "emphasis": [
+        "largest"
+      ],
+      "props": {
+        "art": "rubin"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It started with the Rubin Observatory in Chile, and the largest camera ever built.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-04.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "started",
+          "startMs": 164,
+          "endMs": 548
+        },
+        {
+          "text": "with",
+          "startMs": 548,
+          "endMs": 647
+        },
+        {
+          "text": "the",
+          "startMs": 647,
+          "endMs": 735
+        },
+        {
+          "text": "Rubin",
+          "startMs": 746,
+          "endMs": 1053
+        },
+        {
+          "text": "Observatory",
+          "startMs": 1053,
+          "endMs": 1678
+        },
+        {
+          "text": "in",
+          "startMs": 1689,
+          "endMs": 1809
+        },
+        {
+          "text": "Chile",
+          "startMs": 1820,
+          "endMs": 2237
+        },
+        {
+          "text": "and",
+          "startMs": 2445,
+          "endMs": 2533
+        },
+        {
+          "text": "the",
+          "startMs": 2533,
+          "endMs": 2610
+        },
+        {
+          "text": "largest",
+          "startMs": 2621,
+          "endMs": 3070
+        },
+        {
+          "text": "camera",
+          "startMs": 3070,
+          "endMs": 3509
+        },
+        {
+          "text": "ever",
+          "startMs": 3684,
+          "endMs": 3893
+        },
+        {
+          "text": "built",
+          "startMs": 3893,
+          "endMs": 4232
+        }
+      ],
+      "durationMs": 4492
+    },
+    {
+      "type": "art",
+      "narration": "Its twenty twenty-five images held traces of the object, in a crowded strip of the Milky Way.",
+      "emphasis": [
+        "crowded"
+      ],
+      "props": {
+        "art": "milkyway"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Its twenty twenty-five images held traces of the object, in a crowded strip of the Milky Way.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-05.mp3",
+      "words": [
+        {
+          "text": "Its",
+          "startMs": 88,
+          "endMs": 208
+        },
+        {
+          "text": "twenty",
+          "startMs": 208,
+          "endMs": 482
+        },
+        {
+          "text": "twenty-five",
+          "startMs": 482,
+          "endMs": 965
+        },
+        {
+          "text": "images",
+          "startMs": 976,
+          "endMs": 1382
+        },
+        {
+          "text": "held",
+          "startMs": 1491,
+          "endMs": 1732
+        },
+        {
+          "text": "traces",
+          "startMs": 1776,
+          "endMs": 2314
+        },
+        {
+          "text": "of",
+          "startMs": 2314,
+          "endMs": 2357
+        },
+        {
+          "text": "the",
+          "startMs": 2357,
+          "endMs": 2434
+        },
+        {
+          "text": "object",
+          "startMs": 2434,
+          "endMs": 2939
+        },
+        {
+          "text": "in",
+          "startMs": 3278,
+          "endMs": 3355
+        },
+        {
+          "text": "a",
+          "startMs": 3355,
+          "endMs": 3399
+        },
+        {
+          "text": "crowded",
+          "startMs": 3410,
+          "endMs": 3816
+        },
+        {
+          "text": "strip",
+          "startMs": 3827,
+          "endMs": 4232
+        },
+        {
+          "text": "of",
+          "startMs": 4320,
+          "endMs": 4375
+        },
+        {
+          "text": "the",
+          "startMs": 4386,
+          "endMs": 4430
+        },
+        {
+          "text": "Milky",
+          "startMs": 4430,
+          "endMs": 4715
+        },
+        {
+          "text": "Way",
+          "startMs": 4715,
+          "endMs": 5033
+        }
+      ],
+      "durationMs": 5293
+    },
+    {
+      "type": "art",
+      "narration": "But for a week, there was no more proof. It wasn't in any older survey.",
+      "emphasis": [
+        "proof"
+      ],
+      "props": {
+        "art": "noproof"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But for a week, there was no more proof. It wasn't in any older survey.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-06.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 164
+        },
+        {
+          "text": "for",
+          "startMs": 175,
+          "endMs": 318
+        },
+        {
+          "text": "a",
+          "startMs": 329,
+          "endMs": 384
+        },
+        {
+          "text": "week",
+          "startMs": 384,
+          "endMs": 724
+        },
+        {
+          "text": "there",
+          "startMs": 899,
+          "endMs": 976
+        },
+        {
+          "text": "was",
+          "startMs": 976,
+          "endMs": 1053
+        },
+        {
+          "text": "no",
+          "startMs": 1053,
+          "endMs": 1184
+        },
+        {
+          "text": "more",
+          "startMs": 1184,
+          "endMs": 1349
+        },
+        {
+          "text": "proof",
+          "startMs": 1349,
+          "endMs": 1853
+        },
+        {
+          "text": "It",
+          "startMs": 2215,
+          "endMs": 2292
+        },
+        {
+          "text": "wasn't",
+          "startMs": 2303,
+          "endMs": 2533
+        },
+        {
+          "text": "in",
+          "startMs": 2544,
+          "endMs": 2643
+        },
+        {
+          "text": "any",
+          "startMs": 2763,
+          "endMs": 2971
+        },
+        {
+          "text": "older",
+          "startMs": 2972,
+          "endMs": 3180
+        },
+        {
+          "text": "survey",
+          "startMs": 3180,
+          "endMs": 3706
+        }
+      ],
+      "durationMs": 3966
+    },
+    {
+      "type": "art",
+      "narration": "Then a new Claude model spotted a bug in their orbit code.",
+      "emphasis": [
+        "bug"
+      ],
+      "props": {
+        "art": "bug"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Then a new Claude model spotted a bug in their orbit code.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-07.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "a",
+          "startMs": 154,
+          "endMs": 175
+        },
+        {
+          "text": "new",
+          "startMs": 175,
+          "endMs": 406
+        },
+        {
+          "text": "Claude",
+          "startMs": 417,
+          "endMs": 746
+        },
+        {
+          "text": "model",
+          "startMs": 757,
+          "endMs": 1096
+        },
+        {
+          "text": "spotted",
+          "startMs": 1228,
+          "endMs": 1601
+        },
+        {
+          "text": "a",
+          "startMs": 1601,
+          "endMs": 1656
+        },
+        {
+          "text": "bug",
+          "startMs": 1667,
+          "endMs": 2050
+        },
+        {
+          "text": "in",
+          "startMs": 2061,
+          "endMs": 2149
+        },
+        {
+          "text": "their",
+          "startMs": 2149,
+          "endMs": 2292
+        },
+        {
+          "text": "orbit",
+          "startMs": 2292,
+          "endMs": 2555
+        },
+        {
+          "text": "code",
+          "startMs": 2566,
+          "endMs": 2906
+        }
+      ],
+      "durationMs": 3166
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. An orbit tells you where the object was on any past night.",
+      "emphasis": [
+        "past"
+      ],
+      "props": {
+        "art": "predict"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. An orbit tells you where the object was on any past night.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "here's",
+          "startMs": 143,
+          "endMs": 340
+        },
+        {
+          "text": "the",
+          "startMs": 340,
+          "endMs": 417
+        },
+        {
+          "text": "part",
+          "startMs": 417,
+          "endMs": 636
+        },
+        {
+          "text": "most",
+          "startMs": 647,
+          "endMs": 921
+        },
+        {
+          "text": "people",
+          "startMs": 921,
+          "endMs": 1151
+        },
+        {
+          "text": "miss",
+          "startMs": 1151,
+          "endMs": 1601
+        },
+        {
+          "text": "An",
+          "startMs": 1930,
+          "endMs": 2028
+        },
+        {
+          "text": "orbit",
+          "startMs": 2028,
+          "endMs": 2346
+        },
+        {
+          "text": "tells",
+          "startMs": 2357,
+          "endMs": 2599
+        },
+        {
+          "text": "you",
+          "startMs": 2599,
+          "endMs": 2675
+        },
+        {
+          "text": "where",
+          "startMs": 2675,
+          "endMs": 2774
+        },
+        {
+          "text": "the",
+          "startMs": 2774,
+          "endMs": 2851
+        },
+        {
+          "text": "object",
+          "startMs": 2862,
+          "endMs": 3344
+        },
+        {
+          "text": "was",
+          "startMs": 3355,
+          "endMs": 3487
+        },
+        {
+          "text": "on",
+          "startMs": 3487,
+          "endMs": 3684
+        },
+        {
+          "text": "any",
+          "startMs": 3794,
+          "endMs": 3991
+        },
+        {
+          "text": "past",
+          "startMs": 3991,
+          "endMs": 4364
+        },
+        {
+          "text": "night",
+          "startMs": 4364,
+          "endMs": 4682
+        }
+      ],
+      "durationMs": 4942
+    },
+    {
+      "type": "art",
+      "narration": "So they tested fifty billion possible orbits against old public telescope images.",
+      "emphasis": [
+        "fifty"
+      ],
+      "props": {
+        "art": "fanout"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So they tested fifty billion possible orbits against old public telescope images.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-09.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 197
+        },
+        {
+          "text": "they",
+          "startMs": 197,
+          "endMs": 285
+        },
+        {
+          "text": "tested",
+          "startMs": 296,
+          "endMs": 757
+        },
+        {
+          "text": "fifty",
+          "startMs": 866,
+          "endMs": 1283
+        },
+        {
+          "text": "billion",
+          "startMs": 1382,
+          "endMs": 1798
+        },
+        {
+          "text": "possible",
+          "startMs": 1809,
+          "endMs": 2357
+        },
+        {
+          "text": "orbits",
+          "startMs": 2368,
+          "endMs": 2840
+        },
+        {
+          "text": "against",
+          "startMs": 2906,
+          "endMs": 3257
+        },
+        {
+          "text": "old",
+          "startMs": 3388,
+          "endMs": 3651
+        },
+        {
+          "text": "public",
+          "startMs": 3662,
+          "endMs": 3958
+        },
+        {
+          "text": "telescope",
+          "startMs": 3958,
+          "endMs": 4430
+        },
+        {
+          "text": "images",
+          "startMs": 4441,
+          "endMs": 4912
+        }
+      ],
+      "durationMs": 5172
+    },
+    {
+      "type": "art",
+      "narration": "Fifty billion guesses. Exactly one hit.",
+      "emphasis": [
+        "one"
+      ],
+      "props": {
+        "art": "onehit"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Fifty billion guesses. Exactly one hit.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-10.mp3",
+      "words": [
+        {
+          "text": "Fifty",
+          "startMs": 143,
+          "endMs": 373
+        },
+        {
+          "text": "billion",
+          "startMs": 384,
+          "endMs": 724
+        },
+        {
+          "text": "guesses",
+          "startMs": 724,
+          "endMs": 1239
+        },
+        {
+          "text": "Exactly",
+          "startMs": 1590,
+          "endMs": 1985
+        },
+        {
+          "text": "one",
+          "startMs": 1985,
+          "endMs": 2160
+        },
+        {
+          "text": "hit",
+          "startMs": 2160,
+          "endMs": 2423
+        }
+      ],
+      "durationMs": 2683
+    },
+    {
+      "type": "art",
+      "narration": "It was in thirteen old images from twenty thirteen to twenty nineteen, sitting in public archives all along.",
+      "emphasis": [
+        "thirteen"
+      ],
+      "props": {
+        "art": "archive"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It was in thirteen old images from twenty thirteen to twenty nineteen, sitting in public archives all along.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-11.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "was",
+          "startMs": 154,
+          "endMs": 274
+        },
+        {
+          "text": "in",
+          "startMs": 274,
+          "endMs": 417
+        },
+        {
+          "text": "thirteen",
+          "startMs": 417,
+          "endMs": 910
+        },
+        {
+          "text": "old",
+          "startMs": 921,
+          "endMs": 1162
+        },
+        {
+          "text": "images",
+          "startMs": 1239,
+          "endMs": 1623
+        },
+        {
+          "text": "from",
+          "startMs": 1623,
+          "endMs": 1798
+        },
+        {
+          "text": "twenty",
+          "startMs": 1798,
+          "endMs": 2028
+        },
+        {
+          "text": "thirteen",
+          "startMs": 2028,
+          "endMs": 2456
+        },
+        {
+          "text": "to",
+          "startMs": 2456,
+          "endMs": 2500
+        },
+        {
+          "text": "twenty",
+          "startMs": 2511,
+          "endMs": 2741
+        },
+        {
+          "text": "nineteen",
+          "startMs": 2752,
+          "endMs": 3300
+        },
+        {
+          "text": "sitting",
+          "startMs": 3640,
+          "endMs": 3849
+        },
+        {
+          "text": "in",
+          "startMs": 3849,
+          "endMs": 3958
+        },
+        {
+          "text": "public",
+          "startMs": 3969,
+          "endMs": 4287
+        },
+        {
+          "text": "archives",
+          "startMs": 4287,
+          "endMs": 4945
+        },
+        {
+          "text": "all",
+          "startMs": 5066,
+          "endMs": 5263
+        },
+        {
+          "text": "along",
+          "startMs": 5263,
+          "endMs": 5625
+        }
+      ],
+      "durationMs": 5885
+    },
+    {
+      "type": "art",
+      "narration": "It's an estimated five hundred ninety kilometers wide, and about twice as far out as Pluto.",
+      "emphasis": [
+        "twice"
+      ],
+      "props": {
+        "art": "size"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It's an estimated five hundred ninety kilometers wide, and about twice as far out as Pluto.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-12.mp3",
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "an",
+          "startMs": 154,
+          "endMs": 230
+        },
+        {
+          "text": "estimated",
+          "startMs": 230,
+          "endMs": 724
+        },
+        {
+          "text": "five",
+          "startMs": 735,
+          "endMs": 1086
+        },
+        {
+          "text": "hundred",
+          "startMs": 1086,
+          "endMs": 1382
+        },
+        {
+          "text": "ninety",
+          "startMs": 1393,
+          "endMs": 1831
+        },
+        {
+          "text": "kilometers",
+          "startMs": 1842,
+          "endMs": 2346
+        },
+        {
+          "text": "wide",
+          "startMs": 2357,
+          "endMs": 2785
+        },
+        {
+          "text": "and",
+          "startMs": 3125,
+          "endMs": 3213
+        },
+        {
+          "text": "about",
+          "startMs": 3213,
+          "endMs": 3454
+        },
+        {
+          "text": "twice",
+          "startMs": 3454,
+          "endMs": 3936
+        },
+        {
+          "text": "as",
+          "startMs": 3947,
+          "endMs": 4046
+        },
+        {
+          "text": "far",
+          "startMs": 4046,
+          "endMs": 4386
+        },
+        {
+          "text": "out",
+          "startMs": 4386,
+          "endMs": 4561
+        },
+        {
+          "text": "as",
+          "startMs": 4572,
+          "endMs": 4660
+        },
+        {
+          "text": "Pluto",
+          "startMs": 4671,
+          "endMs": 5197
+        }
+      ],
+      "durationMs": 5457
+    },
+    {
+      "type": "art",
+      "narration": "Sunlight takes nearly eleven hours to reach it.",
+      "emphasis": [
+        "eleven"
+      ],
+      "props": {
+        "art": "far"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Sunlight takes nearly eleven hours to reach it.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-13.mp3",
+      "words": [
+        {
+          "text": "Sunlight",
+          "startMs": 88,
+          "endMs": 559
+        },
+        {
+          "text": "takes",
+          "startMs": 636,
+          "endMs": 965
+        },
+        {
+          "text": "nearly",
+          "startMs": 1075,
+          "endMs": 1393
+        },
+        {
+          "text": "eleven",
+          "startMs": 1393,
+          "endMs": 1809
+        },
+        {
+          "text": "hours",
+          "startMs": 1809,
+          "endMs": 2204
+        },
+        {
+          "text": "to",
+          "startMs": 2215,
+          "endMs": 2325
+        },
+        {
+          "text": "reach",
+          "startMs": 2325,
+          "endMs": 2577
+        },
+        {
+          "text": "it",
+          "startMs": 2577,
+          "endMs": 2730
+        }
+      ],
+      "durationMs": 2990
+    },
+    {
+      "type": "art",
+      "narration": "So this world wasn't hiding in the sky. It was hiding in old photos, waiting for the right guess.",
+      "emphasis": [
+        "photos"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So this world wasn't hiding in the sky. It was hiding in old photos, waiting for the right guess.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-14.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 99,
+          "endMs": 186
+        },
+        {
+          "text": "this",
+          "startMs": 186,
+          "endMs": 307
+        },
+        {
+          "text": "world",
+          "startMs": 307,
+          "endMs": 603
+        },
+        {
+          "text": "wasn't",
+          "startMs": 658,
+          "endMs": 1020
+        },
+        {
+          "text": "hiding",
+          "startMs": 1020,
+          "endMs": 1568
+        },
+        {
+          "text": "in",
+          "startMs": 1568,
+          "endMs": 1634
+        },
+        {
+          "text": "the",
+          "startMs": 1634,
+          "endMs": 1689
+        },
+        {
+          "text": "sky",
+          "startMs": 1689,
+          "endMs": 2138
+        },
+        {
+          "text": "It",
+          "startMs": 2489,
+          "endMs": 2533
+        },
+        {
+          "text": "was",
+          "startMs": 2533,
+          "endMs": 2621
+        },
+        {
+          "text": "hiding",
+          "startMs": 2632,
+          "endMs": 2917
+        },
+        {
+          "text": "in",
+          "startMs": 2917,
+          "endMs": 3026
+        },
+        {
+          "text": "old",
+          "startMs": 3103,
+          "endMs": 3311
+        },
+        {
+          "text": "photos",
+          "startMs": 3311,
+          "endMs": 4002
+        },
+        {
+          "text": "waiting",
+          "startMs": 4200,
+          "endMs": 4463
+        },
+        {
+          "text": "for",
+          "startMs": 4474,
+          "endMs": 4539
+        },
+        {
+          "text": "the",
+          "startMs": 4539,
+          "endMs": 4583
+        },
+        {
+          "text": "right",
+          "startMs": 4583,
+          "endMs": 4846
+        },
+        {
+          "text": "guess",
+          "startMs": 4857,
+          "endMs": 5362
+        }
+      ],
+      "durationMs": 5622
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to someone who thinks we've already found everything in space.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to your space friend"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to someone who thinks we've already found everything in space.",
+      "audio": "videos/dwarf-planet-50-billion-orbits/scene-15.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 121,
+          "endMs": 603
+        },
+        {
+          "text": "and",
+          "startMs": 932,
+          "endMs": 1261
+        },
+        {
+          "text": "send",
+          "startMs": 1535,
+          "endMs": 1820
+        },
+        {
+          "text": "this",
+          "startMs": 1820,
+          "endMs": 1941
+        },
+        {
+          "text": "to",
+          "startMs": 1941,
+          "endMs": 2028
+        },
+        {
+          "text": "someone",
+          "startMs": 2028,
+          "endMs": 2292
+        },
+        {
+          "text": "who",
+          "startMs": 2292,
+          "endMs": 2390
+        },
+        {
+          "text": "thinks",
+          "startMs": 2390,
+          "endMs": 2632
+        },
+        {
+          "text": "we've",
+          "startMs": 2632,
+          "endMs": 2818
+        },
+        {
+          "text": "already",
+          "startMs": 2884,
+          "endMs": 3169
+        },
+        {
+          "text": "found",
+          "startMs": 3180,
+          "endMs": 3542
+        },
+        {
+          "text": "everything",
+          "startMs": 3684,
+          "endMs": 4079
+        },
+        {
+          "text": "in",
+          "startMs": 4090,
+          "endMs": 4156
+        },
+        {
+          "text": "space",
+          "startMs": 4156,
+          "endMs": 4792
+        }
+      ],
+      "durationMs": 5052
+    }
+  ]
+}
