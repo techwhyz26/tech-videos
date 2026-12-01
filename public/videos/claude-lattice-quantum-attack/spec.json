@@ -1,0 +1,1287 @@
+{
+  "slug": "claude-lattice-quantum-attack",
+  "title": "An AI found a quantum attack on tomorrow's encryption",
+  "theme": "gold",
+  "caption": "Anthropic says unreleased Claude models helped find a new quantum attack on lattice cryptography, the math behind the new post-quantum locks. Cryptographers say it is far too big to threaten anything today.\n\n#tech #encryption #quantumcomputing #ai #cybersecurity",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "link": "https://cirg.org/statements/1/"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "An AI just found a new attack on the encryption built to survive quantum computers.",
+      "emphasis": [
+        "attack"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|An AI just found a new attack on the encryption built to survive quantum computers.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-01.mp3",
+      "words": [
+        {
+          "text": "An",
+          "startMs": 66,
+          "endMs": 175
+        },
+        {
+          "text": "AI",
+          "startMs": 186,
+          "endMs": 724
+        },
+        {
+          "text": "just",
+          "startMs": 724,
+          "endMs": 921
+        },
+        {
+          "text": "found",
+          "startMs": 932,
+          "endMs": 1118
+        },
+        {
+          "text": "a",
+          "startMs": 1118,
+          "endMs": 1140
+        },
+        {
+          "text": "new",
+          "startMs": 1151,
+          "endMs": 1436
+        },
+        {
+          "text": "attack",
+          "startMs": 1436,
+          "endMs": 1930
+        },
+        {
+          "text": "on",
+          "startMs": 1941,
+          "endMs": 2018
+        },
+        {
+          "text": "the",
+          "startMs": 2018,
+          "endMs": 2072
+        },
+        {
+          "text": "encryption",
+          "startMs": 2072,
+          "endMs": 2599
+        },
+        {
+          "text": "built",
+          "startMs": 2610,
+          "endMs": 2884
+        },
+        {
+          "text": "to",
+          "startMs": 2982,
+          "endMs": 3081
+        },
+        {
+          "text": "survive",
+          "startMs": 3092,
+          "endMs": 3783
+        },
+        {
+          "text": "quantum",
+          "startMs": 3969,
+          "endMs": 4331
+        },
+        {
+          "text": "computers",
+          "startMs": 4331,
+          "endMs": 4945
+        }
+      ],
+      "durationMs": 5205
+    },
+    {
+      "type": "art",
+      "narration": "So... is your encryption broken?",
+      "emphasis": [
+        "broken"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So... is your encryption broken?",
+      "audio": "videos/claude-lattice-quantum-attack/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 417
+        },
+        {
+          "text": "is",
+          "startMs": 910,
+          "endMs": 1009
+        },
+        {
+          "text": "your",
+          "startMs": 1009,
+          "endMs": 1075
+        },
+        {
+          "text": "encryption",
+          "startMs": 1075,
+          "endMs": 1425
+        },
+        {
+          "text": "broken",
+          "startMs": 1425,
+          "endMs": 1743
+        }
+      ],
+      "durationMs": 2003
+    },
+    {
+      "type": "art",
+      "narration": "No. The attack is real, but far too big to run today.",
+      "emphasis": [
+        "No"
+      ],
+      "props": {
+        "art": "answer"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|No. The attack is real, but far too big to run today.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-03.mp3",
+      "words": [
+        {
+          "text": "No.",
+          "startMs": 88,
+          "endMs": 362
+        },
+        {
+          "text": "The",
+          "startMs": 724,
+          "endMs": 778
+        },
+        {
+          "text": "attack",
+          "startMs": 778,
+          "endMs": 1118
+        },
+        {
+          "text": "is",
+          "startMs": 1129,
+          "endMs": 1250
+        },
+        {
+          "text": "real",
+          "startMs": 1250,
+          "endMs": 1656
+        },
+        {
+          "text": "but",
+          "startMs": 1853,
+          "endMs": 1963
+        },
+        {
+          "text": "far",
+          "startMs": 1963,
+          "endMs": 2215
+        },
+        {
+          "text": "too",
+          "startMs": 2215,
+          "endMs": 2390
+        },
+        {
+          "text": "big",
+          "startMs": 2401,
+          "endMs": 2763
+        },
+        {
+          "text": "to",
+          "startMs": 2763,
+          "endMs": 2862
+        },
+        {
+          "text": "run",
+          "startMs": 2862,
+          "endMs": 3103
+        },
+        {
+          "text": "today",
+          "startMs": 3103,
+          "endMs": 3498
+        }
+      ],
+      "durationMs": 3758
+    },
+    {
+      "type": "art",
+      "narration": "Browsers and chat apps are switching to new locks built from lattices.",
+      "emphasis": [
+        "lattices"
+      ],
+      "props": {
+        "art": "switch"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Browsers and chat apps are switching to new locks built from lattices.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-04.mp3",
+      "words": [
+        {
+          "text": "Browsers",
+          "startMs": 99,
+          "endMs": 493
+        },
+        {
+          "text": "and",
+          "startMs": 493,
+          "endMs": 559
+        },
+        {
+          "text": "chat",
+          "startMs": 559,
+          "endMs": 833
+        },
+        {
+          "text": "apps",
+          "startMs": 833,
+          "endMs": 1173
+        },
+        {
+          "text": "are",
+          "startMs": 1294,
+          "endMs": 1458
+        },
+        {
+          "text": "switching",
+          "startMs": 1469,
+          "endMs": 1919
+        },
+        {
+          "text": "to",
+          "startMs": 1930,
+          "endMs": 2018
+        },
+        {
+          "text": "new",
+          "startMs": 2018,
+          "endMs": 2303
+        },
+        {
+          "text": "locks",
+          "startMs": 2303,
+          "endMs": 2708
+        },
+        {
+          "text": "built",
+          "startMs": 2719,
+          "endMs": 2917
+        },
+        {
+          "text": "from",
+          "startMs": 2917,
+          "endMs": 3059
+        },
+        {
+          "text": "lattices",
+          "startMs": 3070,
+          "endMs": 3640
+        }
+      ],
+      "durationMs": 3900
+    },
+    {
+      "type": "art",
+      "narration": "A lattice is a grid of points, stretched across hundreds of dimensions.",
+      "emphasis": [
+        "hundreds"
+      ],
+      "props": {
+        "art": "grid"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|A lattice is a grid of points, stretched across hundreds of dimensions.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-05.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 88,
+          "endMs": 132
+        },
+        {
+          "text": "lattice",
+          "startMs": 143,
+          "endMs": 625
+        },
+        {
+          "text": "is",
+          "startMs": 691,
+          "endMs": 778
+        },
+        {
+          "text": "a",
+          "startMs": 778,
+          "endMs": 833
+        },
+        {
+          "text": "grid",
+          "startMs": 833,
+          "endMs": 1195
+        },
+        {
+          "text": "of",
+          "startMs": 1195,
+          "endMs": 1283
+        },
+        {
+          "text": "points",
+          "startMs": 1294,
+          "endMs": 1820
+        },
+        {
+          "text": "stretched",
+          "startMs": 2028,
+          "endMs": 2456
+        },
+        {
+          "text": "across",
+          "startMs": 2522,
+          "endMs": 2895
+        },
+        {
+          "text": "hundreds",
+          "startMs": 2906,
+          "endMs": 3443
+        },
+        {
+          "text": "of",
+          "startMs": 3454,
+          "endMs": 3509
+        },
+        {
+          "text": "dimensions",
+          "startMs": 3509,
+          "endMs": 4101
+        }
+      ],
+      "durationMs": 4361
+    },
+    {
+      "type": "art",
+      "narration": "Your secret key hides near one point, blurred with random noise.",
+      "emphasis": [
+        "noise"
+      ],
+      "props": {
+        "art": "noise"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Your secret key hides near one point, blurred with random noise.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-06.mp3",
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 88,
+          "endMs": 164
+        },
+        {
+          "text": "secret",
+          "startMs": 164,
+          "endMs": 504
+        },
+        {
+          "text": "key",
+          "startMs": 515,
+          "endMs": 768
+        },
+        {
+          "text": "hides",
+          "startMs": 768,
+          "endMs": 1184
+        },
+        {
+          "text": "near",
+          "startMs": 1338,
+          "endMs": 1568
+        },
+        {
+          "text": "one",
+          "startMs": 1579,
+          "endMs": 1897
+        },
+        {
+          "text": "point",
+          "startMs": 1908,
+          "endMs": 2292
+        },
+        {
+          "text": "blurred",
+          "startMs": 2544,
+          "endMs": 2950
+        },
+        {
+          "text": "with",
+          "startMs": 2950,
+          "endMs": 3103
+        },
+        {
+          "text": "random",
+          "startMs": 3103,
+          "endMs": 3476
+        },
+        {
+          "text": "noise",
+          "startMs": 3476,
+          "endMs": 3947
+        }
+      ],
+      "durationMs": 4207
+    },
+    {
+      "type": "art",
+      "narration": "Finding that point is so hard that even quantum computers were expected to get lost.",
+      "emphasis": [
+        "lost"
+      ],
+      "props": {
+        "art": "lost"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Finding that point is so hard that even quantum computers were expected to get lost.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-07.mp3",
+      "words": [
+        {
+          "text": "Finding",
+          "startMs": 121,
+          "endMs": 373
+        },
+        {
+          "text": "that",
+          "startMs": 373,
+          "endMs": 537
+        },
+        {
+          "text": "point",
+          "startMs": 537,
+          "endMs": 855
+        },
+        {
+          "text": "is",
+          "startMs": 943,
+          "endMs": 1075
+        },
+        {
+          "text": "so",
+          "startMs": 1086,
+          "endMs": 1393
+        },
+        {
+          "text": "hard",
+          "startMs": 1393,
+          "endMs": 1787
+        },
+        {
+          "text": "that",
+          "startMs": 1798,
+          "endMs": 1963
+        },
+        {
+          "text": "even",
+          "startMs": 2050,
+          "endMs": 2303
+        },
+        {
+          "text": "quantum",
+          "startMs": 2303,
+          "endMs": 2675
+        },
+        {
+          "text": "computers",
+          "startMs": 2675,
+          "endMs": 3103
+        },
+        {
+          "text": "were",
+          "startMs": 3114,
+          "endMs": 3202
+        },
+        {
+          "text": "expected",
+          "startMs": 3202,
+          "endMs": 3596
+        },
+        {
+          "text": "to",
+          "startMs": 3596,
+          "endMs": 3640
+        },
+        {
+          "text": "get",
+          "startMs": 3640,
+          "endMs": 3805
+        },
+        {
+          "text": "lost",
+          "startMs": 3805,
+          "endMs": 4298
+        }
+      ],
+      "durationMs": 4558
+    },
+    {
+      "type": "art",
+      "narration": "Anthropic says unreleased Claude models helped find a quantum shortcut through some of these lattices.",
+      "emphasis": [
+        "shortcut"
+      ],
+      "props": {
+        "art": "shortcut"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Anthropic says unreleased Claude models helped find a quantum shortcut through some of these lattices.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-08.mp3",
+      "words": [
+        {
+          "text": "Anthropic",
+          "startMs": 88,
+          "endMs": 625
+        },
+        {
+          "text": "says",
+          "startMs": 800,
+          "endMs": 1173
+        },
+        {
+          "text": "unreleased",
+          "startMs": 1184,
+          "endMs": 1765
+        },
+        {
+          "text": "Claude",
+          "startMs": 1776,
+          "endMs": 2083
+        },
+        {
+          "text": "models",
+          "startMs": 2083,
+          "endMs": 2445
+        },
+        {
+          "text": "helped",
+          "startMs": 2533,
+          "endMs": 2697
+        },
+        {
+          "text": "find",
+          "startMs": 2697,
+          "endMs": 2884
+        },
+        {
+          "text": "a",
+          "startMs": 2895,
+          "endMs": 2939
+        },
+        {
+          "text": "quantum",
+          "startMs": 2950,
+          "endMs": 3344
+        },
+        {
+          "text": "shortcut",
+          "startMs": 3355,
+          "endMs": 3893
+        },
+        {
+          "text": "through",
+          "startMs": 4090,
+          "endMs": 4298
+        },
+        {
+          "text": "some",
+          "startMs": 4309,
+          "endMs": 4528
+        },
+        {
+          "text": "of",
+          "startMs": 4539,
+          "endMs": 4583
+        },
+        {
+          "text": "these",
+          "startMs": 4583,
+          "endMs": 4737
+        },
+        {
+          "text": "lattices",
+          "startMs": 4748,
+          "endMs": 5329
+        }
+      ],
+      "durationMs": 5589
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. The shortcut exploits a repeating pattern inside the standard locks.",
+      "emphasis": [
+        "miss",
+        "pattern"
+      ],
+      "props": {
+        "art": "pattern"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. The shortcut exploits a repeating pattern inside the standard locks.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-09.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 132
+        },
+        {
+          "text": "here's",
+          "startMs": 143,
+          "endMs": 318
+        },
+        {
+          "text": "the",
+          "startMs": 318,
+          "endMs": 395
+        },
+        {
+          "text": "part",
+          "startMs": 395,
+          "endMs": 636
+        },
+        {
+          "text": "most",
+          "startMs": 647,
+          "endMs": 932
+        },
+        {
+          "text": "people",
+          "startMs": 943,
+          "endMs": 1184
+        },
+        {
+          "text": "miss",
+          "startMs": 1184,
+          "endMs": 1590
+        },
+        {
+          "text": "The",
+          "startMs": 1941,
+          "endMs": 1985
+        },
+        {
+          "text": "shortcut",
+          "startMs": 1996,
+          "endMs": 2478
+        },
+        {
+          "text": "exploits",
+          "startMs": 2588,
+          "endMs": 3180
+        },
+        {
+          "text": "a",
+          "startMs": 3235,
+          "endMs": 3289
+        },
+        {
+          "text": "repeating",
+          "startMs": 3289,
+          "endMs": 3805
+        },
+        {
+          "text": "pattern",
+          "startMs": 3805,
+          "endMs": 4200
+        },
+        {
+          "text": "inside",
+          "startMs": 4320,
+          "endMs": 4879
+        },
+        {
+          "text": "the",
+          "startMs": 4890,
+          "endMs": 4934
+        },
+        {
+          "text": "standard",
+          "startMs": 4934,
+          "endMs": 5285
+        },
+        {
+          "text": "locks",
+          "startMs": 5296,
+          "endMs": 5778
+        }
+      ],
+      "durationMs": 6038
+    },
+    {
+      "type": "art",
+      "narration": "And it only beats older attacks on locks far bigger than the ones we actually use.",
+      "emphasis": [
+        "bigger"
+      ],
+      "props": {
+        "art": "bigger"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|And it only beats older attacks on locks far bigger than the ones we actually use.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-10.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "it",
+          "startMs": 143,
+          "endMs": 186
+        },
+        {
+          "text": "only",
+          "startMs": 186,
+          "endMs": 471
+        },
+        {
+          "text": "beats",
+          "startMs": 482,
+          "endMs": 899
+        },
+        {
+          "text": "older",
+          "startMs": 1020,
+          "endMs": 1338
+        },
+        {
+          "text": "attacks",
+          "startMs": 1338,
+          "endMs": 1721
+        },
+        {
+          "text": "on",
+          "startMs": 1722,
+          "endMs": 1831
+        },
+        {
+          "text": "locks",
+          "startMs": 1831,
+          "endMs": 2116
+        },
+        {
+          "text": "far",
+          "startMs": 2127,
+          "endMs": 2412
+        },
+        {
+          "text": "bigger",
+          "startMs": 2511,
+          "endMs": 2906
+        },
+        {
+          "text": "than",
+          "startMs": 3092,
+          "endMs": 3180
+        },
+        {
+          "text": "the",
+          "startMs": 3180,
+          "endMs": 3246
+        },
+        {
+          "text": "ones",
+          "startMs": 3257,
+          "endMs": 3443
+        },
+        {
+          "text": "we",
+          "startMs": 3443,
+          "endMs": 3564
+        },
+        {
+          "text": "actually",
+          "startMs": 3564,
+          "endMs": 3893
+        },
+        {
+          "text": "use",
+          "startMs": 3893,
+          "endMs": 4397
+        }
+      ],
+      "durationMs": 4657
+    },
+    {
+      "type": "art",
+      "narration": "For today's smallest lock, it would cost far more than two to the power of one thousand quantum steps.",
+      "emphasis": [
+        "thousand"
+      ],
+      "props": {
+        "art": "cost"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|For today's smallest lock, it would cost far more than two to the power of one thousand quantum steps.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-11.mp3",
+      "words": [
+        {
+          "text": "For",
+          "startMs": 132,
+          "endMs": 263
+        },
+        {
+          "text": "today's",
+          "startMs": 263,
+          "endMs": 658
+        },
+        {
+          "text": "smallest",
+          "startMs": 757,
+          "endMs": 1294
+        },
+        {
+          "text": "lock",
+          "startMs": 1294,
+          "endMs": 1656
+        },
+        {
+          "text": "it",
+          "startMs": 1996,
+          "endMs": 2050
+        },
+        {
+          "text": "would",
+          "startMs": 2050,
+          "endMs": 2127
+        },
+        {
+          "text": "cost",
+          "startMs": 2127,
+          "endMs": 2412
+        },
+        {
+          "text": "far",
+          "startMs": 2412,
+          "endMs": 2599
+        },
+        {
+          "text": "more",
+          "startMs": 2599,
+          "endMs": 2818
+        },
+        {
+          "text": "than",
+          "startMs": 2829,
+          "endMs": 2939
+        },
+        {
+          "text": "two",
+          "startMs": 2950,
+          "endMs": 3268
+        },
+        {
+          "text": "to",
+          "startMs": 3278,
+          "endMs": 3377
+        },
+        {
+          "text": "the",
+          "startMs": 3377,
+          "endMs": 3454
+        },
+        {
+          "text": "power",
+          "startMs": 3454,
+          "endMs": 3925
+        },
+        {
+          "text": "of",
+          "startMs": 4035,
+          "endMs": 4200
+        },
+        {
+          "text": "one",
+          "startMs": 4200,
+          "endMs": 4528
+        },
+        {
+          "text": "thousand",
+          "startMs": 4539,
+          "endMs": 5022
+        },
+        {
+          "text": "quantum",
+          "startMs": 5033,
+          "endMs": 5285
+        },
+        {
+          "text": "steps",
+          "startMs": 5296,
+          "endMs": 5778
+        }
+      ],
+      "durationMs": 6038
+    },
+    {
+      "type": "art",
+      "narration": "Twenty one cryptographers reviewed the findings, and their advice is to keep switching anyway.",
+      "emphasis": [
+        "switching"
+      ],
+      "props": {
+        "art": "reviewers"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Twenty one cryptographers reviewed the findings, and their advice is to keep switching anyway.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-12.mp3",
+      "words": [
+        {
+          "text": "Twenty",
+          "startMs": 88,
+          "endMs": 296
+        },
+        {
+          "text": "one",
+          "startMs": 296,
+          "endMs": 559
+        },
+        {
+          "text": "cryptographers",
+          "startMs": 570,
+          "endMs": 1338
+        },
+        {
+          "text": "reviewed",
+          "startMs": 1404,
+          "endMs": 1864
+        },
+        {
+          "text": "the",
+          "startMs": 1864,
+          "endMs": 1919
+        },
+        {
+          "text": "findings",
+          "startMs": 1930,
+          "endMs": 2588
+        },
+        {
+          "text": "and",
+          "startMs": 2906,
+          "endMs": 3015
+        },
+        {
+          "text": "their",
+          "startMs": 3015,
+          "endMs": 3136
+        },
+        {
+          "text": "advice",
+          "startMs": 3136,
+          "endMs": 3673
+        },
+        {
+          "text": "is",
+          "startMs": 3772,
+          "endMs": 3871
+        },
+        {
+          "text": "to",
+          "startMs": 3871,
+          "endMs": 3958
+        },
+        {
+          "text": "keep",
+          "startMs": 3969,
+          "endMs": 4200
+        },
+        {
+          "text": "switching",
+          "startMs": 4200,
+          "endMs": 4737
+        },
+        {
+          "text": "anyway",
+          "startMs": 4857,
+          "endMs": 5307
+        }
+      ],
+      "durationMs": 5567
+    },
+    {
+      "type": "art",
+      "narration": "Pick the strongest setting, and pair it with a different kind of lock.",
+      "emphasis": [
+        "strongest"
+      ],
+      "props": {
+        "art": "hybrid"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Pick the strongest setting, and pair it with a different kind of lock.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-13.mp3",
+      "words": [
+        {
+          "text": "Pick",
+          "startMs": 99,
+          "endMs": 285
+        },
+        {
+          "text": "the",
+          "startMs": 296,
+          "endMs": 384
+        },
+        {
+          "text": "strongest",
+          "startMs": 384,
+          "endMs": 899
+        },
+        {
+          "text": "setting",
+          "startMs": 899,
+          "endMs": 1228
+        },
+        {
+          "text": "and",
+          "startMs": 1623,
+          "endMs": 1754
+        },
+        {
+          "text": "pair",
+          "startMs": 1765,
+          "endMs": 2105
+        },
+        {
+          "text": "it",
+          "startMs": 2105,
+          "endMs": 2204
+        },
+        {
+          "text": "with",
+          "startMs": 2281,
+          "endMs": 2412
+        },
+        {
+          "text": "a",
+          "startMs": 2412,
+          "endMs": 2456
+        },
+        {
+          "text": "different",
+          "startMs": 2456,
+          "endMs": 2719
+        },
+        {
+          "text": "kind",
+          "startMs": 2730,
+          "endMs": 2884
+        },
+        {
+          "text": "of",
+          "startMs": 2884,
+          "endMs": 2928
+        },
+        {
+          "text": "lock",
+          "startMs": 2928,
+          "endMs": 3300
+        }
+      ],
+      "durationMs": 3560
+    },
+    {
+      "type": "art",
+      "narration": "So your messages are safe today. But AI is now hunting for cracks in the math behind them.",
+      "emphasis": [
+        "safe",
+        "cracks"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So your messages are safe today. But AI is now hunting for cracks in the math behind them.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-14.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 186
+        },
+        {
+          "text": "your",
+          "startMs": 186,
+          "endMs": 263
+        },
+        {
+          "text": "messages",
+          "startMs": 274,
+          "endMs": 789
+        },
+        {
+          "text": "are",
+          "startMs": 866,
+          "endMs": 1085
+        },
+        {
+          "text": "safe",
+          "startMs": 1096,
+          "endMs": 1491
+        },
+        {
+          "text": "today",
+          "startMs": 1502,
+          "endMs": 1908
+        },
+        {
+          "text": "But",
+          "startMs": 2270,
+          "endMs": 2456
+        },
+        {
+          "text": "AI",
+          "startMs": 2522,
+          "endMs": 3004
+        },
+        {
+          "text": "is",
+          "startMs": 3059,
+          "endMs": 3202
+        },
+        {
+          "text": "now",
+          "startMs": 3202,
+          "endMs": 3454
+        },
+        {
+          "text": "hunting",
+          "startMs": 3454,
+          "endMs": 3871
+        },
+        {
+          "text": "for",
+          "startMs": 3882,
+          "endMs": 4002
+        },
+        {
+          "text": "cracks",
+          "startMs": 4002,
+          "endMs": 4397
+        },
+        {
+          "text": "in",
+          "startMs": 4408,
+          "endMs": 4474
+        },
+        {
+          "text": "the",
+          "startMs": 4485,
+          "endMs": 4539
+        },
+        {
+          "text": "math",
+          "startMs": 4539,
+          "endMs": 4912
+        },
+        {
+          "text": "behind",
+          "startMs": 4912,
+          "endMs": 5263
+        },
+        {
+          "text": "them",
+          "startMs": 5274,
+          "endMs": 5461
+        }
+      ],
+      "durationMs": 5721
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to someone who thinks quantum computers already broke the internet.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to your security friend"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to someone who thinks quantum computers already broke the internet.",
+      "audio": "videos/claude-lattice-quantum-attack/scene-15.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 121,
+          "endMs": 625
+        },
+        {
+          "text": "and",
+          "startMs": 943,
+          "endMs": 1261
+        },
+        {
+          "text": "send",
+          "startMs": 1491,
+          "endMs": 1831
+        },
+        {
+          "text": "this",
+          "startMs": 1831,
+          "endMs": 2018
+        },
+        {
+          "text": "to",
+          "startMs": 2028,
+          "endMs": 2138
+        },
+        {
+          "text": "someone",
+          "startMs": 2149,
+          "endMs": 2478
+        },
+        {
+          "text": "who",
+          "startMs": 2478,
+          "endMs": 2621
+        },
+        {
+          "text": "thinks",
+          "startMs": 2621,
+          "endMs": 2840
+        },
+        {
+          "text": "quantum",
+          "startMs": 2851,
+          "endMs": 3257
+        },
+        {
+          "text": "computers",
+          "startMs": 3268,
+          "endMs": 3903
+        },
+        {
+          "text": "already",
+          "startMs": 4013,
+          "endMs": 4298
+        },
+        {
+          "text": "broke",
+          "startMs": 4298,
+          "endMs": 4583
+        },
+        {
+          "text": "the",
+          "startMs": 4583,
+          "endMs": 4660
+        },
+        {
+          "text": "internet",
+          "startMs": 4660,
+          "endMs": 5077
+        }
+      ],
+      "durationMs": 5337
+    }
+  ]
+}
