@@ -1,0 +1,35 @@
+<defs>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a56"/><stop offset="1" stop-color="#1e1e25"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f8"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#050507"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e5da"/></linearGradient>
+</defs><g transform="translate(40 680) scale(0.8)">
+<ellipse cx="420" cy="160" rx="430" ry="24" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<rect x="10" y="-330" width="120" height="480" rx="8" fill="url(#metal)" stroke="#fff" stroke-opacity="0.2" stroke-width="3"/>
+<path d="M30 -300 h80 l-22 50 h-36 z" fill="#5c5c68"/><path d="M30 -200 h80 l-22 50 h-36 z" fill="#5c5c68"/><path d="M30 -100 h80 l-22 50 h-36 z" fill="#5c5c68"/>
+<rect x="80" y="-420" width="34" height="100" fill="#3a3a44"/>
+<g transform="rotate(6 130 -10)">
+  <clipPath id="et"><rect x="120" y="-70" width="640" height="140" rx="20"/></clipPath>
+  <rect x="120" y="-70" width="640" height="140" rx="20" fill="#9a6a48"/>
+  <g clip-path="url(#et)">
+    <rect x="120" y="-70" width="640" height="50" fill="#fff" opacity="0.18"/>
+    <g transform="skewX(-25)"><rect x="-60" y="-80" width="26" height="160" fill="#000" opacity="0.18"/><rect x="10" y="-80" width="26" height="160" fill="#000" opacity="0.18"/><rect x="80" y="-80" width="26" height="160" fill="#000" opacity="0.18"/><rect x="150" y="-80" width="26" height="160" fill="#000" opacity="0.18"/><rect x="220" y="-80" width="26" height="160" fill="#000" opacity="0.18"/><rect x="290" y="-80" width="26" height="160" fill="#000" opacity="0.18"/><rect x="360" y="-80" width="26" height="160" fill="#000" opacity="0.18"/><rect x="430" y="-80" width="26" height="160" fill="#000" opacity="0.18"/><rect x="500" y="-80" width="26" height="160" fill="#000" opacity="0.18"/><rect x="570" y="-80" width="26" height="160" fill="#000" opacity="0.18"/><rect x="640" y="-80" width="26" height="160" fill="#000" opacity="0.18"/><rect x="710" y="-80" width="26" height="160" fill="#000" opacity="0.18"/><animateTransform attributeName="transform" type="translate" from="0 0" to="70 0" dur="0.9s" repeatCount="indefinite" additive="sum"/></g>
+  </g>
+  <rect x="250" y="-80" width="40" height="160" rx="8" fill="#55555f"/>
+  <rect x="580" y="-80" width="40" height="160" rx="8" fill="#55555f"/>
+  <rect x="245" y="80" width="50" height="80" fill="#3a3a44"/>
+  <rect x="575" y="80" width="50" height="60" fill="#3a3a44"/>
+  <circle cx="270" cy="92" r="16" fill="#777"/><circle cx="600" cy="92" r="16" fill="#777"/>
+  <ellipse cx="760" cy="0" rx="22" ry="70" fill="#ff6a1a" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="0.5s" repeatCount="indefinite"/></ellipse>
+</g>
+<rect x="770" y="-30" width="70" height="200" rx="10" fill="url(#metal)"/>
+<rect x="760" y="10" width="20" height="70" rx="6" fill="#2a2a32"/></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0.95;0" begin="0.0s" dur="3.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -180" begin="0.0s" dur="3.0s" repeatCount="indefinite"/><g transform="translate(118 290) scale(0.9)"><circle cx="-50" cy="10" r="50" fill="#6f6f78"/><circle cx="10" cy="-20" r="64" fill="#7d7d86"/><circle cx="64" cy="14" r="46" fill="#6f6f78"/><rect x="-90" y="10" width="190" height="50" rx="25" fill="#6f6f78"/><text x="8" y="34" font-size="50" font-weight="700" text-anchor="middle" fill="#fff">CO₂</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;0.95;0" begin="1.0s" dur="3.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -180" begin="1.0s" dur="3.0s" repeatCount="indefinite"/><g transform="translate(118 290) scale(1.1)"><circle cx="-50" cy="10" r="50" fill="#6f6f78"/><circle cx="10" cy="-20" r="64" fill="#7d7d86"/><circle cx="64" cy="14" r="46" fill="#6f6f78"/><rect x="-90" y="10" width="190" height="50" rx="25" fill="#6f6f78"/><text x="8" y="34" font-size="50" font-weight="700" text-anchor="middle" fill="#fff">CO₂</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;0.95;0" begin="2.0s" dur="3.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -180" begin="2.0s" dur="3.0s" repeatCount="indefinite"/><g transform="translate(118 290) scale(0.8)"><circle cx="-50" cy="10" r="50" fill="#6f6f78"/><circle cx="10" cy="-20" r="64" fill="#7d7d86"/><circle cx="64" cy="14" r="46" fill="#6f6f78"/><rect x="-90" y="10" width="190" height="50" rx="25" fill="#6f6f78"/><text x="8" y="34" font-size="50" font-weight="700" text-anchor="middle" fill="#fff">CO₂</text></g></g>
+<g transform="translate(830 540) scale(0.9)"><circle r="120" fill="#2f6fd6"/>
+<path d="M-90 -40 q30 -50 80 -40 q10 40 -30 60 q-40 10 -50 -20z M20 40 q40 -20 70 10 q-10 50 -50 50 q-30 -20 -20 -60z M10 -110 q40 0 60 30 q-30 10 -60 -30z" fill="#3ddc84"/>
+<circle r="120" fill="none" stroke="#fff" stroke-opacity="0.3" stroke-width="6"/></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.35s" fill="freeze"/><text x="700" y="250" font-size="170" text-anchor="middle" class="display fa">7.5%</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.0s" dur="0.35s" fill="freeze"/><text x="700" y="330" font-size="50" text-anchor="middle" class="">of the world's CO₂</text></g>
