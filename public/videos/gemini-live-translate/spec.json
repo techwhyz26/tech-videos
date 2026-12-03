@@ -1,0 +1,1261 @@
+{
+  "slug": "gemini-live-translate",
+  "title": "Google's new translator talks in your ear while they speak",
+  "theme": "ocean",
+  "caption": "Google's Gemini 4 Live Translate puts someone's words into your headphones in your language, starting in under two seconds and sounding like them. The hard part: languages don't put words in the same order.\n\n#tech #google #gemini #ai #translation",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "Your phone can now put a stranger's words into your ear, in your language, sounding like them.",
+      "emphasis": [
+        "ear"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Your phone can now put a stranger's words into your ear, in your language, sounding like them.",
+      "audio": "videos/gemini-live-translate/scene-01.mp3",
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 77,
+          "endMs": 175
+        },
+        {
+          "text": "phone",
+          "startMs": 186,
+          "endMs": 504
+        },
+        {
+          "text": "can",
+          "startMs": 515,
+          "endMs": 669
+        },
+        {
+          "text": "now",
+          "startMs": 669,
+          "endMs": 976
+        },
+        {
+          "text": "put",
+          "startMs": 987,
+          "endMs": 1118
+        },
+        {
+          "text": "a",
+          "startMs": 1118,
+          "endMs": 1162
+        },
+        {
+          "text": "stranger's",
+          "startMs": 1162,
+          "endMs": 1820
+        },
+        {
+          "text": "words",
+          "startMs": 1820,
+          "endMs": 2138
+        },
+        {
+          "text": "into",
+          "startMs": 2149,
+          "endMs": 2346
+        },
+        {
+          "text": "your",
+          "startMs": 2346,
+          "endMs": 2500
+        },
+        {
+          "text": "ear",
+          "startMs": 2500,
+          "endMs": 2862
+        },
+        {
+          "text": "in",
+          "startMs": 3246,
+          "endMs": 3311
+        },
+        {
+          "text": "your",
+          "startMs": 3322,
+          "endMs": 3421
+        },
+        {
+          "text": "language",
+          "startMs": 3421,
+          "endMs": 3958
+        },
+        {
+          "text": "sounding",
+          "startMs": 4265,
+          "endMs": 4660
+        },
+        {
+          "text": "like",
+          "startMs": 4660,
+          "endMs": 4836
+        },
+        {
+          "text": "them",
+          "startMs": 4846,
+          "endMs": 5033
+        }
+      ],
+      "durationMs": 5293
+    },
+    {
+      "type": "art",
+      "narration": "Google just released Gemini 4 Live Translate inside the Google Translate app, with more than seventy languages.",
+      "emphasis": [
+        "seventy"
+      ],
+      "props": {
+        "art": "app"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Google just released Gemini 4 Live Translate inside the Google Translate app, with more than seventy languages.",
+      "audio": "videos/gemini-live-translate/scene-02.mp3",
+      "words": [
+        {
+          "text": "Google",
+          "startMs": 66,
+          "endMs": 384
+        },
+        {
+          "text": "just",
+          "startMs": 395,
+          "endMs": 614
+        },
+        {
+          "text": "released",
+          "startMs": 625,
+          "endMs": 1086
+        },
+        {
+          "text": "Gemini",
+          "startMs": 1162,
+          "endMs": 1700
+        },
+        {
+          "text": "4",
+          "startMs": 1853,
+          "endMs": 2248
+        },
+        {
+          "text": "Live",
+          "startMs": 2248,
+          "endMs": 2588
+        },
+        {
+          "text": "Translate",
+          "startMs": 2599,
+          "endMs": 3278
+        },
+        {
+          "text": "inside",
+          "startMs": 3355,
+          "endMs": 3958
+        },
+        {
+          "text": "the",
+          "startMs": 3958,
+          "endMs": 4046
+        },
+        {
+          "text": "Google",
+          "startMs": 4123,
+          "endMs": 4474
+        },
+        {
+          "text": "Translate",
+          "startMs": 4474,
+          "endMs": 4978
+        },
+        {
+          "text": "app",
+          "startMs": 4978,
+          "endMs": 5208
+        },
+        {
+          "text": "with",
+          "startMs": 5417,
+          "endMs": 5537
+        },
+        {
+          "text": "more",
+          "startMs": 5537,
+          "endMs": 5768
+        },
+        {
+          "text": "than",
+          "startMs": 5768,
+          "endMs": 5855
+        },
+        {
+          "text": "seventy",
+          "startMs": 5855,
+          "endMs": 6206
+        },
+        {
+          "text": "languages",
+          "startMs": 6217,
+          "endMs": 6798
+        }
+      ],
+      "durationMs": 7058
+    },
+    {
+      "type": "art",
+      "narration": "It works with any headphones, on Android and iPhone.",
+      "emphasis": [
+        "any"
+      ],
+      "props": {
+        "art": "headphones"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It works with any headphones, on Android and iPhone.",
+      "audio": "videos/gemini-live-translate/scene-03.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 77,
+          "endMs": 143
+        },
+        {
+          "text": "works",
+          "startMs": 154,
+          "endMs": 329
+        },
+        {
+          "text": "with",
+          "startMs": 329,
+          "endMs": 450
+        },
+        {
+          "text": "any",
+          "startMs": 570,
+          "endMs": 735
+        },
+        {
+          "text": "headphones",
+          "startMs": 735,
+          "endMs": 1436
+        },
+        {
+          "text": "on",
+          "startMs": 1579,
+          "endMs": 1732
+        },
+        {
+          "text": "Android",
+          "startMs": 1831,
+          "endMs": 2171
+        },
+        {
+          "text": "and",
+          "startMs": 2171,
+          "endMs": 2248
+        },
+        {
+          "text": "iPhone",
+          "startMs": 2248,
+          "endMs": 2653
+        }
+      ],
+      "durationMs": 2913
+    },
+    {
+      "type": "art",
+      "narration": "So how do you translate someone who hasn't finished talking?",
+      "emphasis": [
+        "finished"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So how do you translate someone who hasn't finished talking?",
+      "audio": "videos/gemini-live-translate/scene-04.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 99,
+          "endMs": 241
+        },
+        {
+          "text": "how",
+          "startMs": 241,
+          "endMs": 318
+        },
+        {
+          "text": "do",
+          "startMs": 329,
+          "endMs": 362
+        },
+        {
+          "text": "you",
+          "startMs": 362,
+          "endMs": 450
+        },
+        {
+          "text": "translate",
+          "startMs": 450,
+          "endMs": 954
+        },
+        {
+          "text": "someone",
+          "startMs": 954,
+          "endMs": 1250
+        },
+        {
+          "text": "who",
+          "startMs": 1261,
+          "endMs": 1349
+        },
+        {
+          "text": "hasn't",
+          "startMs": 1349,
+          "endMs": 1820
+        },
+        {
+          "text": "finished",
+          "startMs": 1831,
+          "endMs": 2116
+        },
+        {
+          "text": "talking",
+          "startMs": 2127,
+          "endMs": 2478
+        }
+      ],
+      "durationMs": 2738
+    },
+    {
+      "type": "art",
+      "narration": "You start before they stop, and keep listening while you speak.",
+      "emphasis": [
+        "before"
+      ],
+      "props": {
+        "art": "overlap"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|You start before they stop, and keep listening while you speak.",
+      "audio": "videos/gemini-live-translate/scene-05.mp3",
+      "words": [
+        {
+          "text": "You",
+          "startMs": 88,
+          "endMs": 132
+        },
+        {
+          "text": "start",
+          "startMs": 132,
+          "endMs": 362
+        },
+        {
+          "text": "before",
+          "startMs": 362,
+          "endMs": 603
+        },
+        {
+          "text": "they",
+          "startMs": 603,
+          "endMs": 691
+        },
+        {
+          "text": "stop",
+          "startMs": 702,
+          "endMs": 1118
+        },
+        {
+          "text": "and",
+          "startMs": 1524,
+          "endMs": 1623
+        },
+        {
+          "text": "keep",
+          "startMs": 1634,
+          "endMs": 1842
+        },
+        {
+          "text": "listening",
+          "startMs": 1842,
+          "endMs": 2160
+        },
+        {
+          "text": "while",
+          "startMs": 2160,
+          "endMs": 2270
+        },
+        {
+          "text": "you",
+          "startMs": 2281,
+          "endMs": 2357
+        },
+        {
+          "text": "speak",
+          "startMs": 2357,
+          "endMs": 2807
+        }
+      ],
+      "durationMs": 3067
+    },
+    {
+      "type": "art",
+      "narration": "The old model made you wait more than three seconds. This one starts in under two.",
+      "emphasis": [
+        "two"
+      ],
+      "props": {
+        "art": "faster"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The old model made you wait more than three seconds. This one starts in under two.",
+      "audio": "videos/gemini-live-translate/scene-06.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 88,
+          "endMs": 164
+        },
+        {
+          "text": "old",
+          "startMs": 164,
+          "endMs": 351
+        },
+        {
+          "text": "model",
+          "startMs": 351,
+          "endMs": 724
+        },
+        {
+          "text": "made",
+          "startMs": 921,
+          "endMs": 1085
+        },
+        {
+          "text": "you",
+          "startMs": 1096,
+          "endMs": 1184
+        },
+        {
+          "text": "wait",
+          "startMs": 1184,
+          "endMs": 1414
+        },
+        {
+          "text": "more",
+          "startMs": 1425,
+          "endMs": 1798
+        },
+        {
+          "text": "than",
+          "startMs": 1798,
+          "endMs": 1930
+        },
+        {
+          "text": "three",
+          "startMs": 1930,
+          "endMs": 2314
+        },
+        {
+          "text": "seconds",
+          "startMs": 2314,
+          "endMs": 2939
+        },
+        {
+          "text": "This",
+          "startMs": 3300,
+          "endMs": 3410
+        },
+        {
+          "text": "one",
+          "startMs": 3410,
+          "endMs": 3553
+        },
+        {
+          "text": "starts",
+          "startMs": 3564,
+          "endMs": 3838
+        },
+        {
+          "text": "in",
+          "startMs": 3849,
+          "endMs": 3903
+        },
+        {
+          "text": "under",
+          "startMs": 3904,
+          "endMs": 4057
+        },
+        {
+          "text": "two",
+          "startMs": 4057,
+          "endMs": 4375
+        }
+      ],
+      "durationMs": 4635
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. Languages don't put words in the same order.",
+      "emphasis": [
+        "order"
+      ],
+      "props": {
+        "art": "order"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. Languages don't put words in the same order.",
+      "audio": "videos/gemini-live-translate/scene-07.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "here's",
+          "startMs": 143,
+          "endMs": 340
+        },
+        {
+          "text": "the",
+          "startMs": 340,
+          "endMs": 417
+        },
+        {
+          "text": "part",
+          "startMs": 417,
+          "endMs": 669
+        },
+        {
+          "text": "most",
+          "startMs": 669,
+          "endMs": 932
+        },
+        {
+          "text": "people",
+          "startMs": 932,
+          "endMs": 1173
+        },
+        {
+          "text": "miss",
+          "startMs": 1184,
+          "endMs": 1612
+        },
+        {
+          "text": "Languages",
+          "startMs": 1963,
+          "endMs": 2423
+        },
+        {
+          "text": "don't",
+          "startMs": 2434,
+          "endMs": 2643
+        },
+        {
+          "text": "put",
+          "startMs": 2643,
+          "endMs": 2818
+        },
+        {
+          "text": "words",
+          "startMs": 2818,
+          "endMs": 3180
+        },
+        {
+          "text": "in",
+          "startMs": 3180,
+          "endMs": 3224
+        },
+        {
+          "text": "the",
+          "startMs": 3224,
+          "endMs": 3278
+        },
+        {
+          "text": "same",
+          "startMs": 3278,
+          "endMs": 3564
+        },
+        {
+          "text": "order",
+          "startMs": 3564,
+          "endMs": 3882
+        }
+      ],
+      "durationMs": 4142
+    },
+    {
+      "type": "art",
+      "narration": "In Hindi, the verb usually comes last. 'I eat an apple' becomes 'I apple eat.'",
+      "emphasis": [
+        "last"
+      ],
+      "props": {
+        "art": "hindi"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|In Hindi, the verb usually comes last. 'I eat an apple' becomes 'I apple eat.'",
+      "audio": "videos/gemini-live-translate/scene-08.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 88,
+          "endMs": 164
+        },
+        {
+          "text": "Hindi",
+          "startMs": 164,
+          "endMs": 581
+        },
+        {
+          "text": "the",
+          "startMs": 965,
+          "endMs": 1053
+        },
+        {
+          "text": "verb",
+          "startMs": 1053,
+          "endMs": 1305
+        },
+        {
+          "text": "usually",
+          "startMs": 1316,
+          "endMs": 1612
+        },
+        {
+          "text": "comes",
+          "startMs": 1612,
+          "endMs": 1831
+        },
+        {
+          "text": "last",
+          "startMs": 1842,
+          "endMs": 2346
+        },
+        {
+          "text": "I",
+          "startMs": 2719,
+          "endMs": 2730
+        },
+        {
+          "text": "eat",
+          "startMs": 2730,
+          "endMs": 2840
+        },
+        {
+          "text": "an",
+          "startMs": 2840,
+          "endMs": 2906
+        },
+        {
+          "text": "apple",
+          "startMs": 2906,
+          "endMs": 3235
+        },
+        {
+          "text": "becomes",
+          "startMs": 3235,
+          "endMs": 3629
+        },
+        {
+          "text": "I",
+          "startMs": 3629,
+          "endMs": 3794
+        },
+        {
+          "text": "apple",
+          "startMs": 3805,
+          "endMs": 4156
+        },
+        {
+          "text": "eat",
+          "startMs": 4298,
+          "endMs": 4605
+        }
+      ],
+      "durationMs": 4865
+    },
+    {
+      "type": "art",
+      "narration": "Translate too early and you guess wrong. Wait too long and the conversation stalls.",
+      "emphasis": [
+        "early",
+        "long"
+      ],
+      "props": {
+        "art": "tradeoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Translate too early and you guess wrong. Wait too long and the conversation stalls.",
+      "audio": "videos/gemini-live-translate/scene-09.mp3",
+      "words": [
+        {
+          "text": "Translate",
+          "startMs": 88,
+          "endMs": 482
+        },
+        {
+          "text": "too",
+          "startMs": 482,
+          "endMs": 658
+        },
+        {
+          "text": "early",
+          "startMs": 658,
+          "endMs": 1064
+        },
+        {
+          "text": "and",
+          "startMs": 1195,
+          "endMs": 1283
+        },
+        {
+          "text": "you",
+          "startMs": 1283,
+          "endMs": 1393
+        },
+        {
+          "text": "guess",
+          "startMs": 1404,
+          "endMs": 1645
+        },
+        {
+          "text": "wrong",
+          "startMs": 1645,
+          "endMs": 1974
+        },
+        {
+          "text": "Wait",
+          "startMs": 2325,
+          "endMs": 2588
+        },
+        {
+          "text": "too",
+          "startMs": 2588,
+          "endMs": 2774
+        },
+        {
+          "text": "long",
+          "startMs": 2774,
+          "endMs": 3289
+        },
+        {
+          "text": "and",
+          "startMs": 3476,
+          "endMs": 3509
+        },
+        {
+          "text": "the",
+          "startMs": 3520,
+          "endMs": 3586
+        },
+        {
+          "text": "conversation",
+          "startMs": 3586,
+          "endMs": 4200
+        },
+        {
+          "text": "stalls",
+          "startMs": 4200,
+          "endMs": 4682
+        }
+      ],
+      "durationMs": 4942
+    },
+    {
+      "type": "art",
+      "narration": "Google says this model is more accurate, even for English and Hindi.",
+      "emphasis": [
+        "accurate"
+      ],
+      "props": {
+        "art": "accurate"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Google says this model is more accurate, even for English and Hindi.",
+      "audio": "videos/gemini-live-translate/scene-10.mp3",
+      "words": [
+        {
+          "text": "Google",
+          "startMs": 88,
+          "endMs": 362
+        },
+        {
+          "text": "says",
+          "startMs": 362,
+          "endMs": 603
+        },
+        {
+          "text": "this",
+          "startMs": 603,
+          "endMs": 778
+        },
+        {
+          "text": "model",
+          "startMs": 778,
+          "endMs": 1107
+        },
+        {
+          "text": "is",
+          "startMs": 1107,
+          "endMs": 1239
+        },
+        {
+          "text": "more",
+          "startMs": 1250,
+          "endMs": 1601
+        },
+        {
+          "text": "accurate",
+          "startMs": 1667,
+          "endMs": 2105
+        },
+        {
+          "text": "even",
+          "startMs": 2500,
+          "endMs": 2664
+        },
+        {
+          "text": "for",
+          "startMs": 2675,
+          "endMs": 2785
+        },
+        {
+          "text": "English",
+          "startMs": 2796,
+          "endMs": 3125
+        },
+        {
+          "text": "and",
+          "startMs": 3125,
+          "endMs": 3180
+        },
+        {
+          "text": "Hindi",
+          "startMs": 3180,
+          "endMs": 3520
+        }
+      ],
+      "durationMs": 3780
+    },
+    {
+      "type": "art",
+      "narration": "And its translated voice sounded the most like the original speaker in Google's tests.",
+      "emphasis": [
+        "voice"
+      ],
+      "props": {
+        "art": "voice"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|And its translated voice sounded the most like the original speaker in Google's tests.",
+      "audio": "videos/gemini-live-translate/scene-11.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "its",
+          "startMs": 143,
+          "endMs": 241
+        },
+        {
+          "text": "translated",
+          "startMs": 241,
+          "endMs": 833
+        },
+        {
+          "text": "voice",
+          "startMs": 833,
+          "endMs": 1272
+        },
+        {
+          "text": "sounded",
+          "startMs": 1382,
+          "endMs": 1689
+        },
+        {
+          "text": "the",
+          "startMs": 1700,
+          "endMs": 1754
+        },
+        {
+          "text": "most",
+          "startMs": 1754,
+          "endMs": 2083
+        },
+        {
+          "text": "like",
+          "startMs": 2094,
+          "endMs": 2226
+        },
+        {
+          "text": "the",
+          "startMs": 2226,
+          "endMs": 2325
+        },
+        {
+          "text": "original",
+          "startMs": 2336,
+          "endMs": 2774
+        },
+        {
+          "text": "speaker",
+          "startMs": 2785,
+          "endMs": 3366
+        },
+        {
+          "text": "in",
+          "startMs": 3476,
+          "endMs": 3596
+        },
+        {
+          "text": "Google's",
+          "startMs": 3607,
+          "endMs": 3947
+        },
+        {
+          "text": "tests",
+          "startMs": 3947,
+          "endMs": 4441
+        }
+      ],
+      "durationMs": 4701
+    },
+    {
+      "type": "art",
+      "narration": "Every translation also carries a hidden SynthID watermark, so it can be detected as AI.",
+      "emphasis": [
+        "watermark"
+      ],
+      "props": {
+        "art": "watermark"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Every translation also carries a hidden SynthID watermark, so it can be detected as AI.",
+      "audio": "videos/gemini-live-translate/scene-12.mp3",
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 77,
+          "endMs": 263
+        },
+        {
+          "text": "translation",
+          "startMs": 263,
+          "endMs": 965
+        },
+        {
+          "text": "also",
+          "startMs": 1042,
+          "endMs": 1393
+        },
+        {
+          "text": "carries",
+          "startMs": 1404,
+          "endMs": 1732
+        },
+        {
+          "text": "a",
+          "startMs": 1732,
+          "endMs": 1765
+        },
+        {
+          "text": "hidden",
+          "startMs": 1776,
+          "endMs": 2182
+        },
+        {
+          "text": "SynthID",
+          "startMs": 2314,
+          "endMs": 3103
+        },
+        {
+          "text": "watermark",
+          "startMs": 3114,
+          "endMs": 3629
+        },
+        {
+          "text": "so",
+          "startMs": 3947,
+          "endMs": 4057
+        },
+        {
+          "text": "it",
+          "startMs": 4057,
+          "endMs": 4090
+        },
+        {
+          "text": "can",
+          "startMs": 4090,
+          "endMs": 4145
+        },
+        {
+          "text": "be",
+          "startMs": 4145,
+          "endMs": 4232
+        },
+        {
+          "text": "detected",
+          "startMs": 4243,
+          "endMs": 4759
+        },
+        {
+          "text": "as",
+          "startMs": 4989,
+          "endMs": 5274
+        },
+        {
+          "text": "AI",
+          "startMs": 5384,
+          "endMs": 5899
+        }
+      ],
+      "durationMs": 6159
+    },
+    {
+      "type": "art",
+      "narration": "On December tenth, it comes to Google's AI glasses too.",
+      "emphasis": [
+        "glasses"
+      ],
+      "props": {
+        "art": "glasses"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|On December tenth, it comes to Google's AI glasses too.",
+      "audio": "videos/gemini-live-translate/scene-13.mp3",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "December",
+          "startMs": 154,
+          "endMs": 450
+        },
+        {
+          "text": "tenth",
+          "startMs": 450,
+          "endMs": 822
+        },
+        {
+          "text": "it",
+          "startMs": 1042,
+          "endMs": 1107
+        },
+        {
+          "text": "comes",
+          "startMs": 1118,
+          "endMs": 1316
+        },
+        {
+          "text": "to",
+          "startMs": 1316,
+          "endMs": 1403
+        },
+        {
+          "text": "Google's",
+          "startMs": 1414,
+          "endMs": 2039
+        },
+        {
+          "text": "AI",
+          "startMs": 2215,
+          "endMs": 2555
+        },
+        {
+          "text": "glasses",
+          "startMs": 2555,
+          "endMs": 3004
+        },
+        {
+          "text": "too",
+          "startMs": 3004,
+          "endMs": 3344
+        }
+      ],
+      "durationMs": 3604
+    },
+    {
+      "type": "art",
+      "narration": "So a stranger's words reach your ear in under two seconds, in your language, sounding like them.",
+      "emphasis": [
+        "two"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So a stranger's words reach your ear in under two seconds, in your language, sounding like them.",
+      "audio": "videos/gemini-live-translate/scene-14.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 208
+        },
+        {
+          "text": "a",
+          "startMs": 208,
+          "endMs": 252
+        },
+        {
+          "text": "stranger's",
+          "startMs": 252,
+          "endMs": 680
+        },
+        {
+          "text": "words",
+          "startMs": 680,
+          "endMs": 943
+        },
+        {
+          "text": "reach",
+          "startMs": 943,
+          "endMs": 1173
+        },
+        {
+          "text": "your",
+          "startMs": 1184,
+          "endMs": 1338
+        },
+        {
+          "text": "ear",
+          "startMs": 1404,
+          "endMs": 1787
+        },
+        {
+          "text": "in",
+          "startMs": 1930,
+          "endMs": 2050
+        },
+        {
+          "text": "under",
+          "startMs": 2061,
+          "endMs": 2314
+        },
+        {
+          "text": "two",
+          "startMs": 2325,
+          "endMs": 2599
+        },
+        {
+          "text": "seconds",
+          "startMs": 2599,
+          "endMs": 3169
+        },
+        {
+          "text": "in",
+          "startMs": 3399,
+          "endMs": 3509
+        },
+        {
+          "text": "your",
+          "startMs": 3509,
+          "endMs": 3607
+        },
+        {
+          "text": "language",
+          "startMs": 3607,
+          "endMs": 4123
+        },
+        {
+          "text": "sounding",
+          "startMs": 4331,
+          "endMs": 4704
+        },
+        {
+          "text": "like",
+          "startMs": 4715,
+          "endMs": 4890
+        },
+        {
+          "text": "them",
+          "startMs": 4890,
+          "endMs": 5077
+        }
+      ],
+      "durationMs": 5337
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to someone who's travelling abroad this winter.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to your travel buddy"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to someone who's travelling abroad this winter.",
+      "audio": "videos/gemini-live-translate/scene-15.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 121,
+          "endMs": 504
+        },
+        {
+          "text": "and",
+          "startMs": 866,
+          "endMs": 998
+        },
+        {
+          "text": "send",
+          "startMs": 1009,
+          "endMs": 1250
+        },
+        {
+          "text": "this",
+          "startMs": 1250,
+          "endMs": 1393
+        },
+        {
+          "text": "to",
+          "startMs": 1393,
+          "endMs": 1469
+        },
+        {
+          "text": "someone",
+          "startMs": 1480,
+          "endMs": 1765
+        },
+        {
+          "text": "who's",
+          "startMs": 1776,
+          "endMs": 1941
+        },
+        {
+          "text": "travelling",
+          "startMs": 1941,
+          "endMs": 2478
+        },
+        {
+          "text": "abroad",
+          "startMs": 2566,
+          "endMs": 2982
+        },
+        {
+          "text": "this",
+          "startMs": 2982,
+          "endMs": 3147
+        },
+        {
+          "text": "winter",
+          "startMs": 3147,
+          "endMs": 3553
+        }
+      ],
+      "durationMs": 3813
+    }
+  ]
+}
