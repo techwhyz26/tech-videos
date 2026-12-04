@@ -1,0 +1,45 @@
+# Manual: shows why ✅ / ❌ taps might not be reaching the posting job (webhook set, pending taps).
+# Reads only. It does not confirm or remove any taps.
+name: Check Telegram taps
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q httpx
+      - name: Look at the bot
+        run: |
+          python - <<'EOF'
+          import os, sys
+          sys.path.insert(0, ".")
+          from pipeline import notify
+          me = notify._call("getMe")
+          print("Bot:", me.get("username"))
+          hook = notify._call("getWebhookInfo")
+          print("Webhook URL set:", bool(hook.get("url")), "| pending updates:", hook.get("pending_update_count"),
+                "| last error:", hook.get("last_error_message"), "| allowed:", hook.get("allowed_updates"))
+          if not hook.get("url"):
+              ups = notify._call("getUpdates", timeout=5)
+              chat = os.environ["TELEGRAM_CHAT_ID"]
+              print("Waiting updates:", len(ups))
+              for u in ups:
+                  q = u.get("callback_query") or {}
+                  m = u.get("message") or {}
+                  kind = "tap" if q else ("message" if m else "other")
+                  from_chat = str((q.get("message") or m).get("chat", {}).get("id"))
+                  print(f"  {kind}: data={q.get('data')!r} same_chat={from_chat == chat}")
+          EOF
