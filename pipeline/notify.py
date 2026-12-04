@@ -103,9 +103,13 @@ def poll() -> list[dict]:
     chat = _chat()
     updates = _call("getUpdates", timeout=30, allowed_updates=["callback_query"])
     taps = []
+    print(f"Telegram updates received: {len(updates)}")
     for u in updates:
         q = u.get("callback_query")
-        if not q or str(q.get("message", {}).get("chat", {}).get("id")) != chat:
+        if not q:
+            continue
+        if str(q.get("message", {}).get("chat", {}).get("id")) != chat:
+            print(f"  ignored a tap from another chat: {q.get('data')!r}")
             continue
         code, _, slug = str(q.get("data", "")).partition(":")
         action = {"a": "approve", "r": "reject"}.get(code)
