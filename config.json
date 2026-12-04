@@ -6,7 +6,7 @@
     "upload_post_user": "default",
     "platforms": ["instagram", "youtube"],
     "instagram_direct": true,
-    "instagram_paused": true,
+    "instagram_paused": false,
     "instagram_user_id": "17841454266463531",
     "youtube_mode": "auto",
     "youtube_direct": true,
