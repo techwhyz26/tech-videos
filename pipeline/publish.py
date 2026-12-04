@@ -141,6 +141,13 @@ def _direct_instagram() -> bool:
     return bool(config().get("automation", {}).get("instagram_direct")) and bool(os.environ.get("INSTAGRAM_TOKEN"))
 
 
+def instagram_paused() -> bool:
+    """automation.instagram_paused: the Instagram account is unavailable (for example under review).
+    Approved videos still go to the other platforms; their Instagram post is marked "held" and posted
+    later by post_due(), one at a time, once Instagram answers again."""
+    return bool(config().get("automation", {}).get("instagram_paused"))
+
+
 def _direct_youtube() -> bool:
     """Upload to YouTube through Google's API first. Only once the Google project has passed YouTube's
     API audit (automation.youtube_audited); before that its uploads are locked private, so Upload-Post
@@ -207,11 +214,14 @@ def publish(spec: dict, video: Path | None = None, now: bool = False,
     when = None if now else next_slot()
     results: dict[str, str] = {}
     if direct:
-        if when:
+        if instagram_paused():
+            results["instagram"] = "held"
+        elif when:
             results["instagram"] = "queued"
         else:
             try:
                 results["instagram"] = instagram.publish_reel(video_url(spec["slug"]), spec.get("caption", spec["title"]))
+                spec["instagram_at"] = dt.datetime.now(dt.timezone.utc).isoformat()
             except instagram.InstagramError as err:
                 results["instagram"] = f"FAILED: {err}"
     if direct_yt:
@@ -241,22 +251,48 @@ def publish(spec: dict, video: Path | None = None, now: bool = False,
     return results
 
 
+CATCH_UP_GAP = dt.timedelta(hours=20)  # at most one Instagram post per this long while catching up
+
+
+def _last_instagram_post() -> dt.datetime | None:
+    times = [dt.datetime.fromisoformat(sp["instagram_at"]) for sp in all_specs() if sp.get("instagram_at")]
+    return max(times) if times else None
+
+
 def post_due(now: dt.datetime | None = None) -> list[tuple[dict, str]]:
-    """Publish queued Instagram posts whose time has come. Returns [(spec, result)]."""
+    """Publish queued Instagram posts whose time has come, and catch up on posts that were held while
+    the account was unavailable (automation.instagram_paused). Returns [(spec, result)].
+
+    Held posts and posts that became due while Instagram was unavailable go out oldest first, one at a
+    time, at most one every CATCH_UP_GAP, so a backlog doesn't land on Instagram all at once."""
     now = now or dt.datetime.now(dt.timezone.utc)
-    done = []
+    waiting = []
     for spec in all_specs():
-        posts = spec.get("posts") or {}
-        if posts.get("instagram") != "queued" or not spec.get("scheduled_for"):
-            continue
-        if dt.datetime.fromisoformat(spec["scheduled_for"]) > now:
-            continue
+        state = (spec.get("posts") or {}).get("instagram")
+        if state == "held":
+            waiting.append(spec)
+        elif state == "queued" and spec.get("scheduled_for") and dt.datetime.fromisoformat(spec["scheduled_for"]) <= now:
+            waiting.append(spec)
+    if not waiting:
+        return []
+    if instagram_paused():
         try:
-            result = instagram.publish_reel(video_url(spec["slug"]), spec.get("caption", spec["title"]))
-        except instagram.InstagramError as err:
-            result = f"FAILED: {err}"
-        posts["instagram"] = result
-        spec["posts"] = posts
-        save_spec(spec)
-        done.append((spec, result))
-    return done
+            instagram.me()  # still unavailable? then wait
+        except instagram.InstagramError:
+            print("  Instagram is still unavailable; holding", len(waiting), "post(s).")
+            return []
+    last = _last_instagram_post()
+    if last and now - last < CATCH_UP_GAP:
+        return []
+    far_past = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
+    spec = min(waiting, key=lambda sp: dt.datetime.fromisoformat(sp["scheduled_for"]) if sp.get("scheduled_for") else far_past)
+    posts = spec["posts"]
+    try:
+        result = instagram.publish_reel(video_url(spec["slug"]), spec.get("caption", spec["title"]))
+        spec["instagram_at"] = now.isoformat()
+    except instagram.InstagramError as err:
+        result = f"FAILED: {err}"
+    posts["instagram"] = result
+    spec["posts"] = posts
+    save_spec(spec)
+    return [(spec, result)]

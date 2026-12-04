@@ -197,6 +197,8 @@ def _posted_text(spec: dict, results: dict) -> str:
     for p, u in results.items():
         if str(u).startswith("FAILED"):
             lines.append(f"❌ {p}: {u[8:] or 'failed'}")
+        elif u == "held":
+            lines.append(f"⏸ {p}: held while the account is unavailable. It goes up automatically once it's back.")
         elif u == "by hand":
             lines.append(f"📋 {p}: post it yourself. The upload kit follows below.")
         elif str(u).startswith("private "):
