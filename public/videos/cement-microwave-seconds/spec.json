@@ -3,7 +3,7 @@
   "title": "Scientists made cement in 20 seconds in a microwave",
   "theme": "ember",
   "caption": "A Berkeley and Stanford team made cement in about twenty seconds inside a microwave, using carbon fibers that spark into a 2,400 °C plasma. It also works with ground-up old concrete.\n\n#tech #science #cement #climatetech #engineering",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1301,5 +1301,10 @@
       ],
       "durationMs": 4525
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/tfU7NU5PvnA"
+  },
+  "scheduled_for": "2026-12-06T18:00:00-05:00"
 }
