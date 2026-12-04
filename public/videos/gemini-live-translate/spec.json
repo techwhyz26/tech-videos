@@ -3,7 +3,7 @@
   "title": "Google's new translator talks in your ear while they speak",
   "theme": "ocean",
   "caption": "Google's Gemini 4 Live Translate puts someone's words into your headphones in your language, starting in under two seconds and sounding like them. The hard part: languages don't put words in the same order.\n\n#tech #google #gemini #ai #translation",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1257,5 +1257,10 @@
       ],
       "durationMs": 3813
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/ir_rslIckOg"
+  },
+  "scheduled_for": "2026-12-07T18:00:00-05:00"
 }
