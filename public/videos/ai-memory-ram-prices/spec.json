@@ -1,0 +1,1305 @@
+{
+  "slug": "ai-memory-ram-prices",
+  "title": "Why AI made your RAM four times more expensive",
+  "theme": "violet",
+  "caption": "Two sticks of RAM went from under $100 to over $400. The reason is a strange kind of memory: up to twelve paper-thin chips stacked into a tower next to every AI chip, eating three times the silicon.\n\n#tech #ram #ai #pcgaming #chips",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26, Driven by Additional Orders from North American CSPs, Says TrendForce",
+    "link": "https://www.trendforce.com/presscenter/news/20261201-13333.html"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "Two sticks of RAM that cost under a hundred dollars last year now cost over four hundred.",
+      "emphasis": [
+        "four hundred"
+      ],
+      "props": {
+        "art": "price"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Two sticks of RAM that cost under a hundred dollars last year now cost over four hundred.",
+      "audio": "videos/ai-memory-ram-prices/scene-01.mp3",
+      "words": [
+        {
+          "text": "Two",
+          "startMs": 77,
+          "endMs": 241
+        },
+        {
+          "text": "sticks",
+          "startMs": 241,
+          "endMs": 504
+        },
+        {
+          "text": "of",
+          "startMs": 504,
+          "endMs": 603
+        },
+        {
+          "text": "RAM",
+          "startMs": 614,
+          "endMs": 998
+        },
+        {
+          "text": "that",
+          "startMs": 1173,
+          "endMs": 1305
+        },
+        {
+          "text": "cost",
+          "startMs": 1316,
+          "endMs": 1700
+        },
+        {
+          "text": "under",
+          "startMs": 1711,
+          "endMs": 1886
+        },
+        {
+          "text": "a",
+          "startMs": 1886,
+          "endMs": 1897
+        },
+        {
+          "text": "hundred",
+          "startMs": 1897,
+          "endMs": 2171
+        },
+        {
+          "text": "dollars",
+          "startMs": 2171,
+          "endMs": 2456
+        },
+        {
+          "text": "last",
+          "startMs": 2456,
+          "endMs": 2763
+        },
+        {
+          "text": "year",
+          "startMs": 2763,
+          "endMs": 2939
+        },
+        {
+          "text": "now",
+          "startMs": 3136,
+          "endMs": 3388
+        },
+        {
+          "text": "cost",
+          "startMs": 3399,
+          "endMs": 3838
+        },
+        {
+          "text": "over",
+          "startMs": 3838,
+          "endMs": 4002
+        },
+        {
+          "text": "four",
+          "startMs": 4002,
+          "endMs": 4265
+        },
+        {
+          "text": "hundred",
+          "startMs": 4265,
+          "endMs": 4605
+        }
+      ],
+      "durationMs": 4865
+    },
+    {
+      "type": "art",
+      "narration": "So where did all the memory go?",
+      "emphasis": [
+        "memory"
+      ],
+      "props": {
+        "art": "empty"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So where did all the memory go?",
+      "audio": "videos/ai-memory-ram-prices/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 208
+        },
+        {
+          "text": "where",
+          "startMs": 208,
+          "endMs": 285
+        },
+        {
+          "text": "did",
+          "startMs": 285,
+          "endMs": 482
+        },
+        {
+          "text": "all",
+          "startMs": 603,
+          "endMs": 778
+        },
+        {
+          "text": "the",
+          "startMs": 778,
+          "endMs": 833
+        },
+        {
+          "text": "memory",
+          "startMs": 833,
+          "endMs": 1129
+        },
+        {
+          "text": "go",
+          "startMs": 1129,
+          "endMs": 1469
+        }
+      ],
+      "durationMs": 1729
+    },
+    {
+      "type": "art",
+      "narration": "Into AI. Memory makers just reported a hundred ninety-two billion dollars in sales, in three months.",
+      "emphasis": [
+        "AI"
+      ],
+      "props": {
+        "art": "datacenter"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Into AI. Memory makers just reported a hundred ninety-two billion dollars in sales, in three months.",
+      "audio": "videos/ai-memory-ram-prices/scene-03.mp3",
+      "words": [
+        {
+          "text": "Into",
+          "startMs": 88,
+          "endMs": 307
+        },
+        {
+          "text": "AI",
+          "startMs": 307,
+          "endMs": 713
+        },
+        {
+          "text": "Memory",
+          "startMs": 1053,
+          "endMs": 1382
+        },
+        {
+          "text": "makers",
+          "startMs": 1393,
+          "endMs": 1842
+        },
+        {
+          "text": "just",
+          "startMs": 1930,
+          "endMs": 2127
+        },
+        {
+          "text": "reported",
+          "startMs": 2138,
+          "endMs": 2489
+        },
+        {
+          "text": "a",
+          "startMs": 2500,
+          "endMs": 2533
+        },
+        {
+          "text": "hundred",
+          "startMs": 2533,
+          "endMs": 2939
+        },
+        {
+          "text": "ninety-two",
+          "startMs": 2993,
+          "endMs": 3673
+        },
+        {
+          "text": "billion",
+          "startMs": 3794,
+          "endMs": 4134
+        },
+        {
+          "text": "dollars",
+          "startMs": 4145,
+          "endMs": 4518
+        },
+        {
+          "text": "in",
+          "startMs": 4528,
+          "endMs": 4594
+        },
+        {
+          "text": "sales",
+          "startMs": 4594,
+          "endMs": 5208
+        },
+        {
+          "text": "in",
+          "startMs": 5428,
+          "endMs": 5559
+        },
+        {
+          "text": "three",
+          "startMs": 5570,
+          "endMs": 5855
+        },
+        {
+          "text": "months",
+          "startMs": 5855,
+          "endMs": 6371
+        }
+      ],
+      "durationMs": 6631
+    },
+    {
+      "type": "art",
+      "narration": "Every big AI chip is wrapped in HBM, a special kind of memory.",
+      "emphasis": [
+        "HBM"
+      ],
+      "props": {
+        "art": "gpu"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Every big AI chip is wrapped in HBM, a special kind of memory.",
+      "audio": "videos/ai-memory-ram-prices/scene-04.mp3",
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 88,
+          "endMs": 351
+        },
+        {
+          "text": "big",
+          "startMs": 362,
+          "endMs": 592
+        },
+        {
+          "text": "AI",
+          "startMs": 592,
+          "endMs": 888
+        },
+        {
+          "text": "chip",
+          "startMs": 888,
+          "endMs": 1206
+        },
+        {
+          "text": "is",
+          "startMs": 1436,
+          "endMs": 1579
+        },
+        {
+          "text": "wrapped",
+          "startMs": 1579,
+          "endMs": 1919
+        },
+        {
+          "text": "in",
+          "startMs": 1930,
+          "endMs": 2039
+        },
+        {
+          "text": "HBM",
+          "startMs": 2050,
+          "endMs": 2697
+        },
+        {
+          "text": "a",
+          "startMs": 3103,
+          "endMs": 3125
+        },
+        {
+          "text": "special",
+          "startMs": 3125,
+          "endMs": 3575
+        },
+        {
+          "text": "kind",
+          "startMs": 3586,
+          "endMs": 3783
+        },
+        {
+          "text": "of",
+          "startMs": 3783,
+          "endMs": 3816
+        },
+        {
+          "text": "memory",
+          "startMs": 3816,
+          "endMs": 4243
+        }
+      ],
+      "durationMs": 4503
+    },
+    {
+      "type": "art",
+      "narration": "Inside, up to twelve memory chips are stacked like pancakes, each ground paper thin.",
+      "emphasis": [
+        "twelve"
+      ],
+      "props": {
+        "art": "stack"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Inside, up to twelve memory chips are stacked like pancakes, each ground paper thin.",
+      "audio": "videos/ai-memory-ram-prices/scene-05.mp3",
+      "words": [
+        {
+          "text": "Inside",
+          "startMs": 88,
+          "endMs": 614
+        },
+        {
+          "text": "up",
+          "startMs": 778,
+          "endMs": 866
+        },
+        {
+          "text": "to",
+          "startMs": 866,
+          "endMs": 932
+        },
+        {
+          "text": "twelve",
+          "startMs": 932,
+          "endMs": 1228
+        },
+        {
+          "text": "memory",
+          "startMs": 1228,
+          "endMs": 1458
+        },
+        {
+          "text": "chips",
+          "startMs": 1458,
+          "endMs": 1743
+        },
+        {
+          "text": "are",
+          "startMs": 1754,
+          "endMs": 1853
+        },
+        {
+          "text": "stacked",
+          "startMs": 1853,
+          "endMs": 2226
+        },
+        {
+          "text": "like",
+          "startMs": 2226,
+          "endMs": 2346
+        },
+        {
+          "text": "pancakes",
+          "startMs": 2346,
+          "endMs": 3015
+        },
+        {
+          "text": "each",
+          "startMs": 3344,
+          "endMs": 3498
+        },
+        {
+          "text": "ground",
+          "startMs": 3509,
+          "endMs": 3772
+        },
+        {
+          "text": "paper",
+          "startMs": 3772,
+          "endMs": 4013
+        },
+        {
+          "text": "thin",
+          "startMs": 4013,
+          "endMs": 4364
+        }
+      ],
+      "durationMs": 4624
+    },
+    {
+      "type": "art",
+      "narration": "Tiny metal tunnels run through every chip, so data moves through the whole tower at once.",
+      "emphasis": [
+        "tunnels"
+      ],
+      "props": {
+        "art": "vias"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Tiny metal tunnels run through every chip, so data moves through the whole tower at once.",
+      "audio": "videos/ai-memory-ram-prices/scene-06.mp3",
+      "words": [
+        {
+          "text": "Tiny",
+          "startMs": 88,
+          "endMs": 307
+        },
+        {
+          "text": "metal",
+          "startMs": 307,
+          "endMs": 548
+        },
+        {
+          "text": "tunnels",
+          "startMs": 548,
+          "endMs": 855
+        },
+        {
+          "text": "run",
+          "startMs": 855,
+          "endMs": 1162
+        },
+        {
+          "text": "through",
+          "startMs": 1173,
+          "endMs": 1404
+        },
+        {
+          "text": "every",
+          "startMs": 1502,
+          "endMs": 1754
+        },
+        {
+          "text": "chip",
+          "startMs": 1754,
+          "endMs": 2072
+        },
+        {
+          "text": "so",
+          "startMs": 2423,
+          "endMs": 2577
+        },
+        {
+          "text": "data",
+          "startMs": 2588,
+          "endMs": 2906
+        },
+        {
+          "text": "moves",
+          "startMs": 2906,
+          "endMs": 3246
+        },
+        {
+          "text": "through",
+          "startMs": 3246,
+          "endMs": 3355
+        },
+        {
+          "text": "the",
+          "startMs": 3355,
+          "endMs": 3421
+        },
+        {
+          "text": "whole",
+          "startMs": 3421,
+          "endMs": 3717
+        },
+        {
+          "text": "tower",
+          "startMs": 3717,
+          "endMs": 4035
+        },
+        {
+          "text": "at",
+          "startMs": 4035,
+          "endMs": 4112
+        },
+        {
+          "text": "once",
+          "startMs": 4112,
+          "endMs": 4561
+        }
+      ],
+      "durationMs": 4821
+    },
+    {
+      "type": "art",
+      "narration": "And it sits about a millimetre from the AI chip, with up to two thousand and forty-eight connections.",
+      "emphasis": [
+        "millimetre"
+      ],
+      "props": {
+        "art": "closeup"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|And it sits about a millimetre from the AI chip, with up to two thousand and forty-eight connections.",
+      "audio": "videos/ai-memory-ram-prices/scene-07.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "it",
+          "startMs": 143,
+          "endMs": 208
+        },
+        {
+          "text": "sits",
+          "startMs": 219,
+          "endMs": 428
+        },
+        {
+          "text": "about",
+          "startMs": 439,
+          "endMs": 658
+        },
+        {
+          "text": "a",
+          "startMs": 669,
+          "endMs": 691
+        },
+        {
+          "text": "millimetre",
+          "startMs": 702,
+          "endMs": 1316
+        },
+        {
+          "text": "from",
+          "startMs": 1316,
+          "endMs": 1447
+        },
+        {
+          "text": "the",
+          "startMs": 1447,
+          "endMs": 1502
+        },
+        {
+          "text": "AI",
+          "startMs": 1502,
+          "endMs": 1897
+        },
+        {
+          "text": "chip",
+          "startMs": 1897,
+          "endMs": 2226
+        },
+        {
+          "text": "with",
+          "startMs": 2577,
+          "endMs": 2730
+        },
+        {
+          "text": "up",
+          "startMs": 2741,
+          "endMs": 2862
+        },
+        {
+          "text": "to",
+          "startMs": 2873,
+          "endMs": 2960
+        },
+        {
+          "text": "two",
+          "startMs": 2972,
+          "endMs": 3158
+        },
+        {
+          "text": "thousand",
+          "startMs": 3169,
+          "endMs": 3564
+        },
+        {
+          "text": "and",
+          "startMs": 3564,
+          "endMs": 3607
+        },
+        {
+          "text": "forty-eight",
+          "startMs": 3618,
+          "endMs": 4090
+        },
+        {
+          "text": "connections",
+          "startMs": 4090,
+          "endMs": 4671
+        }
+      ],
+      "durationMs": 4931
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. HBM eats about three times the silicon of normal RAM.",
+      "emphasis": [
+        "three times"
+      ],
+      "props": {
+        "art": "wafer"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. HBM eats about three times the silicon of normal RAM.",
+      "audio": "videos/ai-memory-ram-prices/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 99,
+          "endMs": 153
+        },
+        {
+          "text": "here's",
+          "startMs": 154,
+          "endMs": 340
+        },
+        {
+          "text": "the",
+          "startMs": 340,
+          "endMs": 417
+        },
+        {
+          "text": "part",
+          "startMs": 417,
+          "endMs": 658
+        },
+        {
+          "text": "most",
+          "startMs": 669,
+          "endMs": 910
+        },
+        {
+          "text": "people",
+          "startMs": 921,
+          "endMs": 1151
+        },
+        {
+          "text": "miss",
+          "startMs": 1162,
+          "endMs": 1601
+        },
+        {
+          "text": "HBM",
+          "startMs": 1952,
+          "endMs": 2423
+        },
+        {
+          "text": "eats",
+          "startMs": 2654,
+          "endMs": 2785
+        },
+        {
+          "text": "about",
+          "startMs": 2796,
+          "endMs": 3015
+        },
+        {
+          "text": "three",
+          "startMs": 3026,
+          "endMs": 3355
+        },
+        {
+          "text": "times",
+          "startMs": 3355,
+          "endMs": 3673
+        },
+        {
+          "text": "the",
+          "startMs": 3684,
+          "endMs": 3761
+        },
+        {
+          "text": "silicon",
+          "startMs": 3761,
+          "endMs": 4265
+        },
+        {
+          "text": "of",
+          "startMs": 4364,
+          "endMs": 4463
+        },
+        {
+          "text": "normal",
+          "startMs": 4474,
+          "endMs": 4825
+        },
+        {
+          "text": "RAM",
+          "startMs": 4836,
+          "endMs": 5110
+        }
+      ],
+      "durationMs": 5370
+    },
+    {
+      "type": "art",
+      "narration": "It comes from the same wafers, by the same companies, as your laptop's memory.",
+      "emphasis": [
+        "same"
+      ],
+      "props": {
+        "art": "samefab"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It comes from the same wafers, by the same companies, as your laptop's memory.",
+      "audio": "videos/ai-memory-ram-prices/scene-09.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "comes",
+          "startMs": 154,
+          "endMs": 351
+        },
+        {
+          "text": "from",
+          "startMs": 351,
+          "endMs": 450
+        },
+        {
+          "text": "the",
+          "startMs": 450,
+          "endMs": 515
+        },
+        {
+          "text": "same",
+          "startMs": 526,
+          "endMs": 833
+        },
+        {
+          "text": "wafers",
+          "startMs": 833,
+          "endMs": 1469
+        },
+        {
+          "text": "by",
+          "startMs": 1612,
+          "endMs": 1743
+        },
+        {
+          "text": "the",
+          "startMs": 1743,
+          "endMs": 1820
+        },
+        {
+          "text": "same",
+          "startMs": 1820,
+          "endMs": 2149
+        },
+        {
+          "text": "companies",
+          "startMs": 2149,
+          "endMs": 2708
+        },
+        {
+          "text": "as",
+          "startMs": 2906,
+          "endMs": 2993
+        },
+        {
+          "text": "your",
+          "startMs": 2993,
+          "endMs": 3059
+        },
+        {
+          "text": "laptop's",
+          "startMs": 3070,
+          "endMs": 3542
+        },
+        {
+          "text": "memory",
+          "startMs": 3542,
+          "endMs": 3925
+        }
+      ],
+      "durationMs": 4185
+    },
+    {
+      "type": "art",
+      "narration": "So every bit of HBM for AI pushes out about three bits of regular RAM.",
+      "emphasis": [
+        "three"
+      ],
+      "props": {
+        "art": "tradeoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So every bit of HBM for AI pushes out about three bits of regular RAM.",
+      "audio": "videos/ai-memory-ram-prices/scene-10.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 77,
+          "endMs": 274
+        },
+        {
+          "text": "every",
+          "startMs": 285,
+          "endMs": 504
+        },
+        {
+          "text": "bit",
+          "startMs": 504,
+          "endMs": 603
+        },
+        {
+          "text": "of",
+          "startMs": 603,
+          "endMs": 669
+        },
+        {
+          "text": "HBM",
+          "startMs": 680,
+          "endMs": 1250
+        },
+        {
+          "text": "for",
+          "startMs": 1382,
+          "endMs": 1579
+        },
+        {
+          "text": "AI",
+          "startMs": 1732,
+          "endMs": 2182
+        },
+        {
+          "text": "pushes",
+          "startMs": 2193,
+          "endMs": 2555
+        },
+        {
+          "text": "out",
+          "startMs": 2555,
+          "endMs": 2653
+        },
+        {
+          "text": "about",
+          "startMs": 2654,
+          "endMs": 2884
+        },
+        {
+          "text": "three",
+          "startMs": 2895,
+          "endMs": 3355
+        },
+        {
+          "text": "bits",
+          "startMs": 3355,
+          "endMs": 3761
+        },
+        {
+          "text": "of",
+          "startMs": 3772,
+          "endMs": 3871
+        },
+        {
+          "text": "regular",
+          "startMs": 3882,
+          "endMs": 4200
+        },
+        {
+          "text": "RAM",
+          "startMs": 4211,
+          "endMs": 4496
+        }
+      ],
+      "durationMs": 4756
+    },
+    {
+      "type": "art",
+      "narration": "Micron even shut down Crucial, its RAM brand for shoppers.",
+      "emphasis": [
+        "Crucial"
+      ],
+      "props": {
+        "art": "crucial"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Micron even shut down Crucial, its RAM brand for shoppers.",
+      "audio": "videos/ai-memory-ram-prices/scene-11.mp3",
+      "words": [
+        {
+          "text": "Micron",
+          "startMs": 88,
+          "endMs": 504
+        },
+        {
+          "text": "even",
+          "startMs": 625,
+          "endMs": 811
+        },
+        {
+          "text": "shut",
+          "startMs": 822,
+          "endMs": 1086
+        },
+        {
+          "text": "down",
+          "startMs": 1096,
+          "endMs": 1327
+        },
+        {
+          "text": "Crucial",
+          "startMs": 1327,
+          "endMs": 1908
+        },
+        {
+          "text": "its",
+          "startMs": 2215,
+          "endMs": 2325
+        },
+        {
+          "text": "RAM",
+          "startMs": 2325,
+          "endMs": 2610
+        },
+        {
+          "text": "brand",
+          "startMs": 2610,
+          "endMs": 2884
+        },
+        {
+          "text": "for",
+          "startMs": 2895,
+          "endMs": 2993
+        },
+        {
+          "text": "shoppers",
+          "startMs": 3004,
+          "endMs": 3596
+        }
+      ],
+      "durationMs": 3856
+    },
+    {
+      "type": "art",
+      "narration": "New factories take years. SK hynix's two planned factories won't make chips before twenty twenty-nine.",
+      "emphasis": [
+        "years"
+      ],
+      "props": {
+        "art": "factory"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|New factories take years. SK hynix's two planned factories won't make chips before twenty twenty-nine.",
+      "audio": "videos/ai-memory-ram-prices/scene-12.mp3",
+      "words": [
+        {
+          "text": "New",
+          "startMs": 77,
+          "endMs": 230
+        },
+        {
+          "text": "factories",
+          "startMs": 241,
+          "endMs": 735
+        },
+        {
+          "text": "take",
+          "startMs": 735,
+          "endMs": 943
+        },
+        {
+          "text": "years",
+          "startMs": 943,
+          "endMs": 1447
+        },
+        {
+          "text": "SK",
+          "startMs": 1809,
+          "endMs": 2138
+        },
+        {
+          "text": "hynix's",
+          "startMs": 2138,
+          "endMs": 2697
+        },
+        {
+          "text": "two",
+          "startMs": 2708,
+          "endMs": 2950
+        },
+        {
+          "text": "planned",
+          "startMs": 2950,
+          "endMs": 3235
+        },
+        {
+          "text": "factories",
+          "startMs": 3246,
+          "endMs": 3805
+        },
+        {
+          "text": "won't",
+          "startMs": 3925,
+          "endMs": 4112
+        },
+        {
+          "text": "make",
+          "startMs": 4112,
+          "endMs": 4276
+        },
+        {
+          "text": "chips",
+          "startMs": 4276,
+          "endMs": 4649
+        },
+        {
+          "text": "before",
+          "startMs": 4660,
+          "endMs": 5055
+        },
+        {
+          "text": "twenty",
+          "startMs": 5055,
+          "endMs": 5274
+        },
+        {
+          "text": "twenty-nine",
+          "startMs": 5285,
+          "endMs": 5789
+        }
+      ],
+      "durationMs": 6049
+    },
+    {
+      "type": "art",
+      "narration": "Prices are expected to climb another ten to fifteen percent this quarter.",
+      "emphasis": [
+        "fifteen percent"
+      ],
+      "props": {
+        "art": "rising"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Prices are expected to climb another ten to fifteen percent this quarter.",
+      "audio": "videos/ai-memory-ram-prices/scene-13.mp3",
+      "words": [
+        {
+          "text": "Prices",
+          "startMs": 88,
+          "endMs": 428
+        },
+        {
+          "text": "are",
+          "startMs": 428,
+          "endMs": 504
+        },
+        {
+          "text": "expected",
+          "startMs": 515,
+          "endMs": 921
+        },
+        {
+          "text": "to",
+          "startMs": 921,
+          "endMs": 965
+        },
+        {
+          "text": "climb",
+          "startMs": 976,
+          "endMs": 1360
+        },
+        {
+          "text": "another",
+          "startMs": 1436,
+          "endMs": 1831
+        },
+        {
+          "text": "ten",
+          "startMs": 1842,
+          "endMs": 2182
+        },
+        {
+          "text": "to",
+          "startMs": 2281,
+          "endMs": 2390
+        },
+        {
+          "text": "fifteen",
+          "startMs": 2390,
+          "endMs": 2807
+        },
+        {
+          "text": "percent",
+          "startMs": 2818,
+          "endMs": 3246
+        },
+        {
+          "text": "this",
+          "startMs": 3257,
+          "endMs": 3399
+        },
+        {
+          "text": "quarter",
+          "startMs": 3399,
+          "endMs": 3849
+        }
+      ],
+      "durationMs": 4109
+    },
+    {
+      "type": "art",
+      "narration": "So your RAM didn't get better. It got pricier because AI needs memory stacked twelve high.",
+      "emphasis": [
+        "twelve high"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So your RAM didn't get better. It got pricier because AI needs memory stacked twelve high.",
+      "audio": "videos/ai-memory-ram-prices/scene-14.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 186
+        },
+        {
+          "text": "your",
+          "startMs": 186,
+          "endMs": 340
+        },
+        {
+          "text": "RAM",
+          "startMs": 351,
+          "endMs": 636
+        },
+        {
+          "text": "didn't",
+          "startMs": 691,
+          "endMs": 855
+        },
+        {
+          "text": "get",
+          "startMs": 866,
+          "endMs": 998
+        },
+        {
+          "text": "better",
+          "startMs": 998,
+          "endMs": 1349
+        },
+        {
+          "text": "It",
+          "startMs": 1711,
+          "endMs": 1765
+        },
+        {
+          "text": "got",
+          "startMs": 1765,
+          "endMs": 1930
+        },
+        {
+          "text": "pricier",
+          "startMs": 1930,
+          "endMs": 2390
+        },
+        {
+          "text": "because",
+          "startMs": 2390,
+          "endMs": 2752
+        },
+        {
+          "text": "AI",
+          "startMs": 2862,
+          "endMs": 3246
+        },
+        {
+          "text": "needs",
+          "startMs": 3257,
+          "endMs": 3553
+        },
+        {
+          "text": "memory",
+          "startMs": 3553,
+          "endMs": 3947
+        },
+        {
+          "text": "stacked",
+          "startMs": 3947,
+          "endMs": 4298
+        },
+        {
+          "text": "twelve",
+          "startMs": 4298,
+          "endMs": 4561
+        },
+        {
+          "text": "high",
+          "startMs": 4572,
+          "endMs": 4901
+        }
+      ],
+      "durationMs": 5161
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to someone building a gaming PC right now.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to your PC-building friend"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to someone building a gaming PC right now.",
+      "audio": "videos/ai-memory-ram-prices/scene-15.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 121,
+          "endMs": 548
+        },
+        {
+          "text": "and",
+          "startMs": 877,
+          "endMs": 1042
+        },
+        {
+          "text": "send",
+          "startMs": 1195,
+          "endMs": 1480
+        },
+        {
+          "text": "this",
+          "startMs": 1491,
+          "endMs": 1634
+        },
+        {
+          "text": "to",
+          "startMs": 1634,
+          "endMs": 1711
+        },
+        {
+          "text": "someone",
+          "startMs": 1722,
+          "endMs": 1996
+        },
+        {
+          "text": "building",
+          "startMs": 1996,
+          "endMs": 2281
+        },
+        {
+          "text": "a",
+          "startMs": 2292,
+          "endMs": 2336
+        },
+        {
+          "text": "gaming",
+          "startMs": 2346,
+          "endMs": 2643
+        },
+        {
+          "text": "PC",
+          "startMs": 2654,
+          "endMs": 3059
+        },
+        {
+          "text": "right",
+          "startMs": 3059,
+          "endMs": 3257
+        },
+        {
+          "text": "now",
+          "startMs": 3257,
+          "endMs": 3564
+        }
+      ],
+      "durationMs": 3824
+    }
+  ]
+}
