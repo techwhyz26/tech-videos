@@ -7,9 +7,9 @@
     "platforms": ["instagram", "youtube"],
     "instagram_direct": true,
     "instagram_user_id": "17841454266463531",
-    "youtube_mode": "manual",
+    "youtube_mode": "auto",
     "youtube_direct": true,
-    "youtube_audited": false,
+    "youtube_audited": true,
     "schedule": {"timezone": "America/New_York", "times": ["18:00"], "days_between": 1,
                  "your_timezone": "Asia/Colombo"}
   },
