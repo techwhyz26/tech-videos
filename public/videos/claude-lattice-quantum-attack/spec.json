@@ -3,7 +3,7 @@
   "title": "An AI found a quantum attack on tomorrow's encryption",
   "theme": "gold",
   "caption": "Anthropic says unreleased Claude models helped find a new quantum attack on lattice cryptography, the math behind the new post-quantum locks. Cryptographers say it is far too big to threaten anything today.\n\n#tech #encryption #quantumcomputing #ai #cybersecurity",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1283,5 +1283,10 @@
       ],
       "durationMs": 5337
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/630kA9ZpvP4"
+  },
+  "scheduled_for": "2026-12-05T18:00:00-05:00"
 }
