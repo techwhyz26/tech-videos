@@ -3,7 +3,7 @@
   "title": "Why AI made your RAM four times more expensive",
   "theme": "violet",
   "caption": "Two sticks of RAM went from under $100 to over $400. The reason is a strange kind of memory: up to twelve paper-thin chips stacked into a tower next to every AI chip, eating three times the silicon.\n\n#tech #ram #ai #pcgaming #chips",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1301,5 +1301,10 @@
       ],
       "durationMs": 3824
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/-gmYoEyY64A"
+  },
+  "scheduled_for": "2026-12-09T18:00:00-05:00"
 }
