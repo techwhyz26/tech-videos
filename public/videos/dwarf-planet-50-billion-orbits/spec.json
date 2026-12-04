@@ -3,7 +3,7 @@
   "title": "They found a possible dwarf planet by guessing 50 billion orbits",
   "theme": "violet",
   "caption": "A small team and an AI found a possible dwarf planet hiding in Rubin Observatory images. To prove it was real, they tested fifty billion orbits against old telescope photos, and exactly one matched.\n\n#space #astronomy #dwarfplanet #tech #science",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1276,5 +1276,10 @@
       ],
       "durationMs": 5052
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/vh-DxXcHgOM"
+  },
+  "scheduled_for": "2026-12-04T18:00:00-05:00"
 }
