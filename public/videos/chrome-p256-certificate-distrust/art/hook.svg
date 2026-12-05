@@ -1,0 +1,22 @@
+<defs>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a56"/><stop offset="1" stop-color="#1e1e25"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f8"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#050507"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e5da"/></linearGradient>
+</defs><g transform="translate(90 110) scale(1)"><ellipse cx="410.0" cy="718" rx="410.0" ry="22" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<rect x="0" y="0" width="820" height="700" rx="26" fill="url(#metal)" stroke="#fff" stroke-opacity="0.3" stroke-width="4"/>
+<circle cx="36" cy="34" r="11" fill="#ff5f57"/><circle cx="70" cy="34" r="11" fill="#febc2e"/><circle cx="104" cy="34" r="11" fill="#28c840"/>
+<path d="M140 58 v-30 q0 -14 14 -14 h200 q14 0 14 14 v30 z" fill="#2c2c36"/>
+<rect x="160" y="28" width="150" height="12" rx="6" fill="#fff" opacity="0.3"/>
+<rect x="20" y="66" width="780" height="50" rx="25" fill="#121218"/>
+<g transform="translate(52 91)"><path d="M-9 -2 v-6 a9 9 0 0 1 18 0 v6" fill="none" stroke="#3ddc84" stroke-width="5"/>
+<rect x="-13" y="-3" width="26" height="20" rx="5" fill="#3ddc84"/></g>
+<text x="80" y="103" font-size="30" style="fill:#d8d8e0">your-site.com</text>
+<clipPath id="hpg"><rect x="12" y="124" width="796" height="570" rx="14"/></clipPath>
+<rect x="12" y="124" width="796" height="570" rx="14" fill="#f4f5f8"/>
+<g clip-path="url(#hpg)"><g transform="translate(12 124)"><rect x="0" y="0" width="796" height="239.39999999999998" class="fa" opacity="0.85"/><circle cx="620.88" cy="79.80000000000001" r="39.900000000000006" fill="#fff" opacity="0.6"/><path d="M0 239.39999999999998 L238.79999999999998 125.4 L437.8 239.39999999999998 z" fill="#000" opacity="0.18"/><rect x="40" y="285.0" width="477.59999999999997" height="34" rx="10" fill="#2a2d38"/><rect x="40" y="342.0" width="636.8000000000001" height="18" rx="9" fill="#c8ccd6"/><rect x="40" y="382.0" width="541.2800000000001" height="18" rx="9" fill="#c8ccd6"/><rect x="40" y="422.0" width="445.76000000000005" height="18" rx="9" fill="#c8ccd6"/><rect x="40" y="467.4" width="200" height="60" rx="30" class="fa"/><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.01s" fill="freeze"/><rect x="0" y="0" width="796" height="0" fill="#b3261e"><animate attributeName="height" from="0" to="570" begin="1.2s" dur="0.35s" fill="freeze"/></rect><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.5s" dur="0.3s" fill="freeze"/><g transform="translate(398.0 205.2) scale(1)"><path d="M0 -110 L120 100 H-120 Z" fill="#fff" stroke="#fff" stroke-width="20" stroke-linejoin="round"/><rect x="-11" y="-40" width="22" height="90" rx="11" fill="#b3261e"/><circle cx="0" cy="76" r="13" fill="#b3261e"/></g><text x="398.0" y="395.2" font-size="44" font-weight="700" text-anchor="middle" style="fill:#fff">Not secure</text><rect x="248.0" y="435.2" width="300" height="24" rx="12" fill="#fff" opacity="0.5"/><rect x="288.0" y="477.2" width="220" height="24" rx="12" fill="#fff" opacity="0.5"/></g></g></g></g></g>
+<g transform="translate(142 201)" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.2s" fill="freeze"/>
+<circle r="22" fill="#121218"/><path d="M-12 -12 L12 12 M12 -12 L-12 12" stroke="#ff4d4d" stroke-width="6" stroke-linecap="round"/></g>
+<g transform="translate(500 900)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.0s" dur="0.2s" fill="freeze"/><animateTransform attributeName="transform" type="scale" values="0.3;1.15;1" keyTimes="0;0.7;1" begin="2.0s" dur="0.45s" fill="freeze"/><rect x="-274.5" y="-48" width="549" height="96" rx="20" class="fa"/><text x="0" y="16" font-size="46" font-weight="700" text-anchor="middle" style="fill:#0a0a0a">CHROME · MARCH 15</text></g></g>

@@ -1,0 +1,39 @@
+<defs>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a56"/><stop offset="1" stop-color="#1e1e25"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f8"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#050507"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e5da"/></linearGradient>
+</defs><g transform="translate(50 330) scale(1)"><ellipse cx="115" cy="412" rx="150" ry="18" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<rect x="0" y="0" width="230" height="400" rx="24" fill="url(#metal)" stroke="#fff" stroke-opacity="0.3" stroke-width="4"/>
+<rect x="10" y="8" width="210" height="10" rx="5" fill="#fff" opacity="0.12"/><rect x="24" y="40" width="182" height="58" rx="10" fill="#15151b"/><circle cx="54" cy="69" r="9" fill="#3ddc84"><animate attributeName="opacity" values="1;0.2;1" begin="0.0s" dur="0.8s" repeatCount="indefinite"/></circle><rect x="80" y="63" width="100" height="12" rx="6" fill="#fff" opacity="0.15"/><rect x="24" y="120" width="182" height="58" rx="10" fill="#15151b"/><circle cx="54" cy="149" r="9" fill="#3ddc84"><animate attributeName="opacity" values="1;0.2;1" begin="0.23s" dur="0.8s" repeatCount="indefinite"/></circle><rect x="80" y="143" width="100" height="12" rx="6" fill="#fff" opacity="0.15"/><rect x="24" y="200" width="182" height="58" rx="10" fill="#15151b"/><circle cx="54" cy="229" r="9" fill="#3ddc84"><animate attributeName="opacity" values="1;0.2;1" begin="0.46s" dur="0.8s" repeatCount="indefinite"/></circle><rect x="80" y="223" width="100" height="12" rx="6" fill="#fff" opacity="0.15"/><rect x="24" y="280" width="182" height="58" rx="10" fill="#15151b"/><circle cx="54" cy="309" r="9" fill="#3ddc84"><animate attributeName="opacity" values="1;0.2;1" begin="0.6900000000000001s" dur="0.8s" repeatCount="indefinite"/></circle><rect x="80" y="303" width="100" height="12" rx="6" fill="#fff" opacity="0.15"/>
+<rect x="24" y="360" width="182" height="14" rx="7" fill="#000" opacity="0.4"/></g>
+<g transform="translate(560 250) scale(0.52)"><ellipse cx="380.0" cy="838" rx="380.0" ry="22" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<rect x="0" y="0" width="760" height="820" rx="26" fill="url(#metal)" stroke="#fff" stroke-opacity="0.3" stroke-width="4"/>
+<circle cx="36" cy="34" r="11" fill="#ff5f57"/><circle cx="70" cy="34" r="11" fill="#febc2e"/><circle cx="104" cy="34" r="11" fill="#28c840"/>
+<path d="M140 58 v-30 q0 -14 14 -14 h200 q14 0 14 14 v30 z" fill="#2c2c36"/>
+<rect x="160" y="28" width="150" height="12" rx="6" fill="#fff" opacity="0.3"/>
+<rect x="20" y="66" width="720" height="50" rx="25" fill="#121218"/>
+<g transform="translate(52 91)"><path d="M-9 -2 v-6 a9 9 0 0 1 18 0 v6" fill="none" stroke="#3ddc84" stroke-width="5"/>
+<rect x="-13" y="-3" width="26" height="20" rx="5" fill="#3ddc84"/></g>
+<text x="80" y="103" font-size="30" style="fill:#d8d8e0">your-site.com</text>
+<clipPath id="ipg"><rect x="12" y="124" width="736" height="690" rx="14"/></clipPath>
+<rect x="12" y="124" width="736" height="690" rx="14" fill="#f4f5f8"/>
+<g clip-path="url(#ipg)"><g transform="translate(12 124)"><rect x="0" y="0" width="736" height="289.8" class="fa" opacity="0.85"/><circle cx="574.08" cy="96.60000000000001" r="48.300000000000004" fill="#fff" opacity="0.6"/><path d="M0 289.8 L220.79999999999998 151.8 L404.8 289.8 z" fill="#000" opacity="0.18"/><rect x="40" y="345.0" width="441.59999999999997" height="34" rx="10" fill="#2a2d38"/><rect x="40" y="414.0" width="588.8000000000001" height="18" rx="9" fill="#c8ccd6"/><rect x="40" y="454.0" width="500.48" height="18" rx="9" fill="#c8ccd6"/><rect x="40" y="494.0" width="412.16" height="18" rx="9" fill="#c8ccd6"/><rect x="40" y="565.8" width="200" height="60" rx="30" class="fa"/></g></g></g>
+<g transform="translate(150 380)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.2s" fill="freeze"/><g><animateMotion path="M0 0 Q 260 -260 520 0" begin="0.6s" dur="1.3s" fill="freeze"/><g transform="scale(0.52)"><ellipse cx="230.0" cy="306" rx="220.79999999999998" ry="16" fill="#000" opacity="0.45" filter="url(#soft)"/>
+<clipPath id="fcl"><rect x="0" y="0" width="460" height="290" rx="22"/></clipPath>
+<rect x="0" y="0" width="460" height="290" rx="22" fill="url(#paper)"/>
+<g clip-path="url(#fcl)"><rect x="0" y="0" width="460" height="70" class="fa"/></g>
+<text x="230.0" y="48" font-size="36" font-weight="700" text-anchor="middle" style="fill:#14161c">your-site.com</text>
+<circle cx="70" cy="132" r="38" fill="#dfe6f2"/><circle cx="70" cy="132" r="38" fill="none" stroke="#6b7a99" stroke-width="5"/>
+<ellipse cx="70" cy="132" rx="16" ry="38" fill="none" stroke="#6b7a99" stroke-width="4"/>
+<line x1="32" y1="132" x2="108" y2="132" stroke="#6b7a99" stroke-width="4"/>
+<rect x="128" y="104" width="230" height="16" rx="8" fill="#c9c4b6"/>
+<rect x="128" y="134" width="180" height="16" rx="8" fill="#d8d3c6"/>
+<rect x="128" y="164" width="120" height="16" rx="8" fill="#d8d3c6"/>
+<path d="M370 230 l-16 56 l22 -12 l14 22 l10 -60 z" fill="#c0392b"/><path d="M398 230 l16 56 l-22 -12 l-14 22 l-10 -60 z" fill="#e74c3c"/><circle cx="384" cy="214" r="44" fill="#f2c14e"/><circle cx="384" cy="214" r="32" fill="none" stroke="#a87b16" stroke-width="5"/><path d="M384 196 l6 12 l13 2 l-10 9 l3 13 l-12 -7 l-12 7 l3 -13 l-10 -9 l13 -2 z" fill="#a87b16"/>
+<rect x="0" y="0" width="460" height="290" rx="22" fill="none" stroke="#fff" stroke-opacity="0.5" stroke-width="3"/></g></g></g></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.35s" fill="freeze"/><text x="165" y="820" font-size="44" text-anchor="middle" class="">Website</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.35s" fill="freeze"/><text x="760" y="820" font-size="44" text-anchor="middle" class="">Chrome</text></g>
+<g transform="translate(500 910)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.0s" dur="0.2s" fill="freeze"/><animateTransform attributeName="transform" type="scale" values="0.3;1.15;1" keyTimes="0;0.7;1" begin="2.0s" dur="0.45s" fill="freeze"/><rect x="-288.0" y="-48" width="576" height="96" rx="20" class="fa"/><text x="0" y="16" font-size="46" font-weight="700" text-anchor="middle" style="fill:#0a0a0a">THE SITE'S ID CARD</text></g></g>

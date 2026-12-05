@@ -1,0 +1,1279 @@
+{
+  "slug": "chrome-p256-certificate-distrust",
+  "title": "Chrome will stop trusting a quarter of new padlocks",
+  "theme": "ocean",
+  "caption": "From March 15, 2027, Chrome will stop trusting certificate chains with a P-256 key in them, days after the NSA urged a faster move to post-quantum encryption. Here's how the padlock chain works and what changes.\n\n#tech #chrome #cybersecurity #encryption #https",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "Chrome will stop trusting the padlock on a big chunk of the web on March fifteenth.",
+      "emphasis": [
+        "padlock"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Chrome will stop trusting the padlock on a big chunk of the web on March fifteenth.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-01.mp3",
+      "words": [
+        {
+          "text": "Chrome",
+          "startMs": 66,
+          "endMs": 340
+        },
+        {
+          "text": "will",
+          "startMs": 340,
+          "endMs": 439
+        },
+        {
+          "text": "stop",
+          "startMs": 439,
+          "endMs": 768
+        },
+        {
+          "text": "trusting",
+          "startMs": 778,
+          "endMs": 1151
+        },
+        {
+          "text": "the",
+          "startMs": 1151,
+          "endMs": 1217
+        },
+        {
+          "text": "padlock",
+          "startMs": 1217,
+          "endMs": 1656
+        },
+        {
+          "text": "on",
+          "startMs": 1722,
+          "endMs": 1809
+        },
+        {
+          "text": "a",
+          "startMs": 1809,
+          "endMs": 1897
+        },
+        {
+          "text": "big",
+          "startMs": 2039,
+          "endMs": 2259
+        },
+        {
+          "text": "chunk",
+          "startMs": 2270,
+          "endMs": 2588
+        },
+        {
+          "text": "of",
+          "startMs": 2588,
+          "endMs": 2632
+        },
+        {
+          "text": "the",
+          "startMs": 2632,
+          "endMs": 2708
+        },
+        {
+          "text": "web",
+          "startMs": 2708,
+          "endMs": 3015
+        },
+        {
+          "text": "on",
+          "startMs": 3224,
+          "endMs": 3344
+        },
+        {
+          "text": "March",
+          "startMs": 3344,
+          "endMs": 3596
+        },
+        {
+          "text": "fifteenth",
+          "startMs": 3607,
+          "endMs": 4200
+        }
+      ],
+      "durationMs": 4460
+    },
+    {
+      "type": "art",
+      "narration": "So what's wrong with those padlocks?",
+      "emphasis": [
+        "wrong"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So what's wrong with those padlocks?",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 175
+        },
+        {
+          "text": "what's",
+          "startMs": 175,
+          "endMs": 296
+        },
+        {
+          "text": "wrong",
+          "startMs": 307,
+          "endMs": 493
+        },
+        {
+          "text": "with",
+          "startMs": 493,
+          "endMs": 570
+        },
+        {
+          "text": "those",
+          "startMs": 581,
+          "endMs": 735
+        },
+        {
+          "text": "padlocks",
+          "startMs": 746,
+          "endMs": 1382
+        }
+      ],
+      "durationMs": 1642
+    },
+    {
+      "type": "art",
+      "narration": "One link in their chain uses a key called P two fifty-six.",
+      "emphasis": [
+        "chain"
+      ],
+      "props": {
+        "art": "answer"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|One link in their chain uses a key called P two fifty-six.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-03.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 88,
+          "endMs": 318
+        },
+        {
+          "text": "link",
+          "startMs": 329,
+          "endMs": 515
+        },
+        {
+          "text": "in",
+          "startMs": 526,
+          "endMs": 592
+        },
+        {
+          "text": "their",
+          "startMs": 592,
+          "endMs": 746
+        },
+        {
+          "text": "chain",
+          "startMs": 746,
+          "endMs": 1118
+        },
+        {
+          "text": "uses",
+          "startMs": 1338,
+          "endMs": 1612
+        },
+        {
+          "text": "a",
+          "startMs": 1612,
+          "endMs": 1656
+        },
+        {
+          "text": "key",
+          "startMs": 1667,
+          "endMs": 1996
+        },
+        {
+          "text": "called",
+          "startMs": 2007,
+          "endMs": 2303
+        },
+        {
+          "text": "P",
+          "startMs": 2357,
+          "endMs": 2555
+        },
+        {
+          "text": "two",
+          "startMs": 2555,
+          "endMs": 2774
+        },
+        {
+          "text": "fifty-six",
+          "startMs": 2774,
+          "endMs": 3553
+        }
+      ],
+      "durationMs": 3813
+    },
+    {
+      "type": "art",
+      "narration": "Every site hands Chrome a certificate, like an ID card.",
+      "emphasis": [
+        "certificate"
+      ],
+      "props": {
+        "art": "idcard"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Every site hands Chrome a certificate, like an ID card.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-04.mp3",
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 77,
+          "endMs": 263
+        },
+        {
+          "text": "site",
+          "startMs": 263,
+          "endMs": 515
+        },
+        {
+          "text": "hands",
+          "startMs": 515,
+          "endMs": 800
+        },
+        {
+          "text": "Chrome",
+          "startMs": 800,
+          "endMs": 1096
+        },
+        {
+          "text": "a",
+          "startMs": 1096,
+          "endMs": 1129
+        },
+        {
+          "text": "certificate",
+          "startMs": 1129,
+          "endMs": 1743
+        },
+        {
+          "text": "like",
+          "startMs": 1974,
+          "endMs": 2094
+        },
+        {
+          "text": "an",
+          "startMs": 2105,
+          "endMs": 2171
+        },
+        {
+          "text": "ID",
+          "startMs": 2182,
+          "endMs": 2522
+        },
+        {
+          "text": "card",
+          "startMs": 2522,
+          "endMs": 2862
+        }
+      ],
+      "durationMs": 3122
+    },
+    {
+      "type": "art",
+      "narration": "A middleman signs that card, and a root Chrome already trusts signs the middleman.",
+      "emphasis": [
+        "middleman"
+      ],
+      "props": {
+        "art": "chain"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|A middleman signs that card, and a root Chrome already trusts signs the middleman.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-05.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 66,
+          "endMs": 110
+        },
+        {
+          "text": "middleman",
+          "startMs": 121,
+          "endMs": 559
+        },
+        {
+          "text": "signs",
+          "startMs": 570,
+          "endMs": 921
+        },
+        {
+          "text": "that",
+          "startMs": 921,
+          "endMs": 1053
+        },
+        {
+          "text": "card",
+          "startMs": 1053,
+          "endMs": 1414
+        },
+        {
+          "text": "and",
+          "startMs": 1787,
+          "endMs": 1930
+        },
+        {
+          "text": "a",
+          "startMs": 2050,
+          "endMs": 2083
+        },
+        {
+          "text": "root",
+          "startMs": 2083,
+          "endMs": 2303
+        },
+        {
+          "text": "Chrome",
+          "startMs": 2303,
+          "endMs": 2675
+        },
+        {
+          "text": "already",
+          "startMs": 2796,
+          "endMs": 3081
+        },
+        {
+          "text": "trusts",
+          "startMs": 3092,
+          "endMs": 3509
+        },
+        {
+          "text": "signs",
+          "startMs": 3509,
+          "endMs": 3860
+        },
+        {
+          "text": "the",
+          "startMs": 3860,
+          "endMs": 3914
+        },
+        {
+          "text": "middleman",
+          "startMs": 3925,
+          "endMs": 4397
+        }
+      ],
+      "durationMs": 4657
+    },
+    {
+      "type": "art",
+      "narration": "Chrome checks every link before showing the padlock.",
+      "emphasis": [
+        "every"
+      ],
+      "props": {
+        "art": "check"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Chrome checks every link before showing the padlock.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-06.mp3",
+      "words": [
+        {
+          "text": "Chrome",
+          "startMs": 88,
+          "endMs": 318
+        },
+        {
+          "text": "checks",
+          "startMs": 318,
+          "endMs": 559
+        },
+        {
+          "text": "every",
+          "startMs": 680,
+          "endMs": 899
+        },
+        {
+          "text": "link",
+          "startMs": 910,
+          "endMs": 1272
+        },
+        {
+          "text": "before",
+          "startMs": 1360,
+          "endMs": 1732
+        },
+        {
+          "text": "showing",
+          "startMs": 1743,
+          "endMs": 1996
+        },
+        {
+          "text": "the",
+          "startMs": 2007,
+          "endMs": 2061
+        },
+        {
+          "text": "padlock",
+          "startMs": 2061,
+          "endMs": 2588
+        }
+      ],
+      "durationMs": 2848
+    },
+    {
+      "type": "art",
+      "narration": "In November, over a quarter of new certificates came from a P two fifty-six middleman.",
+      "emphasis": [
+        "quarter"
+      ],
+      "props": {
+        "art": "count"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|In November, over a quarter of new certificates came from a P two fifty-six middleman.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-07.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 77,
+          "endMs": 154
+        },
+        {
+          "text": "November",
+          "startMs": 154,
+          "endMs": 757
+        },
+        {
+          "text": "over",
+          "startMs": 1129,
+          "endMs": 1305
+        },
+        {
+          "text": "a",
+          "startMs": 1305,
+          "endMs": 1371
+        },
+        {
+          "text": "quarter",
+          "startMs": 1371,
+          "endMs": 1831
+        },
+        {
+          "text": "of",
+          "startMs": 1842,
+          "endMs": 1908
+        },
+        {
+          "text": "new",
+          "startMs": 1908,
+          "endMs": 2149
+        },
+        {
+          "text": "certificates",
+          "startMs": 2149,
+          "endMs": 2763
+        },
+        {
+          "text": "came",
+          "startMs": 2763,
+          "endMs": 3048
+        },
+        {
+          "text": "from",
+          "startMs": 3048,
+          "endMs": 3246
+        },
+        {
+          "text": "a",
+          "startMs": 3366,
+          "endMs": 3443
+        },
+        {
+          "text": "P",
+          "startMs": 3476,
+          "endMs": 3717
+        },
+        {
+          "text": "two",
+          "startMs": 3728,
+          "endMs": 4057
+        },
+        {
+          "text": "fifty-six",
+          "startMs": 4068,
+          "endMs": 4616
+        },
+        {
+          "text": "middleman",
+          "startMs": 4616,
+          "endMs": 5066
+        }
+      ],
+      "durationMs": 5326
+    },
+    {
+      "type": "art",
+      "narration": "Signal, Visa and Coinbase were spotted on chains like that.",
+      "emphasis": [
+        "Signal",
+        "Visa",
+        "Coinbase"
+      ],
+      "props": {
+        "art": "sites"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Signal, Visa and Coinbase were spotted on chains like that.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-08.mp3",
+      "words": [
+        {
+          "text": "Signal",
+          "startMs": 88,
+          "endMs": 526
+        },
+        {
+          "text": "Visa",
+          "startMs": 768,
+          "endMs": 1173
+        },
+        {
+          "text": "and",
+          "startMs": 1217,
+          "endMs": 1349
+        },
+        {
+          "text": "Coinbase",
+          "startMs": 1349,
+          "endMs": 1963
+        },
+        {
+          "text": "were",
+          "startMs": 1963,
+          "endMs": 2050
+        },
+        {
+          "text": "spotted",
+          "startMs": 2050,
+          "endMs": 2412
+        },
+        {
+          "text": "on",
+          "startMs": 2423,
+          "endMs": 2533
+        },
+        {
+          "text": "chains",
+          "startMs": 2533,
+          "endMs": 2818
+        },
+        {
+          "text": "like",
+          "startMs": 2818,
+          "endMs": 2961
+        },
+        {
+          "text": "that",
+          "startMs": 2961,
+          "endMs": 3268
+        }
+      ],
+      "durationMs": 3528
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. Nobody has publicly broken P two fifty-six.",
+      "emphasis": [
+        "publicly"
+      ],
+      "props": {
+        "art": "unbroken"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. Nobody has publicly broken P two fifty-six.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-09.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "here's",
+          "startMs": 154,
+          "endMs": 329
+        },
+        {
+          "text": "the",
+          "startMs": 329,
+          "endMs": 406
+        },
+        {
+          "text": "part",
+          "startMs": 406,
+          "endMs": 636
+        },
+        {
+          "text": "most",
+          "startMs": 636,
+          "endMs": 899
+        },
+        {
+          "text": "people",
+          "startMs": 899,
+          "endMs": 1140
+        },
+        {
+          "text": "miss",
+          "startMs": 1151,
+          "endMs": 1557
+        },
+        {
+          "text": "Nobody",
+          "startMs": 1908,
+          "endMs": 2226
+        },
+        {
+          "text": "has",
+          "startMs": 2226,
+          "endMs": 2346
+        },
+        {
+          "text": "publicly",
+          "startMs": 2357,
+          "endMs": 2763
+        },
+        {
+          "text": "broken",
+          "startMs": 2763,
+          "endMs": 3268
+        },
+        {
+          "text": "P",
+          "startMs": 3465,
+          "endMs": 3695
+        },
+        {
+          "text": "two",
+          "startMs": 3695,
+          "endMs": 4002
+        },
+        {
+          "text": "fifty-six",
+          "startMs": 4013,
+          "endMs": 4836
+        }
+      ],
+      "durationMs": 5096
+    },
+    {
+      "type": "art",
+      "narration": "A day earlier, the NSA said AI companies had privately disclosed discoveries affecting encryption in use.",
+      "emphasis": [
+        "AI"
+      ],
+      "props": {
+        "art": "nsa"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|A day earlier, the NSA said AI companies had privately disclosed discoveries affecting encryption in use.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-10.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 88,
+          "endMs": 132
+        },
+        {
+          "text": "day",
+          "startMs": 132,
+          "endMs": 329
+        },
+        {
+          "text": "earlier",
+          "startMs": 340,
+          "endMs": 811
+        },
+        {
+          "text": "the",
+          "startMs": 1129,
+          "endMs": 1206
+        },
+        {
+          "text": "NSA",
+          "startMs": 1217,
+          "endMs": 1765
+        },
+        {
+          "text": "said",
+          "startMs": 1974,
+          "endMs": 2248
+        },
+        {
+          "text": "AI",
+          "startMs": 2401,
+          "endMs": 2752
+        },
+        {
+          "text": "companies",
+          "startMs": 2752,
+          "endMs": 3180
+        },
+        {
+          "text": "had",
+          "startMs": 3180,
+          "endMs": 3377
+        },
+        {
+          "text": "privately",
+          "startMs": 3388,
+          "endMs": 3903
+        },
+        {
+          "text": "disclosed",
+          "startMs": 3904,
+          "endMs": 4386
+        },
+        {
+          "text": "discoveries",
+          "startMs": 4386,
+          "endMs": 5066
+        },
+        {
+          "text": "affecting",
+          "startMs": 5175,
+          "endMs": 5636
+        },
+        {
+          "text": "encryption",
+          "startMs": 5636,
+          "endMs": 6042
+        },
+        {
+          "text": "in",
+          "startMs": 6042,
+          "endMs": 6107
+        },
+        {
+          "text": "use",
+          "startMs": 6107,
+          "endMs": 6546
+        }
+      ],
+      "durationMs": 6806
+    },
+    {
+      "type": "art",
+      "narration": "One cryptographer guessed curves like this may be weaker than we thought.",
+      "emphasis": [
+        "weaker"
+      ],
+      "props": {
+        "art": "suspect"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|One cryptographer guessed curves like this may be weaker than we thought.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-11.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 66,
+          "endMs": 219
+        },
+        {
+          "text": "cryptographer",
+          "startMs": 230,
+          "endMs": 899
+        },
+        {
+          "text": "guessed",
+          "startMs": 1162,
+          "endMs": 1436
+        },
+        {
+          "text": "curves",
+          "startMs": 1447,
+          "endMs": 1765
+        },
+        {
+          "text": "like",
+          "startMs": 1765,
+          "endMs": 1919
+        },
+        {
+          "text": "this",
+          "startMs": 1930,
+          "endMs": 2160
+        },
+        {
+          "text": "may",
+          "startMs": 2171,
+          "endMs": 2314
+        },
+        {
+          "text": "be",
+          "startMs": 2325,
+          "endMs": 2456
+        },
+        {
+          "text": "weaker",
+          "startMs": 2456,
+          "endMs": 2895
+        },
+        {
+          "text": "than",
+          "startMs": 2895,
+          "endMs": 2993
+        },
+        {
+          "text": "we",
+          "startMs": 2993,
+          "endMs": 3081
+        },
+        {
+          "text": "thought",
+          "startMs": 3092,
+          "endMs": 3553
+        }
+      ],
+      "durationMs": 3813
+    },
+    {
+      "type": "art",
+      "narration": "From March fifteenth, those sites get a full-page warning instead.",
+      "emphasis": [
+        "warning"
+      ],
+      "props": {
+        "art": "warning"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|From March fifteenth, those sites get a full-page warning instead.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-12.mp3",
+      "words": [
+        {
+          "text": "From",
+          "startMs": 121,
+          "endMs": 230
+        },
+        {
+          "text": "March",
+          "startMs": 230,
+          "endMs": 428
+        },
+        {
+          "text": "fifteenth",
+          "startMs": 428,
+          "endMs": 1042
+        },
+        {
+          "text": "those",
+          "startMs": 1360,
+          "endMs": 1524
+        },
+        {
+          "text": "sites",
+          "startMs": 1524,
+          "endMs": 1787
+        },
+        {
+          "text": "get",
+          "startMs": 1798,
+          "endMs": 1908
+        },
+        {
+          "text": "a",
+          "startMs": 1908,
+          "endMs": 1952
+        },
+        {
+          "text": "full-page",
+          "startMs": 1963,
+          "endMs": 2577
+        },
+        {
+          "text": "warning",
+          "startMs": 2577,
+          "endMs": 2851
+        },
+        {
+          "text": "instead",
+          "startMs": 2851,
+          "endMs": 3322
+        }
+      ],
+      "durationMs": 3582
+    },
+    {
+      "type": "art",
+      "narration": "The fix is a new certificate from an authority without that key, like Let's Encrypt.",
+      "emphasis": [
+        "fix"
+      ],
+      "props": {
+        "art": "fix"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The fix is a new certificate from an authority without that key, like Let's Encrypt.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-13.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "fix",
+          "startMs": 154,
+          "endMs": 460
+        },
+        {
+          "text": "is",
+          "startMs": 548,
+          "endMs": 647
+        },
+        {
+          "text": "a",
+          "startMs": 647,
+          "endMs": 669
+        },
+        {
+          "text": "new",
+          "startMs": 669,
+          "endMs": 932
+        },
+        {
+          "text": "certificate",
+          "startMs": 943,
+          "endMs": 1535
+        },
+        {
+          "text": "from",
+          "startMs": 1535,
+          "endMs": 1689
+        },
+        {
+          "text": "an",
+          "startMs": 1689,
+          "endMs": 1732
+        },
+        {
+          "text": "authority",
+          "startMs": 1732,
+          "endMs": 2248
+        },
+        {
+          "text": "without",
+          "startMs": 2259,
+          "endMs": 2643
+        },
+        {
+          "text": "that",
+          "startMs": 2643,
+          "endMs": 2829
+        },
+        {
+          "text": "key",
+          "startMs": 2829,
+          "endMs": 3158
+        },
+        {
+          "text": "like",
+          "startMs": 3596,
+          "endMs": 3717
+        },
+        {
+          "text": "Let's",
+          "startMs": 3717,
+          "endMs": 3860
+        },
+        {
+          "text": "Encrypt",
+          "startMs": 3860,
+          "endMs": 4309
+        }
+      ],
+      "durationMs": 4569
+    },
+    {
+      "type": "art",
+      "narration": "Next, Chrome is testing Merkle Tree Certificates, where one signature covers millions, built for quantum-safe encryption.",
+      "emphasis": [
+        "one",
+        "signature"
+      ],
+      "props": {
+        "art": "merkle"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Next, Chrome is testing Merkle Tree Certificates, where one signature covers millions, built for quantum-safe encryption.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-14.mp3",
+      "words": [
+        {
+          "text": "Next",
+          "startMs": 88,
+          "endMs": 482
+        },
+        {
+          "text": "Chrome",
+          "startMs": 680,
+          "endMs": 1009
+        },
+        {
+          "text": "is",
+          "startMs": 1020,
+          "endMs": 1118
+        },
+        {
+          "text": "testing",
+          "startMs": 1118,
+          "endMs": 1557
+        },
+        {
+          "text": "Merkle",
+          "startMs": 1568,
+          "endMs": 1963
+        },
+        {
+          "text": "Tree",
+          "startMs": 1974,
+          "endMs": 2248
+        },
+        {
+          "text": "Certificates",
+          "startMs": 2248,
+          "endMs": 3026
+        },
+        {
+          "text": "where",
+          "startMs": 3333,
+          "endMs": 3509
+        },
+        {
+          "text": "one",
+          "startMs": 3509,
+          "endMs": 3750
+        },
+        {
+          "text": "signature",
+          "startMs": 3761,
+          "endMs": 4309
+        },
+        {
+          "text": "covers",
+          "startMs": 4320,
+          "endMs": 4682
+        },
+        {
+          "text": "millions",
+          "startMs": 4682,
+          "endMs": 5439
+        },
+        {
+          "text": "built",
+          "startMs": 5647,
+          "endMs": 5899
+        },
+        {
+          "text": "for",
+          "startMs": 5910,
+          "endMs": 6086
+        },
+        {
+          "text": "quantum-safe",
+          "startMs": 6086,
+          "endMs": 6787
+        },
+        {
+          "text": "encryption",
+          "startMs": 6798,
+          "endMs": 7303
+        }
+      ],
+      "durationMs": 7563
+    },
+    {
+      "type": "art",
+      "narration": "So the padlock you never think about is getting a new lock, before anyone proves the old one broke.",
+      "emphasis": [
+        "new",
+        "lock"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So the padlock you never think about is getting a new lock, before anyone proves the old one broke.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-15.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 175
+        },
+        {
+          "text": "the",
+          "startMs": 175,
+          "endMs": 252
+        },
+        {
+          "text": "padlock",
+          "startMs": 252,
+          "endMs": 636
+        },
+        {
+          "text": "you",
+          "startMs": 636,
+          "endMs": 691
+        },
+        {
+          "text": "never",
+          "startMs": 702,
+          "endMs": 987
+        },
+        {
+          "text": "think",
+          "startMs": 987,
+          "endMs": 1184
+        },
+        {
+          "text": "about",
+          "startMs": 1184,
+          "endMs": 1491
+        },
+        {
+          "text": "is",
+          "startMs": 1700,
+          "endMs": 1787
+        },
+        {
+          "text": "getting",
+          "startMs": 1787,
+          "endMs": 1985
+        },
+        {
+          "text": "a",
+          "startMs": 1985,
+          "endMs": 2007
+        },
+        {
+          "text": "new",
+          "startMs": 2007,
+          "endMs": 2215
+        },
+        {
+          "text": "lock",
+          "startMs": 2226,
+          "endMs": 2664
+        },
+        {
+          "text": "before",
+          "startMs": 2895,
+          "endMs": 3213
+        },
+        {
+          "text": "anyone",
+          "startMs": 3224,
+          "endMs": 3575
+        },
+        {
+          "text": "proves",
+          "startMs": 3586,
+          "endMs": 4002
+        },
+        {
+          "text": "the",
+          "startMs": 4002,
+          "endMs": 4090
+        },
+        {
+          "text": "old",
+          "startMs": 4101,
+          "endMs": 4276
+        },
+        {
+          "text": "one",
+          "startMs": 4276,
+          "endMs": 4419
+        },
+        {
+          "text": "broke",
+          "startMs": 4419,
+          "endMs": 4825
+        }
+      ],
+      "durationMs": 5085
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to someone who runs a website.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to someone with a website"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to someone who runs a website.",
+      "audio": "videos/chrome-p256-certificate-distrust/scene-16.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 143,
+          "endMs": 537
+        },
+        {
+          "text": "and",
+          "startMs": 888,
+          "endMs": 987
+        },
+        {
+          "text": "send",
+          "startMs": 987,
+          "endMs": 1272
+        },
+        {
+          "text": "this",
+          "startMs": 1272,
+          "endMs": 1403
+        },
+        {
+          "text": "to",
+          "startMs": 1414,
+          "endMs": 1491
+        },
+        {
+          "text": "someone",
+          "startMs": 1502,
+          "endMs": 1743
+        },
+        {
+          "text": "who",
+          "startMs": 1754,
+          "endMs": 1853
+        },
+        {
+          "text": "runs",
+          "startMs": 1853,
+          "endMs": 2018
+        },
+        {
+          "text": "a",
+          "startMs": 2018,
+          "endMs": 2050
+        },
+        {
+          "text": "website",
+          "startMs": 2061,
+          "endMs": 2599
+        }
+      ],
+      "durationMs": 2859
+    }
+  ]
+}

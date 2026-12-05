@@ -1,0 +1,16 @@
+<defs>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a56"/><stop offset="1" stop-color="#1e1e25"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f8"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#050507"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e5da"/></linearGradient>
+</defs><g transform="translate(430 380) scale(1.35)"><ellipse cx="0" cy="250" rx="170" ry="20" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<path d="M-100 20 V-70 a100 100 0 0 1 200 0 V20" fill="none" stroke="#8d8d99" stroke-width="46" stroke-linecap="round"/>
+<path d="M-100 20 V-70 a100 100 0 0 1 200 0 V20" fill="none" stroke="#e8e8ee" stroke-width="16" stroke-linecap="round" opacity="0.7" transform="translate(-8 -4)"/>
+<rect x="-160" y="0" width="320" height="230" rx="36" fill="url(#steel)" stroke="#fff" stroke-opacity="0.4" stroke-width="4" />
+<rect x="-140" y="14" width="280" height="22" rx="11" fill="#fff" opacity="0.35"/>
+<circle cx="0" cy="100" r="30" fill="#14161c"/><path d="M-14 110 h28 l10 62 h-48 z" fill="#14161c"/></g>
+<g transform="translate(250 300)"><animateTransform attributeName="transform" type="translate"
+ values="250 300;560 520;330 600;250 300" dur="3.2s" repeatCount="indefinite"/><circle r="95" fill="#9fd3ff" fill-opacity="0.18" stroke="#e8e8ee" stroke-width="18"/><circle r="95" fill="none" stroke="#fff" stroke-opacity="0.5" stroke-width="4"/><line x1="70" y1="70" x2="170" y2="170" stroke="#8d8d99" stroke-width="34" stroke-linecap="round"/></g>
+<g transform="translate(810 240)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.9s" dur="0.2s" fill="freeze"/><animateTransform attributeName="transform" type="scale" values="0.3;1.15;1" keyTimes="0;0.7;1" begin="0.9s" dur="0.45s" fill="freeze"/><circle r="88" class="fa2"/><text y="52" font-size="160" font-weight="700" text-anchor="middle" style="fill:#0a0a0a">?</text></g></g>
