@@ -1,0 +1,1285 @@
+{
+  "slug": "china-orbital-interceptor",
+  "title": "China reportedly fired at a missile from orbit",
+  "theme": "crimson",
+  "caption": "Reports say China tried to shoot down a missile launched from Earth with a weapon fired from a satellite in October. Here's how a shot from orbit works, and why the hard part is being in the right place at the right minute.\n\n#tech #space #satellites #missiledefense #explained",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
+    "link": "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "China reportedly fired a weapon from a satellite at a missile launched from Earth.",
+      "emphasis": [
+        "satellite"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|China reportedly fired a weapon from a satellite at a missile launched from Earth.",
+      "audio": "videos/china-orbital-interceptor/scene-01.mp3",
+      "words": [
+        {
+          "text": "China",
+          "startMs": 77,
+          "endMs": 417
+        },
+        {
+          "text": "reportedly",
+          "startMs": 417,
+          "endMs": 976
+        },
+        {
+          "text": "fired",
+          "startMs": 987,
+          "endMs": 1327
+        },
+        {
+          "text": "a",
+          "startMs": 1327,
+          "endMs": 1382
+        },
+        {
+          "text": "weapon",
+          "startMs": 1393,
+          "endMs": 1732
+        },
+        {
+          "text": "from",
+          "startMs": 1732,
+          "endMs": 1853
+        },
+        {
+          "text": "a",
+          "startMs": 1853,
+          "endMs": 1886
+        },
+        {
+          "text": "satellite",
+          "startMs": 1897,
+          "endMs": 2423
+        },
+        {
+          "text": "at",
+          "startMs": 2500,
+          "endMs": 2566
+        },
+        {
+          "text": "a",
+          "startMs": 2577,
+          "endMs": 2599
+        },
+        {
+          "text": "missile",
+          "startMs": 2610,
+          "endMs": 3026
+        },
+        {
+          "text": "launched",
+          "startMs": 3026,
+          "endMs": 3333
+        },
+        {
+          "text": "from",
+          "startMs": 3333,
+          "endMs": 3454
+        },
+        {
+          "text": "Earth",
+          "startMs": 3454,
+          "endMs": 3805
+        }
+      ],
+      "durationMs": 4065
+    },
+    {
+      "type": "art",
+      "narration": "So how do you hit a rocket from space?",
+      "emphasis": [
+        "space"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So how do you hit a rocket from space?",
+      "audio": "videos/china-orbital-interceptor/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 99,
+          "endMs": 241
+        },
+        {
+          "text": "how",
+          "startMs": 252,
+          "endMs": 340
+        },
+        {
+          "text": "do",
+          "startMs": 340,
+          "endMs": 384
+        },
+        {
+          "text": "you",
+          "startMs": 384,
+          "endMs": 471
+        },
+        {
+          "text": "hit",
+          "startMs": 472,
+          "endMs": 537
+        },
+        {
+          "text": "a",
+          "startMs": 537,
+          "endMs": 559
+        },
+        {
+          "text": "rocket",
+          "startMs": 559,
+          "endMs": 899
+        },
+        {
+          "text": "from",
+          "startMs": 910,
+          "endMs": 1009
+        },
+        {
+          "text": "space",
+          "startMs": 1009,
+          "endMs": 1590
+        }
+      ],
+      "durationMs": 1850
+    },
+    {
+      "type": "art",
+      "narration": "With an interceptor, basically a big bullet, fired from a satellite into the rocket's path.",
+      "emphasis": [
+        "bullet"
+      ],
+      "props": {
+        "art": "answer"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|With an interceptor, basically a big bullet, fired from a satellite into the rocket's path.",
+      "audio": "videos/china-orbital-interceptor/scene-03.mp3",
+      "words": [
+        {
+          "text": "With",
+          "startMs": 88,
+          "endMs": 164
+        },
+        {
+          "text": "an",
+          "startMs": 164,
+          "endMs": 230
+        },
+        {
+          "text": "interceptor",
+          "startMs": 241,
+          "endMs": 899
+        },
+        {
+          "text": "basically",
+          "startMs": 1096,
+          "endMs": 1579
+        },
+        {
+          "text": "a",
+          "startMs": 1590,
+          "endMs": 1743
+        },
+        {
+          "text": "big",
+          "startMs": 1853,
+          "endMs": 2116
+        },
+        {
+          "text": "bullet",
+          "startMs": 2127,
+          "endMs": 2445
+        },
+        {
+          "text": "fired",
+          "startMs": 2807,
+          "endMs": 3169
+        },
+        {
+          "text": "from",
+          "startMs": 3180,
+          "endMs": 3289
+        },
+        {
+          "text": "a",
+          "startMs": 3289,
+          "endMs": 3322
+        },
+        {
+          "text": "satellite",
+          "startMs": 3333,
+          "endMs": 3925
+        },
+        {
+          "text": "into",
+          "startMs": 3936,
+          "endMs": 4068
+        },
+        {
+          "text": "the",
+          "startMs": 4068,
+          "endMs": 4134
+        },
+        {
+          "text": "rocket's",
+          "startMs": 4145,
+          "endMs": 4474
+        },
+        {
+          "text": "path",
+          "startMs": 4485,
+          "endMs": 4934
+        }
+      ],
+      "durationMs": 5194
+    },
+    {
+      "type": "art",
+      "narration": "Reports say the test happened in October, from a satellite called Shiyan thirty-three.",
+      "emphasis": [
+        "October"
+      ],
+      "props": {
+        "art": "shiyan"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Reports say the test happened in October, from a satellite called Shiyan thirty-three.",
+      "audio": "videos/china-orbital-interceptor/scene-04.mp3",
+      "words": [
+        {
+          "text": "Reports",
+          "startMs": 88,
+          "endMs": 362
+        },
+        {
+          "text": "say",
+          "startMs": 373,
+          "endMs": 548
+        },
+        {
+          "text": "the",
+          "startMs": 548,
+          "endMs": 647
+        },
+        {
+          "text": "test",
+          "startMs": 647,
+          "endMs": 998
+        },
+        {
+          "text": "happened",
+          "startMs": 1107,
+          "endMs": 1393
+        },
+        {
+          "text": "in",
+          "startMs": 1404,
+          "endMs": 1458
+        },
+        {
+          "text": "October",
+          "startMs": 1458,
+          "endMs": 1996
+        },
+        {
+          "text": "from",
+          "startMs": 2314,
+          "endMs": 2401
+        },
+        {
+          "text": "a",
+          "startMs": 2412,
+          "endMs": 2456
+        },
+        {
+          "text": "satellite",
+          "startMs": 2467,
+          "endMs": 3026
+        },
+        {
+          "text": "called",
+          "startMs": 3037,
+          "endMs": 3257
+        },
+        {
+          "text": "Shiyan",
+          "startMs": 3257,
+          "endMs": 3651
+        },
+        {
+          "text": "thirty-three",
+          "startMs": 3651,
+          "endMs": 4221
+        }
+      ],
+      "durationMs": 4481
+    },
+    {
+      "type": "art",
+      "narration": "Photos snapped by another satellite, about fifty kilometers away, show it's roughly ten meters wide.",
+      "emphasis": [
+        "ten"
+      ],
+      "props": {
+        "art": "photo"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Photos snapped by another satellite, about fifty kilometers away, show it's roughly ten meters wide.",
+      "audio": "videos/china-orbital-interceptor/scene-05.mp3",
+      "words": [
+        {
+          "text": "Photos",
+          "startMs": 121,
+          "endMs": 482
+        },
+        {
+          "text": "snapped",
+          "startMs": 482,
+          "endMs": 954
+        },
+        {
+          "text": "by",
+          "startMs": 965,
+          "endMs": 1096
+        },
+        {
+          "text": "another",
+          "startMs": 1096,
+          "endMs": 1360
+        },
+        {
+          "text": "satellite",
+          "startMs": 1371,
+          "endMs": 1908
+        },
+        {
+          "text": "about",
+          "startMs": 2127,
+          "endMs": 2357
+        },
+        {
+          "text": "fifty",
+          "startMs": 2368,
+          "endMs": 2675
+        },
+        {
+          "text": "kilometers",
+          "startMs": 2675,
+          "endMs": 3092
+        },
+        {
+          "text": "away",
+          "startMs": 3092,
+          "endMs": 3465
+        },
+        {
+          "text": "show",
+          "startMs": 3651,
+          "endMs": 3871
+        },
+        {
+          "text": "it's",
+          "startMs": 3882,
+          "endMs": 3991
+        },
+        {
+          "text": "roughly",
+          "startMs": 4002,
+          "endMs": 4452
+        },
+        {
+          "text": "ten",
+          "startMs": 4528,
+          "endMs": 4770
+        },
+        {
+          "text": "meters",
+          "startMs": 4770,
+          "endMs": 5044
+        },
+        {
+          "text": "wide",
+          "startMs": 5044,
+          "endMs": 5417
+        }
+      ],
+      "durationMs": 5677
+    },
+    {
+      "type": "art",
+      "narration": "First, other satellites spot the launch and send its path.",
+      "emphasis": [
+        "spot"
+      ],
+      "props": {
+        "art": "detect"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|First, other satellites spot the launch and send its path.",
+      "audio": "videos/china-orbital-interceptor/scene-06.mp3",
+      "words": [
+        {
+          "text": "First",
+          "startMs": 121,
+          "endMs": 526
+        },
+        {
+          "text": "other",
+          "startMs": 680,
+          "endMs": 855
+        },
+        {
+          "text": "satellites",
+          "startMs": 855,
+          "endMs": 1360
+        },
+        {
+          "text": "spot",
+          "startMs": 1469,
+          "endMs": 1776
+        },
+        {
+          "text": "the",
+          "startMs": 1787,
+          "endMs": 1864
+        },
+        {
+          "text": "launch",
+          "startMs": 1864,
+          "endMs": 2303
+        },
+        {
+          "text": "and",
+          "startMs": 2412,
+          "endMs": 2489
+        },
+        {
+          "text": "send",
+          "startMs": 2500,
+          "endMs": 2686
+        },
+        {
+          "text": "its",
+          "startMs": 2686,
+          "endMs": 2774
+        },
+        {
+          "text": "path",
+          "startMs": 2774,
+          "endMs": 3246
+        }
+      ],
+      "durationMs": 3506
+    },
+    {
+      "type": "art",
+      "narration": "Then the interceptor fires, aiming to hit the missile while its engines are still burning.",
+      "emphasis": [
+        "burning"
+      ],
+      "props": {
+        "art": "boost"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Then the interceptor fires, aiming to hit the missile while its engines are still burning.",
+      "audio": "videos/china-orbital-interceptor/scene-07.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 88,
+          "endMs": 263
+        },
+        {
+          "text": "the",
+          "startMs": 263,
+          "endMs": 329
+        },
+        {
+          "text": "interceptor",
+          "startMs": 329,
+          "endMs": 932
+        },
+        {
+          "text": "fires",
+          "startMs": 932,
+          "endMs": 1557
+        },
+        {
+          "text": "aiming",
+          "startMs": 1952,
+          "endMs": 2171
+        },
+        {
+          "text": "to",
+          "startMs": 2182,
+          "endMs": 2237
+        },
+        {
+          "text": "hit",
+          "startMs": 2248,
+          "endMs": 2467
+        },
+        {
+          "text": "the",
+          "startMs": 2478,
+          "endMs": 2544
+        },
+        {
+          "text": "missile",
+          "startMs": 2544,
+          "endMs": 2982
+        },
+        {
+          "text": "while",
+          "startMs": 3125,
+          "endMs": 3289
+        },
+        {
+          "text": "its",
+          "startMs": 3289,
+          "endMs": 3399
+        },
+        {
+          "text": "engines",
+          "startMs": 3454,
+          "endMs": 3882
+        },
+        {
+          "text": "are",
+          "startMs": 3893,
+          "endMs": 4013
+        },
+        {
+          "text": "still",
+          "startMs": 4024,
+          "endMs": 4320
+        },
+        {
+          "text": "burning",
+          "startMs": 4320,
+          "endMs": 4682
+        }
+      ],
+      "durationMs": 4942
+    },
+    {
+      "type": "art",
+      "narration": "That window isn't an hour. It's minutes.",
+      "emphasis": [
+        "minutes"
+      ],
+      "props": {
+        "art": "window"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|That window isn't an hour. It's minutes.",
+      "audio": "videos/china-orbital-interceptor/scene-08.mp3",
+      "words": [
+        {
+          "text": "That",
+          "startMs": 88,
+          "endMs": 241
+        },
+        {
+          "text": "window",
+          "startMs": 241,
+          "endMs": 625
+        },
+        {
+          "text": "isn't",
+          "startMs": 636,
+          "endMs": 811
+        },
+        {
+          "text": "an",
+          "startMs": 811,
+          "endMs": 866
+        },
+        {
+          "text": "hour",
+          "startMs": 866,
+          "endMs": 1184
+        },
+        {
+          "text": "It's",
+          "startMs": 1535,
+          "endMs": 1623
+        },
+        {
+          "text": "minutes",
+          "startMs": 1623,
+          "endMs": 2083
+        }
+      ],
+      "durationMs": 2343
+    },
+    {
+      "type": "art",
+      "narration": "Hit it then, before it releases its warhead and decoys.",
+      "emphasis": [
+        "decoys"
+      ],
+      "props": {
+        "art": "decoys"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Hit it then, before it releases its warhead and decoys.",
+      "audio": "videos/china-orbital-interceptor/scene-09.mp3",
+      "words": [
+        {
+          "text": "Hit",
+          "startMs": 99,
+          "endMs": 186
+        },
+        {
+          "text": "it",
+          "startMs": 186,
+          "endMs": 274
+        },
+        {
+          "text": "then",
+          "startMs": 274,
+          "endMs": 537
+        },
+        {
+          "text": "before",
+          "startMs": 778,
+          "endMs": 1075
+        },
+        {
+          "text": "it",
+          "startMs": 1075,
+          "endMs": 1140
+        },
+        {
+          "text": "releases",
+          "startMs": 1151,
+          "endMs": 1579
+        },
+        {
+          "text": "its",
+          "startMs": 1579,
+          "endMs": 1678
+        },
+        {
+          "text": "warhead",
+          "startMs": 1689,
+          "endMs": 2281
+        },
+        {
+          "text": "and",
+          "startMs": 2292,
+          "endMs": 2379
+        },
+        {
+          "text": "decoys",
+          "startMs": 2390,
+          "endMs": 3114
+        }
+      ],
+      "durationMs": 3374
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. A low-orbit satellite only stays over one spot for a few minutes.",
+      "emphasis": [
+        "miss"
+      ],
+      "props": {
+        "art": "orbit"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. A low-orbit satellite only stays over one spot for a few minutes.",
+      "audio": "videos/china-orbital-interceptor/scene-10.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "here's",
+          "startMs": 154,
+          "endMs": 340
+        },
+        {
+          "text": "the",
+          "startMs": 340,
+          "endMs": 417
+        },
+        {
+          "text": "part",
+          "startMs": 417,
+          "endMs": 614
+        },
+        {
+          "text": "most",
+          "startMs": 614,
+          "endMs": 877
+        },
+        {
+          "text": "people",
+          "startMs": 877,
+          "endMs": 1118
+        },
+        {
+          "text": "miss",
+          "startMs": 1118,
+          "endMs": 1513
+        },
+        {
+          "text": "A",
+          "startMs": 1875,
+          "endMs": 1919
+        },
+        {
+          "text": "low-orbit",
+          "startMs": 1930,
+          "endMs": 2412
+        },
+        {
+          "text": "satellite",
+          "startMs": 2412,
+          "endMs": 2939
+        },
+        {
+          "text": "only",
+          "startMs": 3026,
+          "endMs": 3289
+        },
+        {
+          "text": "stays",
+          "startMs": 3289,
+          "endMs": 3893
+        },
+        {
+          "text": "over",
+          "startMs": 4013,
+          "endMs": 4200
+        },
+        {
+          "text": "one",
+          "startMs": 4200,
+          "endMs": 4441
+        },
+        {
+          "text": "spot",
+          "startMs": 4441,
+          "endMs": 4890
+        },
+        {
+          "text": "for",
+          "startMs": 4967,
+          "endMs": 5110
+        },
+        {
+          "text": "a",
+          "startMs": 5110,
+          "endMs": 5143
+        },
+        {
+          "text": "few",
+          "startMs": 5143,
+          "endMs": 5340
+        },
+        {
+          "text": "minutes",
+          "startMs": 5340,
+          "endMs": 5811
+        }
+      ],
+      "durationMs": 6071
+    },
+    {
+      "type": "art",
+      "narration": "So to always have one overhead, you need a swarm.",
+      "emphasis": [
+        "swarm"
+      ],
+      "props": {
+        "art": "swarm"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So to always have one overhead, you need a swarm.",
+      "audio": "videos/china-orbital-interceptor/scene-11.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 175
+        },
+        {
+          "text": "to",
+          "startMs": 186,
+          "endMs": 274
+        },
+        {
+          "text": "always",
+          "startMs": 274,
+          "endMs": 669
+        },
+        {
+          "text": "have",
+          "startMs": 669,
+          "endMs": 943
+        },
+        {
+          "text": "one",
+          "startMs": 954,
+          "endMs": 1151
+        },
+        {
+          "text": "overhead",
+          "startMs": 1151,
+          "endMs": 1634
+        },
+        {
+          "text": "you",
+          "startMs": 1974,
+          "endMs": 2094
+        },
+        {
+          "text": "need",
+          "startMs": 2094,
+          "endMs": 2237
+        },
+        {
+          "text": "a",
+          "startMs": 2237,
+          "endMs": 2270
+        },
+        {
+          "text": "swarm",
+          "startMs": 2281,
+          "endMs": 2752
+        }
+      ],
+      "durationMs": 3012
+    },
+    {
+      "type": "art",
+      "narration": "America's budget office estimated about seven thousand eight hundred interceptor satellites, to stop just ten missiles.",
+      "emphasis": [
+        "ten"
+      ],
+      "props": {
+        "art": "count"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|America's budget office estimated about seven thousand eight hundred interceptor satellites, to stop just ten missiles.",
+      "audio": "videos/china-orbital-interceptor/scene-12.mp3",
+      "words": [
+        {
+          "text": "America's",
+          "startMs": 77,
+          "endMs": 548
+        },
+        {
+          "text": "budget",
+          "startMs": 559,
+          "endMs": 877
+        },
+        {
+          "text": "office",
+          "startMs": 888,
+          "endMs": 1283
+        },
+        {
+          "text": "estimated",
+          "startMs": 1338,
+          "endMs": 1853
+        },
+        {
+          "text": "about",
+          "startMs": 1963,
+          "endMs": 2182
+        },
+        {
+          "text": "seven",
+          "startMs": 2193,
+          "endMs": 2599
+        },
+        {
+          "text": "thousand",
+          "startMs": 2610,
+          "endMs": 3114
+        },
+        {
+          "text": "eight",
+          "startMs": 3322,
+          "endMs": 3421
+        },
+        {
+          "text": "hundred",
+          "startMs": 3421,
+          "endMs": 3739
+        },
+        {
+          "text": "interceptor",
+          "startMs": 3750,
+          "endMs": 4200
+        },
+        {
+          "text": "satellites",
+          "startMs": 4211,
+          "endMs": 4868
+        },
+        {
+          "text": "to",
+          "startMs": 5044,
+          "endMs": 5121
+        },
+        {
+          "text": "stop",
+          "startMs": 5121,
+          "endMs": 5472
+        },
+        {
+          "text": "just",
+          "startMs": 5482,
+          "endMs": 5713
+        },
+        {
+          "text": "ten",
+          "startMs": 5713,
+          "endMs": 5976
+        },
+        {
+          "text": "missiles",
+          "startMs": 5987,
+          "endMs": 6513
+        }
+      ],
+      "durationMs": 6773
+    },
+    {
+      "type": "art",
+      "narration": "Its estimate for the whole shield: about one point two trillion dollars over twenty years.",
+      "emphasis": [
+        "trillion"
+      ],
+      "props": {
+        "art": "cost"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Its estimate for the whole shield: about one point two trillion dollars over twenty years.",
+      "audio": "videos/china-orbital-interceptor/scene-13.mp3",
+      "words": [
+        {
+          "text": "Its",
+          "startMs": 88,
+          "endMs": 208
+        },
+        {
+          "text": "estimate",
+          "startMs": 274,
+          "endMs": 658
+        },
+        {
+          "text": "for",
+          "startMs": 658,
+          "endMs": 746
+        },
+        {
+          "text": "the",
+          "startMs": 746,
+          "endMs": 800
+        },
+        {
+          "text": "whole",
+          "startMs": 811,
+          "endMs": 1107
+        },
+        {
+          "text": "shield",
+          "startMs": 1107,
+          "endMs": 1546
+        },
+        {
+          "text": "about",
+          "startMs": 1974,
+          "endMs": 2259
+        },
+        {
+          "text": "one",
+          "startMs": 2259,
+          "endMs": 2467
+        },
+        {
+          "text": "point",
+          "startMs": 2467,
+          "endMs": 2719
+        },
+        {
+          "text": "two",
+          "startMs": 2730,
+          "endMs": 3037
+        },
+        {
+          "text": "trillion",
+          "startMs": 3048,
+          "endMs": 3454
+        },
+        {
+          "text": "dollars",
+          "startMs": 3454,
+          "endMs": 3925
+        },
+        {
+          "text": "over",
+          "startMs": 3936,
+          "endMs": 4090
+        },
+        {
+          "text": "twenty",
+          "startMs": 4090,
+          "endMs": 4298
+        },
+        {
+          "text": "years",
+          "startMs": 4298,
+          "endMs": 4781
+        }
+      ],
+      "durationMs": 5041
+    },
+    {
+      "type": "art",
+      "narration": "And it's still unclear whether China's test actually worked.",
+      "emphasis": [
+        "unclear"
+      ],
+      "props": {
+        "art": "unclear"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|And it's still unclear whether China's test actually worked.",
+      "audio": "videos/china-orbital-interceptor/scene-14.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 88,
+          "endMs": 132
+        },
+        {
+          "text": "it's",
+          "startMs": 132,
+          "endMs": 230
+        },
+        {
+          "text": "still",
+          "startMs": 241,
+          "endMs": 504
+        },
+        {
+          "text": "unclear",
+          "startMs": 515,
+          "endMs": 1085
+        },
+        {
+          "text": "whether",
+          "startMs": 1096,
+          "endMs": 1338
+        },
+        {
+          "text": "China's",
+          "startMs": 1338,
+          "endMs": 1700
+        },
+        {
+          "text": "test",
+          "startMs": 1700,
+          "endMs": 2149
+        },
+        {
+          "text": "actually",
+          "startMs": 2270,
+          "endMs": 2577
+        },
+        {
+          "text": "worked",
+          "startMs": 2577,
+          "endMs": 2939
+        }
+      ],
+      "durationMs": 3199
+    },
+    {
+      "type": "art",
+      "narration": "So the hard part isn't the shot. It's having a bullet overhead at the right minute.",
+      "emphasis": [
+        "minute"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So the hard part isn't the shot. It's having a bullet overhead at the right minute.",
+      "audio": "videos/china-orbital-interceptor/scene-15.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 164
+        },
+        {
+          "text": "the",
+          "startMs": 164,
+          "endMs": 219
+        },
+        {
+          "text": "hard",
+          "startMs": 219,
+          "endMs": 417
+        },
+        {
+          "text": "part",
+          "startMs": 428,
+          "endMs": 636
+        },
+        {
+          "text": "isn't",
+          "startMs": 647,
+          "endMs": 789
+        },
+        {
+          "text": "the",
+          "startMs": 789,
+          "endMs": 822
+        },
+        {
+          "text": "shot",
+          "startMs": 833,
+          "endMs": 1239
+        },
+        {
+          "text": "It's",
+          "startMs": 1601,
+          "endMs": 1667
+        },
+        {
+          "text": "having",
+          "startMs": 1678,
+          "endMs": 1908
+        },
+        {
+          "text": "a",
+          "startMs": 1908,
+          "endMs": 1974
+        },
+        {
+          "text": "bullet",
+          "startMs": 1985,
+          "endMs": 2346
+        },
+        {
+          "text": "overhead",
+          "startMs": 2346,
+          "endMs": 2862
+        },
+        {
+          "text": "at",
+          "startMs": 2972,
+          "endMs": 3048
+        },
+        {
+          "text": "the",
+          "startMs": 3048,
+          "endMs": 3114
+        },
+        {
+          "text": "right",
+          "startMs": 3125,
+          "endMs": 3333
+        },
+        {
+          "text": "minute",
+          "startMs": 3333,
+          "endMs": 3629
+        }
+      ],
+      "durationMs": 3889
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to the friend who loves anything about space.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to your space friend"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to the friend who loves anything about space.",
+      "audio": "videos/china-orbital-interceptor/scene-16.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 121,
+          "endMs": 548
+        },
+        {
+          "text": "and",
+          "startMs": 888,
+          "endMs": 1031
+        },
+        {
+          "text": "send",
+          "startMs": 1042,
+          "endMs": 1272
+        },
+        {
+          "text": "this",
+          "startMs": 1272,
+          "endMs": 1393
+        },
+        {
+          "text": "to",
+          "startMs": 1404,
+          "endMs": 1469
+        },
+        {
+          "text": "the",
+          "startMs": 1469,
+          "endMs": 1535
+        },
+        {
+          "text": "friend",
+          "startMs": 1535,
+          "endMs": 1908
+        },
+        {
+          "text": "who",
+          "startMs": 1908,
+          "endMs": 2018
+        },
+        {
+          "text": "loves",
+          "startMs": 2018,
+          "endMs": 2401
+        },
+        {
+          "text": "anything",
+          "startMs": 2522,
+          "endMs": 2818
+        },
+        {
+          "text": "about",
+          "startMs": 2829,
+          "endMs": 3026
+        },
+        {
+          "text": "space",
+          "startMs": 3026,
+          "endMs": 3618
+        }
+      ],
+      "durationMs": 3878
+    }
+  ]
+}
