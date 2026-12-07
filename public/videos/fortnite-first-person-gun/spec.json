@@ -1,0 +1,1290 @@
+{
+  "slug": "fortnite-first-person-gun",
+  "title": "Fortnite went first-person. Your gun is a tiny trick",
+  "theme": "violet",
+  "caption": "Fortnite Infinite just added a first-person battle royale. So why doesn't your gun poke through every wall? The arms and gun you see are a tiny model floating at your eyes, and your shadow comes from a body you can't see.\n\n#fortnite #gaming #gamedev #unrealengine #tech #technews",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Fortnite Infinite Is Live With Doomsday Thor, X-Men, And First-Person Battle Royale",
+    "link": "https://cosmicbook.news/fortnite-infinite"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "Fortnite just went first-person, with a new battle royale mode where you aim down your sights.",
+      "emphasis": [
+        "first-person"
+      ],
+      "props": {
+        "art": "launch"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Fortnite just went first-person, with a new battle royale mode where you aim down your sights.",
+      "audio": "videos/fortnite-first-person-gun/scene-01.mp3",
+      "words": [
+        {
+          "text": "Fortnite",
+          "startMs": 121,
+          "endMs": 559
+        },
+        {
+          "text": "just",
+          "startMs": 658,
+          "endMs": 888
+        },
+        {
+          "text": "went",
+          "startMs": 888,
+          "endMs": 1031
+        },
+        {
+          "text": "first-person",
+          "startMs": 1031,
+          "endMs": 1721
+        },
+        {
+          "text": "with",
+          "startMs": 1963,
+          "endMs": 2072
+        },
+        {
+          "text": "a",
+          "startMs": 2083,
+          "endMs": 2105
+        },
+        {
+          "text": "new",
+          "startMs": 2105,
+          "endMs": 2325
+        },
+        {
+          "text": "battle",
+          "startMs": 2325,
+          "endMs": 2719
+        },
+        {
+          "text": "royale",
+          "startMs": 2730,
+          "endMs": 3092
+        },
+        {
+          "text": "mode",
+          "startMs": 3092,
+          "endMs": 3443
+        },
+        {
+          "text": "where",
+          "startMs": 3553,
+          "endMs": 3673
+        },
+        {
+          "text": "you",
+          "startMs": 3673,
+          "endMs": 3805
+        },
+        {
+          "text": "aim",
+          "startMs": 3871,
+          "endMs": 4101
+        },
+        {
+          "text": "down",
+          "startMs": 4112,
+          "endMs": 4320
+        },
+        {
+          "text": "your",
+          "startMs": 4320,
+          "endMs": 4408
+        },
+        {
+          "text": "sights",
+          "startMs": 4408,
+          "endMs": 4956
+        }
+      ],
+      "durationMs": 5216
+    },
+    {
+      "type": "art",
+      "narration": "So why doesn't your gun poke through every wall you walk up to?",
+      "emphasis": [
+        "wall"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So why doesn't your gun poke through every wall you walk up to?",
+      "audio": "videos/fortnite-first-person-gun/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 219
+        },
+        {
+          "text": "why",
+          "startMs": 230,
+          "endMs": 329
+        },
+        {
+          "text": "doesn't",
+          "startMs": 340,
+          "endMs": 482
+        },
+        {
+          "text": "your",
+          "startMs": 482,
+          "endMs": 559
+        },
+        {
+          "text": "gun",
+          "startMs": 559,
+          "endMs": 778
+        },
+        {
+          "text": "poke",
+          "startMs": 778,
+          "endMs": 1107
+        },
+        {
+          "text": "through",
+          "startMs": 1261,
+          "endMs": 1491
+        },
+        {
+          "text": "every",
+          "startMs": 1689,
+          "endMs": 1897
+        },
+        {
+          "text": "wall",
+          "startMs": 1908,
+          "endMs": 2127
+        },
+        {
+          "text": "you",
+          "startMs": 2127,
+          "endMs": 2237
+        },
+        {
+          "text": "walk",
+          "startMs": 2248,
+          "endMs": 2489
+        },
+        {
+          "text": "up",
+          "startMs": 2489,
+          "endMs": 2588
+        },
+        {
+          "text": "to",
+          "startMs": 2588,
+          "endMs": 2840
+        }
+      ],
+      "durationMs": 3100
+    },
+    {
+      "type": "art",
+      "narration": "Because the gun you see is tiny, floating right in front of your eyes.",
+      "emphasis": [
+        "tiny"
+      ],
+      "props": {
+        "art": "tiny"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Because the gun you see is tiny, floating right in front of your eyes.",
+      "audio": "videos/fortnite-first-person-gun/scene-03.mp3",
+      "words": [
+        {
+          "text": "Because",
+          "startMs": 66,
+          "endMs": 296
+        },
+        {
+          "text": "the",
+          "startMs": 296,
+          "endMs": 384
+        },
+        {
+          "text": "gun",
+          "startMs": 384,
+          "endMs": 603
+        },
+        {
+          "text": "you",
+          "startMs": 603,
+          "endMs": 702
+        },
+        {
+          "text": "see",
+          "startMs": 702,
+          "endMs": 1086
+        },
+        {
+          "text": "is",
+          "startMs": 1096,
+          "endMs": 1239
+        },
+        {
+          "text": "tiny",
+          "startMs": 1250,
+          "endMs": 1864
+        },
+        {
+          "text": "floating",
+          "startMs": 2226,
+          "endMs": 2599
+        },
+        {
+          "text": "right",
+          "startMs": 2610,
+          "endMs": 2774
+        },
+        {
+          "text": "in",
+          "startMs": 2774,
+          "endMs": 2840
+        },
+        {
+          "text": "front",
+          "startMs": 2851,
+          "endMs": 3015
+        },
+        {
+          "text": "of",
+          "startMs": 3026,
+          "endMs": 3070
+        },
+        {
+          "text": "your",
+          "startMs": 3070,
+          "endMs": 3180
+        },
+        {
+          "text": "eyes",
+          "startMs": 3180,
+          "endMs": 3673
+        }
+      ],
+      "durationMs": 3933
+    },
+    {
+      "type": "art",
+      "narration": "In third-person, the camera floats behind your character.",
+      "emphasis": [
+        "behind"
+      ],
+      "props": {
+        "art": "third"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|In third-person, the camera floats behind your character.",
+      "audio": "videos/fortnite-first-person-gun/scene-04.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 88,
+          "endMs": 241
+        },
+        {
+          "text": "third-person",
+          "startMs": 318,
+          "endMs": 1009
+        },
+        {
+          "text": "the",
+          "startMs": 1360,
+          "endMs": 1436
+        },
+        {
+          "text": "camera",
+          "startMs": 1436,
+          "endMs": 1776
+        },
+        {
+          "text": "floats",
+          "startMs": 1776,
+          "endMs": 2116
+        },
+        {
+          "text": "behind",
+          "startMs": 2127,
+          "endMs": 2456
+        },
+        {
+          "text": "your",
+          "startMs": 2456,
+          "endMs": 2522
+        },
+        {
+          "text": "character",
+          "startMs": 2533,
+          "endMs": 3070
+        }
+      ],
+      "durationMs": 3330
+    },
+    {
+      "type": "art",
+      "narration": "Switch to first-person, and the camera moves into your head, right behind your weapon.",
+      "emphasis": [
+        "head"
+      ],
+      "props": {
+        "art": "inside"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Switch to first-person, and the camera moves into your head, right behind your weapon.",
+      "audio": "videos/fortnite-first-person-gun/scene-05.mp3",
+      "words": [
+        {
+          "text": "Switch",
+          "startMs": 88,
+          "endMs": 493
+        },
+        {
+          "text": "to",
+          "startMs": 504,
+          "endMs": 658
+        },
+        {
+          "text": "first-person",
+          "startMs": 658,
+          "endMs": 1436
+        },
+        {
+          "text": "and",
+          "startMs": 1875,
+          "endMs": 1919
+        },
+        {
+          "text": "the",
+          "startMs": 1919,
+          "endMs": 1985
+        },
+        {
+          "text": "camera",
+          "startMs": 1985,
+          "endMs": 2368
+        },
+        {
+          "text": "moves",
+          "startMs": 2368,
+          "endMs": 2763
+        },
+        {
+          "text": "into",
+          "startMs": 2829,
+          "endMs": 3081
+        },
+        {
+          "text": "your",
+          "startMs": 3081,
+          "endMs": 3202
+        },
+        {
+          "text": "head",
+          "startMs": 3202,
+          "endMs": 3520
+        },
+        {
+          "text": "right",
+          "startMs": 3936,
+          "endMs": 4123
+        },
+        {
+          "text": "behind",
+          "startMs": 4123,
+          "endMs": 4430
+        },
+        {
+          "text": "your",
+          "startMs": 4441,
+          "endMs": 4507
+        },
+        {
+          "text": "weapon",
+          "startMs": 4507,
+          "endMs": 4814
+        }
+      ],
+      "durationMs": 5074
+    },
+    {
+      "type": "art",
+      "narration": "Walk up to a wall, and a full-size rifle would stick straight through it.",
+      "emphasis": [
+        "through"
+      ],
+      "props": {
+        "art": "clip"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Walk up to a wall, and a full-size rifle would stick straight through it.",
+      "audio": "videos/fortnite-first-person-gun/scene-06.mp3",
+      "words": [
+        {
+          "text": "Walk",
+          "startMs": 88,
+          "endMs": 285
+        },
+        {
+          "text": "up",
+          "startMs": 285,
+          "endMs": 384
+        },
+        {
+          "text": "to",
+          "startMs": 384,
+          "endMs": 493
+        },
+        {
+          "text": "a",
+          "startMs": 493,
+          "endMs": 570
+        },
+        {
+          "text": "wall",
+          "startMs": 581,
+          "endMs": 921
+        },
+        {
+          "text": "and",
+          "startMs": 1382,
+          "endMs": 1414
+        },
+        {
+          "text": "a",
+          "startMs": 1414,
+          "endMs": 1458
+        },
+        {
+          "text": "full-size",
+          "startMs": 1458,
+          "endMs": 1952
+        },
+        {
+          "text": "rifle",
+          "startMs": 1952,
+          "endMs": 2281
+        },
+        {
+          "text": "would",
+          "startMs": 2281,
+          "endMs": 2379
+        },
+        {
+          "text": "stick",
+          "startMs": 2390,
+          "endMs": 2610
+        },
+        {
+          "text": "straight",
+          "startMs": 2621,
+          "endMs": 2972
+        },
+        {
+          "text": "through",
+          "startMs": 2972,
+          "endMs": 3191
+        },
+        {
+          "text": "it",
+          "startMs": 3191,
+          "endMs": 3333
+        }
+      ],
+      "durationMs": 3593
+    },
+    {
+      "type": "art",
+      "narration": "So Unreal Engine, which Fortnite runs on, has a trick: it draws your hands and weapon separately.",
+      "emphasis": [
+        "separately"
+      ],
+      "props": {
+        "art": "layers"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So Unreal Engine, which Fortnite runs on, has a trick: it draws your hands and weapon separately.",
+      "audio": "videos/fortnite-first-person-gun/scene-07.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 99,
+          "endMs": 384
+        },
+        {
+          "text": "Unreal",
+          "startMs": 395,
+          "endMs": 768
+        },
+        {
+          "text": "Engine",
+          "startMs": 768,
+          "endMs": 1075
+        },
+        {
+          "text": "which",
+          "startMs": 1393,
+          "endMs": 1513
+        },
+        {
+          "text": "Fortnite",
+          "startMs": 1513,
+          "endMs": 1963
+        },
+        {
+          "text": "runs",
+          "startMs": 1963,
+          "endMs": 2193
+        },
+        {
+          "text": "on",
+          "startMs": 2193,
+          "endMs": 2423
+        },
+        {
+          "text": "has",
+          "startMs": 2851,
+          "endMs": 2939
+        },
+        {
+          "text": "a",
+          "startMs": 2939,
+          "endMs": 2982
+        },
+        {
+          "text": "trick",
+          "startMs": 2993,
+          "endMs": 3377
+        },
+        {
+          "text": "it",
+          "startMs": 3761,
+          "endMs": 3816
+        },
+        {
+          "text": "draws",
+          "startMs": 3816,
+          "endMs": 4123
+        },
+        {
+          "text": "your",
+          "startMs": 4123,
+          "endMs": 4221
+        },
+        {
+          "text": "hands",
+          "startMs": 4222,
+          "endMs": 4737
+        },
+        {
+          "text": "and",
+          "startMs": 4836,
+          "endMs": 4967
+        },
+        {
+          "text": "weapon",
+          "startMs": 4978,
+          "endMs": 5285
+        },
+        {
+          "text": "separately",
+          "startMs": 5296,
+          "endMs": 5833
+        }
+      ],
+      "durationMs": 6093
+    },
+    {
+      "type": "art",
+      "narration": "It shrinks them toward the camera. From your eye, they look the same, just smaller.",
+      "emphasis": [
+        "shrinks"
+      ],
+      "props": {
+        "art": "shrink"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It shrinks them toward the camera. From your eye, they look the same, just smaller.",
+      "audio": "videos/fortnite-first-person-gun/scene-08.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "shrinks",
+          "startMs": 143,
+          "endMs": 504
+        },
+        {
+          "text": "them",
+          "startMs": 504,
+          "endMs": 746
+        },
+        {
+          "text": "toward",
+          "startMs": 757,
+          "endMs": 965
+        },
+        {
+          "text": "the",
+          "startMs": 976,
+          "endMs": 1020
+        },
+        {
+          "text": "camera",
+          "startMs": 1020,
+          "endMs": 1469
+        },
+        {
+          "text": "From",
+          "startMs": 1831,
+          "endMs": 1941
+        },
+        {
+          "text": "your",
+          "startMs": 1941,
+          "endMs": 2050
+        },
+        {
+          "text": "eye",
+          "startMs": 2061,
+          "endMs": 2303
+        },
+        {
+          "text": "they",
+          "startMs": 2708,
+          "endMs": 2796
+        },
+        {
+          "text": "look",
+          "startMs": 2796,
+          "endMs": 2928
+        },
+        {
+          "text": "the",
+          "startMs": 2928,
+          "endMs": 2982
+        },
+        {
+          "text": "same",
+          "startMs": 2982,
+          "endMs": 3454
+        },
+        {
+          "text": "just",
+          "startMs": 3794,
+          "endMs": 3936
+        },
+        {
+          "text": "smaller",
+          "startMs": 3936,
+          "endMs": 4539
+        }
+      ],
+      "durationMs": 4799
+    },
+    {
+      "type": "art",
+      "narration": "Now they fit inside your body, so they stay out of the wall.",
+      "emphasis": [
+        "inside"
+      ],
+      "props": {
+        "art": "fits"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Now they fit inside your body, so they stay out of the wall.",
+      "audio": "videos/fortnite-first-person-gun/scene-09.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 77,
+          "endMs": 208
+        },
+        {
+          "text": "they",
+          "startMs": 208,
+          "endMs": 340
+        },
+        {
+          "text": "fit",
+          "startMs": 351,
+          "endMs": 592
+        },
+        {
+          "text": "inside",
+          "startMs": 680,
+          "endMs": 1261
+        },
+        {
+          "text": "your",
+          "startMs": 1272,
+          "endMs": 1371
+        },
+        {
+          "text": "body",
+          "startMs": 1382,
+          "endMs": 1787
+        },
+        {
+          "text": "so",
+          "startMs": 2007,
+          "endMs": 2160
+        },
+        {
+          "text": "they",
+          "startMs": 2248,
+          "endMs": 2335
+        },
+        {
+          "text": "stay",
+          "startMs": 2336,
+          "endMs": 2610
+        },
+        {
+          "text": "out",
+          "startMs": 2610,
+          "endMs": 2697
+        },
+        {
+          "text": "of",
+          "startMs": 2697,
+          "endMs": 2730
+        },
+        {
+          "text": "the",
+          "startMs": 2730,
+          "endMs": 2785
+        },
+        {
+          "text": "wall",
+          "startMs": 2796,
+          "endMs": 3136
+        }
+      ],
+      "durationMs": 3396
+    },
+    {
+      "type": "art",
+      "narration": "They even get their own field of view.",
+      "emphasis": [
+        "view"
+      ],
+      "props": {
+        "art": "fov"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|They even get their own field of view.",
+      "audio": "videos/fortnite-first-person-gun/scene-10.mp3",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 88,
+          "endMs": 121
+        },
+        {
+          "text": "even",
+          "startMs": 121,
+          "endMs": 274
+        },
+        {
+          "text": "get",
+          "startMs": 274,
+          "endMs": 384
+        },
+        {
+          "text": "their",
+          "startMs": 395,
+          "endMs": 548
+        },
+        {
+          "text": "own",
+          "startMs": 559,
+          "endMs": 800
+        },
+        {
+          "text": "field",
+          "startMs": 811,
+          "endMs": 1129
+        },
+        {
+          "text": "of",
+          "startMs": 1129,
+          "endMs": 1184
+        },
+        {
+          "text": "view",
+          "startMs": 1184,
+          "endMs": 1491
+        }
+      ],
+      "durationMs": 1751
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. There are two of you.",
+      "emphasis": [
+        "two"
+      ],
+      "props": {
+        "art": "two"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. There are two of you.",
+      "audio": "videos/fortnite-first-person-gun/scene-11.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "here's",
+          "startMs": 154,
+          "endMs": 340
+        },
+        {
+          "text": "the",
+          "startMs": 340,
+          "endMs": 417
+        },
+        {
+          "text": "part",
+          "startMs": 428,
+          "endMs": 680
+        },
+        {
+          "text": "most",
+          "startMs": 691,
+          "endMs": 987
+        },
+        {
+          "text": "people",
+          "startMs": 987,
+          "endMs": 1228
+        },
+        {
+          "text": "miss",
+          "startMs": 1228,
+          "endMs": 1700
+        },
+        {
+          "text": "There",
+          "startMs": 2061,
+          "endMs": 2127
+        },
+        {
+          "text": "are",
+          "startMs": 2127,
+          "endMs": 2193
+        },
+        {
+          "text": "two",
+          "startMs": 2193,
+          "endMs": 2401
+        },
+        {
+          "text": "of",
+          "startMs": 2412,
+          "endMs": 2467
+        },
+        {
+          "text": "you",
+          "startMs": 2467,
+          "endMs": 2654
+        }
+      ],
+      "durationMs": 2914
+    },
+    {
+      "type": "art",
+      "narration": "The arms you see cast no shadow. An invisible full body casts it, and that's the one other players see.",
+      "emphasis": [
+        "shadow"
+      ],
+      "props": {
+        "art": "shadow"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The arms you see cast no shadow. An invisible full body casts it, and that's the one other players see.",
+      "audio": "videos/fortnite-first-person-gun/scene-12.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 88,
+          "endMs": 175
+        },
+        {
+          "text": "arms",
+          "startMs": 175,
+          "endMs": 428
+        },
+        {
+          "text": "you",
+          "startMs": 439,
+          "endMs": 537
+        },
+        {
+          "text": "see",
+          "startMs": 548,
+          "endMs": 921
+        },
+        {
+          "text": "cast",
+          "startMs": 932,
+          "endMs": 1305
+        },
+        {
+          "text": "no",
+          "startMs": 1305,
+          "endMs": 1480
+        },
+        {
+          "text": "shadow",
+          "startMs": 1491,
+          "endMs": 1974
+        },
+        {
+          "text": "An",
+          "startMs": 2325,
+          "endMs": 2390
+        },
+        {
+          "text": "invisible",
+          "startMs": 2390,
+          "endMs": 3015
+        },
+        {
+          "text": "full",
+          "startMs": 3026,
+          "endMs": 3388
+        },
+        {
+          "text": "body",
+          "startMs": 3399,
+          "endMs": 3739
+        },
+        {
+          "text": "casts",
+          "startMs": 3750,
+          "endMs": 4189
+        },
+        {
+          "text": "it",
+          "startMs": 4189,
+          "endMs": 4309
+        },
+        {
+          "text": "and",
+          "startMs": 4715,
+          "endMs": 4781
+        },
+        {
+          "text": "that's",
+          "startMs": 4792,
+          "endMs": 4989
+        },
+        {
+          "text": "the",
+          "startMs": 4989,
+          "endMs": 5099
+        },
+        {
+          "text": "one",
+          "startMs": 5099,
+          "endMs": 5406
+        },
+        {
+          "text": "other",
+          "startMs": 5417,
+          "endMs": 5625
+        },
+        {
+          "text": "players",
+          "startMs": 5636,
+          "endMs": 6009
+        },
+        {
+          "text": "see",
+          "startMs": 6009,
+          "endMs": 6404
+        }
+      ],
+      "durationMs": 6664
+    },
+    {
+      "type": "art",
+      "narration": "Shrink them too far, though, and they disappear completely.",
+      "emphasis": [
+        "disappear"
+      ],
+      "props": {
+        "art": "vanish"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Shrink them too far, though, and they disappear completely.",
+      "audio": "videos/fortnite-first-person-gun/scene-13.mp3",
+      "words": [
+        {
+          "text": "Shrink",
+          "startMs": 88,
+          "endMs": 307
+        },
+        {
+          "text": "them",
+          "startMs": 318,
+          "endMs": 472
+        },
+        {
+          "text": "too",
+          "startMs": 482,
+          "endMs": 746
+        },
+        {
+          "text": "far",
+          "startMs": 757,
+          "endMs": 1162
+        },
+        {
+          "text": "though",
+          "startMs": 1393,
+          "endMs": 1743
+        },
+        {
+          "text": "and",
+          "startMs": 2160,
+          "endMs": 2248
+        },
+        {
+          "text": "they",
+          "startMs": 2248,
+          "endMs": 2346
+        },
+        {
+          "text": "disappear",
+          "startMs": 2357,
+          "endMs": 3081
+        },
+        {
+          "text": "completely",
+          "startMs": 3125,
+          "endMs": 3805
+        }
+      ],
+      "durationMs": 4065
+    },
+    {
+      "type": "art",
+      "narration": "So the gun in your hands is a tiny model at your eyes, and your shadow comes from a body you can't see.",
+      "emphasis": [
+        "shadow"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So the gun in your hands is a tiny model at your eyes, and your shadow comes from a body you can't see.",
+      "audio": "videos/fortnite-first-person-gun/scene-14.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 77,
+          "endMs": 197
+        },
+        {
+          "text": "the",
+          "startMs": 197,
+          "endMs": 285
+        },
+        {
+          "text": "gun",
+          "startMs": 285,
+          "endMs": 482
+        },
+        {
+          "text": "in",
+          "startMs": 482,
+          "endMs": 526
+        },
+        {
+          "text": "your",
+          "startMs": 526,
+          "endMs": 625
+        },
+        {
+          "text": "hands",
+          "startMs": 636,
+          "endMs": 1140
+        },
+        {
+          "text": "is",
+          "startMs": 1272,
+          "endMs": 1382
+        },
+        {
+          "text": "a",
+          "startMs": 1382,
+          "endMs": 1425
+        },
+        {
+          "text": "tiny",
+          "startMs": 1436,
+          "endMs": 1853
+        },
+        {
+          "text": "model",
+          "startMs": 1853,
+          "endMs": 2248
+        },
+        {
+          "text": "at",
+          "startMs": 2248,
+          "endMs": 2314
+        },
+        {
+          "text": "your",
+          "startMs": 2314,
+          "endMs": 2456
+        },
+        {
+          "text": "eyes",
+          "startMs": 2456,
+          "endMs": 2960
+        },
+        {
+          "text": "and",
+          "startMs": 3300,
+          "endMs": 3410
+        },
+        {
+          "text": "your",
+          "startMs": 3410,
+          "endMs": 3487
+        },
+        {
+          "text": "shadow",
+          "startMs": 3487,
+          "endMs": 4178
+        },
+        {
+          "text": "comes",
+          "startMs": 4276,
+          "endMs": 4474
+        },
+        {
+          "text": "from",
+          "startMs": 4474,
+          "endMs": 4594
+        },
+        {
+          "text": "a",
+          "startMs": 4605,
+          "endMs": 4660
+        },
+        {
+          "text": "body",
+          "startMs": 4660,
+          "endMs": 4967
+        },
+        {
+          "text": "you",
+          "startMs": 4978,
+          "endMs": 5110
+        },
+        {
+          "text": "can't",
+          "startMs": 5110,
+          "endMs": 5417
+        },
+        {
+          "text": "see",
+          "startMs": 5428,
+          "endMs": 5811
+        }
+      ],
+      "durationMs": 6071
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to the friend who already dropped into first-person Fortnite.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to your Fortnite squad"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to the friend who already dropped into first-person Fortnite.",
+      "audio": "videos/fortnite-first-person-gun/scene-15.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 121,
+          "endMs": 526
+        },
+        {
+          "text": "and",
+          "startMs": 866,
+          "endMs": 998
+        },
+        {
+          "text": "send",
+          "startMs": 1009,
+          "endMs": 1272
+        },
+        {
+          "text": "this",
+          "startMs": 1272,
+          "endMs": 1382
+        },
+        {
+          "text": "to",
+          "startMs": 1382,
+          "endMs": 1447
+        },
+        {
+          "text": "the",
+          "startMs": 1447,
+          "endMs": 1513
+        },
+        {
+          "text": "friend",
+          "startMs": 1524,
+          "endMs": 1853
+        },
+        {
+          "text": "who",
+          "startMs": 1853,
+          "endMs": 1963
+        },
+        {
+          "text": "already",
+          "startMs": 1974,
+          "endMs": 2303
+        },
+        {
+          "text": "dropped",
+          "startMs": 2314,
+          "endMs": 2730
+        },
+        {
+          "text": "into",
+          "startMs": 2741,
+          "endMs": 2950
+        },
+        {
+          "text": "first-person",
+          "startMs": 2961,
+          "endMs": 3575
+        },
+        {
+          "text": "Fortnite",
+          "startMs": 3575,
+          "endMs": 4090
+        }
+      ],
+      "durationMs": 4350
+    }
+  ]
+}
