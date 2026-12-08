@@ -1,0 +1,1265 @@
+{
+  "slug": "roman-telescope-gigapixel",
+  "title": "NASA's new telescope has Hubble's mirror and a giant camera",
+  "theme": "violet",
+  "caption": "NASA's Roman Space Telescope just sent back a 10-gigapixel picture of the center of our galaxy. Its mirror is the same size as Hubble's. The secret is the 300-megapixel camera behind it.\n\n#space #nasa #telescope #astronomy #tech",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Roman's First Images - NASA Science",
+    "link": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "NASA's newest space telescope sent home a ten-billion-pixel picture of the center of our galaxy.",
+      "emphasis": [
+        "ten-billion-pixel"
+      ],
+      "props": {
+        "art": "hero"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|NASA's newest space telescope sent home a ten-billion-pixel picture of the center of our galaxy.",
+      "audio": "videos/roman-telescope-gigapixel/scene-01.mp3",
+      "words": [
+        {
+          "text": "NASA's",
+          "startMs": 55,
+          "endMs": 461
+        },
+        {
+          "text": "newest",
+          "startMs": 472,
+          "endMs": 932
+        },
+        {
+          "text": "space",
+          "startMs": 943,
+          "endMs": 1228
+        },
+        {
+          "text": "telescope",
+          "startMs": 1239,
+          "endMs": 1798
+        },
+        {
+          "text": "sent",
+          "startMs": 1919,
+          "endMs": 2160
+        },
+        {
+          "text": "home",
+          "startMs": 2160,
+          "endMs": 2456
+        },
+        {
+          "text": "a",
+          "startMs": 2675,
+          "endMs": 2730
+        },
+        {
+          "text": "ten-billion-pixel",
+          "startMs": 2741,
+          "endMs": 3706
+        },
+        {
+          "text": "picture",
+          "startMs": 3706,
+          "endMs": 4156
+        },
+        {
+          "text": "of",
+          "startMs": 4276,
+          "endMs": 4353
+        },
+        {
+          "text": "the",
+          "startMs": 4353,
+          "endMs": 4419
+        },
+        {
+          "text": "center",
+          "startMs": 4419,
+          "endMs": 4901
+        },
+        {
+          "text": "of",
+          "startMs": 5044,
+          "endMs": 5121
+        },
+        {
+          "text": "our",
+          "startMs": 5132,
+          "endMs": 5241
+        },
+        {
+          "text": "galaxy",
+          "startMs": 5252,
+          "endMs": 5768
+        }
+      ],
+      "durationMs": 6028
+    },
+    {
+      "type": "art",
+      "narration": "So how does a telescope with a mirror the size of Hubble's see so much more?",
+      "emphasis": [
+        "Hubble's"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So how does a telescope with a mirror the size of Hubble's see so much more?",
+      "audio": "videos/roman-telescope-gigapixel/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 230
+        },
+        {
+          "text": "how",
+          "startMs": 241,
+          "endMs": 307
+        },
+        {
+          "text": "does",
+          "startMs": 307,
+          "endMs": 417
+        },
+        {
+          "text": "a",
+          "startMs": 417,
+          "endMs": 461
+        },
+        {
+          "text": "telescope",
+          "startMs": 461,
+          "endMs": 954
+        },
+        {
+          "text": "with",
+          "startMs": 965,
+          "endMs": 1053
+        },
+        {
+          "text": "a",
+          "startMs": 1053,
+          "endMs": 1075
+        },
+        {
+          "text": "mirror",
+          "startMs": 1075,
+          "endMs": 1414
+        },
+        {
+          "text": "the",
+          "startMs": 1414,
+          "endMs": 1480
+        },
+        {
+          "text": "size",
+          "startMs": 1480,
+          "endMs": 1776
+        },
+        {
+          "text": "of",
+          "startMs": 1776,
+          "endMs": 1831
+        },
+        {
+          "text": "Hubble's",
+          "startMs": 1842,
+          "endMs": 2160
+        },
+        {
+          "text": "see",
+          "startMs": 2357,
+          "endMs": 2862
+        },
+        {
+          "text": "so",
+          "startMs": 3322,
+          "endMs": 3553
+        },
+        {
+          "text": "much",
+          "startMs": 3553,
+          "endMs": 3750
+        },
+        {
+          "text": "more",
+          "startMs": 3750,
+          "endMs": 4090
+        }
+      ],
+      "durationMs": 4350
+    },
+    {
+      "type": "art",
+      "narration": "It's not the mirror. It's the camera.",
+      "emphasis": [
+        "camera"
+      ],
+      "props": {
+        "art": "camera"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It's not the mirror. It's the camera.",
+      "audio": "videos/roman-telescope-gigapixel/scene-03.mp3",
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 88,
+          "endMs": 175
+        },
+        {
+          "text": "not",
+          "startMs": 175,
+          "endMs": 362
+        },
+        {
+          "text": "the",
+          "startMs": 362,
+          "endMs": 428
+        },
+        {
+          "text": "mirror",
+          "startMs": 439,
+          "endMs": 888
+        },
+        {
+          "text": "It's",
+          "startMs": 1250,
+          "endMs": 1349
+        },
+        {
+          "text": "the",
+          "startMs": 1360,
+          "endMs": 1436
+        },
+        {
+          "text": "camera",
+          "startMs": 1447,
+          "endMs": 1919
+        }
+      ],
+      "durationMs": 2179
+    },
+    {
+      "type": "art",
+      "narration": "The Nancy Grace Roman Space Telescope launched on August thirtieth on a Falcon Heavy rocket.",
+      "emphasis": [
+        "Roman"
+      ],
+      "props": {
+        "art": "launch"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The Nancy Grace Roman Space Telescope launched on August thirtieth on a Falcon Heavy rocket.",
+      "audio": "videos/roman-telescope-gigapixel/scene-04.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 88,
+          "endMs": 132
+        },
+        {
+          "text": "Nancy",
+          "startMs": 132,
+          "endMs": 461
+        },
+        {
+          "text": "Grace",
+          "startMs": 461,
+          "endMs": 800
+        },
+        {
+          "text": "Roman",
+          "startMs": 800,
+          "endMs": 1009
+        },
+        {
+          "text": "Space",
+          "startMs": 1009,
+          "endMs": 1272
+        },
+        {
+          "text": "Telescope",
+          "startMs": 1272,
+          "endMs": 1754
+        },
+        {
+          "text": "launched",
+          "startMs": 1875,
+          "endMs": 2248
+        },
+        {
+          "text": "on",
+          "startMs": 2390,
+          "endMs": 2566
+        },
+        {
+          "text": "August",
+          "startMs": 2697,
+          "endMs": 3048
+        },
+        {
+          "text": "thirtieth",
+          "startMs": 3048,
+          "endMs": 3476
+        },
+        {
+          "text": "on",
+          "startMs": 3476,
+          "endMs": 3553
+        },
+        {
+          "text": "a",
+          "startMs": 3553,
+          "endMs": 3586
+        },
+        {
+          "text": "Falcon",
+          "startMs": 3586,
+          "endMs": 3969
+        },
+        {
+          "text": "Heavy",
+          "startMs": 3969,
+          "endMs": 4167
+        },
+        {
+          "text": "rocket",
+          "startMs": 4167,
+          "endMs": 4572
+        }
+      ],
+      "durationMs": 4832
+    },
+    {
+      "type": "art",
+      "narration": "Its main mirror is two point four meters wide, exactly the same size as Hubble's.",
+      "emphasis": [
+        "same"
+      ],
+      "props": {
+        "art": "mirror"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Its main mirror is two point four meters wide, exactly the same size as Hubble's.",
+      "audio": "videos/roman-telescope-gigapixel/scene-05.mp3",
+      "words": [
+        {
+          "text": "Its",
+          "startMs": 88,
+          "endMs": 175
+        },
+        {
+          "text": "main",
+          "startMs": 175,
+          "endMs": 384
+        },
+        {
+          "text": "mirror",
+          "startMs": 384,
+          "endMs": 724
+        },
+        {
+          "text": "is",
+          "startMs": 735,
+          "endMs": 855
+        },
+        {
+          "text": "two",
+          "startMs": 855,
+          "endMs": 1064
+        },
+        {
+          "text": "point",
+          "startMs": 1064,
+          "endMs": 1327
+        },
+        {
+          "text": "four",
+          "startMs": 1327,
+          "endMs": 1601
+        },
+        {
+          "text": "meters",
+          "startMs": 1601,
+          "endMs": 1908
+        },
+        {
+          "text": "wide",
+          "startMs": 1919,
+          "endMs": 2314
+        },
+        {
+          "text": "exactly",
+          "startMs": 2730,
+          "endMs": 3191
+        },
+        {
+          "text": "the",
+          "startMs": 3191,
+          "endMs": 3268
+        },
+        {
+          "text": "same",
+          "startMs": 3268,
+          "endMs": 3575
+        },
+        {
+          "text": "size",
+          "startMs": 3575,
+          "endMs": 3947
+        },
+        {
+          "text": "as",
+          "startMs": 3947,
+          "endMs": 4024
+        },
+        {
+          "text": "Hubble's",
+          "startMs": 4024,
+          "endMs": 4474
+        }
+      ],
+      "durationMs": 4734
+    },
+    {
+      "type": "art",
+      "narration": "Behind it sits a three-hundred-megapixel infrared camera, built from eighteen detectors.",
+      "emphasis": [
+        "eighteen"
+      ],
+      "props": {
+        "art": "detectors"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Behind it sits a three-hundred-megapixel infrared camera, built from eighteen detectors.",
+      "audio": "videos/roman-telescope-gigapixel/scene-06.mp3",
+      "words": [
+        {
+          "text": "Behind",
+          "startMs": 99,
+          "endMs": 351
+        },
+        {
+          "text": "it",
+          "startMs": 351,
+          "endMs": 406
+        },
+        {
+          "text": "sits",
+          "startMs": 406,
+          "endMs": 592
+        },
+        {
+          "text": "a",
+          "startMs": 658,
+          "endMs": 713
+        },
+        {
+          "text": "three-hundred-megapixel",
+          "startMs": 724,
+          "endMs": 1930
+        },
+        {
+          "text": "infrared",
+          "startMs": 2028,
+          "endMs": 2489
+        },
+        {
+          "text": "camera",
+          "startMs": 2489,
+          "endMs": 2939
+        },
+        {
+          "text": "built",
+          "startMs": 3180,
+          "endMs": 3410
+        },
+        {
+          "text": "from",
+          "startMs": 3410,
+          "endMs": 3586
+        },
+        {
+          "text": "eighteen",
+          "startMs": 3739,
+          "endMs": 4046
+        },
+        {
+          "text": "detectors",
+          "startMs": 4057,
+          "endMs": 4682
+        }
+      ],
+      "durationMs": 4942
+    },
+    {
+      "type": "art",
+      "narration": "Every shot covers a patch of sky bigger than the full Moon, about a hundred times more than Hubble's cameras.",
+      "emphasis": [
+        "hundred"
+      ],
+      "props": {
+        "art": "fov"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Every shot covers a patch of sky bigger than the full Moon, about a hundred times more than Hubble's cameras.",
+      "audio": "videos/roman-telescope-gigapixel/scene-07.mp3",
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 88,
+          "endMs": 296
+        },
+        {
+          "text": "shot",
+          "startMs": 307,
+          "endMs": 647
+        },
+        {
+          "text": "covers",
+          "startMs": 658,
+          "endMs": 954
+        },
+        {
+          "text": "a",
+          "startMs": 954,
+          "endMs": 998
+        },
+        {
+          "text": "patch",
+          "startMs": 1009,
+          "endMs": 1316
+        },
+        {
+          "text": "of",
+          "startMs": 1316,
+          "endMs": 1371
+        },
+        {
+          "text": "sky",
+          "startMs": 1382,
+          "endMs": 1743
+        },
+        {
+          "text": "bigger",
+          "startMs": 1754,
+          "endMs": 2105
+        },
+        {
+          "text": "than",
+          "startMs": 2105,
+          "endMs": 2193
+        },
+        {
+          "text": "the",
+          "startMs": 2204,
+          "endMs": 2259
+        },
+        {
+          "text": "full",
+          "startMs": 2259,
+          "endMs": 2544
+        },
+        {
+          "text": "Moon",
+          "startMs": 2555,
+          "endMs": 2895
+        },
+        {
+          "text": "about",
+          "startMs": 3235,
+          "endMs": 3465
+        },
+        {
+          "text": "a",
+          "startMs": 3476,
+          "endMs": 3509
+        },
+        {
+          "text": "hundred",
+          "startMs": 3509,
+          "endMs": 3849
+        },
+        {
+          "text": "times",
+          "startMs": 3860,
+          "endMs": 4265
+        },
+        {
+          "text": "more",
+          "startMs": 4265,
+          "endMs": 4605
+        },
+        {
+          "text": "than",
+          "startMs": 4605,
+          "endMs": 4693
+        },
+        {
+          "text": "Hubble's",
+          "startMs": 4693,
+          "endMs": 4945
+        },
+        {
+          "text": "cameras",
+          "startMs": 4945,
+          "endMs": 5482
+        }
+      ],
+      "durationMs": 5742
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. It sees all that sky just as sharply as Hubble.",
+      "emphasis": [
+        "sharply"
+      ],
+      "props": {
+        "art": "sharp"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. It sees all that sky just as sharply as Hubble.",
+      "audio": "videos/roman-telescope-gigapixel/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 77,
+          "endMs": 132
+        },
+        {
+          "text": "here's",
+          "startMs": 132,
+          "endMs": 285
+        },
+        {
+          "text": "the",
+          "startMs": 296,
+          "endMs": 373
+        },
+        {
+          "text": "part",
+          "startMs": 373,
+          "endMs": 625
+        },
+        {
+          "text": "most",
+          "startMs": 636,
+          "endMs": 921
+        },
+        {
+          "text": "people",
+          "startMs": 932,
+          "endMs": 1173
+        },
+        {
+          "text": "miss",
+          "startMs": 1173,
+          "endMs": 1601
+        },
+        {
+          "text": "It",
+          "startMs": 1963,
+          "endMs": 2028
+        },
+        {
+          "text": "sees",
+          "startMs": 2028,
+          "endMs": 2281
+        },
+        {
+          "text": "all",
+          "startMs": 2281,
+          "endMs": 2412
+        },
+        {
+          "text": "that",
+          "startMs": 2412,
+          "endMs": 2522
+        },
+        {
+          "text": "sky",
+          "startMs": 2533,
+          "endMs": 3092
+        },
+        {
+          "text": "just",
+          "startMs": 3224,
+          "endMs": 3399
+        },
+        {
+          "text": "as",
+          "startMs": 3410,
+          "endMs": 3476
+        },
+        {
+          "text": "sharply",
+          "startMs": 3487,
+          "endMs": 4035
+        },
+        {
+          "text": "as",
+          "startMs": 4046,
+          "endMs": 4123
+        },
+        {
+          "text": "Hubble",
+          "startMs": 4123,
+          "endMs": 4452
+        }
+      ],
+      "durationMs": 4712
+    },
+    {
+      "type": "art",
+      "narration": "So its picture of the Carina Nebula, over a billion pixels, took just nine hours.",
+      "emphasis": [
+        "nine"
+      ],
+      "props": {
+        "art": "carina"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So its picture of the Carina Nebula, over a billion pixels, took just nine hours.",
+      "audio": "videos/roman-telescope-gigapixel/scene-09.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 230
+        },
+        {
+          "text": "its",
+          "startMs": 241,
+          "endMs": 318
+        },
+        {
+          "text": "picture",
+          "startMs": 318,
+          "endMs": 636
+        },
+        {
+          "text": "of",
+          "startMs": 647,
+          "endMs": 691
+        },
+        {
+          "text": "the",
+          "startMs": 691,
+          "endMs": 768
+        },
+        {
+          "text": "Carina",
+          "startMs": 768,
+          "endMs": 1086
+        },
+        {
+          "text": "Nebula",
+          "startMs": 1086,
+          "endMs": 1656
+        },
+        {
+          "text": "over",
+          "startMs": 1842,
+          "endMs": 2061
+        },
+        {
+          "text": "a",
+          "startMs": 2072,
+          "endMs": 2127
+        },
+        {
+          "text": "billion",
+          "startMs": 2138,
+          "endMs": 2467
+        },
+        {
+          "text": "pixels",
+          "startMs": 2478,
+          "endMs": 3037
+        },
+        {
+          "text": "took",
+          "startMs": 3224,
+          "endMs": 3366
+        },
+        {
+          "text": "just",
+          "startMs": 3366,
+          "endMs": 3553
+        },
+        {
+          "text": "nine",
+          "startMs": 3553,
+          "endMs": 3816
+        },
+        {
+          "text": "hours",
+          "startMs": 3816,
+          "endMs": 4309
+        }
+      ],
+      "durationMs": 4569
+    },
+    {
+      "type": "art",
+      "narration": "Older telescopes would have needed more than a month.",
+      "emphasis": [
+        "month"
+      ],
+      "props": {
+        "art": "month"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Older telescopes would have needed more than a month.",
+      "audio": "videos/roman-telescope-gigapixel/scene-10.mp3",
+      "words": [
+        {
+          "text": "Older",
+          "startMs": 88,
+          "endMs": 263
+        },
+        {
+          "text": "telescopes",
+          "startMs": 274,
+          "endMs": 800
+        },
+        {
+          "text": "would",
+          "startMs": 888,
+          "endMs": 987
+        },
+        {
+          "text": "have",
+          "startMs": 998,
+          "endMs": 1107
+        },
+        {
+          "text": "needed",
+          "startMs": 1107,
+          "endMs": 1546
+        },
+        {
+          "text": "more",
+          "startMs": 1612,
+          "endMs": 1853
+        },
+        {
+          "text": "than",
+          "startMs": 1864,
+          "endMs": 1952
+        },
+        {
+          "text": "a",
+          "startMs": 1952,
+          "endMs": 1974
+        },
+        {
+          "text": "month",
+          "startMs": 1985,
+          "endMs": 2390
+        }
+      ],
+      "durationMs": 2650
+    },
+    {
+      "type": "art",
+      "narration": "For the galaxy's center, Roman stitched twenty-eight shots into one picture.",
+      "emphasis": [
+        "twenty-eight"
+      ],
+      "props": {
+        "art": "stitch"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|For the galaxy's center, Roman stitched twenty-eight shots into one picture.",
+      "audio": "videos/roman-telescope-gigapixel/scene-11.mp3",
+      "words": [
+        {
+          "text": "For",
+          "startMs": 99,
+          "endMs": 143
+        },
+        {
+          "text": "the",
+          "startMs": 143,
+          "endMs": 197
+        },
+        {
+          "text": "galaxy's",
+          "startMs": 197,
+          "endMs": 669
+        },
+        {
+          "text": "center",
+          "startMs": 680,
+          "endMs": 1020
+        },
+        {
+          "text": "Roman",
+          "startMs": 1382,
+          "endMs": 1711
+        },
+        {
+          "text": "stitched",
+          "startMs": 1722,
+          "endMs": 2094
+        },
+        {
+          "text": "twenty-eight",
+          "startMs": 2105,
+          "endMs": 2500
+        },
+        {
+          "text": "shots",
+          "startMs": 2500,
+          "endMs": 3015
+        },
+        {
+          "text": "into",
+          "startMs": 3114,
+          "endMs": 3289
+        },
+        {
+          "text": "one",
+          "startMs": 3289,
+          "endMs": 3607
+        },
+        {
+          "text": "picture",
+          "startMs": 3618,
+          "endMs": 4134
+        }
+      ],
+      "durationMs": 4394
+    },
+    {
+      "type": "art",
+      "narration": "That single image holds more than three hundred million stars.",
+      "emphasis": [
+        "million"
+      ],
+      "props": {
+        "art": "stars"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|That single image holds more than three hundred million stars.",
+      "audio": "videos/roman-telescope-gigapixel/scene-12.mp3",
+      "words": [
+        {
+          "text": "That",
+          "startMs": 88,
+          "endMs": 219
+        },
+        {
+          "text": "single",
+          "startMs": 219,
+          "endMs": 482
+        },
+        {
+          "text": "image",
+          "startMs": 482,
+          "endMs": 746
+        },
+        {
+          "text": "holds",
+          "startMs": 746,
+          "endMs": 954
+        },
+        {
+          "text": "more",
+          "startMs": 965,
+          "endMs": 1239
+        },
+        {
+          "text": "than",
+          "startMs": 1239,
+          "endMs": 1382
+        },
+        {
+          "text": "three",
+          "startMs": 1393,
+          "endMs": 1721
+        },
+        {
+          "text": "hundred",
+          "startMs": 1732,
+          "endMs": 1996
+        },
+        {
+          "text": "million",
+          "startMs": 1996,
+          "endMs": 2303
+        },
+        {
+          "text": "stars",
+          "startMs": 2303,
+          "endMs": 2840
+        }
+      ],
+      "durationMs": 3100
+    },
+    {
+      "type": "art",
+      "narration": "NASA says it can survey the sky up to a thousand times faster than Hubble.",
+      "emphasis": [
+        "thousand"
+      ],
+      "props": {
+        "art": "speed"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|NASA says it can survey the sky up to a thousand times faster than Hubble.",
+      "audio": "videos/roman-telescope-gigapixel/scene-13.mp3",
+      "words": [
+        {
+          "text": "NASA",
+          "startMs": 77,
+          "endMs": 439
+        },
+        {
+          "text": "says",
+          "startMs": 450,
+          "endMs": 757
+        },
+        {
+          "text": "it",
+          "startMs": 768,
+          "endMs": 833
+        },
+        {
+          "text": "can",
+          "startMs": 833,
+          "endMs": 921
+        },
+        {
+          "text": "survey",
+          "startMs": 921,
+          "endMs": 1305
+        },
+        {
+          "text": "the",
+          "startMs": 1316,
+          "endMs": 1393
+        },
+        {
+          "text": "sky",
+          "startMs": 1404,
+          "endMs": 1820
+        },
+        {
+          "text": "up",
+          "startMs": 1831,
+          "endMs": 2061
+        },
+        {
+          "text": "to",
+          "startMs": 2204,
+          "endMs": 2346
+        },
+        {
+          "text": "a",
+          "startMs": 2357,
+          "endMs": 2423
+        },
+        {
+          "text": "thousand",
+          "startMs": 2434,
+          "endMs": 2950
+        },
+        {
+          "text": "times",
+          "startMs": 2950,
+          "endMs": 3246
+        },
+        {
+          "text": "faster",
+          "startMs": 3257,
+          "endMs": 3805
+        },
+        {
+          "text": "than",
+          "startMs": 3816,
+          "endMs": 3914
+        },
+        {
+          "text": "Hubble",
+          "startMs": 3914,
+          "endMs": 4265
+        }
+      ],
+      "durationMs": 4525
+    },
+    {
+      "type": "art",
+      "narration": "So Roman didn't need a bigger mirror. It needed a much bigger camera.",
+      "emphasis": [
+        "camera"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So Roman didn't need a bigger mirror. It needed a much bigger camera.",
+      "audio": "videos/roman-telescope-gigapixel/scene-14.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 230
+        },
+        {
+          "text": "Roman",
+          "startMs": 230,
+          "endMs": 515
+        },
+        {
+          "text": "didn't",
+          "startMs": 515,
+          "endMs": 691
+        },
+        {
+          "text": "need",
+          "startMs": 691,
+          "endMs": 954
+        },
+        {
+          "text": "a",
+          "startMs": 965,
+          "endMs": 1009
+        },
+        {
+          "text": "bigger",
+          "startMs": 1020,
+          "endMs": 1305
+        },
+        {
+          "text": "mirror",
+          "startMs": 1316,
+          "endMs": 1656
+        },
+        {
+          "text": "It",
+          "startMs": 1996,
+          "endMs": 2050
+        },
+        {
+          "text": "needed",
+          "startMs": 2061,
+          "endMs": 2215
+        },
+        {
+          "text": "a",
+          "startMs": 2215,
+          "endMs": 2237
+        },
+        {
+          "text": "much",
+          "startMs": 2248,
+          "endMs": 2555
+        },
+        {
+          "text": "bigger",
+          "startMs": 2566,
+          "endMs": 2818
+        },
+        {
+          "text": "camera",
+          "startMs": 2818,
+          "endMs": 3268
+        }
+      ],
+      "durationMs": 3528
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to someone who still uses a Hubble picture as their wallpaper.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to the space-wallpaper person"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to someone who still uses a Hubble picture as their wallpaper.",
+      "audio": "videos/roman-telescope-gigapixel/scene-15.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 110,
+          "endMs": 559
+        },
+        {
+          "text": "and",
+          "startMs": 768,
+          "endMs": 877
+        },
+        {
+          "text": "send",
+          "startMs": 888,
+          "endMs": 1151
+        },
+        {
+          "text": "this",
+          "startMs": 1151,
+          "endMs": 1261
+        },
+        {
+          "text": "to",
+          "startMs": 1272,
+          "endMs": 1349
+        },
+        {
+          "text": "someone",
+          "startMs": 1360,
+          "endMs": 1634
+        },
+        {
+          "text": "who",
+          "startMs": 1634,
+          "endMs": 1721
+        },
+        {
+          "text": "still",
+          "startMs": 1722,
+          "endMs": 2039
+        },
+        {
+          "text": "uses",
+          "startMs": 2039,
+          "endMs": 2357
+        },
+        {
+          "text": "a",
+          "startMs": 2357,
+          "endMs": 2390
+        },
+        {
+          "text": "Hubble",
+          "startMs": 2390,
+          "endMs": 2643
+        },
+        {
+          "text": "picture",
+          "startMs": 2654,
+          "endMs": 3114
+        },
+        {
+          "text": "as",
+          "startMs": 3300,
+          "endMs": 3410
+        },
+        {
+          "text": "their",
+          "startMs": 3410,
+          "endMs": 3520
+        },
+        {
+          "text": "wallpaper",
+          "startMs": 3520,
+          "endMs": 4090
+        }
+      ],
+      "durationMs": 4350
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<defs>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a56"/><stop offset="1" stop-color="#1e1e25"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f8"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#050507"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e5da"/></linearGradient>
+</defs><defs>
+<linearGradient id="egold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="0.5" stop-color="#e3a42c"/><stop offset="1" stop-color="#9c6512"/></linearGradient>
+<linearGradient id="ecell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d3f9c"/><stop offset="1" stop-color="#121a4d"/></linearGradient>
+<linearGradient id="efoil" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d8d99"/><stop offset="0.35" stop-color="#f4f4f8"/><stop offset="1" stop-color="#9a9aa8"/></linearGradient>
+<radialGradient id="emir" cx="0.4" cy="0.35" r="0.75"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#c9d4ff"/><stop offset="1" stop-color="#4b4f7a"/></radialGradient>
+<linearGradient id="edet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2f7a"/><stop offset="1" stop-color="#100c2a"/></linearGradient>
+<pattern id="epx" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="none" stroke="#b6a8ff" stroke-opacity="0.18" stroke-width="1"/></pattern>
+<radialGradient id="eband" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff2c4"/><stop offset="0.25" stop-color="#ffc25a"/><stop offset="0.6" stop-color="#b8541f" stop-opacity="0.55"/><stop offset="1" stop-color="#2a0f20" stop-opacity="0"/></radialGradient>
+<radialGradient id="emoon" cx="0.38" cy="0.35" r="0.7"><stop offset="0" stop-color="#f3f1ea"/><stop offset="1" stop-color="#8e8b84"/></radialGradient>
+<linearGradient id="eflame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.3" stop-color="#ffe45c"/><stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/></linearGradient>
+<filter id="eblur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="28"/></filter>
+<filter id="eblur2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<ellipse cx="250" cy="600" rx="161.5" ry="20" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<circle cx="250" cy="400" r="188" fill="url(#metal)" stroke="#fff" stroke-opacity="0.3" stroke-width="4"/>
+<clipPath id="em250"><circle cx="250" cy="400" r="170"/></clipPath>
+<circle cx="250" cy="400" r="170" fill="url(#emir)"/>
+<g clip-path="url(#em250)"><rect x="-90" y="145.0" width="68.0" height="510" fill="#fff" opacity="0.55" transform="rotate(25 250 400)">
+<animateTransform attributeName="transform" type="translate" values="0 0;544.0 0" begin="0.6s" dur="2.2s" repeatCount="indefinite" additive="sum"/></rect></g>
+<circle cx="250" cy="400" r="28.900000000000002" fill="#07070c" stroke="#8d8d99" stroke-width="4"/>
+<ellipse cx="750" cy="600" rx="161.5" ry="20" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<circle cx="750" cy="400" r="188" fill="url(#metal)" stroke="#fff" stroke-opacity="0.3" stroke-width="4"/>
+<clipPath id="em750"><circle cx="750" cy="400" r="170"/></clipPath>
+<circle cx="750" cy="400" r="170" fill="url(#emir)"/>
+<g clip-path="url(#em750)"><rect x="410" y="145.0" width="68.0" height="510" fill="#fff" opacity="0.55" transform="rotate(25 750 400)">
+<animateTransform attributeName="transform" type="translate" values="0 0;544.0 0" begin="1.0s" dur="2.2s" repeatCount="indefinite" additive="sum"/></rect></g>
+<circle cx="750" cy="400" r="28.900000000000002" fill="#07070c" stroke="#8d8d99" stroke-width="4"/>
+<path d="M80 644 v16 H420 v-16" class="nf sw" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" ><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.5s" dur="0.5s" fill="freeze"/></path>
+<path d="M580 644 v16 H920 v-16" class="nf sw" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" ><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.8s" dur="0.5s" fill="freeze"/></path>
+<text x="500" y="440" font-size="120" text-anchor="middle" class="display fa2" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.35s" fill="freeze"/>=</text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.35s" fill="freeze"/><text x="250" y="730" font-size="46" text-anchor="middle" class="">Hubble</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="0.35s" fill="freeze"/><text x="750" y="730" font-size="46" text-anchor="middle" class="fa">Roman</text></g>
+<g transform="translate(500 890)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.5s" dur="0.2s" fill="freeze"/><animateTransform attributeName="transform" type="scale" values="0.3;1.15;1" keyTimes="0;0.7;1" begin="1.5s" dur="0.45s" fill="freeze"/><rect x="-247.5" y="-48" width="495" height="96" rx="20" class="fa"/><text x="0" y="16" font-size="46" font-weight="700" text-anchor="middle" style="fill:#0a0a0a">BOTH 2.4 METRES</text></g></g>
