@@ -1,0 +1,1285 @@
+{
+  "slug": "nothing-ear-note-recorder",
+  "title": "Nothing's new earbuds take notes. The case does the listening",
+  "theme": "crimson",
+  "caption": "Nothing just launched the Ear (note): one hundred ninety-nine dollar earbuds that record and transcribe your meetings. The surprise is that the charging case is the recorder, with its own microphones and memory.\n\n#tech #earbuds #ai #gadgets #nothing",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Nothing's $199 notetaking earbuds is the company's first bet at AI productivity",
+    "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "The phone maker Nothing just launched earbuds that write down your meetings.",
+      "emphasis": [
+        "meetings"
+      ],
+      "props": {
+        "art": "hero"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The phone maker Nothing just launched earbuds that write down your meetings.",
+      "audio": "videos/nothing-ear-note-recorder/scene-01.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 99,
+          "endMs": 143
+        },
+        {
+          "text": "phone",
+          "startMs": 143,
+          "endMs": 362
+        },
+        {
+          "text": "maker",
+          "startMs": 362,
+          "endMs": 669
+        },
+        {
+          "text": "Nothing",
+          "startMs": 855,
+          "endMs": 1305
+        },
+        {
+          "text": "just",
+          "startMs": 1316,
+          "endMs": 1612
+        },
+        {
+          "text": "launched",
+          "startMs": 1623,
+          "endMs": 1985
+        },
+        {
+          "text": "earbuds",
+          "startMs": 2039,
+          "endMs": 2412
+        },
+        {
+          "text": "that",
+          "startMs": 2412,
+          "endMs": 2621
+        },
+        {
+          "text": "write",
+          "startMs": 2632,
+          "endMs": 2840
+        },
+        {
+          "text": "down",
+          "startMs": 2851,
+          "endMs": 3059
+        },
+        {
+          "text": "your",
+          "startMs": 3059,
+          "endMs": 3125
+        },
+        {
+          "text": "meetings",
+          "startMs": 3125,
+          "endMs": 3629
+        }
+      ],
+      "durationMs": 3889
+    },
+    {
+      "type": "art",
+      "narration": "They cost one hundred ninety-nine dollars, and the clever part isn't in your ears.",
+      "emphasis": [
+        "clever"
+      ],
+      "props": {
+        "art": "price"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|They cost one hundred ninety-nine dollars, and the clever part isn't in your ears.",
+      "audio": "videos/nothing-ear-note-recorder/scene-02.mp3",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 77,
+          "endMs": 154
+        },
+        {
+          "text": "cost",
+          "startMs": 164,
+          "endMs": 493
+        },
+        {
+          "text": "one",
+          "startMs": 504,
+          "endMs": 625
+        },
+        {
+          "text": "hundred",
+          "startMs": 625,
+          "endMs": 866
+        },
+        {
+          "text": "ninety-nine",
+          "startMs": 866,
+          "endMs": 1327
+        },
+        {
+          "text": "dollars",
+          "startMs": 1327,
+          "endMs": 1820
+        },
+        {
+          "text": "and",
+          "startMs": 2007,
+          "endMs": 2105
+        },
+        {
+          "text": "the",
+          "startMs": 2105,
+          "endMs": 2171
+        },
+        {
+          "text": "clever",
+          "startMs": 2182,
+          "endMs": 2478
+        },
+        {
+          "text": "part",
+          "startMs": 2478,
+          "endMs": 2708
+        },
+        {
+          "text": "isn't",
+          "startMs": 2796,
+          "endMs": 2982
+        },
+        {
+          "text": "in",
+          "startMs": 2982,
+          "endMs": 3037
+        },
+        {
+          "text": "your",
+          "startMs": 3037,
+          "endMs": 3169
+        },
+        {
+          "text": "ears",
+          "startMs": 3169,
+          "endMs": 3607
+        }
+      ],
+      "durationMs": 3867
+    },
+    {
+      "type": "art",
+      "narration": "So how do tiny earbuds hear a whole room?",
+      "emphasis": [
+        "room"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So how do tiny earbuds hear a whole room?",
+      "audio": "videos/nothing-ear-note-recorder/scene-03.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 99,
+          "endMs": 219
+        },
+        {
+          "text": "how",
+          "startMs": 219,
+          "endMs": 307
+        },
+        {
+          "text": "do",
+          "startMs": 307,
+          "endMs": 428
+        },
+        {
+          "text": "tiny",
+          "startMs": 428,
+          "endMs": 899
+        },
+        {
+          "text": "earbuds",
+          "startMs": 910,
+          "endMs": 1294
+        },
+        {
+          "text": "hear",
+          "startMs": 1305,
+          "endMs": 1458
+        },
+        {
+          "text": "a",
+          "startMs": 1458,
+          "endMs": 1480
+        },
+        {
+          "text": "whole",
+          "startMs": 1480,
+          "endMs": 1700
+        },
+        {
+          "text": "room",
+          "startMs": 1711,
+          "endMs": 1897
+        }
+      ],
+      "durationMs": 2157
+    },
+    {
+      "type": "art",
+      "narration": "They don't. The charging case does the listening.",
+      "emphasis": [
+        "case"
+      ],
+      "props": {
+        "art": "answer"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|They don't. The charging case does the listening.",
+      "audio": "videos/nothing-ear-note-recorder/scene-04.mp3",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 99,
+          "endMs": 175
+        },
+        {
+          "text": "don't",
+          "startMs": 186,
+          "endMs": 461
+        },
+        {
+          "text": "The",
+          "startMs": 833,
+          "endMs": 888
+        },
+        {
+          "text": "charging",
+          "startMs": 888,
+          "endMs": 1283
+        },
+        {
+          "text": "case",
+          "startMs": 1283,
+          "endMs": 1700
+        },
+        {
+          "text": "does",
+          "startMs": 1754,
+          "endMs": 1919
+        },
+        {
+          "text": "the",
+          "startMs": 1930,
+          "endMs": 2018
+        },
+        {
+          "text": "listening",
+          "startMs": 2028,
+          "endMs": 2456
+        }
+      ],
+      "durationMs": 2716
+    },
+    {
+      "type": "art",
+      "narration": "It's an aluminium case shaped like a tiny tape recorder, with Record and Talk buttons.",
+      "emphasis": [
+        "recorder"
+      ],
+      "props": {
+        "art": "recorder"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It's an aluminium case shaped like a tiny tape recorder, with Record and Talk buttons.",
+      "audio": "videos/nothing-ear-note-recorder/scene-05.mp3",
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 88,
+          "endMs": 164
+        },
+        {
+          "text": "an",
+          "startMs": 164,
+          "endMs": 274
+        },
+        {
+          "text": "aluminium",
+          "startMs": 285,
+          "endMs": 899
+        },
+        {
+          "text": "case",
+          "startMs": 899,
+          "endMs": 1360
+        },
+        {
+          "text": "shaped",
+          "startMs": 1524,
+          "endMs": 1908
+        },
+        {
+          "text": "like",
+          "startMs": 1919,
+          "endMs": 2028
+        },
+        {
+          "text": "a",
+          "startMs": 2028,
+          "endMs": 2072
+        },
+        {
+          "text": "tiny",
+          "startMs": 2072,
+          "endMs": 2445
+        },
+        {
+          "text": "tape",
+          "startMs": 2445,
+          "endMs": 2643
+        },
+        {
+          "text": "recorder",
+          "startMs": 2643,
+          "endMs": 3048
+        },
+        {
+          "text": "with",
+          "startMs": 3268,
+          "endMs": 3421
+        },
+        {
+          "text": "Record",
+          "startMs": 3432,
+          "endMs": 3794
+        },
+        {
+          "text": "and",
+          "startMs": 3805,
+          "endMs": 3882
+        },
+        {
+          "text": "Talk",
+          "startMs": 3882,
+          "endMs": 4145
+        },
+        {
+          "text": "buttons",
+          "startMs": 4145,
+          "endMs": 4594
+        }
+      ],
+      "durationMs": 4854
+    },
+    {
+      "type": "art",
+      "narration": "Press Record, and a light comes on while it listens.",
+      "emphasis": [
+        "light"
+      ],
+      "props": {
+        "art": "press"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Press Record, and a light comes on while it listens.",
+      "audio": "videos/nothing-ear-note-recorder/scene-06.mp3",
+      "words": [
+        {
+          "text": "Press",
+          "startMs": 99,
+          "endMs": 340
+        },
+        {
+          "text": "Record",
+          "startMs": 340,
+          "endMs": 735
+        },
+        {
+          "text": "and",
+          "startMs": 1096,
+          "endMs": 1217
+        },
+        {
+          "text": "a",
+          "startMs": 1316,
+          "endMs": 1349
+        },
+        {
+          "text": "light",
+          "startMs": 1360,
+          "endMs": 1711
+        },
+        {
+          "text": "comes",
+          "startMs": 1711,
+          "endMs": 1930
+        },
+        {
+          "text": "on",
+          "startMs": 1930,
+          "endMs": 2083
+        },
+        {
+          "text": "while",
+          "startMs": 2083,
+          "endMs": 2248
+        },
+        {
+          "text": "it",
+          "startMs": 2248,
+          "endMs": 2314
+        },
+        {
+          "text": "listens",
+          "startMs": 2325,
+          "endMs": 2818
+        }
+      ],
+      "durationMs": 3078
+    },
+    {
+      "type": "art",
+      "narration": "Its dual Super Mic picks up voices from up to sixteen feet away.",
+      "emphasis": [
+        "sixteen"
+      ],
+      "props": {
+        "art": "range"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Its dual Super Mic picks up voices from up to sixteen feet away.",
+      "audio": "videos/nothing-ear-note-recorder/scene-07.mp3",
+      "words": [
+        {
+          "text": "Its",
+          "startMs": 88,
+          "endMs": 186
+        },
+        {
+          "text": "dual",
+          "startMs": 186,
+          "endMs": 428
+        },
+        {
+          "text": "Super",
+          "startMs": 428,
+          "endMs": 844
+        },
+        {
+          "text": "Mic",
+          "startMs": 844,
+          "endMs": 1118
+        },
+        {
+          "text": "picks",
+          "startMs": 1129,
+          "endMs": 1404
+        },
+        {
+          "text": "up",
+          "startMs": 1404,
+          "endMs": 1524
+        },
+        {
+          "text": "voices",
+          "startMs": 1535,
+          "endMs": 1963
+        },
+        {
+          "text": "from",
+          "startMs": 1963,
+          "endMs": 2105
+        },
+        {
+          "text": "up",
+          "startMs": 2105,
+          "endMs": 2259
+        },
+        {
+          "text": "to",
+          "startMs": 2412,
+          "endMs": 2489
+        },
+        {
+          "text": "sixteen",
+          "startMs": 2500,
+          "endMs": 2961
+        },
+        {
+          "text": "feet",
+          "startMs": 2961,
+          "endMs": 3136
+        },
+        {
+          "text": "away",
+          "startMs": 3136,
+          "endMs": 3465
+        }
+      ],
+      "durationMs": 3725
+    },
+    {
+      "type": "art",
+      "narration": "Everything is saved inside the case itself, on five hundred and twelve megabytes of memory.",
+      "emphasis": [
+        "inside"
+      ],
+      "props": {
+        "art": "memory"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Everything is saved inside the case itself, on five hundred and twelve megabytes of memory.",
+      "audio": "videos/nothing-ear-note-recorder/scene-08.mp3",
+      "words": [
+        {
+          "text": "Everything",
+          "startMs": 77,
+          "endMs": 493
+        },
+        {
+          "text": "is",
+          "startMs": 493,
+          "endMs": 603
+        },
+        {
+          "text": "saved",
+          "startMs": 603,
+          "endMs": 965
+        },
+        {
+          "text": "inside",
+          "startMs": 976,
+          "endMs": 1590
+        },
+        {
+          "text": "the",
+          "startMs": 1590,
+          "endMs": 1645
+        },
+        {
+          "text": "case",
+          "startMs": 1656,
+          "endMs": 1941
+        },
+        {
+          "text": "itself",
+          "startMs": 1941,
+          "endMs": 2500
+        },
+        {
+          "text": "on",
+          "startMs": 2741,
+          "endMs": 2862
+        },
+        {
+          "text": "five",
+          "startMs": 2862,
+          "endMs": 3147
+        },
+        {
+          "text": "hundred",
+          "startMs": 3158,
+          "endMs": 3355
+        },
+        {
+          "text": "and",
+          "startMs": 3355,
+          "endMs": 3454
+        },
+        {
+          "text": "twelve",
+          "startMs": 3465,
+          "endMs": 3739
+        },
+        {
+          "text": "megabytes",
+          "startMs": 3739,
+          "endMs": 4200
+        },
+        {
+          "text": "of",
+          "startMs": 4200,
+          "endMs": 4243
+        },
+        {
+          "text": "memory",
+          "startMs": 4243,
+          "endMs": 4638
+        }
+      ],
+      "durationMs": 4898
+    },
+    {
+      "type": "art",
+      "narration": "That's up to fifty-three hours of audio, with no phone nearby.",
+      "emphasis": [
+        "fifty-three"
+      ],
+      "props": {
+        "art": "hours"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|That's up to fifty-three hours of audio, with no phone nearby.",
+      "audio": "videos/nothing-ear-note-recorder/scene-09.mp3",
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 88,
+          "endMs": 219
+        },
+        {
+          "text": "up",
+          "startMs": 219,
+          "endMs": 296
+        },
+        {
+          "text": "to",
+          "startMs": 307,
+          "endMs": 395
+        },
+        {
+          "text": "fifty-three",
+          "startMs": 395,
+          "endMs": 1053
+        },
+        {
+          "text": "hours",
+          "startMs": 1064,
+          "endMs": 1414
+        },
+        {
+          "text": "of",
+          "startMs": 1414,
+          "endMs": 1469
+        },
+        {
+          "text": "audio",
+          "startMs": 1469,
+          "endMs": 1919
+        },
+        {
+          "text": "with",
+          "startMs": 2171,
+          "endMs": 2281
+        },
+        {
+          "text": "no",
+          "startMs": 2281,
+          "endMs": 2500
+        },
+        {
+          "text": "phone",
+          "startMs": 2500,
+          "endMs": 2752
+        },
+        {
+          "text": "nearby",
+          "startMs": 2752,
+          "endMs": 3213
+        }
+      ],
+      "durationMs": 3473
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss: the case never turns any of it into words.",
+      "emphasis": [
+        "never"
+      ],
+      "props": {
+        "art": "notext"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss: the case never turns any of it into words.",
+      "audio": "videos/nothing-ear-note-recorder/scene-10.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 99,
+          "endMs": 164
+        },
+        {
+          "text": "here's",
+          "startMs": 175,
+          "endMs": 329
+        },
+        {
+          "text": "the",
+          "startMs": 329,
+          "endMs": 417
+        },
+        {
+          "text": "part",
+          "startMs": 417,
+          "endMs": 669
+        },
+        {
+          "text": "most",
+          "startMs": 680,
+          "endMs": 976
+        },
+        {
+          "text": "people",
+          "startMs": 976,
+          "endMs": 1272
+        },
+        {
+          "text": "miss",
+          "startMs": 1283,
+          "endMs": 1689
+        },
+        {
+          "text": "the",
+          "startMs": 2050,
+          "endMs": 2138
+        },
+        {
+          "text": "case",
+          "startMs": 2138,
+          "endMs": 2401
+        },
+        {
+          "text": "never",
+          "startMs": 2401,
+          "endMs": 2675
+        },
+        {
+          "text": "turns",
+          "startMs": 2686,
+          "endMs": 3092
+        },
+        {
+          "text": "any",
+          "startMs": 3224,
+          "endMs": 3465
+        },
+        {
+          "text": "of",
+          "startMs": 3476,
+          "endMs": 3553
+        },
+        {
+          "text": "it",
+          "startMs": 3553,
+          "endMs": 3607
+        },
+        {
+          "text": "into",
+          "startMs": 3618,
+          "endMs": 3750
+        },
+        {
+          "text": "words",
+          "startMs": 3750,
+          "endMs": 4222
+        }
+      ],
+      "durationMs": 4482
+    },
+    {
+      "type": "art",
+      "narration": "The recording moves to your phone, then up to the cloud.",
+      "emphasis": [
+        "cloud"
+      ],
+      "props": {
+        "art": "travel"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The recording moves to your phone, then up to the cloud.",
+      "audio": "videos/nothing-ear-note-recorder/scene-11.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 88,
+          "endMs": 132
+        },
+        {
+          "text": "recording",
+          "startMs": 132,
+          "endMs": 669
+        },
+        {
+          "text": "moves",
+          "startMs": 680,
+          "endMs": 1042
+        },
+        {
+          "text": "to",
+          "startMs": 1042,
+          "endMs": 1129
+        },
+        {
+          "text": "your",
+          "startMs": 1129,
+          "endMs": 1250
+        },
+        {
+          "text": "phone",
+          "startMs": 1250,
+          "endMs": 1667
+        },
+        {
+          "text": "then",
+          "startMs": 1930,
+          "endMs": 2072
+        },
+        {
+          "text": "up",
+          "startMs": 2083,
+          "endMs": 2182
+        },
+        {
+          "text": "to",
+          "startMs": 2182,
+          "endMs": 2237
+        },
+        {
+          "text": "the",
+          "startMs": 2237,
+          "endMs": 2314
+        },
+        {
+          "text": "cloud",
+          "startMs": 2314,
+          "endMs": 2719
+        }
+      ],
+      "durationMs": 2979
+    },
+    {
+      "type": "art",
+      "narration": "There, a speech model called Scribe turns it into text and labels who said what.",
+      "emphasis": [
+        "Scribe"
+      ],
+      "props": {
+        "art": "scribe"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|There, a speech model called Scribe turns it into text and labels who said what.",
+      "audio": "videos/nothing-ear-note-recorder/scene-12.mp3",
+      "words": [
+        {
+          "text": "There",
+          "startMs": 88,
+          "endMs": 230
+        },
+        {
+          "text": "a",
+          "startMs": 241,
+          "endMs": 318
+        },
+        {
+          "text": "speech",
+          "startMs": 329,
+          "endMs": 636
+        },
+        {
+          "text": "model",
+          "startMs": 647,
+          "endMs": 943
+        },
+        {
+          "text": "called",
+          "startMs": 943,
+          "endMs": 1151
+        },
+        {
+          "text": "Scribe",
+          "startMs": 1151,
+          "endMs": 1711
+        },
+        {
+          "text": "turns",
+          "startMs": 1875,
+          "endMs": 2105
+        },
+        {
+          "text": "it",
+          "startMs": 2105,
+          "endMs": 2149
+        },
+        {
+          "text": "into",
+          "startMs": 2149,
+          "endMs": 2303
+        },
+        {
+          "text": "text",
+          "startMs": 2314,
+          "endMs": 2895
+        },
+        {
+          "text": "and",
+          "startMs": 3103,
+          "endMs": 3257
+        },
+        {
+          "text": "labels",
+          "startMs": 3257,
+          "endMs": 3640
+        },
+        {
+          "text": "who",
+          "startMs": 3640,
+          "endMs": 3706
+        },
+        {
+          "text": "said",
+          "startMs": 3717,
+          "endMs": 4002
+        },
+        {
+          "text": "what",
+          "startMs": 4002,
+          "endMs": 4375
+        }
+      ],
+      "durationMs": 4635
+    },
+    {
+      "type": "art",
+      "narration": "Then the Essential app writes a summary and pulls out your to-do list.",
+      "emphasis": [
+        "summary"
+      ],
+      "props": {
+        "art": "summary"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Then the Essential app writes a summary and pulls out your to-do list.",
+      "audio": "videos/nothing-ear-note-recorder/scene-13.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 88,
+          "endMs": 208
+        },
+        {
+          "text": "the",
+          "startMs": 208,
+          "endMs": 252
+        },
+        {
+          "text": "Essential",
+          "startMs": 252,
+          "endMs": 746
+        },
+        {
+          "text": "app",
+          "startMs": 746,
+          "endMs": 965
+        },
+        {
+          "text": "writes",
+          "startMs": 1031,
+          "endMs": 1261
+        },
+        {
+          "text": "a",
+          "startMs": 1261,
+          "endMs": 1294
+        },
+        {
+          "text": "summary",
+          "startMs": 1305,
+          "endMs": 1798
+        },
+        {
+          "text": "and",
+          "startMs": 2028,
+          "endMs": 2149
+        },
+        {
+          "text": "pulls",
+          "startMs": 2160,
+          "endMs": 2489
+        },
+        {
+          "text": "out",
+          "startMs": 2489,
+          "endMs": 2621
+        },
+        {
+          "text": "your",
+          "startMs": 2621,
+          "endMs": 2697
+        },
+        {
+          "text": "to-do",
+          "startMs": 2697,
+          "endMs": 2928
+        },
+        {
+          "text": "list",
+          "startMs": 2928,
+          "endMs": 3322
+        }
+      ],
+      "durationMs": 3582
+    },
+    {
+      "type": "art",
+      "narration": "On calls, the earbuds record too, and a voice tells the other side it's being recorded.",
+      "emphasis": [
+        "voice"
+      ],
+      "props": {
+        "art": "call"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|On calls, the earbuds record too, and a voice tells the other side it's being recorded.",
+      "audio": "videos/nothing-ear-note-recorder/scene-14.mp3",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 77,
+          "endMs": 175
+        },
+        {
+          "text": "calls",
+          "startMs": 175,
+          "endMs": 647
+        },
+        {
+          "text": "the",
+          "startMs": 811,
+          "endMs": 899
+        },
+        {
+          "text": "earbuds",
+          "startMs": 965,
+          "endMs": 1382
+        },
+        {
+          "text": "record",
+          "startMs": 1393,
+          "endMs": 1776
+        },
+        {
+          "text": "too",
+          "startMs": 1787,
+          "endMs": 2171
+        },
+        {
+          "text": "and",
+          "startMs": 2654,
+          "endMs": 2785
+        },
+        {
+          "text": "a",
+          "startMs": 2785,
+          "endMs": 2818
+        },
+        {
+          "text": "voice",
+          "startMs": 2829,
+          "endMs": 3180
+        },
+        {
+          "text": "tells",
+          "startMs": 3180,
+          "endMs": 3366
+        },
+        {
+          "text": "the",
+          "startMs": 3377,
+          "endMs": 3454
+        },
+        {
+          "text": "other",
+          "startMs": 3454,
+          "endMs": 3618
+        },
+        {
+          "text": "side",
+          "startMs": 3618,
+          "endMs": 3980
+        },
+        {
+          "text": "it's",
+          "startMs": 4035,
+          "endMs": 4123
+        },
+        {
+          "text": "being",
+          "startMs": 4123,
+          "endMs": 4320
+        },
+        {
+          "text": "recorded",
+          "startMs": 4320,
+          "endMs": 4759
+        }
+      ],
+      "durationMs": 5019
+    },
+    {
+      "type": "art",
+      "narration": "So your earbuds don't hear the room. The little tape recorder they charge in does.",
+      "emphasis": [
+        "recorder"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So your earbuds don't hear the room. The little tape recorder they charge in does.",
+      "audio": "videos/nothing-ear-note-recorder/scene-15.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 175
+        },
+        {
+          "text": "your",
+          "startMs": 175,
+          "endMs": 307
+        },
+        {
+          "text": "earbuds",
+          "startMs": 307,
+          "endMs": 844
+        },
+        {
+          "text": "don't",
+          "startMs": 987,
+          "endMs": 1173
+        },
+        {
+          "text": "hear",
+          "startMs": 1173,
+          "endMs": 1327
+        },
+        {
+          "text": "the",
+          "startMs": 1327,
+          "endMs": 1382
+        },
+        {
+          "text": "room",
+          "startMs": 1393,
+          "endMs": 1689
+        },
+        {
+          "text": "The",
+          "startMs": 2050,
+          "endMs": 2094
+        },
+        {
+          "text": "little",
+          "startMs": 2105,
+          "endMs": 2270
+        },
+        {
+          "text": "tape",
+          "startMs": 2270,
+          "endMs": 2522
+        },
+        {
+          "text": "recorder",
+          "startMs": 2610,
+          "endMs": 3081
+        },
+        {
+          "text": "they",
+          "startMs": 3092,
+          "endMs": 3213
+        },
+        {
+          "text": "charge",
+          "startMs": 3213,
+          "endMs": 3564
+        },
+        {
+          "text": "in",
+          "startMs": 3564,
+          "endMs": 3629
+        },
+        {
+          "text": "does",
+          "startMs": 3640,
+          "endMs": 4068
+        }
+      ],
+      "durationMs": 4328
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to someone who never takes notes in meetings.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to the no-notes friend"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to someone who never takes notes in meetings.",
+      "audio": "videos/nothing-ear-note-recorder/scene-16.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 121,
+          "endMs": 537
+        },
+        {
+          "text": "and",
+          "startMs": 866,
+          "endMs": 1096
+        },
+        {
+          "text": "send",
+          "startMs": 1414,
+          "endMs": 1700
+        },
+        {
+          "text": "this",
+          "startMs": 1700,
+          "endMs": 1864
+        },
+        {
+          "text": "to",
+          "startMs": 1875,
+          "endMs": 1963
+        },
+        {
+          "text": "someone",
+          "startMs": 1963,
+          "endMs": 2226
+        },
+        {
+          "text": "who",
+          "startMs": 2237,
+          "endMs": 2325
+        },
+        {
+          "text": "never",
+          "startMs": 2325,
+          "endMs": 2643
+        },
+        {
+          "text": "takes",
+          "startMs": 2643,
+          "endMs": 2917
+        },
+        {
+          "text": "notes",
+          "startMs": 2917,
+          "endMs": 3169
+        },
+        {
+          "text": "in",
+          "startMs": 3180,
+          "endMs": 3246
+        },
+        {
+          "text": "meetings",
+          "startMs": 3246,
+          "endMs": 3728
+        }
+      ],
+      "durationMs": 3988
+    }
+  ]
+}
