@@ -1,0 +1,1300 @@
+{
+  "slug": "mars-odyssey-no-fuel-gauge",
+  "title": "NASA's Mars Odyssey died with no fuel gauge",
+  "theme": "ember",
+  "caption": "After more than twenty-five years at Mars, NASA's Odyssey orbiter is done. Staying in orbit was free, but turning to face Earth took spinning wheels or fuel, and it had no fuel gauge to say how much was left.\n\n#space #nasa #mars #spacecraft #technews",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+    "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "NASA just shut down Mars Odyssey after twenty-five years circling Mars. It ran out of fuel.",
+      "emphasis": [
+        "fuel"
+      ],
+      "props": {
+        "art": "shutdown"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|NASA just shut down Mars Odyssey after twenty-five years circling Mars. It ran out of fuel.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-01.mp3",
+      "words": [
+        {
+          "text": "NASA",
+          "startMs": 77,
+          "endMs": 417
+        },
+        {
+          "text": "just",
+          "startMs": 428,
+          "endMs": 614
+        },
+        {
+          "text": "shut",
+          "startMs": 625,
+          "endMs": 998
+        },
+        {
+          "text": "down",
+          "startMs": 1107,
+          "endMs": 1371
+        },
+        {
+          "text": "Mars",
+          "startMs": 1371,
+          "endMs": 1623
+        },
+        {
+          "text": "Odyssey",
+          "startMs": 1634,
+          "endMs": 2215
+        },
+        {
+          "text": "after",
+          "startMs": 2456,
+          "endMs": 2686
+        },
+        {
+          "text": "twenty-five",
+          "startMs": 2686,
+          "endMs": 3235
+        },
+        {
+          "text": "years",
+          "startMs": 3246,
+          "endMs": 3629
+        },
+        {
+          "text": "circling",
+          "startMs": 3750,
+          "endMs": 4112
+        },
+        {
+          "text": "Mars",
+          "startMs": 4123,
+          "endMs": 4572
+        },
+        {
+          "text": "It",
+          "startMs": 4912,
+          "endMs": 5033
+        },
+        {
+          "text": "ran",
+          "startMs": 5033,
+          "endMs": 5219
+        },
+        {
+          "text": "out",
+          "startMs": 5219,
+          "endMs": 5296
+        },
+        {
+          "text": "of",
+          "startMs": 5296,
+          "endMs": 5340
+        },
+        {
+          "text": "fuel",
+          "startMs": 5351,
+          "endMs": 5735
+        }
+      ],
+      "durationMs": 5995
+    },
+    {
+      "type": "art",
+      "narration": "So why would a spacecraft that just coasts around Mars need fuel at all?",
+      "emphasis": [
+        "coasts"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So why would a spacecraft that just coasts around Mars need fuel at all?",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 77,
+          "endMs": 208
+        },
+        {
+          "text": "why",
+          "startMs": 219,
+          "endMs": 373
+        },
+        {
+          "text": "would",
+          "startMs": 373,
+          "endMs": 460
+        },
+        {
+          "text": "a",
+          "startMs": 461,
+          "endMs": 493
+        },
+        {
+          "text": "spacecraft",
+          "startMs": 493,
+          "endMs": 1217
+        },
+        {
+          "text": "that",
+          "startMs": 1228,
+          "endMs": 1360
+        },
+        {
+          "text": "just",
+          "startMs": 1360,
+          "endMs": 1535
+        },
+        {
+          "text": "coasts",
+          "startMs": 1535,
+          "endMs": 1853
+        },
+        {
+          "text": "around",
+          "startMs": 1853,
+          "endMs": 2138
+        },
+        {
+          "text": "Mars",
+          "startMs": 2149,
+          "endMs": 2478
+        },
+        {
+          "text": "need",
+          "startMs": 2489,
+          "endMs": 2708
+        },
+        {
+          "text": "fuel",
+          "startMs": 2708,
+          "endMs": 2961
+        },
+        {
+          "text": "at",
+          "startMs": 2961,
+          "endMs": 3015
+        },
+        {
+          "text": "all",
+          "startMs": 3015,
+          "endMs": 3235
+        }
+      ],
+      "durationMs": 3495
+    },
+    {
+      "type": "art",
+      "narration": "Because staying in orbit is free. Turning to point the right way is not.",
+      "emphasis": [
+        "Turning"
+      ],
+      "props": {
+        "art": "free"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Because staying in orbit is free. Turning to point the right way is not.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-03.mp3",
+      "words": [
+        {
+          "text": "Because",
+          "startMs": 99,
+          "endMs": 340
+        },
+        {
+          "text": "staying",
+          "startMs": 351,
+          "endMs": 614
+        },
+        {
+          "text": "in",
+          "startMs": 614,
+          "endMs": 724
+        },
+        {
+          "text": "orbit",
+          "startMs": 724,
+          "endMs": 1009
+        },
+        {
+          "text": "is",
+          "startMs": 1009,
+          "endMs": 1129
+        },
+        {
+          "text": "free",
+          "startMs": 1140,
+          "endMs": 1623
+        },
+        {
+          "text": "Turning",
+          "startMs": 1985,
+          "endMs": 2182
+        },
+        {
+          "text": "to",
+          "startMs": 2193,
+          "endMs": 2248
+        },
+        {
+          "text": "point",
+          "startMs": 2248,
+          "endMs": 2621
+        },
+        {
+          "text": "the",
+          "startMs": 2621,
+          "endMs": 2675
+        },
+        {
+          "text": "right",
+          "startMs": 2686,
+          "endMs": 2928
+        },
+        {
+          "text": "way",
+          "startMs": 2928,
+          "endMs": 3191
+        },
+        {
+          "text": "is",
+          "startMs": 3191,
+          "endMs": 3300
+        },
+        {
+          "text": "not",
+          "startMs": 3311,
+          "endMs": 3706
+        }
+      ],
+      "durationMs": 3966
+    },
+    {
+      "type": "art",
+      "narration": "It has to aim its dish at Earth, its panels at the Sun, its camera at Mars.",
+      "emphasis": [
+        "aim"
+      ],
+      "props": {
+        "art": "aim"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It has to aim its dish at Earth, its panels at the Sun, its camera at Mars.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-04.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 77,
+          "endMs": 121
+        },
+        {
+          "text": "has",
+          "startMs": 132,
+          "endMs": 307
+        },
+        {
+          "text": "to",
+          "startMs": 307,
+          "endMs": 395
+        },
+        {
+          "text": "aim",
+          "startMs": 461,
+          "endMs": 647
+        },
+        {
+          "text": "its",
+          "startMs": 647,
+          "endMs": 768
+        },
+        {
+          "text": "dish",
+          "startMs": 768,
+          "endMs": 1053
+        },
+        {
+          "text": "at",
+          "startMs": 1053,
+          "endMs": 1118
+        },
+        {
+          "text": "Earth",
+          "startMs": 1118,
+          "endMs": 1469
+        },
+        {
+          "text": "its",
+          "startMs": 1820,
+          "endMs": 1919
+        },
+        {
+          "text": "panels",
+          "startMs": 1919,
+          "endMs": 2357
+        },
+        {
+          "text": "at",
+          "startMs": 2357,
+          "endMs": 2412
+        },
+        {
+          "text": "the",
+          "startMs": 2423,
+          "endMs": 2489
+        },
+        {
+          "text": "Sun",
+          "startMs": 2500,
+          "endMs": 2928
+        },
+        {
+          "text": "its",
+          "startMs": 3158,
+          "endMs": 3257
+        },
+        {
+          "text": "camera",
+          "startMs": 3257,
+          "endMs": 3695
+        },
+        {
+          "text": "at",
+          "startMs": 3695,
+          "endMs": 3805
+        },
+        {
+          "text": "Mars",
+          "startMs": 3805,
+          "endMs": 4287
+        }
+      ],
+      "durationMs": 4547
+    },
+    {
+      "type": "art",
+      "narration": "To turn without fuel, it spins heavy wheels inside itself.",
+      "emphasis": [
+        "wheels"
+      ],
+      "props": {
+        "art": "wheels"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|To turn without fuel, it spins heavy wheels inside itself.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-05.mp3",
+      "words": [
+        {
+          "text": "To",
+          "startMs": 88,
+          "endMs": 132
+        },
+        {
+          "text": "turn",
+          "startMs": 132,
+          "endMs": 406
+        },
+        {
+          "text": "without",
+          "startMs": 406,
+          "endMs": 724
+        },
+        {
+          "text": "fuel",
+          "startMs": 724,
+          "endMs": 1129
+        },
+        {
+          "text": "it",
+          "startMs": 1491,
+          "endMs": 1557
+        },
+        {
+          "text": "spins",
+          "startMs": 1568,
+          "endMs": 1908
+        },
+        {
+          "text": "heavy",
+          "startMs": 1908,
+          "endMs": 2215
+        },
+        {
+          "text": "wheels",
+          "startMs": 2226,
+          "endMs": 2610
+        },
+        {
+          "text": "inside",
+          "startMs": 2610,
+          "endMs": 3015
+        },
+        {
+          "text": "itself",
+          "startMs": 3015,
+          "endMs": 3531
+        }
+      ],
+      "durationMs": 3791
+    },
+    {
+      "type": "art",
+      "narration": "Spin a wheel one way, and the whole spacecraft slowly turns the other way.",
+      "emphasis": [
+        "other"
+      ],
+      "props": {
+        "art": "spin"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Spin a wheel one way, and the whole spacecraft slowly turns the other way.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-06.mp3",
+      "words": [
+        {
+          "text": "Spin",
+          "startMs": 77,
+          "endMs": 274
+        },
+        {
+          "text": "a",
+          "startMs": 274,
+          "endMs": 329
+        },
+        {
+          "text": "wheel",
+          "startMs": 340,
+          "endMs": 592
+        },
+        {
+          "text": "one",
+          "startMs": 592,
+          "endMs": 811
+        },
+        {
+          "text": "way",
+          "startMs": 811,
+          "endMs": 1195
+        },
+        {
+          "text": "and",
+          "startMs": 1623,
+          "endMs": 1974
+        },
+        {
+          "text": "the",
+          "startMs": 2303,
+          "endMs": 2357
+        },
+        {
+          "text": "whole",
+          "startMs": 2357,
+          "endMs": 2643
+        },
+        {
+          "text": "spacecraft",
+          "startMs": 2654,
+          "endMs": 3355
+        },
+        {
+          "text": "slowly",
+          "startMs": 3399,
+          "endMs": 4002
+        },
+        {
+          "text": "turns",
+          "startMs": 4013,
+          "endMs": 4276
+        },
+        {
+          "text": "the",
+          "startMs": 4287,
+          "endMs": 4375
+        },
+        {
+          "text": "other",
+          "startMs": 4375,
+          "endMs": 4539
+        },
+        {
+          "text": "way",
+          "startMs": 4539,
+          "endMs": 4846
+        }
+      ],
+      "durationMs": 5106
+    },
+    {
+      "type": "art",
+      "narration": "It needs three working wheels to point anywhere. It launched with four.",
+      "emphasis": [
+        "three"
+      ],
+      "props": {
+        "art": "three"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It needs three working wheels to point anywhere. It launched with four.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-07.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "needs",
+          "startMs": 143,
+          "endMs": 384
+        },
+        {
+          "text": "three",
+          "startMs": 406,
+          "endMs": 778
+        },
+        {
+          "text": "working",
+          "startMs": 778,
+          "endMs": 1129
+        },
+        {
+          "text": "wheels",
+          "startMs": 1129,
+          "endMs": 1524
+        },
+        {
+          "text": "to",
+          "startMs": 1535,
+          "endMs": 1612
+        },
+        {
+          "text": "point",
+          "startMs": 1612,
+          "endMs": 1919
+        },
+        {
+          "text": "anywhere",
+          "startMs": 1919,
+          "endMs": 2423
+        },
+        {
+          "text": "It",
+          "startMs": 2785,
+          "endMs": 2873
+        },
+        {
+          "text": "launched",
+          "startMs": 2884,
+          "endMs": 3202
+        },
+        {
+          "text": "with",
+          "startMs": 3202,
+          "endMs": 3300
+        },
+        {
+          "text": "four",
+          "startMs": 3300,
+          "endMs": 3695
+        }
+      ],
+      "durationMs": 3955
+    },
+    {
+      "type": "art",
+      "narration": "One wheel failed years ago. Then last month, a second one stopped.",
+      "emphasis": [
+        "stopped"
+      ],
+      "props": {
+        "art": "failed"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|One wheel failed years ago. Then last month, a second one stopped.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-08.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 88,
+          "endMs": 263
+        },
+        {
+          "text": "wheel",
+          "startMs": 274,
+          "endMs": 439
+        },
+        {
+          "text": "failed",
+          "startMs": 450,
+          "endMs": 844
+        },
+        {
+          "text": "years",
+          "startMs": 844,
+          "endMs": 1118
+        },
+        {
+          "text": "ago",
+          "startMs": 1118,
+          "endMs": 1436
+        },
+        {
+          "text": "Then",
+          "startMs": 1787,
+          "endMs": 1897
+        },
+        {
+          "text": "last",
+          "startMs": 1897,
+          "endMs": 2160
+        },
+        {
+          "text": "month",
+          "startMs": 2160,
+          "endMs": 2456
+        },
+        {
+          "text": "a",
+          "startMs": 2675,
+          "endMs": 2719
+        },
+        {
+          "text": "second",
+          "startMs": 2719,
+          "endMs": 3048
+        },
+        {
+          "text": "one",
+          "startMs": 3059,
+          "endMs": 3235
+        },
+        {
+          "text": "stopped",
+          "startMs": 3235,
+          "endMs": 3695
+        }
+      ],
+      "durationMs": 3955
+    },
+    {
+      "type": "art",
+      "narration": "With only two wheels left, it steered with thruster puffs, burning hydrazine fuel.",
+      "emphasis": [
+        "hydrazine"
+      ],
+      "props": {
+        "art": "thrusters"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|With only two wheels left, it steered with thruster puffs, burning hydrazine fuel.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-09.mp3",
+      "words": [
+        {
+          "text": "With",
+          "startMs": 99,
+          "endMs": 208
+        },
+        {
+          "text": "only",
+          "startMs": 208,
+          "endMs": 450
+        },
+        {
+          "text": "two",
+          "startMs": 461,
+          "endMs": 680
+        },
+        {
+          "text": "wheels",
+          "startMs": 680,
+          "endMs": 943
+        },
+        {
+          "text": "left",
+          "startMs": 954,
+          "endMs": 1371
+        },
+        {
+          "text": "it",
+          "startMs": 1579,
+          "endMs": 1645
+        },
+        {
+          "text": "steered",
+          "startMs": 1645,
+          "endMs": 2018
+        },
+        {
+          "text": "with",
+          "startMs": 2018,
+          "endMs": 2127
+        },
+        {
+          "text": "thruster",
+          "startMs": 2127,
+          "endMs": 2533
+        },
+        {
+          "text": "puffs",
+          "startMs": 2544,
+          "endMs": 3048
+        },
+        {
+          "text": "burning",
+          "startMs": 3224,
+          "endMs": 3509
+        },
+        {
+          "text": "hydrazine",
+          "startMs": 3520,
+          "endMs": 4046
+        },
+        {
+          "text": "fuel",
+          "startMs": 4046,
+          "endMs": 4419
+        }
+      ],
+      "durationMs": 4679
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. Odyssey has no fuel gauge.",
+      "emphasis": [
+        "gauge"
+      ],
+      "props": {
+        "art": "nogauge"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. Odyssey has no fuel gauge.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-10.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 77,
+          "endMs": 121
+        },
+        {
+          "text": "here's",
+          "startMs": 121,
+          "endMs": 318
+        },
+        {
+          "text": "the",
+          "startMs": 329,
+          "endMs": 406
+        },
+        {
+          "text": "part",
+          "startMs": 406,
+          "endMs": 658
+        },
+        {
+          "text": "most",
+          "startMs": 658,
+          "endMs": 943
+        },
+        {
+          "text": "people",
+          "startMs": 943,
+          "endMs": 1173
+        },
+        {
+          "text": "miss",
+          "startMs": 1184,
+          "endMs": 1601
+        },
+        {
+          "text": "Odyssey",
+          "startMs": 1952,
+          "endMs": 2270
+        },
+        {
+          "text": "has",
+          "startMs": 2281,
+          "endMs": 2423
+        },
+        {
+          "text": "no",
+          "startMs": 2423,
+          "endMs": 2610
+        },
+        {
+          "text": "fuel",
+          "startMs": 2610,
+          "endMs": 2829
+        },
+        {
+          "text": "gauge",
+          "startMs": 2840,
+          "endMs": 3289
+        }
+      ],
+      "durationMs": 3549
+    },
+    {
+      "type": "art",
+      "narration": "Engineers had to work out how much was left from clues instead.",
+      "emphasis": [
+        "clues"
+      ],
+      "props": {
+        "art": "clues"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Engineers had to work out how much was left from clues instead.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-11.mp3",
+      "words": [
+        {
+          "text": "Engineers",
+          "startMs": 77,
+          "endMs": 515
+        },
+        {
+          "text": "had",
+          "startMs": 515,
+          "endMs": 636
+        },
+        {
+          "text": "to",
+          "startMs": 636,
+          "endMs": 680
+        },
+        {
+          "text": "work",
+          "startMs": 691,
+          "endMs": 954
+        },
+        {
+          "text": "out",
+          "startMs": 954,
+          "endMs": 1118
+        },
+        {
+          "text": "how",
+          "startMs": 1206,
+          "endMs": 1404
+        },
+        {
+          "text": "much",
+          "startMs": 1414,
+          "endMs": 1612
+        },
+        {
+          "text": "was",
+          "startMs": 1612,
+          "endMs": 1754
+        },
+        {
+          "text": "left",
+          "startMs": 1765,
+          "endMs": 2050
+        },
+        {
+          "text": "from",
+          "startMs": 2050,
+          "endMs": 2193
+        },
+        {
+          "text": "clues",
+          "startMs": 2193,
+          "endMs": 2555
+        },
+        {
+          "text": "instead",
+          "startMs": 2566,
+          "endMs": 3070
+        }
+      ],
+      "durationMs": 3330
+    },
+    {
+      "type": "art",
+      "narration": "On December sixth, the tank pressure dropped. Maybe a day or two left.",
+      "emphasis": [
+        "dropped"
+      ],
+      "props": {
+        "art": "pressure"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|On December sixth, the tank pressure dropped. Maybe a day or two left.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-12.mp3",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "December",
+          "startMs": 154,
+          "endMs": 472
+        },
+        {
+          "text": "sixth",
+          "startMs": 472,
+          "endMs": 1031
+        },
+        {
+          "text": "the",
+          "startMs": 1195,
+          "endMs": 1294
+        },
+        {
+          "text": "tank",
+          "startMs": 1305,
+          "endMs": 1513
+        },
+        {
+          "text": "pressure",
+          "startMs": 1513,
+          "endMs": 1776
+        },
+        {
+          "text": "dropped",
+          "startMs": 1787,
+          "endMs": 2182
+        },
+        {
+          "text": "Maybe",
+          "startMs": 2522,
+          "endMs": 2741
+        },
+        {
+          "text": "a",
+          "startMs": 2741,
+          "endMs": 2785
+        },
+        {
+          "text": "day",
+          "startMs": 2796,
+          "endMs": 3103
+        },
+        {
+          "text": "or",
+          "startMs": 3235,
+          "endMs": 3333
+        },
+        {
+          "text": "two",
+          "startMs": 3344,
+          "endMs": 3553
+        },
+        {
+          "text": "left",
+          "startMs": 3553,
+          "endMs": 3925
+        }
+      ],
+      "durationMs": 4185
+    },
+    {
+      "type": "art",
+      "narration": "So on December seventh, NASA sent Odyssey its final command.",
+      "emphasis": [
+        "final"
+      ],
+      "props": {
+        "art": "command"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So on December seventh, NASA sent Odyssey its final command.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-13.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 219
+        },
+        {
+          "text": "on",
+          "startMs": 219,
+          "endMs": 285
+        },
+        {
+          "text": "December",
+          "startMs": 285,
+          "endMs": 603
+        },
+        {
+          "text": "seventh",
+          "startMs": 603,
+          "endMs": 1064
+        },
+        {
+          "text": "NASA",
+          "startMs": 1393,
+          "endMs": 1798
+        },
+        {
+          "text": "sent",
+          "startMs": 1798,
+          "endMs": 2028
+        },
+        {
+          "text": "Odyssey",
+          "startMs": 2028,
+          "endMs": 2544
+        },
+        {
+          "text": "its",
+          "startMs": 2697,
+          "endMs": 2818
+        },
+        {
+          "text": "final",
+          "startMs": 2818,
+          "endMs": 3169
+        },
+        {
+          "text": "command",
+          "startMs": 3169,
+          "endMs": 3629
+        }
+      ],
+      "durationMs": 3889
+    },
+    {
+      "type": "art",
+      "narration": "It circled Mars over one hundred thousand times, relayed rover data, and found buried ice.",
+      "emphasis": [
+        "ice"
+      ],
+      "props": {
+        "art": "legacy"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It circled Mars over one hundred thousand times, relayed rover data, and found buried ice.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-14.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 77,
+          "endMs": 154
+        },
+        {
+          "text": "circled",
+          "startMs": 154,
+          "endMs": 548
+        },
+        {
+          "text": "Mars",
+          "startMs": 548,
+          "endMs": 1020
+        },
+        {
+          "text": "over",
+          "startMs": 1031,
+          "endMs": 1261
+        },
+        {
+          "text": "one",
+          "startMs": 1261,
+          "endMs": 1480
+        },
+        {
+          "text": "hundred",
+          "startMs": 1491,
+          "endMs": 1831
+        },
+        {
+          "text": "thousand",
+          "startMs": 1842,
+          "endMs": 2215
+        },
+        {
+          "text": "times",
+          "startMs": 2215,
+          "endMs": 2686
+        },
+        {
+          "text": "relayed",
+          "startMs": 2993,
+          "endMs": 3344
+        },
+        {
+          "text": "rover",
+          "startMs": 3355,
+          "endMs": 3618
+        },
+        {
+          "text": "data",
+          "startMs": 3618,
+          "endMs": 4046
+        },
+        {
+          "text": "and",
+          "startMs": 4408,
+          "endMs": 4507
+        },
+        {
+          "text": "found",
+          "startMs": 4518,
+          "endMs": 4857
+        },
+        {
+          "text": "buried",
+          "startMs": 4868,
+          "endMs": 5164
+        },
+        {
+          "text": "ice",
+          "startMs": 5164,
+          "endMs": 5603
+        }
+      ],
+      "durationMs": 5863
+    },
+    {
+      "type": "art",
+      "narration": "So Odyssey is still circling Mars. It just can't turn toward home anymore.",
+      "emphasis": [
+        "home"
+      ],
+      "props": {
+        "art": "adrift"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So Odyssey is still circling Mars. It just can't turn toward home anymore.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-15.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 285
+        },
+        {
+          "text": "Odyssey",
+          "startMs": 296,
+          "endMs": 789
+        },
+        {
+          "text": "is",
+          "startMs": 855,
+          "endMs": 965
+        },
+        {
+          "text": "still",
+          "startMs": 976,
+          "endMs": 1371
+        },
+        {
+          "text": "circling",
+          "startMs": 1382,
+          "endMs": 1831
+        },
+        {
+          "text": "Mars",
+          "startMs": 1842,
+          "endMs": 2336
+        },
+        {
+          "text": "It",
+          "startMs": 2686,
+          "endMs": 2719
+        },
+        {
+          "text": "just",
+          "startMs": 2719,
+          "endMs": 2829
+        },
+        {
+          "text": "can't",
+          "startMs": 2840,
+          "endMs": 2982
+        },
+        {
+          "text": "turn",
+          "startMs": 2982,
+          "endMs": 3136
+        },
+        {
+          "text": "toward",
+          "startMs": 3136,
+          "endMs": 3355
+        },
+        {
+          "text": "home",
+          "startMs": 3355,
+          "endMs": 3596
+        },
+        {
+          "text": "anymore",
+          "startMs": 3607,
+          "endMs": 4046
+        }
+      ],
+      "durationMs": 4306
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to someone who thinks spaceships just drift.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to your space nerd"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to someone who thinks spaceships just drift.",
+      "audio": "videos/mars-odyssey-no-fuel-gauge/scene-16.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 121,
+          "endMs": 581
+        },
+        {
+          "text": "and",
+          "startMs": 822,
+          "endMs": 1129
+        },
+        {
+          "text": "send",
+          "startMs": 1513,
+          "endMs": 1776
+        },
+        {
+          "text": "this",
+          "startMs": 1776,
+          "endMs": 1886
+        },
+        {
+          "text": "to",
+          "startMs": 1886,
+          "endMs": 1963
+        },
+        {
+          "text": "someone",
+          "startMs": 1974,
+          "endMs": 2226
+        },
+        {
+          "text": "who",
+          "startMs": 2237,
+          "endMs": 2325
+        },
+        {
+          "text": "thinks",
+          "startMs": 2336,
+          "endMs": 2588
+        },
+        {
+          "text": "spaceships",
+          "startMs": 2599,
+          "endMs": 3432
+        },
+        {
+          "text": "just",
+          "startMs": 3487,
+          "endMs": 3684
+        },
+        {
+          "text": "drift",
+          "startMs": 3684,
+          "endMs": 4134
+        }
+      ],
+      "durationMs": 4394
+    }
+  ]
+}
