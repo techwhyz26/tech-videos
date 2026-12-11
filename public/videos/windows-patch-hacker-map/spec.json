@@ -1,0 +1,1251 @@
+{
+  "slug": "windows-patch-hacker-map",
+  "title": "Hackers used Microsoft's own fix as a map",
+  "theme": "matrix",
+  "caption": "NemesIIS let one crafted web request take over Windows web servers. Microsoft patched it on December 8, the patch was reversed within hours, and attacks began the next day on about 1,579 servers. Patch, then restart.\n\n#cybersecurity #windows #hacking #technews #microsoft",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Critical Microsoft 'NemesIIS' flaw exploited broadly hours after patch",
+    "link": "https://www.csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "One weird web address could take over a Windows server. No password. No clicks.",
+      "emphasis": [
+        "password"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|One weird web address could take over a Windows server. No password. No clicks.",
+      "audio": "videos/windows-patch-hacker-map/scene-01.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 88,
+          "endMs": 296
+        },
+        {
+          "text": "weird",
+          "startMs": 296,
+          "endMs": 504
+        },
+        {
+          "text": "web",
+          "startMs": 515,
+          "endMs": 702
+        },
+        {
+          "text": "address",
+          "startMs": 702,
+          "endMs": 1140
+        },
+        {
+          "text": "could",
+          "startMs": 1272,
+          "endMs": 1436
+        },
+        {
+          "text": "take",
+          "startMs": 1436,
+          "endMs": 1667
+        },
+        {
+          "text": "over",
+          "startMs": 1667,
+          "endMs": 1853
+        },
+        {
+          "text": "a",
+          "startMs": 1853,
+          "endMs": 1908
+        },
+        {
+          "text": "Windows",
+          "startMs": 1919,
+          "endMs": 2270
+        },
+        {
+          "text": "server",
+          "startMs": 2281,
+          "endMs": 2686
+        },
+        {
+          "text": "No",
+          "startMs": 3037,
+          "endMs": 3169
+        },
+        {
+          "text": "password",
+          "startMs": 3169,
+          "endMs": 3695
+        },
+        {
+          "text": "No",
+          "startMs": 4046,
+          "endMs": 4189
+        },
+        {
+          "text": "clicks",
+          "startMs": 4189,
+          "endMs": 4682
+        }
+      ],
+      "durationMs": 4942
+    },
+    {
+      "type": "art",
+      "narration": "So how did attackers break into nearly sixteen hundred servers in just days?",
+      "emphasis": [
+        "sixteen",
+        "hundred"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So how did attackers break into nearly sixteen hundred servers in just days?",
+      "audio": "videos/windows-patch-hacker-map/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 241
+        },
+        {
+          "text": "how",
+          "startMs": 252,
+          "endMs": 329
+        },
+        {
+          "text": "did",
+          "startMs": 329,
+          "endMs": 428
+        },
+        {
+          "text": "attackers",
+          "startMs": 428,
+          "endMs": 954
+        },
+        {
+          "text": "break",
+          "startMs": 965,
+          "endMs": 1360
+        },
+        {
+          "text": "into",
+          "startMs": 1557,
+          "endMs": 1732
+        },
+        {
+          "text": "nearly",
+          "startMs": 1743,
+          "endMs": 2336
+        },
+        {
+          "text": "sixteen",
+          "startMs": 2621,
+          "endMs": 3202
+        },
+        {
+          "text": "hundred",
+          "startMs": 3202,
+          "endMs": 3432
+        },
+        {
+          "text": "servers",
+          "startMs": 3443,
+          "endMs": 4002
+        },
+        {
+          "text": "in",
+          "startMs": 4112,
+          "endMs": 4254
+        },
+        {
+          "text": "just",
+          "startMs": 4254,
+          "endMs": 4474
+        },
+        {
+          "text": "days",
+          "startMs": 4474,
+          "endMs": 4945
+        }
+      ],
+      "durationMs": 5205
+    },
+    {
+      "type": "art",
+      "narration": "The fix itself works like a map.",
+      "emphasis": [
+        "map"
+      ],
+      "props": {
+        "art": "map"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The fix itself works like a map.",
+      "audio": "videos/windows-patch-hacker-map/scene-03.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 99,
+          "endMs": 143
+        },
+        {
+          "text": "fix",
+          "startMs": 154,
+          "endMs": 340
+        },
+        {
+          "text": "itself",
+          "startMs": 340,
+          "endMs": 811
+        },
+        {
+          "text": "works",
+          "startMs": 822,
+          "endMs": 1031
+        },
+        {
+          "text": "like",
+          "startMs": 1031,
+          "endMs": 1129
+        },
+        {
+          "text": "a",
+          "startMs": 1129,
+          "endMs": 1151
+        },
+        {
+          "text": "map",
+          "startMs": 1151,
+          "endMs": 1524
+        }
+      ],
+      "durationMs": 1784
+    },
+    {
+      "type": "art",
+      "narration": "The flaw, nicknamed Nemesis, sits in the software that runs websites on Windows Server.",
+      "emphasis": [
+        "Nemesis"
+      ],
+      "props": {
+        "art": "iis"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The flaw, nicknamed Nemesis, sits in the software that runs websites on Windows Server.",
+      "audio": "videos/windows-patch-hacker-map/scene-04.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 88,
+          "endMs": 175
+        },
+        {
+          "text": "flaw",
+          "startMs": 175,
+          "endMs": 658
+        },
+        {
+          "text": "nicknamed",
+          "startMs": 921,
+          "endMs": 1579
+        },
+        {
+          "text": "Nemesis",
+          "startMs": 1656,
+          "endMs": 2270
+        },
+        {
+          "text": "sits",
+          "startMs": 2500,
+          "endMs": 2664
+        },
+        {
+          "text": "in",
+          "startMs": 2664,
+          "endMs": 2719
+        },
+        {
+          "text": "the",
+          "startMs": 2719,
+          "endMs": 2785
+        },
+        {
+          "text": "software",
+          "startMs": 2796,
+          "endMs": 3344
+        },
+        {
+          "text": "that",
+          "startMs": 3344,
+          "endMs": 3531
+        },
+        {
+          "text": "runs",
+          "startMs": 3531,
+          "endMs": 3783
+        },
+        {
+          "text": "websites",
+          "startMs": 3783,
+          "endMs": 4386
+        },
+        {
+          "text": "on",
+          "startMs": 4386,
+          "endMs": 4485
+        },
+        {
+          "text": "Windows",
+          "startMs": 4485,
+          "endMs": 4814
+        },
+        {
+          "text": "Server",
+          "startMs": 4814,
+          "endMs": 5208
+        }
+      ],
+      "durationMs": 5468
+    },
+    {
+      "type": "art",
+      "narration": "Send one request with strange characters hidden in the address, and the server compiles and runs the attacker's code.",
+      "emphasis": [
+        "runs"
+      ],
+      "props": {
+        "art": "request"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Send one request with strange characters hidden in the address, and the server compiles and runs the attacker's code.",
+      "audio": "videos/windows-patch-hacker-map/scene-05.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 88,
+          "endMs": 362
+        },
+        {
+          "text": "one",
+          "startMs": 362,
+          "endMs": 581
+        },
+        {
+          "text": "request",
+          "startMs": 581,
+          "endMs": 1075
+        },
+        {
+          "text": "with",
+          "startMs": 1086,
+          "endMs": 1184
+        },
+        {
+          "text": "strange",
+          "startMs": 1184,
+          "endMs": 1667
+        },
+        {
+          "text": "characters",
+          "startMs": 1678,
+          "endMs": 2138
+        },
+        {
+          "text": "hidden",
+          "startMs": 2149,
+          "endMs": 2412
+        },
+        {
+          "text": "in",
+          "startMs": 2412,
+          "endMs": 2489
+        },
+        {
+          "text": "the",
+          "startMs": 2489,
+          "endMs": 2577
+        },
+        {
+          "text": "address",
+          "startMs": 2577,
+          "endMs": 3191
+        },
+        {
+          "text": "and",
+          "startMs": 3531,
+          "endMs": 3607
+        },
+        {
+          "text": "the",
+          "startMs": 3607,
+          "endMs": 3662
+        },
+        {
+          "text": "server",
+          "startMs": 3662,
+          "endMs": 3947
+        },
+        {
+          "text": "compiles",
+          "startMs": 3947,
+          "endMs": 4649
+        },
+        {
+          "text": "and",
+          "startMs": 4781,
+          "endMs": 4945
+        },
+        {
+          "text": "runs",
+          "startMs": 4956,
+          "endMs": 5296
+        },
+        {
+          "text": "the",
+          "startMs": 5296,
+          "endMs": 5373
+        },
+        {
+          "text": "attacker's",
+          "startMs": 5373,
+          "endMs": 5822
+        },
+        {
+          "text": "code",
+          "startMs": 5822,
+          "endMs": 6162
+        }
+      ],
+      "durationMs": 6422
+    },
+    {
+      "type": "art",
+      "narration": "A researcher found it with help from OpenAI's models, and reported it on December second.",
+      "emphasis": [
+        "OpenAI's"
+      ],
+      "props": {
+        "art": "found"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|A researcher found it with help from OpenAI's models, and reported it on December second.",
+      "audio": "videos/windows-patch-hacker-map/scene-06.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 77,
+          "endMs": 110
+        },
+        {
+          "text": "researcher",
+          "startMs": 110,
+          "endMs": 537
+        },
+        {
+          "text": "found",
+          "startMs": 537,
+          "endMs": 888
+        },
+        {
+          "text": "it",
+          "startMs": 888,
+          "endMs": 1009
+        },
+        {
+          "text": "with",
+          "startMs": 1064,
+          "endMs": 1206
+        },
+        {
+          "text": "help",
+          "startMs": 1206,
+          "endMs": 1447
+        },
+        {
+          "text": "from",
+          "startMs": 1447,
+          "endMs": 1623
+        },
+        {
+          "text": "OpenAI's",
+          "startMs": 1754,
+          "endMs": 2325
+        },
+        {
+          "text": "models",
+          "startMs": 2325,
+          "endMs": 2818
+        },
+        {
+          "text": "and",
+          "startMs": 3048,
+          "endMs": 3147
+        },
+        {
+          "text": "reported",
+          "startMs": 3147,
+          "endMs": 3564
+        },
+        {
+          "text": "it",
+          "startMs": 3564,
+          "endMs": 3662
+        },
+        {
+          "text": "on",
+          "startMs": 3673,
+          "endMs": 3772
+        },
+        {
+          "text": "December",
+          "startMs": 3783,
+          "endMs": 4123
+        },
+        {
+          "text": "second",
+          "startMs": 4134,
+          "endMs": 4550
+        }
+      ],
+      "durationMs": 4810
+    },
+    {
+      "type": "art",
+      "narration": "Six days later, Microsoft shipped the fix.",
+      "emphasis": [
+        "fix"
+      ],
+      "props": {
+        "art": "patch"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Six days later, Microsoft shipped the fix.",
+      "audio": "videos/windows-patch-hacker-map/scene-07.mp3",
+      "words": [
+        {
+          "text": "Six",
+          "startMs": 99,
+          "endMs": 263
+        },
+        {
+          "text": "days",
+          "startMs": 263,
+          "endMs": 471
+        },
+        {
+          "text": "later",
+          "startMs": 482,
+          "endMs": 778
+        },
+        {
+          "text": "Microsoft",
+          "startMs": 1031,
+          "endMs": 1502
+        },
+        {
+          "text": "shipped",
+          "startMs": 1502,
+          "endMs": 1853
+        },
+        {
+          "text": "the",
+          "startMs": 1864,
+          "endMs": 1930
+        },
+        {
+          "text": "fix",
+          "startMs": 1941,
+          "endMs": 2412
+        }
+      ],
+      "durationMs": 2672
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. A patch shows exactly which code changed.",
+      "emphasis": [
+        "exactly"
+      ],
+      "props": {
+        "art": "diff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. A patch shows exactly which code changed.",
+      "audio": "videos/windows-patch-hacker-map/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 132
+        },
+        {
+          "text": "here's",
+          "startMs": 143,
+          "endMs": 296
+        },
+        {
+          "text": "the",
+          "startMs": 307,
+          "endMs": 384
+        },
+        {
+          "text": "part",
+          "startMs": 395,
+          "endMs": 625
+        },
+        {
+          "text": "most",
+          "startMs": 636,
+          "endMs": 910
+        },
+        {
+          "text": "people",
+          "startMs": 910,
+          "endMs": 1151
+        },
+        {
+          "text": "miss",
+          "startMs": 1151,
+          "endMs": 1590
+        },
+        {
+          "text": "A",
+          "startMs": 1941,
+          "endMs": 1985
+        },
+        {
+          "text": "patch",
+          "startMs": 1985,
+          "endMs": 2226
+        },
+        {
+          "text": "shows",
+          "startMs": 2237,
+          "endMs": 2522
+        },
+        {
+          "text": "exactly",
+          "startMs": 2522,
+          "endMs": 3103
+        },
+        {
+          "text": "which",
+          "startMs": 3103,
+          "endMs": 3289
+        },
+        {
+          "text": "code",
+          "startMs": 3289,
+          "endMs": 3542
+        },
+        {
+          "text": "changed",
+          "startMs": 3542,
+          "endMs": 4013
+        }
+      ],
+      "durationMs": 4273
+    },
+    {
+      "type": "art",
+      "narration": "Compare the old file with the new one, and the fix points straight at the hole.",
+      "emphasis": [
+        "hole"
+      ],
+      "props": {
+        "art": "compare"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Compare the old file with the new one, and the fix points straight at the hole.",
+      "audio": "videos/windows-patch-hacker-map/scene-09.mp3",
+      "words": [
+        {
+          "text": "Compare",
+          "startMs": 77,
+          "endMs": 351
+        },
+        {
+          "text": "the",
+          "startMs": 351,
+          "endMs": 428
+        },
+        {
+          "text": "old",
+          "startMs": 428,
+          "endMs": 625
+        },
+        {
+          "text": "file",
+          "startMs": 636,
+          "endMs": 910
+        },
+        {
+          "text": "with",
+          "startMs": 910,
+          "endMs": 998
+        },
+        {
+          "text": "the",
+          "startMs": 998,
+          "endMs": 1042
+        },
+        {
+          "text": "new",
+          "startMs": 1042,
+          "endMs": 1261
+        },
+        {
+          "text": "one",
+          "startMs": 1261,
+          "endMs": 1557
+        },
+        {
+          "text": "and",
+          "startMs": 1809,
+          "endMs": 1853
+        },
+        {
+          "text": "the",
+          "startMs": 1864,
+          "endMs": 1930
+        },
+        {
+          "text": "fix",
+          "startMs": 1941,
+          "endMs": 2171
+        },
+        {
+          "text": "points",
+          "startMs": 2182,
+          "endMs": 2478
+        },
+        {
+          "text": "straight",
+          "startMs": 2489,
+          "endMs": 2906
+        },
+        {
+          "text": "at",
+          "startMs": 2982,
+          "endMs": 3059
+        },
+        {
+          "text": "the",
+          "startMs": 3059,
+          "endMs": 3103
+        },
+        {
+          "text": "hole",
+          "startMs": 3103,
+          "endMs": 3432
+        }
+      ],
+      "durationMs": 3692
+    },
+    {
+      "type": "art",
+      "narration": "One researcher reversed the patch within hours. The next day, attacks began.",
+      "emphasis": [
+        "hours"
+      ],
+      "props": {
+        "art": "race"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|One researcher reversed the patch within hours. The next day, attacks began.",
+      "audio": "videos/windows-patch-hacker-map/scene-10.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 99,
+          "endMs": 263
+        },
+        {
+          "text": "researcher",
+          "startMs": 263,
+          "endMs": 757
+        },
+        {
+          "text": "reversed",
+          "startMs": 757,
+          "endMs": 1173
+        },
+        {
+          "text": "the",
+          "startMs": 1173,
+          "endMs": 1250
+        },
+        {
+          "text": "patch",
+          "startMs": 1250,
+          "endMs": 1689
+        },
+        {
+          "text": "within",
+          "startMs": 1700,
+          "endMs": 1974
+        },
+        {
+          "text": "hours",
+          "startMs": 1974,
+          "endMs": 2434
+        },
+        {
+          "text": "The",
+          "startMs": 2785,
+          "endMs": 2818
+        },
+        {
+          "text": "next",
+          "startMs": 2818,
+          "endMs": 3037
+        },
+        {
+          "text": "day",
+          "startMs": 3037,
+          "endMs": 3355
+        },
+        {
+          "text": "attacks",
+          "startMs": 3531,
+          "endMs": 3871
+        },
+        {
+          "text": "began",
+          "startMs": 3871,
+          "endMs": 4265
+        }
+      ],
+      "durationMs": 4525
+    },
+    {
+      "type": "art",
+      "narration": "Security firm Huntress caught attackers running commands on fifteen hundred seventy-nine servers.",
+      "emphasis": [
+        "seventy-nine"
+      ],
+      "props": {
+        "art": "count"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Security firm Huntress caught attackers running commands on fifteen hundred seventy-nine servers.",
+      "audio": "videos/windows-patch-hacker-map/scene-11.mp3",
+      "words": [
+        {
+          "text": "Security",
+          "startMs": 77,
+          "endMs": 559
+        },
+        {
+          "text": "firm",
+          "startMs": 559,
+          "endMs": 844
+        },
+        {
+          "text": "Huntress",
+          "startMs": 844,
+          "endMs": 1272
+        },
+        {
+          "text": "caught",
+          "startMs": 1283,
+          "endMs": 1524
+        },
+        {
+          "text": "attackers",
+          "startMs": 1524,
+          "endMs": 2061
+        },
+        {
+          "text": "running",
+          "startMs": 2116,
+          "endMs": 2412
+        },
+        {
+          "text": "commands",
+          "startMs": 2412,
+          "endMs": 2895
+        },
+        {
+          "text": "on",
+          "startMs": 2906,
+          "endMs": 3059
+        },
+        {
+          "text": "fifteen",
+          "startMs": 3136,
+          "endMs": 3564
+        },
+        {
+          "text": "hundred",
+          "startMs": 3575,
+          "endMs": 3838
+        },
+        {
+          "text": "seventy-nine",
+          "startMs": 3849,
+          "endMs": 4441
+        },
+        {
+          "text": "servers",
+          "startMs": 4441,
+          "endMs": 4989
+        }
+      ],
+      "durationMs": 5249
+    },
+    {
+      "type": "art",
+      "narration": "They planted web shells and crypto miners, and swept the servers for cloud passwords.",
+      "emphasis": [
+        "cloud"
+      ],
+      "props": {
+        "art": "loot"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|They planted web shells and crypto miners, and swept the servers for cloud passwords.",
+      "audio": "videos/windows-patch-hacker-map/scene-12.mp3",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "planted",
+          "startMs": 154,
+          "endMs": 526
+        },
+        {
+          "text": "web",
+          "startMs": 526,
+          "endMs": 713
+        },
+        {
+          "text": "shells",
+          "startMs": 713,
+          "endMs": 1151
+        },
+        {
+          "text": "and",
+          "startMs": 1162,
+          "endMs": 1294
+        },
+        {
+          "text": "crypto",
+          "startMs": 1305,
+          "endMs": 1721
+        },
+        {
+          "text": "miners",
+          "startMs": 1732,
+          "endMs": 2270
+        },
+        {
+          "text": "and",
+          "startMs": 2599,
+          "endMs": 2708
+        },
+        {
+          "text": "swept",
+          "startMs": 2719,
+          "endMs": 2993
+        },
+        {
+          "text": "the",
+          "startMs": 2993,
+          "endMs": 3059
+        },
+        {
+          "text": "servers",
+          "startMs": 3059,
+          "endMs": 3432
+        },
+        {
+          "text": "for",
+          "startMs": 3432,
+          "endMs": 3531
+        },
+        {
+          "text": "cloud",
+          "startMs": 3531,
+          "endMs": 3805
+        },
+        {
+          "text": "passwords",
+          "startMs": 3805,
+          "endMs": 4507
+        }
+      ],
+      "durationMs": 4767
+    },
+    {
+      "type": "art",
+      "narration": "And installing the update isn't enough. Until the server restarts, the old code stays in memory.",
+      "emphasis": [
+        "restarts"
+      ],
+      "props": {
+        "art": "restart"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|And installing the update isn't enough. Until the server restarts, the old code stays in memory.",
+      "audio": "videos/windows-patch-hacker-map/scene-13.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "installing",
+          "startMs": 154,
+          "endMs": 603
+        },
+        {
+          "text": "the",
+          "startMs": 603,
+          "endMs": 691
+        },
+        {
+          "text": "update",
+          "startMs": 702,
+          "endMs": 1151
+        },
+        {
+          "text": "isn't",
+          "startMs": 1283,
+          "endMs": 1469
+        },
+        {
+          "text": "enough",
+          "startMs": 1469,
+          "endMs": 1908
+        },
+        {
+          "text": "Until",
+          "startMs": 2248,
+          "endMs": 2412
+        },
+        {
+          "text": "the",
+          "startMs": 2423,
+          "endMs": 2489
+        },
+        {
+          "text": "server",
+          "startMs": 2489,
+          "endMs": 2774
+        },
+        {
+          "text": "restarts",
+          "startMs": 2774,
+          "endMs": 3432
+        },
+        {
+          "text": "the",
+          "startMs": 3607,
+          "endMs": 3728
+        },
+        {
+          "text": "old",
+          "startMs": 3816,
+          "endMs": 4035
+        },
+        {
+          "text": "code",
+          "startMs": 4035,
+          "endMs": 4430
+        },
+        {
+          "text": "stays",
+          "startMs": 4441,
+          "endMs": 4781
+        },
+        {
+          "text": "in",
+          "startMs": 4792,
+          "endMs": 4868
+        },
+        {
+          "text": "memory",
+          "startMs": 4868,
+          "endMs": 5241
+        }
+      ],
+      "durationMs": 5501
+    },
+    {
+      "type": "art",
+      "narration": "So every fix starts a race. Patch and restart, before someone reads the map.",
+      "emphasis": [
+        "race"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So every fix starts a race. Patch and restart, before someone reads the map.",
+      "audio": "videos/windows-patch-hacker-map/scene-14.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 241
+        },
+        {
+          "text": "every",
+          "startMs": 241,
+          "endMs": 471
+        },
+        {
+          "text": "fix",
+          "startMs": 472,
+          "endMs": 811
+        },
+        {
+          "text": "starts",
+          "startMs": 822,
+          "endMs": 1064
+        },
+        {
+          "text": "a",
+          "startMs": 1064,
+          "endMs": 1096
+        },
+        {
+          "text": "race",
+          "startMs": 1096,
+          "endMs": 1579
+        },
+        {
+          "text": "Patch",
+          "startMs": 1941,
+          "endMs": 2193
+        },
+        {
+          "text": "and",
+          "startMs": 2204,
+          "endMs": 2281
+        },
+        {
+          "text": "restart",
+          "startMs": 2281,
+          "endMs": 2796
+        },
+        {
+          "text": "before",
+          "startMs": 2993,
+          "endMs": 3224
+        },
+        {
+          "text": "someone",
+          "startMs": 3235,
+          "endMs": 3509
+        },
+        {
+          "text": "reads",
+          "startMs": 3520,
+          "endMs": 3706
+        },
+        {
+          "text": "the",
+          "startMs": 3706,
+          "endMs": 3761
+        },
+        {
+          "text": "map",
+          "startMs": 3761,
+          "endMs": 4134
+        }
+      ],
+      "durationMs": 4394
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to someone who always clicks remind me tomorrow on updates.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to the 'remind me tomorrow' person"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to someone who always clicks remind me tomorrow on updates.",
+      "audio": "videos/windows-patch-hacker-map/scene-15.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 121,
+          "endMs": 548
+        },
+        {
+          "text": "and",
+          "startMs": 746,
+          "endMs": 1009
+        },
+        {
+          "text": "send",
+          "startMs": 1316,
+          "endMs": 1612
+        },
+        {
+          "text": "this",
+          "startMs": 1612,
+          "endMs": 1809
+        },
+        {
+          "text": "to",
+          "startMs": 1820,
+          "endMs": 1908
+        },
+        {
+          "text": "someone",
+          "startMs": 1919,
+          "endMs": 2182
+        },
+        {
+          "text": "who",
+          "startMs": 2182,
+          "endMs": 2303
+        },
+        {
+          "text": "always",
+          "startMs": 2368,
+          "endMs": 2741
+        },
+        {
+          "text": "clicks",
+          "startMs": 2752,
+          "endMs": 2982
+        },
+        {
+          "text": "remind",
+          "startMs": 2993,
+          "endMs": 3311
+        },
+        {
+          "text": "me",
+          "startMs": 3322,
+          "endMs": 3443
+        },
+        {
+          "text": "tomorrow",
+          "startMs": 3443,
+          "endMs": 3871
+        },
+        {
+          "text": "on",
+          "startMs": 3882,
+          "endMs": 3991
+        },
+        {
+          "text": "updates",
+          "startMs": 4002,
+          "endMs": 4627
+        }
+      ],
+      "durationMs": 4887
+    }
+  ]
+}
