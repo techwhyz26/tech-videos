@@ -1,0 +1,1293 @@
+{
+  "slug": "voyager-1-restart",
+  "title": "NASA fixed Voyager 1 by turning it off and on again",
+  "theme": "violet",
+  "caption": "Voyager 1 went quiet on November 14, sending only a carrier tone from about 16 billion miles away. Engineers reset its 1970s flight data computer, fixed scrambled state vectors using notes from 1981, and engineering data came back on December 8.\n\n#voyager #nasa #space #technews #engineering",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+    "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "Voyager One is sixteen billion miles away. For four weeks, it sent home nothing but a hum.",
+      "emphasis": [
+        "hum"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Voyager One is sixteen billion miles away. For four weeks, it sent home nothing but a hum.",
+      "audio": "videos/voyager-1-restart/scene-01.mp3",
+      "words": [
+        {
+          "text": "Voyager",
+          "startMs": 88,
+          "endMs": 471
+        },
+        {
+          "text": "One",
+          "startMs": 472,
+          "endMs": 757
+        },
+        {
+          "text": "is",
+          "startMs": 1031,
+          "endMs": 1140
+        },
+        {
+          "text": "sixteen",
+          "startMs": 1151,
+          "endMs": 1721
+        },
+        {
+          "text": "billion",
+          "startMs": 1787,
+          "endMs": 2072
+        },
+        {
+          "text": "miles",
+          "startMs": 2072,
+          "endMs": 2336
+        },
+        {
+          "text": "away",
+          "startMs": 2336,
+          "endMs": 2697
+        },
+        {
+          "text": "For",
+          "startMs": 3092,
+          "endMs": 3279
+        },
+        {
+          "text": "four",
+          "startMs": 3289,
+          "endMs": 3509
+        },
+        {
+          "text": "weeks",
+          "startMs": 3509,
+          "endMs": 3969
+        },
+        {
+          "text": "it",
+          "startMs": 4167,
+          "endMs": 4243
+        },
+        {
+          "text": "sent",
+          "startMs": 4243,
+          "endMs": 4408
+        },
+        {
+          "text": "home",
+          "startMs": 4408,
+          "endMs": 4627
+        },
+        {
+          "text": "nothing",
+          "startMs": 4638,
+          "endMs": 5044
+        },
+        {
+          "text": "but",
+          "startMs": 5055,
+          "endMs": 5153
+        },
+        {
+          "text": "a",
+          "startMs": 5154,
+          "endMs": 5175
+        },
+        {
+          "text": "hum",
+          "startMs": 5175,
+          "endMs": 5515
+        }
+      ],
+      "durationMs": 5775
+    },
+    {
+      "type": "art",
+      "narration": "So how do you fix a computer a full light-day away?",
+      "emphasis": [
+        "light-day"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So how do you fix a computer a full light-day away?",
+      "audio": "videos/voyager-1-restart/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 208
+        },
+        {
+          "text": "how",
+          "startMs": 208,
+          "endMs": 274
+        },
+        {
+          "text": "do",
+          "startMs": 274,
+          "endMs": 318
+        },
+        {
+          "text": "you",
+          "startMs": 318,
+          "endMs": 406
+        },
+        {
+          "text": "fix",
+          "startMs": 406,
+          "endMs": 603
+        },
+        {
+          "text": "a",
+          "startMs": 614,
+          "endMs": 658
+        },
+        {
+          "text": "computer",
+          "startMs": 658,
+          "endMs": 1129
+        },
+        {
+          "text": "a",
+          "startMs": 1283,
+          "endMs": 1327
+        },
+        {
+          "text": "full",
+          "startMs": 1338,
+          "endMs": 1710
+        },
+        {
+          "text": "light-day",
+          "startMs": 1722,
+          "endMs": 2094
+        },
+        {
+          "text": "away",
+          "startMs": 2094,
+          "endMs": 2434
+        }
+      ],
+      "durationMs": 2694
+    },
+    {
+      "type": "art",
+      "narration": "You restart it, using notes from nineteen eighty-one.",
+      "emphasis": [
+        "restart"
+      ],
+      "props": {
+        "art": "answer"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|You restart it, using notes from nineteen eighty-one.",
+      "audio": "videos/voyager-1-restart/scene-03.mp3",
+      "words": [
+        {
+          "text": "You",
+          "startMs": 77,
+          "endMs": 197
+        },
+        {
+          "text": "restart",
+          "startMs": 197,
+          "endMs": 625
+        },
+        {
+          "text": "it",
+          "startMs": 625,
+          "endMs": 746
+        },
+        {
+          "text": "using",
+          "startMs": 1162,
+          "endMs": 1480
+        },
+        {
+          "text": "notes",
+          "startMs": 1480,
+          "endMs": 1754
+        },
+        {
+          "text": "from",
+          "startMs": 1754,
+          "endMs": 1908
+        },
+        {
+          "text": "nineteen",
+          "startMs": 1908,
+          "endMs": 2314
+        },
+        {
+          "text": "eighty-one",
+          "startMs": 2325,
+          "endMs": 2741
+        }
+      ],
+      "durationMs": 3001
+    },
+    {
+      "type": "art",
+      "narration": "On November fourteenth, Voyager stopped sending its data.",
+      "emphasis": [
+        "stopped"
+      ],
+      "props": {
+        "art": "silent"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|On November fourteenth, Voyager stopped sending its data.",
+      "audio": "videos/voyager-1-restart/scene-04.mp3",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 77,
+          "endMs": 154
+        },
+        {
+          "text": "November",
+          "startMs": 154,
+          "endMs": 548
+        },
+        {
+          "text": "fourteenth",
+          "startMs": 548,
+          "endMs": 1206
+        },
+        {
+          "text": "Voyager",
+          "startMs": 1469,
+          "endMs": 1930
+        },
+        {
+          "text": "stopped",
+          "startMs": 2127,
+          "endMs": 2445
+        },
+        {
+          "text": "sending",
+          "startMs": 2456,
+          "endMs": 2730
+        },
+        {
+          "text": "its",
+          "startMs": 2730,
+          "endMs": 2829
+        },
+        {
+          "text": "data",
+          "startMs": 2829,
+          "endMs": 3224
+        }
+      ],
+      "durationMs": 3484
+    },
+    {
+      "type": "art",
+      "narration": "A giant dish in Australia still heard its carrier, a radio tone with nothing on it.",
+      "emphasis": [
+        "carrier"
+      ],
+      "props": {
+        "art": "carrier"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|A giant dish in Australia still heard its carrier, a radio tone with nothing on it.",
+      "audio": "videos/voyager-1-restart/scene-05.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 88,
+          "endMs": 132
+        },
+        {
+          "text": "giant",
+          "startMs": 132,
+          "endMs": 504
+        },
+        {
+          "text": "dish",
+          "startMs": 504,
+          "endMs": 724
+        },
+        {
+          "text": "in",
+          "startMs": 724,
+          "endMs": 789
+        },
+        {
+          "text": "Australia",
+          "startMs": 800,
+          "endMs": 1382
+        },
+        {
+          "text": "still",
+          "startMs": 1513,
+          "endMs": 1776
+        },
+        {
+          "text": "heard",
+          "startMs": 1776,
+          "endMs": 2028
+        },
+        {
+          "text": "its",
+          "startMs": 2028,
+          "endMs": 2127
+        },
+        {
+          "text": "carrier",
+          "startMs": 2138,
+          "endMs": 2632
+        },
+        {
+          "text": "a",
+          "startMs": 2993,
+          "endMs": 3026
+        },
+        {
+          "text": "radio",
+          "startMs": 3037,
+          "endMs": 3454
+        },
+        {
+          "text": "tone",
+          "startMs": 3465,
+          "endMs": 3772
+        },
+        {
+          "text": "with",
+          "startMs": 3783,
+          "endMs": 3914
+        },
+        {
+          "text": "nothing",
+          "startMs": 3914,
+          "endMs": 4243
+        },
+        {
+          "text": "on",
+          "startMs": 4243,
+          "endMs": 4386
+        },
+        {
+          "text": "it",
+          "startMs": 4397,
+          "endMs": 4539
+        }
+      ],
+      "durationMs": 4799
+    },
+    {
+      "type": "art",
+      "narration": "That tone meant the antenna and the transmitter still worked.",
+      "emphasis": [
+        "worked"
+      ],
+      "props": {
+        "art": "alive"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|That tone meant the antenna and the transmitter still worked.",
+      "audio": "videos/voyager-1-restart/scene-06.mp3",
+      "words": [
+        {
+          "text": "That",
+          "startMs": 88,
+          "endMs": 219
+        },
+        {
+          "text": "tone",
+          "startMs": 219,
+          "endMs": 450
+        },
+        {
+          "text": "meant",
+          "startMs": 461,
+          "endMs": 658
+        },
+        {
+          "text": "the",
+          "startMs": 658,
+          "endMs": 757
+        },
+        {
+          "text": "antenna",
+          "startMs": 757,
+          "endMs": 1316
+        },
+        {
+          "text": "and",
+          "startMs": 1469,
+          "endMs": 1535
+        },
+        {
+          "text": "the",
+          "startMs": 1535,
+          "endMs": 1590
+        },
+        {
+          "text": "transmitter",
+          "startMs": 1590,
+          "endMs": 2083
+        },
+        {
+          "text": "still",
+          "startMs": 2094,
+          "endMs": 2346
+        },
+        {
+          "text": "worked",
+          "startMs": 2357,
+          "endMs": 2697
+        }
+      ],
+      "durationMs": 2957
+    },
+    {
+      "type": "art",
+      "narration": "So the fault was in the flight data subsystem, a nineteen seventies computer that packs data for the radio.",
+      "emphasis": [
+        "computer"
+      ],
+      "props": {
+        "art": "fds"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So the fault was in the flight data subsystem, a nineteen seventies computer that packs data for the radio.",
+      "audio": "videos/voyager-1-restart/scene-07.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 175
+        },
+        {
+          "text": "the",
+          "startMs": 175,
+          "endMs": 241
+        },
+        {
+          "text": "fault",
+          "startMs": 241,
+          "endMs": 537
+        },
+        {
+          "text": "was",
+          "startMs": 548,
+          "endMs": 713
+        },
+        {
+          "text": "in",
+          "startMs": 713,
+          "endMs": 768
+        },
+        {
+          "text": "the",
+          "startMs": 768,
+          "endMs": 833
+        },
+        {
+          "text": "flight",
+          "startMs": 844,
+          "endMs": 1206
+        },
+        {
+          "text": "data",
+          "startMs": 1217,
+          "endMs": 1414
+        },
+        {
+          "text": "subsystem",
+          "startMs": 1414,
+          "endMs": 2061
+        },
+        {
+          "text": "a",
+          "startMs": 2412,
+          "endMs": 2423
+        },
+        {
+          "text": "nineteen",
+          "startMs": 2675,
+          "endMs": 3125
+        },
+        {
+          "text": "seventies",
+          "startMs": 3125,
+          "endMs": 3542
+        },
+        {
+          "text": "computer",
+          "startMs": 3542,
+          "endMs": 4090
+        },
+        {
+          "text": "that",
+          "startMs": 4101,
+          "endMs": 4222
+        },
+        {
+          "text": "packs",
+          "startMs": 4222,
+          "endMs": 4605
+        },
+        {
+          "text": "data",
+          "startMs": 4605,
+          "endMs": 4846
+        },
+        {
+          "text": "for",
+          "startMs": 5033,
+          "endMs": 5110
+        },
+        {
+          "text": "the",
+          "startMs": 5110,
+          "endMs": 5175
+        },
+        {
+          "text": "radio",
+          "startMs": 5175,
+          "endMs": 5636
+        }
+      ],
+      "durationMs": 5896
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. Every question to Voyager takes two days to answer.",
+      "emphasis": [
+        "two",
+        "days"
+      ],
+      "props": {
+        "art": "twodays"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. Every question to Voyager takes two days to answer.",
+      "audio": "videos/voyager-1-restart/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 77,
+          "endMs": 132
+        },
+        {
+          "text": "here's",
+          "startMs": 132,
+          "endMs": 307
+        },
+        {
+          "text": "the",
+          "startMs": 307,
+          "endMs": 384
+        },
+        {
+          "text": "part",
+          "startMs": 395,
+          "endMs": 647
+        },
+        {
+          "text": "most",
+          "startMs": 658,
+          "endMs": 943
+        },
+        {
+          "text": "people",
+          "startMs": 943,
+          "endMs": 1184
+        },
+        {
+          "text": "miss",
+          "startMs": 1184,
+          "endMs": 1612
+        },
+        {
+          "text": "Every",
+          "startMs": 1963,
+          "endMs": 2138
+        },
+        {
+          "text": "question",
+          "startMs": 2138,
+          "endMs": 2467
+        },
+        {
+          "text": "to",
+          "startMs": 2467,
+          "endMs": 2522
+        },
+        {
+          "text": "Voyager",
+          "startMs": 2522,
+          "endMs": 2993
+        },
+        {
+          "text": "takes",
+          "startMs": 3235,
+          "endMs": 3575
+        },
+        {
+          "text": "two",
+          "startMs": 3618,
+          "endMs": 3860
+        },
+        {
+          "text": "days",
+          "startMs": 3860,
+          "endMs": 4243
+        },
+        {
+          "text": "to",
+          "startMs": 4243,
+          "endMs": 4353
+        },
+        {
+          "text": "answer",
+          "startMs": 4353,
+          "endMs": 4803
+        }
+      ],
+      "durationMs": 5063
+    },
+    {
+      "type": "art",
+      "narration": "A command needs over a day to get there. The reply needs another day back.",
+      "emphasis": [
+        "another"
+      ],
+      "props": {
+        "art": "trip"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|A command needs over a day to get there. The reply needs another day back.",
+      "audio": "videos/voyager-1-restart/scene-09.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 55,
+          "endMs": 110
+        },
+        {
+          "text": "command",
+          "startMs": 110,
+          "endMs": 439
+        },
+        {
+          "text": "needs",
+          "startMs": 450,
+          "endMs": 735
+        },
+        {
+          "text": "over",
+          "startMs": 735,
+          "endMs": 921
+        },
+        {
+          "text": "a",
+          "startMs": 921,
+          "endMs": 954
+        },
+        {
+          "text": "day",
+          "startMs": 965,
+          "endMs": 1195
+        },
+        {
+          "text": "to",
+          "startMs": 1206,
+          "endMs": 1294
+        },
+        {
+          "text": "get",
+          "startMs": 1305,
+          "endMs": 1480
+        },
+        {
+          "text": "there",
+          "startMs": 1480,
+          "endMs": 1765
+        },
+        {
+          "text": "The",
+          "startMs": 2127,
+          "endMs": 2171
+        },
+        {
+          "text": "reply",
+          "startMs": 2171,
+          "endMs": 2445
+        },
+        {
+          "text": "needs",
+          "startMs": 2456,
+          "endMs": 2621
+        },
+        {
+          "text": "another",
+          "startMs": 2632,
+          "endMs": 2851
+        },
+        {
+          "text": "day",
+          "startMs": 2862,
+          "endMs": 3004
+        },
+        {
+          "text": "back",
+          "startMs": 3015,
+          "endMs": 3399
+        }
+      ],
+      "durationMs": 3659
+    },
+    {
+      "type": "art",
+      "narration": "The team dug up notes from nineteen eighty-one, when Voyager went quiet the same way.",
+      "emphasis": [
+        "eighty-one"
+      ],
+      "props": {
+        "art": "notes1981"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The team dug up notes from nineteen eighty-one, when Voyager went quiet the same way.",
+      "audio": "videos/voyager-1-restart/scene-10.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 88,
+          "endMs": 164
+        },
+        {
+          "text": "team",
+          "startMs": 175,
+          "endMs": 417
+        },
+        {
+          "text": "dug",
+          "startMs": 417,
+          "endMs": 625
+        },
+        {
+          "text": "up",
+          "startMs": 625,
+          "endMs": 757
+        },
+        {
+          "text": "notes",
+          "startMs": 757,
+          "endMs": 1118
+        },
+        {
+          "text": "from",
+          "startMs": 1129,
+          "endMs": 1272
+        },
+        {
+          "text": "nineteen",
+          "startMs": 1283,
+          "endMs": 1667
+        },
+        {
+          "text": "eighty-one",
+          "startMs": 1678,
+          "endMs": 2171
+        },
+        {
+          "text": "when",
+          "startMs": 2423,
+          "endMs": 2544
+        },
+        {
+          "text": "Voyager",
+          "startMs": 2544,
+          "endMs": 3015
+        },
+        {
+          "text": "went",
+          "startMs": 3015,
+          "endMs": 3136
+        },
+        {
+          "text": "quiet",
+          "startMs": 3136,
+          "endMs": 3509
+        },
+        {
+          "text": "the",
+          "startMs": 3509,
+          "endMs": 3564
+        },
+        {
+          "text": "same",
+          "startMs": 3575,
+          "endMs": 3860
+        },
+        {
+          "text": "way",
+          "startMs": 3860,
+          "endMs": 4189
+        }
+      ],
+      "durationMs": 4449
+    },
+    {
+      "type": "art",
+      "narration": "The culprit: state vectors, a list of settings inside the computer, knocked out of place.",
+      "emphasis": [
+        "state",
+        "vectors"
+      ],
+      "props": {
+        "art": "vectors"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The culprit: state vectors, a list of settings inside the computer, knocked out of place.",
+      "audio": "videos/voyager-1-restart/scene-11.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 99,
+          "endMs": 153
+        },
+        {
+          "text": "culprit",
+          "startMs": 154,
+          "endMs": 592
+        },
+        {
+          "text": "state",
+          "startMs": 965,
+          "endMs": 1239
+        },
+        {
+          "text": "vectors",
+          "startMs": 1239,
+          "endMs": 1853
+        },
+        {
+          "text": "a",
+          "startMs": 1996,
+          "endMs": 2050
+        },
+        {
+          "text": "list",
+          "startMs": 2050,
+          "endMs": 2390
+        },
+        {
+          "text": "of",
+          "startMs": 2401,
+          "endMs": 2467
+        },
+        {
+          "text": "settings",
+          "startMs": 2478,
+          "endMs": 2939
+        },
+        {
+          "text": "inside",
+          "startMs": 2939,
+          "endMs": 3553
+        },
+        {
+          "text": "the",
+          "startMs": 3553,
+          "endMs": 3618
+        },
+        {
+          "text": "computer",
+          "startMs": 3618,
+          "endMs": 4090
+        },
+        {
+          "text": "knocked",
+          "startMs": 4342,
+          "endMs": 4594
+        },
+        {
+          "text": "out",
+          "startMs": 4594,
+          "endMs": 4671
+        },
+        {
+          "text": "of",
+          "startMs": 4671,
+          "endMs": 4715
+        },
+        {
+          "text": "place",
+          "startMs": 4715,
+          "endMs": 5219
+        }
+      ],
+      "durationMs": 5479
+    },
+    {
+      "type": "art",
+      "narration": "So engineers reset the computer and fixed the list. On December eighth, engineering data came back.",
+      "emphasis": [
+        "reset"
+      ],
+      "props": {
+        "art": "reset"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So engineers reset the computer and fixed the list. On December eighth, engineering data came back.",
+      "audio": "videos/voyager-1-restart/scene-12.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 230
+        },
+        {
+          "text": "engineers",
+          "startMs": 241,
+          "endMs": 669
+        },
+        {
+          "text": "reset",
+          "startMs": 669,
+          "endMs": 1031
+        },
+        {
+          "text": "the",
+          "startMs": 1042,
+          "endMs": 1107
+        },
+        {
+          "text": "computer",
+          "startMs": 1107,
+          "endMs": 1612
+        },
+        {
+          "text": "and",
+          "startMs": 1831,
+          "endMs": 1930
+        },
+        {
+          "text": "fixed",
+          "startMs": 1930,
+          "endMs": 2259
+        },
+        {
+          "text": "the",
+          "startMs": 2270,
+          "endMs": 2336
+        },
+        {
+          "text": "list",
+          "startMs": 2336,
+          "endMs": 2752
+        },
+        {
+          "text": "On",
+          "startMs": 3092,
+          "endMs": 3158
+        },
+        {
+          "text": "December",
+          "startMs": 3158,
+          "endMs": 3509
+        },
+        {
+          "text": "eighth",
+          "startMs": 3520,
+          "endMs": 3849
+        },
+        {
+          "text": "engineering",
+          "startMs": 4222,
+          "endMs": 4649
+        },
+        {
+          "text": "data",
+          "startMs": 4649,
+          "endMs": 4934
+        },
+        {
+          "text": "came",
+          "startMs": 5055,
+          "endMs": 5263
+        },
+        {
+          "text": "back",
+          "startMs": 5274,
+          "endMs": 5735
+        }
+      ],
+      "durationMs": 5995
+    },
+    {
+      "type": "art",
+      "narration": "Science data stays off until the team checks the computer's entire memory.",
+      "emphasis": [
+        "memory"
+      ],
+      "props": {
+        "art": "memory"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Science data stays off until the team checks the computer's entire memory.",
+      "audio": "videos/voyager-1-restart/scene-13.mp3",
+      "words": [
+        {
+          "text": "Science",
+          "startMs": 99,
+          "endMs": 439
+        },
+        {
+          "text": "data",
+          "startMs": 439,
+          "endMs": 636
+        },
+        {
+          "text": "stays",
+          "startMs": 636,
+          "endMs": 899
+        },
+        {
+          "text": "off",
+          "startMs": 899,
+          "endMs": 1250
+        },
+        {
+          "text": "until",
+          "startMs": 1349,
+          "endMs": 1546
+        },
+        {
+          "text": "the",
+          "startMs": 1546,
+          "endMs": 1623
+        },
+        {
+          "text": "team",
+          "startMs": 1634,
+          "endMs": 2018
+        },
+        {
+          "text": "checks",
+          "startMs": 2259,
+          "endMs": 2489
+        },
+        {
+          "text": "the",
+          "startMs": 2489,
+          "endMs": 2566
+        },
+        {
+          "text": "computer's",
+          "startMs": 2566,
+          "endMs": 3158
+        },
+        {
+          "text": "entire",
+          "startMs": 3257,
+          "endMs": 3684
+        },
+        {
+          "text": "memory",
+          "startMs": 3684,
+          "endMs": 4090
+        }
+      ],
+      "durationMs": 4350
+    },
+    {
+      "type": "art",
+      "narration": "So almost fifty years after launch, the oldest fix still works: turn it off and on again.",
+      "emphasis": [
+        "off",
+        "on"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So almost fifty years after launch, the oldest fix still works: turn it off and on again.",
+      "audio": "videos/voyager-1-restart/scene-14.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 219
+        },
+        {
+          "text": "almost",
+          "startMs": 230,
+          "endMs": 515
+        },
+        {
+          "text": "fifty",
+          "startMs": 515,
+          "endMs": 789
+        },
+        {
+          "text": "years",
+          "startMs": 789,
+          "endMs": 1009
+        },
+        {
+          "text": "after",
+          "startMs": 1009,
+          "endMs": 1228
+        },
+        {
+          "text": "launch",
+          "startMs": 1239,
+          "endMs": 1711
+        },
+        {
+          "text": "the",
+          "startMs": 1930,
+          "endMs": 2039
+        },
+        {
+          "text": "oldest",
+          "startMs": 2105,
+          "endMs": 2489
+        },
+        {
+          "text": "fix",
+          "startMs": 2489,
+          "endMs": 2961
+        },
+        {
+          "text": "still",
+          "startMs": 2972,
+          "endMs": 3289
+        },
+        {
+          "text": "works",
+          "startMs": 3289,
+          "endMs": 3761
+        },
+        {
+          "text": "turn",
+          "startMs": 3991,
+          "endMs": 4156
+        },
+        {
+          "text": "it",
+          "startMs": 4167,
+          "endMs": 4221
+        },
+        {
+          "text": "off",
+          "startMs": 4232,
+          "endMs": 4605
+        },
+        {
+          "text": "and",
+          "startMs": 4879,
+          "endMs": 4956
+        },
+        {
+          "text": "on",
+          "startMs": 4956,
+          "endMs": 5088
+        },
+        {
+          "text": "again",
+          "startMs": 5099,
+          "endMs": 5384
+        }
+      ],
+      "durationMs": 5644
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to someone who always asks, have you tried restarting it?",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to the 'have you tried restarting it?' friend"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to someone who always asks, have you tried restarting it?",
+      "audio": "videos/voyager-1-restart/scene-15.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 121,
+          "endMs": 537
+        },
+        {
+          "text": "and",
+          "startMs": 789,
+          "endMs": 1140
+        },
+        {
+          "text": "send",
+          "startMs": 1436,
+          "endMs": 1700
+        },
+        {
+          "text": "this",
+          "startMs": 1700,
+          "endMs": 1798
+        },
+        {
+          "text": "to",
+          "startMs": 1798,
+          "endMs": 1864
+        },
+        {
+          "text": "someone",
+          "startMs": 1864,
+          "endMs": 2149
+        },
+        {
+          "text": "who",
+          "startMs": 2149,
+          "endMs": 2314
+        },
+        {
+          "text": "always",
+          "startMs": 2325,
+          "endMs": 2697
+        },
+        {
+          "text": "asks",
+          "startMs": 2708,
+          "endMs": 3235
+        },
+        {
+          "text": "have",
+          "startMs": 3629,
+          "endMs": 3717
+        },
+        {
+          "text": "you",
+          "startMs": 3717,
+          "endMs": 3761
+        },
+        {
+          "text": "tried",
+          "startMs": 3772,
+          "endMs": 4024
+        },
+        {
+          "text": "restarting",
+          "startMs": 4035,
+          "endMs": 4463
+        },
+        {
+          "text": "it",
+          "startMs": 4474,
+          "endMs": 4605
+        }
+      ],
+      "durationMs": 4865
+    }
+  ]
+}
