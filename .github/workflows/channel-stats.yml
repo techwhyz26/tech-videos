@@ -12,7 +12,7 @@ permissions:
   contents: write   # save data/stats.json and the raised schedule
 
 concurrency:
-  group: pipeline
+  group: stats   # its own queue, so it never pushes a video job out of the shared "pipeline" queue
   cancel-in-progress: false
 
 jobs:
