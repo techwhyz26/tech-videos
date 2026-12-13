@@ -30,7 +30,7 @@ export const Captions: React.FC<{
   words: Word[];
   emphasis: string[];
   accent: string;
-  style?: 'pop' | 'box' | 'pill';
+  style?: 'pop' | 'box' | 'pill' | 'doc';
 }> = ({words, emphasis, accent, style = 'pop'}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -39,6 +39,7 @@ export const Captions: React.FC<{
   const emph = useMemo(() => new Set(emphasis.map(norm)), [emphasis]);
 
   if (!chunks.length) return null;
+  if (style === 'doc') return <DocWords words={words} emph={emph} accent={accent} ms={ms} />;
   let idx = chunks.findIndex((c) => ms < c[c.length - 1].endMs + 100);
   if (idx === -1) idx = chunks.length - 1;
   const chunk = chunks[idx];
@@ -100,6 +101,36 @@ export const Captions: React.FC<{
             }}
           >
             {w.text}
+          </span>
+        );
+      })}
+    </div>
+  );
+};
+
+/** Documentary captions: the word being spoken (two when they are short), big, centred, white;
+ *  emphasised words in the accent colour. */
+const DocWords: React.FC<{words: Word[]; emph: Set<string>; accent: string; ms: number}> = ({words, emph, accent, ms}) => {
+  let i = words.findIndex((w) => ms < w.endMs + 60);
+  if (i === -1) i = words.length - 1;
+  if (ms < words[0].startMs - 80) return null;
+  const pair = [words[i]];
+  const nxt = words[i + 1];
+  if (i % 2 === 0 && nxt && words[i].text.length + nxt.text.length <= 9 && !/[.,!?;:]$/.test(words[i].text)) pair.push(nxt);
+  const prv = words[i - 1];
+  if (i % 2 === 1 && prv && prv.text.length + words[i].text.length <= 9 && !/[.,!?;:]$/.test(prv.text)) pair.unshift(prv);
+  const t = interpolate(ms, [pair[0].startMs - 30, pair[0].startMs + 90], [0, 1], clamp);
+  return (
+    <div style={{position: 'absolute', top: 1440, left: 40, right: 40, display: 'flex', justifyContent: 'center',
+      columnGap: 22, flexWrap: 'wrap'}}>
+      {pair.map((w, k) => {
+        const strong = emph.has(norm(w.text));
+        return (
+          <span key={k} style={{fontFamily: strong ? display : body, fontWeight: strong ? 400 : 700,
+            fontSize: strong ? 112 : 84, color: strong ? accent : '#fff', textTransform: strong ? 'uppercase' : 'none',
+            lineHeight: 1.1, textShadow: '0 4px 18px rgba(0,0,0,0.95), 0 0 4px rgba(0,0,0,0.9)',
+            transform: `scale(${0.9 + t * 0.1})`, opacity: t, display: 'inline-block'}}>
+            {w.text.replace(/[.,;:]$/, '')}
           </span>
         );
       })}

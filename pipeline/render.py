@@ -39,7 +39,23 @@ def render_thumbnail(spec: dict, props_file: str | None = None) -> str:
     return out
 
 
+def add_credits(spec: dict) -> None:
+    """Append the credits that free licences (CC BY, CC BY-SA) require to the caption, once."""
+    path = VIDEOS / spec["slug"] / "media.json"
+    if not path.exists():
+        return
+    used = json.dumps(spec["scenes"]) + json.dumps(spec.get("thumbnail", {}))
+    items = [i for i in json.loads(path.read_text(encoding="utf-8")) if i["file"] in used and i.get("credit_needed")
+             and "wikimedia" in (i.get("source") or "")]
+    names = sorted({f"{(i.get('author') or 'Wikimedia Commons')[:40]} ({i['license']})" for i in items})
+    caption = spec.get("caption", spec["title"]).split("\n\nPhotos & footage:")[0]
+    if names:
+        caption += "\n\nPhotos & footage: " + "; ".join(names) + ", via Wikimedia Commons"
+    spec["caption"] = caption
+
+
 def render(spec: dict) -> str:
+    add_credits(spec)
     refresh_path()
     npx = shutil.which("npx")
     if not npx:
@@ -50,7 +66,7 @@ def render(spec: dict) -> str:
     props_file = write_render_spec(spec)
     result = subprocess.run(
         [npx, "remotion", "render", "src/index.ts", "Main", out,
-         f"--props={props_file}", "--log=warn"],
+         f"--props={props_file}", "--log=warn", "--crf=24"],  # smaller files: real footage is heavy
         cwd=ROOT,
     )
     if result.returncode != 0:

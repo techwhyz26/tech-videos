@@ -14,7 +14,7 @@ DATA = ROOT / "data"
 
 SCENE_TYPES = {
     "title", "crowd", "pills", "hub", "steps", "stat", "compare", "icon",
-    "words", "chart", "phone", "card", "grid", "image", "art",
+    "words", "chart", "phone", "card", "grid", "image", "art", "doc",
 }
 THEMES = {"violet", "ember", "matrix", "ocean", "gold", "crimson"}
 STATUSES = ["scripted", "voiced", "rendered", "approved", "published", "rejected"]
@@ -101,6 +101,13 @@ def validate(spec: dict) -> list[str]:
             errors.append(f"{where}: chart needs at least two props.points")
         if kind == "card" and not props.get("headline"):
             errors.append(f"{where}: card needs props.headline")
+        if kind == "doc":
+            for shot in props.get("shots") or []:
+                src = shot.get("src")
+                if src and not src.startswith("http") and not (ROOT / "public" / src).exists():
+                    errors.append(f"{where}: missing media file {src}")
+            if not props.get("shots"):
+                errors.append(f"{where}: a doc scene needs props.shots")
         if kind == "art" and not props.get("svg"):
             name = props.get("art")
             if not name:

@@ -15,7 +15,8 @@ export type SceneType =
   | 'card'
   | 'grid'
   | 'image'
-  | 'art';
+  | 'art'
+  | 'doc';
 
 export type Scene = {
   type: SceneType;
@@ -40,6 +41,8 @@ export type Spec = {
   theme?: string;
   brand?: {name?: string};
   caption?: string;
+  /** "doc": documentary look (real footage, hard cuts, one-word captions); default: drawn scenes. */
+  style?: string;
   scenes: Scene[];
 };
 

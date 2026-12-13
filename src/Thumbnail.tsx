@@ -1,5 +1,5 @@
 import React, {useLayoutEffect, useRef} from 'react';
-import {AbsoluteFill} from 'remotion';
+import {AbsoluteFill, Img, staticFile} from 'remotion';
 import type {Spec} from './types';
 import {pickTheme} from './theme';
 import {Background} from './components/Background';
@@ -64,7 +64,14 @@ export const Thumbnail: React.FC<Spec> = (spec) => {
   return (
     <AbsoluteFill style={{...vars, fontFamily: theme.body, color: '#fff', backgroundColor: theme.bg}}>
       <Background theme={theme} />
-      {svgMarkup ? (
+      {thumb.src ? (
+        <>
+          <Img src={/^https?:/.test(thumb.src) ? thumb.src : staticFile(thumb.src)}
+            style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover',
+              objectPosition: thumb.focus ?? '50% 30%', filter: 'contrast(1.1) saturate(0.9)'}} />
+          <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.75) 35%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.5) 100%)'}} />
+        </>
+      ) : svgMarkup ? (
         <svg
           ref={ref}
           viewBox="0 0 1000 1000"
@@ -73,7 +80,7 @@ export const Thumbnail: React.FC<Spec> = (spec) => {
         />
       ) : null}
       {/* Darken behind the headline so it reads over any drawing. */}
-      <AbsoluteFill
+      <AbsoluteFill hidden={!!thumb.src}
         style={{background: `linear-gradient(180deg, ${theme.bg} 0%, ${theme.bg}ee 30%, ${theme.bg}00 48%)`}}
       />
       <div

@@ -20,6 +20,7 @@ import {CardScene} from './scenes/CardScene';
 import {GridScene} from './scenes/GridScene';
 import {ImageScene} from './scenes/ImageScene';
 import {ArtScene} from './scenes/ArtScene';
+import {DocScene} from './scenes/DocScene';
 
 const SCENES: Record<SceneType, React.FC<SceneProps>> = {
   title: TitleScene,
@@ -37,6 +38,7 @@ const SCENES: Record<SceneType, React.FC<SceneProps>> = {
   grid: GridScene,
   image: ImageScene,
   art: ArtScene,
+  doc: DocScene,
 };
 
 /** Entrance (rotates between fade, rise and zoom), slow camera push, and exit fade for one scene. */
@@ -61,6 +63,7 @@ const Shell: React.FC<{frames: number; index: number; children: React.ReactNode}
 };
 
 export const Video: React.FC<Spec> = (spec) => {
+  if (spec.style === 'doc') return <DocVideo {...spec} />;
   const timeline = resolveTimeline(spec);
   const theme = pickTheme(spec.theme, spec.slug);
   const vars = {
@@ -86,6 +89,35 @@ export const Video: React.FC<Spec> = (spec) => {
               </Shell>
               <Captions words={s.words} emphasis={s.emphasis ?? []} accent={theme.accent} style={theme.caption} />
             </AbsoluteFill>
+            {s.audio ? <Audio src={staticFile(s.audio)} /> : null}
+          </Sequence>
+        );
+      })}
+      {spec.brand?.name ? <Brand name={spec.brand.name} /> : null}
+      <Progress accent={theme.accent} />
+    </AbsoluteFill>
+  );
+};
+
+/** Documentary look: real footage with hard cuts, one or two words of caption at a time. */
+const DocVideo: React.FC<Spec> = (spec) => {
+  const timeline = resolveTimeline(spec);
+  const theme = pickTheme(spec.theme, spec.slug);
+  const vars = {
+    '--body': theme.body,
+    '--display': theme.display,
+    '--bg': '#000',
+    '--accent': theme.accent,
+    '--accent2': theme.accent2,
+  } as React.CSSProperties;
+  return (
+    <AbsoluteFill style={{...vars, fontFamily: theme.body, color: '#fff', backgroundColor: '#000'}}>
+      {timeline.map((s, i) => {
+        const Comp = SCENES[s.type] ?? DocScene;
+        return (
+          <Sequence key={i} from={s.from} durationInFrames={s.frames}>
+            <Comp props={s.props ?? {}} accent={theme.accent} frames={s.frames} />
+            <Captions words={s.words} emphasis={s.emphasis ?? []} accent={theme.accent} style="doc" />
             {s.audio ? <Audio src={staticFile(s.audio)} /> : null}
           </Sequence>
         );
