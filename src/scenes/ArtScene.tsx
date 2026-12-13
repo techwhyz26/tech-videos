@@ -3,7 +3,7 @@ import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
 import type {SceneProps} from '../types';
 
 // Classes every illustration can use so it follows the video's theme.
-const STYLE = `<style>
+export const ART_STYLE = `<style>
   .fa{fill:var(--accent)} .sa{stroke:var(--accent)}
   .fa2{fill:var(--accent2)} .sa2{stroke:var(--accent2)}
   .fb{fill:var(--bg)} .sb{stroke:var(--bg)}
@@ -47,7 +47,7 @@ export const ArtScene: React.FC<SceneProps> = ({props}) => {
         ref={ref}
         viewBox="0 0 1000 1000"
         style={{position: 'absolute', left: 40, top: 520, width: 1000, height: 1000, overflow: 'visible'}}
-        dangerouslySetInnerHTML={{__html: STYLE + String(props.svg ?? '')}}
+        dangerouslySetInnerHTML={{__html: ART_STYLE + String(props.svg ?? '')}}
       />
     </AbsoluteFill>
   );

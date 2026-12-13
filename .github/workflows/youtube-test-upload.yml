@@ -33,6 +33,7 @@ jobs:
       - name: Upload privately
         run: |
           gh release download "video-$SLUG" --pattern "$SLUG.mp4" --dir output --clobber
+          gh release download "video-$SLUG" --pattern "$SLUG.jpg" --dir output --clobber || echo "(no thumbnail)"
           python - <<'EOF'
           import os
           from pathlib import Path
@@ -41,6 +42,7 @@ jobs:
           spec = common.load_spec(slug)
           title, description, tags = publish.youtube_fields(spec)
           print("Channel:", youtube.channel())
-          link = youtube.upload_short(Path("output") / f"{slug}.mp4", title, description, tags, private=True)
+          link = youtube.upload_short(Path("output") / f"{slug}.mp4", title, description, tags, private=True,
+                                      thumbnail=Path("output") / f"{slug}.jpg")
           print("Uploaded (private):", link)
           EOF

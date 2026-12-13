@@ -158,6 +158,9 @@ def _fetch_video(slug: str) -> Path:
         common.OUTPUT.mkdir(exist_ok=True)
         subprocess.run(["gh", "release", "download", f"video-{slug}", "--pattern", f"{slug}.mp4",
                         "--dir", str(common.OUTPUT), "--clobber"], check=True)
+    if not video.with_suffix(".jpg").exists():  # the thumbnail; older videos have none
+        subprocess.run(["gh", "release", "download", f"video-{slug}", "--pattern", f"{slug}.jpg",
+                        "--dir", str(common.OUTPUT), "--clobber"], capture_output=True)
     return video
 
 
@@ -287,6 +290,13 @@ def cmd_send_review(args: argparse.Namespace) -> None:
     print("Sent to Telegram for review.")
 
 
+def cmd_thumbnail(args: argparse.Namespace) -> None:
+    """(Re)make output/<slug>.jpg, the cover image for Instagram and YouTube."""
+    from pipeline import render as renderer
+    out = renderer.render_thumbnail(common.load_spec(args.slug))
+    print(f"Thumbnail: {out}")
+
+
 def cmd_frames(args: argparse.Namespace) -> None:
     """Contact sheet with one frame from each scene (75% of the way in) to check a render by eye."""
     common.refresh_path()
@@ -358,6 +368,9 @@ def main() -> None:
     auto.add_argument("--no-review", action="store_true", help="do not send to Telegram")
     auto.set_defaults(fn=cmd_auto)
     sub.add_parser("review", help="act on Approve / Reject taps in Telegram").set_defaults(fn=cmd_review)
+    th = sub.add_parser("thumbnail", help="(re)make the cover image of a video")
+    th.add_argument("slug")
+    th.set_defaults(fn=cmd_thumbnail)
     fr = sub.add_parser("frames", help="contact sheet of one frame per scene, to check a render")
     fr.add_argument("slug")
     fr.set_defaults(fn=cmd_frames)

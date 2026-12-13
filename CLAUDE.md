@@ -57,6 +57,10 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
    `public/videos/microwave-wifi/spec.json` but leave out `audio`, `words`, `durationMs` and `posts`. Set
    `"status": "scripted"`, `"brand": {"name": "TechWhyz"}`, a `caption` with 4-6 hashtags, and for news a
    `"source": {"title": ..., "link": ...}`. Scenes use `{"type": "art", "props": {"art": "<name>"}}`.
+   Add a cover: `"thumbnail": {"text": "<2-6 punchy words>", "highlight": ["<word>"], "art": "<drawing name>"}`.
+   The text is a short hook, not the full title (e.g. "GTA 6 PC ISN'T REAL"), and the art is the drawing
+   that shows the subject best. The build renders it to `output/<slug>.jpg`, which becomes the Instagram
+   cover and the YouTube thumbnail.
 5. **Build**: `python run.py build <slug>` (voice + render, several minutes).
 6. **Check by eye**: `python run.py frames <slug>`, then open the contact sheet PNG it prints. Look at
    every scene for:
@@ -66,6 +70,10 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
    - empty or near-empty scenes
    - a drawing that does not show what its sentence says
    - anything that looks like a template rather than the real thing
+
+   Also open `output/<slug>.jpg` (the cover): the headline must be readable at phone-grid size and the
+   drawing must show the subject. To change only the cover, edit `thumbnail` in the spec and run
+   `python run.py thumbnail <slug>`.
 
    Fix the art script, rerun it, and build again. Do at most two fix rounds.
 7. **Finish**: write `output/last.json` as `{"slug": "<slug>", "title": "<title>"}`. The workflow then

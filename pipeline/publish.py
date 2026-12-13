@@ -131,6 +131,11 @@ def _upload_post(video: Path, spec: dict, key: str, when: dt.datetime | None = N
     return results
 
 
+def thumb_url(slug: str) -> str:
+    """Public link to the video's cover image on its GitHub release (made by render_thumbnail)."""
+    return video_url(slug)[:-4] + ".jpg"
+
+
 def video_url(slug: str) -> str:
     """Public link to the rendered video: the GitHub release asset (the repository must be public)."""
     repo = os.environ.get("GITHUB_REPOSITORY") or config().get("automation", {}).get("repo", "techwhyz26/tech-videos")
@@ -171,7 +176,8 @@ def _youtube_upload(video: Path, spec: dict, when: dt.datetime | None) -> str:
     title, description, tags = youtube_fields(spec)
     try:
         link = youtube.upload_short(video, title, description, tags,
-                                    publish_at=when if audited else None, private=not audited)
+                                    publish_at=when if audited else None, private=not audited,
+                                    thumbnail=video.with_suffix(".jpg"))
     except (youtube.YouTubeError, httpx.HTTPError) as err:
         return f"FAILED: {err}"
     if not audited:
@@ -220,7 +226,8 @@ def publish(spec: dict, video: Path | None = None, now: bool = False,
             results["instagram"] = "queued"
         else:
             try:
-                results["instagram"] = instagram.publish_reel(video_url(spec["slug"]), spec.get("caption", spec["title"]))
+                results["instagram"] = instagram.publish_reel(video_url(spec["slug"]), spec.get("caption", spec["title"]),
+                                             cover_url=thumb_url(spec["slug"]))
                 spec["instagram_at"] = dt.datetime.now(dt.timezone.utc).isoformat()
             except instagram.InstagramError as err:
                 results["instagram"] = f"FAILED: {err}"
@@ -288,7 +295,8 @@ def post_due(now: dt.datetime | None = None) -> list[tuple[dict, str]]:
     spec = min(waiting, key=lambda sp: dt.datetime.fromisoformat(sp["scheduled_for"]) if sp.get("scheduled_for") else far_past)
     posts = spec["posts"]
     try:
-        result = instagram.publish_reel(video_url(spec["slug"]), spec.get("caption", spec["title"]))
+        result = instagram.publish_reel(video_url(spec["slug"]), spec.get("caption", spec["title"]),
+                                             cover_url=thumb_url(spec["slug"]))
         spec["instagram_at"] = now.isoformat()
     except instagram.InstagramError as err:
         result = f"FAILED: {err}"

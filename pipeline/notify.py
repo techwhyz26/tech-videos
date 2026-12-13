@@ -70,6 +70,11 @@ def send_for_review(spec: dict, video: Path) -> int:
     ]]}
     if video.stat().st_size > 49 * 1024 * 1024:  # bots can upload at most 50 MB
         raise SystemExit(f"{video.name} is over Telegram's 50 MB limit.")
+    thumb = video.with_suffix(".jpg")
+    if thumb.exists():  # show the cover first, so it can be judged too
+        with thumb.open("rb") as f:
+            _call("sendPhoto", timeout=120, files={"photo": (thumb.name, f, "image/jpeg")},
+                  chat_id=_chat(), caption=f"Thumbnail: {spec['title']}"[:1024])
     with video.open("rb") as f:
         msg = _call("sendVideo", timeout=300, files={"video": (video.name, f, "video/mp4")},
                     chat_id=_chat(), caption=caption[:1024], reply_markup=buttons,

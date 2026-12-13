@@ -21,6 +21,24 @@ def write_render_spec(spec: dict) -> str:
     return f"public/videos/{slug}/spec.render.json"
 
 
+def render_thumbnail(spec: dict, props_file: str | None = None) -> str:
+    """Render output/<slug>.jpg, the cover image for Instagram and YouTube (src/Thumbnail.tsx)."""
+    refresh_path()
+    npx = shutil.which("npx")
+    if not npx:
+        raise SystemExit("Node.js was not found. Install it, then open a new terminal.")
+    OUTPUT.mkdir(exist_ok=True)
+    out = f"output/{spec['slug']}.jpg"
+    result = subprocess.run(
+        [npx, "remotion", "still", "src/index.ts", "Thumbnail", out,
+         f"--props={props_file or write_render_spec(spec)}", "--image-format=jpeg", "--jpeg-quality=88", "--log=warn"],
+        cwd=ROOT,
+    )
+    if result.returncode != 0:
+        raise SystemExit("Thumbnail render failed, see the messages above.")
+    return out
+
+
 def render(spec: dict) -> str:
     refresh_path()
     npx = shutil.which("npx")
@@ -38,6 +56,7 @@ def render(spec: dict) -> str:
     if result.returncode != 0:
         raise SystemExit("Render failed, see the messages above.")
     (OUTPUT / f"{slug}.txt").write_text(spec.get("caption", spec["title"]), encoding="utf-8")
+    render_thumbnail(spec, props_file)
     spec["status"] = "rendered"
     save_spec(spec)
     return out

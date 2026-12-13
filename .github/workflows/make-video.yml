@@ -136,7 +136,10 @@ jobs:
           git push
 
       - name: Store the video as a release
-        run: gh release create "video-$SLUG" "output/$SLUG.mp4" "output/$SLUG.txt" --title "$SLUG" --notes-file "output/$SLUG.txt"
+        run: |
+          FILES="output/$SLUG.mp4 output/$SLUG.txt"
+          if [ -f "output/$SLUG.jpg" ]; then FILES="$FILES output/$SLUG.jpg"; fi
+          gh release create "video-$SLUG" $FILES --title "$SLUG" --notes-file "output/$SLUG.txt"
 
       - name: Send it to Telegram for review
         run: python run.py send-review "$SLUG"
@@ -148,6 +151,7 @@ jobs:
           name: unsaved-video
           path: |
             output/*.mp4
+            output/*.jpg
             output/*.txt
             output/last.json
             public/videos

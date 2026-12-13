@@ -112,8 +112,17 @@ def me() -> dict:
     return {"user_id": uid, "username": body.get("username", "")}
 
 
-def publish_reel(video_url: str, caption: str, wait_minutes: int = 15) -> str:
-    """Post a Reel (also shown in the feed) and return its link."""
+def _final_url(url: str) -> str | None:
+    """Follow a GitHub release link to its temporary storage address; None if it does not exist."""
+    try:
+        with httpx.stream("GET", url, follow_redirects=True, timeout=60) as r:
+            return str(r.url) if r.status_code == 200 else None
+    except httpx.HTTPError:
+        return None
+
+
+def publish_reel(video_url: str, caption: str, wait_minutes: int = 15, cover_url: str | None = None) -> str:
+    """Post a Reel (also shown in the feed) and return its link. `cover_url`: a JPEG shown as its cover."""
     user = _user_id()
     # GitHub release links redirect to a temporary storage address (valid about an hour); give Instagram
     # that final address so it does not have to follow the redirect itself.
@@ -123,8 +132,12 @@ def publish_reel(video_url: str, caption: str, wait_minutes: int = 15) -> str:
                 video_url = str(r.url)
     except httpx.HTTPError:
         pass
+    extra = {}
+    cover = _final_url(cover_url) if cover_url else None
+    if cover:
+        extra["cover_url"] = cover
     container = _call("POST", f"{user}/media", media_type="REELS", video_url=video_url,
-                      caption=caption[:2200], share_to_feed="true")["id"]
+                      caption=caption[:2200], share_to_feed="true", **extra)["id"]
     status = ""
     for _ in range(wait_minutes * 2):  # Instagram fetches and processes the video first
         time.sleep(30)

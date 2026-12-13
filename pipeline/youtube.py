@@ -63,7 +63,8 @@ def channel() -> dict:
 
 
 def upload_short(video: Path, title: str, description: str, tags: list[str],
-                 publish_at: dt.datetime | None = None, private: bool = False) -> str:
+                 publish_at: dt.datetime | None = None, private: bool = False,
+                 thumbnail: Path | None = None) -> str:
     """Upload a Short. With `publish_at` it stays private until then and YouTube makes it public by
     itself. Returns the video's link."""
     status: dict = {"selfDeclaredMadeForKids": False, "embeddable": True}
@@ -98,7 +99,23 @@ def upload_short(video: Path, title: str, description: str, tags: list[str],
             time.sleep(10 * (attempt + 1))
     if r.status_code >= 400:
         raise YouTubeError(f"YouTube upload failed ({r.status_code}): {_reason(r)}")
-    return f"https://www.youtube.com/shorts/{r.json()['id']}"
+    video_id = r.json()["id"]
+    if thumbnail and thumbnail.exists():
+        problem = set_thumbnail(video_id, thumbnail)
+        if problem:
+            print(f"  YouTube kept its own thumbnail ({problem})")
+    return f"https://www.youtube.com/shorts/{video_id}"
+
+
+THUMB_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
+
+
+def set_thumbnail(video_id: str, image: Path) -> str | None:
+    """Give a video its custom thumbnail (JPEG, at most 2 MB). Returns None when it worked, otherwise
+    the reason. YouTube allows custom thumbnails only on channels verified by phone."""
+    r = httpx.post(THUMB_URL, params={"videoId": video_id}, content=image.read_bytes(), timeout=120,
+                   headers={"Authorization": f"Bearer {access_token()}", "Content-Type": "image/jpeg"})
+    return None if r.status_code < 400 else f"{r.status_code}: {_reason(r)}"
 
 
 def _reason(r: httpx.Response) -> str:
