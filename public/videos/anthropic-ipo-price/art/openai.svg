@@ -1,0 +1,23 @@
+<defs>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a56"/><stop offset="1" stop-color="#1e1e25"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f8"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#050507"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e5da"/></linearGradient>
+</defs><g transform="translate(560 140) scale(0.55)"><ellipse cx="380.0" cy="592" rx="240" ry="18" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<rect x="350.0" y="460" width="60" height="100" fill="url(#metal)"/>
+<rect x="230.0" y="560" width="300" height="26" rx="13" fill="url(#metal)" stroke="#fff" stroke-opacity="0.2" stroke-width="2"/>
+<rect x="0" y="0" width="760" height="470" rx="30" fill="url(#metal)" stroke="#fff" stroke-opacity="0.3" stroke-width="4"/>
+<rect x="22" y="22" width="716" height="426" rx="16" fill="url(#screen)"/>
+<rect x="30" y="28" width="700" height="8" rx="4" fill="#fff" opacity="0.08"/>
+<text x="60" y="112" font-size="70" class="display fa"></text>
+<text x="62" y="150" font-size="28" fill="#fff" opacity="0.55"></text>
+<text x="700" y="118" font-size="78" text-anchor="end" class="display fa2">NEXT</text>
+<line x1="50" y1="180" x2="710" y2="180" stroke="#fff" stroke-opacity="0.08" stroke-width="2"/><line x1="50" y1="230" x2="710" y2="230" stroke="#fff" stroke-opacity="0.08" stroke-width="2"/><line x1="50" y1="280" x2="710" y2="280" stroke="#fff" stroke-opacity="0.08" stroke-width="2"/><line x1="50" y1="330" x2="710" y2="330" stroke="#fff" stroke-opacity="0.08" stroke-width="2"/><line x1="50" y1="380" x2="710" y2="380" stroke="#fff" stroke-opacity="0.08" stroke-width="2"/><line x1="50" y1="430" x2="710" y2="430" stroke="#fff" stroke-opacity="0.08" stroke-width="2"/><text x="380" y="420" font-size="260" text-anchor="middle" class="display fa2">?<animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/></text>
+<circle cx="710" cy="426" r="7" class="fa"><animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/></circle></g>
+<ellipse cx="290" cy="790" rx="230" ry="20" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" begin="0s" dur="3.4s" repeatCount="indefinite"/><g transform="translate(290 490)"><rect x="-210" y="-290" width="420" height="560" rx="16" fill="url(#paper)"/><text x="0" y="-220" font-size="54" font-weight="700" text-anchor="middle" style="fill:#0a0a0a">OpenAI</text><text x="0" y="-168" font-size="30" text-anchor="middle" style="fill:#666">IPO filing</text><rect x="-170" y="-120" width="340" height="14" rx="7" fill="#c9c3b3"/><rect x="-170" y="-76" width="280" height="14" rx="7" fill="#c9c3b3"/><rect x="-170" y="-32" width="220" height="14" rx="7" fill="#c9c3b3"/><rect x="-170" y="12" width="340" height="14" rx="7" fill="#c9c3b3"/><rect x="-170" y="56" width="280" height="14" rx="7" fill="#c9c3b3"/><rect x="-170" y="100" width="220" height="14" rx="7" fill="#c9c3b3"/><rect x="-170" y="144" width="340" height="14" rx="7" fill="#c9c3b3"/></g></g>
+<g transform="translate(300 560)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.9s" dur="0.1s" fill="freeze"/>
+<animateTransform attributeName="transform" type="scale" values="2.2;0.92;1" keyTimes="0;0.7;1" begin="0.9s" dur="0.35s" fill="freeze"/><g transform="rotate(-14)"><rect x="-170" y="-60" width="340" height="120" rx="14" fill="none" style="stroke:#ff4d4d" stroke-width="10"/><text x="0" y="24" font-size="48" font-weight="700" text-anchor="middle" style="fill:#ff4d4d">CONFIDENTIAL</text></g></g></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.7s" dur="0.35s" fill="freeze"/><text x="500" y="900" font-size="50" text-anchor="middle" class="fa2">Debut likely in 2027</text></g>
