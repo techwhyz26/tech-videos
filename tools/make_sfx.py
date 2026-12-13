@@ -92,6 +92,51 @@ def riser(sec=1.6):
     return stereo(norm(x + tone, 0.6))
 
 
+def reverb(x: np.ndarray, sec=1.2, wet=0.35) -> np.ndarray:
+    """Cheap hall reverb: convolve with decaying, darkened noise."""
+    k = t(sec)
+    ir = lowpass(rng.standard_normal(len(k)), 3500) * np.exp(-k * 5.5)
+    ir /= np.abs(ir).sum() / 6
+    y = np.convolve(x, ir)[: len(x) + len(k)]
+    out = np.zeros(len(y))
+    out[: len(x)] += x
+    return out + wet * y
+
+
+def bandpass(x, lo, hi):
+    return lowpass(x, hi) - lowpass(x, lo)
+
+
+def swish(sec=0.38, seed=0, pan=(-0.6, 0.6)):
+    """Soft, airy transition swish: band-limited air that rises and falls, with a short reverb tail."""
+    r = np.random.default_rng(100 + seed)
+    n = t(sec)
+    env = np.sin(np.pi * (n / sec) ** 0.55) ** 3
+    centre = 900 + 2600 * np.sin(np.pi * (n / sec) ** 0.8) ** 2
+    air = bandpass(r.standard_normal(len(n)), centre * 0.5, centre * 1.6) * env
+    x = reverb(air, 0.6, 0.25)
+    p = np.linspace(pan[0], pan[1], len(x))
+    return stereo(norm(x, 0.5), p)
+
+
+def sub(sec=2.2):
+    """Cinematic sub drop for a big number: low sine sweep, soft transient, long hall tail."""
+    n = t(sec)
+    f = 70 * np.exp(-n * 3) + 34
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-n * 2.2)
+    air = lowpass(rng.standard_normal(len(n)), 1800) * np.exp(-n * 14) * 0.25
+    x = reverb(body + air, 1.6, 0.3)[: len(n)]
+    return stereo(norm(x, 0.9))
+
+
+def paper(sec=0.5):
+    """A sheet of paper sliding onto a desk, for headline cards."""
+    n = t(sec)
+    env = np.minimum(1, n / 0.05) * np.exp(-n * 7)
+    x = bandpass(rng.standard_normal(len(n)), 1500, 7000) * env * (0.7 + 0.3 * np.sin(2 * np.pi * 35 * n))
+    return stereo(norm(reverb(x, 0.4, 0.15)[: len(n)], 0.45))
+
+
 def music(sec=95.0, bpm=96):
     """A dark, steady documentary bed: low drone chords, soft kick, ticking hats, slow pad swell."""
     n = t(sec)
@@ -127,8 +172,13 @@ def music(sec=95.0, bpm=96):
 
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
+    only = set(__import__("sys").argv[1:])
     for name, fn in [("whoosh", whoosh), ("impact", impact), ("pop", pop), ("typing", typing),
-                     ("glitch", glitch), ("riser", riser), ("music", music)]:
+                     ("glitch", glitch), ("riser", riser), ("music", music),
+                     ("swish1", lambda: swish(0.36, 1, (-0.6, 0.6))), ("swish2", lambda: swish(0.42, 2, (0.6, -0.6))),
+                     ("swish3", lambda: swish(0.32, 3, (-0.2, 0.3))), ("sub", sub), ("paper", paper)]:
+        if only and name not in only:
+            continue
         sf.write(OUT / f"{name}.wav", fn(), SR)
         print("wrote", OUT / f"{name}.wav")
 

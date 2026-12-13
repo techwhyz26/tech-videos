@@ -7,6 +7,11 @@
     python tools/media.py url    <slug> <direct-file-url> [name]    a file you found yourself, e.g. a company
                                                                      press kit's photos or B-roll
     python tools/media.py file   <slug> <path> [name]                a clip from the channel owner's clips/ folder
+    python tools/media.py find   <slug> "<search>" [-n 6]           list online videos (id, length, channel, title)
+    python tools/media.py peek   <slug> <video id or url>            contact sheet of a video (1 frame / 10 s)
+                                                                     so you can pick the right moments
+    python tools/media.py clip   <slug> <video id or url> <start> <end> [name]
+                                                                     download only that part (seconds), muted
 
 Everything goes to public/videos/<slug>/media/. Each download is listed in public/videos/<slug>/media.json
 with its source page, author and licence; the build adds the credits that need it to the caption.
@@ -193,6 +198,47 @@ def from_file(slug: str, path: str, name: str | None) -> None:
                              "license": "supplied by the channel owner", "credit_needed": False})
 
 
+def _yt(url_or_id: str) -> str:
+    return url_or_id if url_or_id.startswith("http") else f"https://www.youtube.com/watch?v={url_or_id}"
+
+
+def find(query: str, n: int) -> None:
+    subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "--print",
+                    "%(id)s | %(duration)ss | %(channel)s | %(title)s", f"ytsearch{n}:{query}"])
+
+
+def peek(slug: str, url: str) -> None:
+    """Low-res copy of the whole video turned into a numbered contact sheet (one frame every 10 s)."""
+    tmp = media_dir(slug).parent / "peek"
+    tmp.mkdir(exist_ok=True)
+    low = tmp / "low.mp4"
+    subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings", "-f", "wv*[height>=240][ext=mp4]/wv*[height>=240]/worst",
+                    "-o", str(low), "--force-overwrites", _yt(url)], check=True)
+    sheet = tmp / f"{re.sub(r'[^A-Za-z0-9_-]', '', url)[-11:]}.png"
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(low)],
+                               capture_output=True, text=True).stdout.strip() or 60)
+    step = max(2, round(dur / 48))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(low), "-vf",
+                    f"fps=1/{step},scale=240:-2,tile=8x6", "-frames:v", "1", str(sheet)], check=True)
+    low.unlink(missing_ok=True)
+    print(f"Contact sheet: {sheet}  (left to right, top to bottom: frame k is at k*{step} s, starting at 0)")
+
+
+def clip(slug: str, url: str, start: float, end: float, name: str | None) -> None:
+    out = media_dir(slug) / _name(name or f"clip-{url[-11:]}-{int(start)}", ".mp4")
+    raw = out.with_suffix(".raw.mp4")
+    subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings",
+                    "-f", "bv*[height<=1080][ext=mp4]/bv*[height<=1080]/best",
+                    "--download-sections", f"*{start}-{end}", "--force-keyframes-at-cuts",
+                    "-o", str(raw), "--force-overwrites", _yt(url)], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-an", "-vf", "scale=-2:1080",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+                    "-movflags", "+faststart", str(out)], check=True)
+    raw.unlink(missing_ok=True)
+    _done(slug, out, "video", {"title": name or url, "source": _yt(url), "author": "", "license": "news clip (short excerpt)",
+                               "credit_needed": False})
+
+
 def main() -> None:
     a = sys.argv[1:]
     if len(a) < 3:
@@ -210,6 +256,12 @@ def main() -> None:
         from_url(slug, what, extra)
     elif cmd == "file":
         from_file(slug, what, extra)
+    elif cmd == "find":
+        find(what, n)
+    elif cmd == "peek":
+        peek(slug, what)
+    elif cmd == "clip":
+        clip(slug, what, float(a[3]), float(a[4]), a[5] if len(a) > 5 else None)
     else:
         sys.exit(__doc__)
 

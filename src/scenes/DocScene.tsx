@@ -23,10 +23,10 @@ const Overlay: React.FC<{s: any}> = ({s}) => {
   const punch = interpolate(f, [0, 5], [1.5, 1], clamp);
   const text: string = s.text;
   const longest = Math.max(...text.split(/\s+/).map((w) => w.length));
-  const size = Math.min(230, Math.floor(1650 / Math.max(4, longest)), text.length > 14 ? 150 : 230);
+  const size = Math.min(230, Math.floor(1250 / Math.max(4, longest)), text.length > 14 ? 150 : 230);
   return (
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column',
-      background: 'radial-gradient(900px 600px at 50% 50%, rgba(0,0,0,0.55), transparent 75%)'}}>
+      background: 'radial-gradient(900px 600px at 50% 50%, rgba(0,0,0,0.62), transparent 78%)'}}>
       <div style={{fontFamily: 'var(--display)', fontSize: size, lineHeight: 0.95, color: s.color ?? '#fff', textAlign: 'center',
         textTransform: 'uppercase', padding: '0 50px', transform: `scale(${punch})`, textShadow: '0 8px 40px rgba(0,0,0,0.9)'}}>{text}</div>
       {s.sub ? <div style={{marginTop: 26, fontSize: 48, fontWeight: 700, color: 'var(--accent)', letterSpacing: 3,
@@ -188,9 +188,20 @@ const shotStarts = (shots: any[], frames: number, words: {text: string; startMs:
 const kindOf = (s: any) => s.kind ?? (s.src && /\.(mp4|webm|mov)$/i.test(s.src) ? 'video' : s.src ? 'photo' : 'word');
 
 const transitionOf = (s: any, k: number) =>
-  s.transition ?? (kindOf(s) === 'word' ? (k % 2 ? 'glitch' : 'zoom') : kindOf(s) === 'headline' ? 'slide' : k % 3 === 0 ? 'zoom' : 'whip');
+  s.transition ?? (kindOf(s) === 'word' ? 'zoom' : kindOf(s) === 'headline' ? 'slide' : k % 2 === 0 ? 'zoom' : 'whip');
 
-const SFX: Record<string, string> = {whip: 'sfx/whoosh.wav', slide: 'sfx/whoosh.wav', zoom: 'sfx/whoosh.wav', glitch: 'sfx/glitch.wav'};
+/** Sounds for one shot: a soft swish on every cut (three variants so it never repeats), a sub drop on the
+ * scene's first big number or punch word, paper for headline and card shots. */
+const sounds = (shots: any[], k: number, seed: number) => {
+  const out: [string, number][] = [];
+  if (k > 0) out.push([`sfx/swish${((k + seed) % 3) + 1}.wav`, 0.24]);
+  const s = shots[k];
+  const kind = kindOf(s);
+  const firstNumber = shots.findIndex((x) => x.text && /\d/.test(x.text));
+  if (s.hit ?? (kind === 'word' || firstNumber === k)) out.push(['sfx/sub.wav', 0.55]);
+  if (kind === 'headline' || kind === 'card') out.push(['sfx/paper.wav', 0.4]);
+  return out;
+};
 
 export const DocScene: React.FC<SceneProps> = ({props, frames, words}) => {
   const f = useCurrentFrame();
@@ -226,8 +237,6 @@ export const DocScene: React.FC<SceneProps> = ({props, frames, words}) => {
       curStyle = {opacity: p};
     }
   }
-  const kind = kindOf(shots[i]);
-  const hit = kind === 'word' || shots[i].text ? 'sfx/impact.wav' : kind === 'headline' ? 'sfx/typing.wav' : kind === 'card' ? 'sfx/pop.wav' : null;
   return (
     <AbsoluteFill style={{backgroundColor: '#000', overflow: 'hidden'}}>
       {inTrans ? (
@@ -240,16 +249,10 @@ export const DocScene: React.FC<SceneProps> = ({props, frames, words}) => {
       </AbsoluteFill>
       <FilmLook cut={starts[i]} />
       {starts.map((st, k) => (
-        <Sequence key={k} from={st} durationInFrames={45} layout="none">
-          {k > 0 || props.first_sound ? <Audio src={staticFile(SFX[transitionOf(shots[k], k)] ?? 'sfx/whoosh.wav')} volume={0.32} /> : null}
-          {(() => {
-            const kk = kindOf(shots[k]);
-            const h = kk === 'word' || shots[k].text ? 'sfx/impact.wav' : kk === 'headline' ? 'sfx/typing.wav' : kk === 'card' ? 'sfx/pop.wav' : null;
-            return h ? <Audio src={staticFile(h)} volume={h.includes('impact') ? 0.45 : 0.4} /> : null;
-          })()}
+        <Sequence key={k} from={Math.max(0, st - 4)} durationInFrames={75} layout="none">
+          {sounds(shots, k, frames).map(([src, v], j) => <Audio key={j} src={staticFile(src)} volume={v} />)}
         </Sequence>
       ))}
-      {hit ? null : null}
     </AbsoluteFill>
   );
 };
