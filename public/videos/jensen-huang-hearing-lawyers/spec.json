@@ -1,0 +1,1032 @@
+{
+  "slug": "jensen-huang-hearing-lawyers",
+  "title": "Jensen Huang's 8 advisers: 4 were federal prosecutors",
+  "theme": "crimson",
+  "caption": "Jensen Huang's Senate hearing: who were the eight people sitting behind the Nvidia CEO?\n\nThree are Nvidia staff who came from the White House, Commerce and Treasury. Five are outside lawyers, and four of them are former federal prosecutors, while senators asked whether Nvidia's AI chips slipped into China.\n\nSmart preparation or a sign of real trouble? Tell us in the comments.\n\n#nvidia #jensenhuang #senate #aichips #technews",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Who were the 8 advisers seated behind Huang in Senate hearing?",
+    "link": "https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/"
+  },
+  "thumbnail": {
+    "text": "HUANG'S LAWYERS USED TO PROSECUTE",
+    "highlight": [
+      "PROSECUTE"
+    ],
+    "art": "hook"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "Don't watch Jensen Huang. Watch the eight people sitting behind him.",
+      "emphasis": [
+        "eight"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Don't watch Jensen Huang. Watch the eight people sitting behind him.",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-01.mp3",
+      "words": [
+        {
+          "text": "Don't",
+          "startMs": 88,
+          "endMs": 219
+        },
+        {
+          "text": "watch",
+          "startMs": 219,
+          "endMs": 471
+        },
+        {
+          "text": "Jensen",
+          "startMs": 472,
+          "endMs": 778
+        },
+        {
+          "text": "Huang",
+          "startMs": 778,
+          "endMs": 1107
+        },
+        {
+          "text": "Watch",
+          "startMs": 1447,
+          "endMs": 1656
+        },
+        {
+          "text": "the",
+          "startMs": 1656,
+          "endMs": 1732
+        },
+        {
+          "text": "eight",
+          "startMs": 1831,
+          "endMs": 2028
+        },
+        {
+          "text": "people",
+          "startMs": 2028,
+          "endMs": 2281
+        },
+        {
+          "text": "sitting",
+          "startMs": 2292,
+          "endMs": 2511
+        },
+        {
+          "text": "behind",
+          "startMs": 2511,
+          "endMs": 2818
+        },
+        {
+          "text": "him",
+          "startMs": 2829,
+          "endMs": 3015
+        }
+      ],
+      "durationMs": 3275
+    },
+    {
+      "type": "art",
+      "narration": "December third, the Senate Banking Committee grilled Nvidia's CEO.",
+      "emphasis": [
+        "Senate"
+      ],
+      "props": {
+        "art": "dais"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|December third, the Senate Banking Committee grilled Nvidia's CEO.",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-02.mp3",
+      "words": [
+        {
+          "text": "December",
+          "startMs": 88,
+          "endMs": 384
+        },
+        {
+          "text": "third",
+          "startMs": 395,
+          "endMs": 822
+        },
+        {
+          "text": "the",
+          "startMs": 1173,
+          "endMs": 1239
+        },
+        {
+          "text": "Senate",
+          "startMs": 1239,
+          "endMs": 1546
+        },
+        {
+          "text": "Banking",
+          "startMs": 1546,
+          "endMs": 1875
+        },
+        {
+          "text": "Committee",
+          "startMs": 1875,
+          "endMs": 2314
+        },
+        {
+          "text": "grilled",
+          "startMs": 2401,
+          "endMs": 2862
+        },
+        {
+          "text": "Nvidia's",
+          "startMs": 3015,
+          "endMs": 3487
+        },
+        {
+          "text": "CEO",
+          "startMs": 3498,
+          "endMs": 4079
+        }
+      ],
+      "durationMs": 4339
+    },
+    {
+      "type": "art",
+      "narration": "The question: were Nvidia's AI chips slipping into China through Singapore?",
+      "emphasis": [
+        "China"
+      ],
+      "props": {
+        "art": "route"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The question: were Nvidia's AI chips slipping into China through Singapore?",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-03.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 99,
+          "endMs": 143
+        },
+        {
+          "text": "question",
+          "startMs": 154,
+          "endMs": 592
+        },
+        {
+          "text": "were",
+          "startMs": 1031,
+          "endMs": 1140
+        },
+        {
+          "text": "Nvidia's",
+          "startMs": 1151,
+          "endMs": 1721
+        },
+        {
+          "text": "AI",
+          "startMs": 1853,
+          "endMs": 2204
+        },
+        {
+          "text": "chips",
+          "startMs": 2204,
+          "endMs": 2664
+        },
+        {
+          "text": "slipping",
+          "startMs": 2774,
+          "endMs": 3103
+        },
+        {
+          "text": "into",
+          "startMs": 3103,
+          "endMs": 3213
+        },
+        {
+          "text": "China",
+          "startMs": 3213,
+          "endMs": 3585
+        },
+        {
+          "text": "through",
+          "startMs": 3596,
+          "endMs": 3794
+        },
+        {
+          "text": "Singapore",
+          "startMs": 3794,
+          "endMs": 4364
+        }
+      ],
+      "durationMs": 4624
+    },
+    {
+      "type": "art",
+      "narration": "Three work for Nvidia, and came from the White House, Commerce and Treasury.",
+      "emphasis": [
+        "Nvidia"
+      ],
+      "props": {
+        "art": "staff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Three work for Nvidia, and came from the White House, Commerce and Treasury.",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-04.mp3",
+      "words": [
+        {
+          "text": "Three",
+          "startMs": 143,
+          "endMs": 362
+        },
+        {
+          "text": "work",
+          "startMs": 362,
+          "endMs": 592
+        },
+        {
+          "text": "for",
+          "startMs": 603,
+          "endMs": 833
+        },
+        {
+          "text": "Nvidia",
+          "startMs": 921,
+          "endMs": 1513
+        },
+        {
+          "text": "and",
+          "startMs": 1853,
+          "endMs": 1974
+        },
+        {
+          "text": "came",
+          "startMs": 1985,
+          "endMs": 2149
+        },
+        {
+          "text": "from",
+          "startMs": 2149,
+          "endMs": 2237
+        },
+        {
+          "text": "the",
+          "startMs": 2237,
+          "endMs": 2281
+        },
+        {
+          "text": "White",
+          "startMs": 2292,
+          "endMs": 2467
+        },
+        {
+          "text": "House",
+          "startMs": 2467,
+          "endMs": 2785
+        },
+        {
+          "text": "Commerce",
+          "startMs": 2829,
+          "endMs": 3191
+        },
+        {
+          "text": "and",
+          "startMs": 3191,
+          "endMs": 3224
+        },
+        {
+          "text": "Treasury",
+          "startMs": 3235,
+          "endMs": 3750
+        }
+      ],
+      "durationMs": 4010
+    },
+    {
+      "type": "art",
+      "narration": "The other five are outside lawyers from two firms.",
+      "emphasis": [
+        "lawyers"
+      ],
+      "props": {
+        "art": "lawyers"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The other five are outside lawyers from two firms.",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-05.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "other",
+          "startMs": 154,
+          "endMs": 340
+        },
+        {
+          "text": "five",
+          "startMs": 340,
+          "endMs": 724
+        },
+        {
+          "text": "are",
+          "startMs": 932,
+          "endMs": 1053
+        },
+        {
+          "text": "outside",
+          "startMs": 1064,
+          "endMs": 1535
+        },
+        {
+          "text": "lawyers",
+          "startMs": 1535,
+          "endMs": 1842
+        },
+        {
+          "text": "from",
+          "startMs": 1842,
+          "endMs": 2007
+        },
+        {
+          "text": "two",
+          "startMs": 2018,
+          "endMs": 2215
+        },
+        {
+          "text": "firms",
+          "startMs": 2215,
+          "endMs": 2774
+        }
+      ],
+      "durationMs": 3034
+    },
+    {
+      "type": "art",
+      "narration": "One was counsel to Senator Chuck Schumer, an expert in congressional probes.",
+      "emphasis": [
+        "Schumer"
+      ],
+      "props": {
+        "art": "capitol"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|One was counsel to Senator Chuck Schumer, an expert in congressional probes.",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-06.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 88,
+          "endMs": 307
+        },
+        {
+          "text": "was",
+          "startMs": 307,
+          "endMs": 439
+        },
+        {
+          "text": "counsel",
+          "startMs": 439,
+          "endMs": 943
+        },
+        {
+          "text": "to",
+          "startMs": 954,
+          "endMs": 1042
+        },
+        {
+          "text": "Senator",
+          "startMs": 1042,
+          "endMs": 1425
+        },
+        {
+          "text": "Chuck",
+          "startMs": 1425,
+          "endMs": 1656
+        },
+        {
+          "text": "Schumer",
+          "startMs": 1667,
+          "endMs": 2050
+        },
+        {
+          "text": "an",
+          "startMs": 2434,
+          "endMs": 2533
+        },
+        {
+          "text": "expert",
+          "startMs": 2610,
+          "endMs": 3048
+        },
+        {
+          "text": "in",
+          "startMs": 3114,
+          "endMs": 3213
+        },
+        {
+          "text": "congressional",
+          "startMs": 3213,
+          "endMs": 3673
+        },
+        {
+          "text": "probes",
+          "startMs": 3684,
+          "endMs": 4189
+        }
+      ],
+      "durationMs": 4449
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. The other four are former federal prosecutors.",
+      "emphasis": [
+        "prosecutors"
+      ],
+      "props": {
+        "art": "prosecutors"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. The other four are former federal prosecutors.",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-07.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 77,
+          "endMs": 132
+        },
+        {
+          "text": "here's",
+          "startMs": 132,
+          "endMs": 318
+        },
+        {
+          "text": "the",
+          "startMs": 318,
+          "endMs": 395
+        },
+        {
+          "text": "part",
+          "startMs": 395,
+          "endMs": 647
+        },
+        {
+          "text": "most",
+          "startMs": 658,
+          "endMs": 987
+        },
+        {
+          "text": "people",
+          "startMs": 987,
+          "endMs": 1228
+        },
+        {
+          "text": "miss",
+          "startMs": 1228,
+          "endMs": 1678
+        },
+        {
+          "text": "The",
+          "startMs": 2039,
+          "endMs": 2127
+        },
+        {
+          "text": "other",
+          "startMs": 2127,
+          "endMs": 2336
+        },
+        {
+          "text": "four",
+          "startMs": 2336,
+          "endMs": 2599
+        },
+        {
+          "text": "are",
+          "startMs": 2599,
+          "endMs": 2708
+        },
+        {
+          "text": "former",
+          "startMs": 2719,
+          "endMs": 3213
+        },
+        {
+          "text": "federal",
+          "startMs": 3224,
+          "endMs": 3531
+        },
+        {
+          "text": "prosecutors",
+          "startMs": 3542,
+          "endMs": 4320
+        }
+      ],
+      "durationMs": 4580
+    },
+    {
+      "type": "art",
+      "narration": "One ran the criminal division in the Southern District of New York.",
+      "emphasis": [
+        "criminal"
+      ],
+      "props": {
+        "art": "sdny"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|One ran the criminal division in the Southern District of New York.",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-08.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 88,
+          "endMs": 285
+        },
+        {
+          "text": "ran",
+          "startMs": 296,
+          "endMs": 603
+        },
+        {
+          "text": "the",
+          "startMs": 724,
+          "endMs": 778
+        },
+        {
+          "text": "criminal",
+          "startMs": 789,
+          "endMs": 1107
+        },
+        {
+          "text": "division",
+          "startMs": 1118,
+          "endMs": 1590
+        },
+        {
+          "text": "in",
+          "startMs": 1689,
+          "endMs": 1765
+        },
+        {
+          "text": "the",
+          "startMs": 1765,
+          "endMs": 1820
+        },
+        {
+          "text": "Southern",
+          "startMs": 1831,
+          "endMs": 2127
+        },
+        {
+          "text": "District",
+          "startMs": 2127,
+          "endMs": 2511
+        },
+        {
+          "text": "of",
+          "startMs": 2522,
+          "endMs": 2566
+        },
+        {
+          "text": "New",
+          "startMs": 2566,
+          "endMs": 2664
+        },
+        {
+          "text": "York",
+          "startMs": 2664,
+          "endMs": 3037
+        }
+      ],
+      "durationMs": 3297
+    },
+    {
+      "type": "art",
+      "narration": "Another spent five years as the top federal prosecutor for Northern California.",
+      "emphasis": [
+        "five"
+      ],
+      "props": {
+        "art": "california"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Another spent five years as the top federal prosecutor for Northern California.",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-09.mp3",
+      "words": [
+        {
+          "text": "Another",
+          "startMs": 88,
+          "endMs": 351
+        },
+        {
+          "text": "spent",
+          "startMs": 362,
+          "endMs": 570
+        },
+        {
+          "text": "five",
+          "startMs": 570,
+          "endMs": 921
+        },
+        {
+          "text": "years",
+          "startMs": 921,
+          "endMs": 1403
+        },
+        {
+          "text": "as",
+          "startMs": 1645,
+          "endMs": 1754
+        },
+        {
+          "text": "the",
+          "startMs": 1754,
+          "endMs": 1831
+        },
+        {
+          "text": "top",
+          "startMs": 1831,
+          "endMs": 2105
+        },
+        {
+          "text": "federal",
+          "startMs": 2105,
+          "endMs": 2456
+        },
+        {
+          "text": "prosecutor",
+          "startMs": 2456,
+          "endMs": 2982
+        },
+        {
+          "text": "for",
+          "startMs": 2993,
+          "endMs": 3103
+        },
+        {
+          "text": "Northern",
+          "startMs": 3114,
+          "endMs": 3432
+        },
+        {
+          "text": "California",
+          "startMs": 3432,
+          "endMs": 4035
+        }
+      ],
+      "durationMs": 4295
+    },
+    {
+      "type": "art",
+      "narration": "A team that knows how criminal cases get built.",
+      "emphasis": [
+        "built"
+      ],
+      "props": {
+        "art": "casefile"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|A team that knows how criminal cases get built.",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-10.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 77,
+          "endMs": 132
+        },
+        {
+          "text": "team",
+          "startMs": 132,
+          "endMs": 471
+        },
+        {
+          "text": "that",
+          "startMs": 647,
+          "endMs": 822
+        },
+        {
+          "text": "knows",
+          "startMs": 822,
+          "endMs": 1195
+        },
+        {
+          "text": "how",
+          "startMs": 1195,
+          "endMs": 1491
+        },
+        {
+          "text": "criminal",
+          "startMs": 1568,
+          "endMs": 1941
+        },
+        {
+          "text": "cases",
+          "startMs": 1941,
+          "endMs": 2303
+        },
+        {
+          "text": "get",
+          "startMs": 2303,
+          "endMs": 2456
+        },
+        {
+          "text": "built",
+          "startMs": 2456,
+          "endMs": 2763
+        }
+      ],
+      "durationMs": 3023
+    },
+    {
+      "type": "art",
+      "narration": "And Senator Warren says she'll seek a criminal referral to the Justice Department.",
+      "emphasis": [
+        "referral"
+      ],
+      "props": {
+        "art": "referral"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|And Senator Warren says she'll seek a criminal referral to the Justice Department.",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-11.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 88,
+          "endMs": 208
+        },
+        {
+          "text": "Senator",
+          "startMs": 219,
+          "endMs": 581
+        },
+        {
+          "text": "Warren",
+          "startMs": 581,
+          "endMs": 932
+        },
+        {
+          "text": "says",
+          "startMs": 1096,
+          "endMs": 1480
+        },
+        {
+          "text": "she'll",
+          "startMs": 1612,
+          "endMs": 1886
+        },
+        {
+          "text": "seek",
+          "startMs": 1886,
+          "endMs": 2226
+        },
+        {
+          "text": "a",
+          "startMs": 2412,
+          "endMs": 2533
+        },
+        {
+          "text": "criminal",
+          "startMs": 2544,
+          "endMs": 2993
+        },
+        {
+          "text": "referral",
+          "startMs": 2993,
+          "endMs": 3454
+        },
+        {
+          "text": "to",
+          "startMs": 3465,
+          "endMs": 3553
+        },
+        {
+          "text": "the",
+          "startMs": 3564,
+          "endMs": 3640
+        },
+        {
+          "text": "Justice",
+          "startMs": 3640,
+          "endMs": 4002
+        },
+        {
+          "text": "Department",
+          "startMs": 4002,
+          "endMs": 4496
+        }
+      ],
+      "durationMs": 4756
+    },
+    {
+      "type": "art",
+      "narration": "Huang even said he believes computers with Nvidia chips are being smuggled.",
+      "emphasis": [
+        "smuggled"
+      ],
+      "props": {
+        "art": "smuggled"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Huang even said he believes computers with Nvidia chips are being smuggled.",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-12.mp3",
+      "words": [
+        {
+          "text": "Huang",
+          "startMs": 121,
+          "endMs": 307
+        },
+        {
+          "text": "even",
+          "startMs": 307,
+          "endMs": 515
+        },
+        {
+          "text": "said",
+          "startMs": 515,
+          "endMs": 746
+        },
+        {
+          "text": "he",
+          "startMs": 746,
+          "endMs": 822
+        },
+        {
+          "text": "believes",
+          "startMs": 822,
+          "endMs": 1151
+        },
+        {
+          "text": "computers",
+          "startMs": 1162,
+          "endMs": 1721
+        },
+        {
+          "text": "with",
+          "startMs": 1722,
+          "endMs": 1831
+        },
+        {
+          "text": "Nvidia",
+          "startMs": 1886,
+          "endMs": 2292
+        },
+        {
+          "text": "chips",
+          "startMs": 2303,
+          "endMs": 2730
+        },
+        {
+          "text": "are",
+          "startMs": 2895,
+          "endMs": 2993
+        },
+        {
+          "text": "being",
+          "startMs": 2993,
+          "endMs": 3213
+        },
+        {
+          "text": "smuggled",
+          "startMs": 3224,
+          "endMs": 3673
+        }
+      ],
+      "durationMs": 3933
+    },
+    {
+      "type": "art",
+      "narration": "So: smart preparation, or a sign of real trouble?",
+      "emphasis": [
+        "trouble"
+      ],
+      "props": {
+        "art": "scales"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So: smart preparation, or a sign of real trouble?",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-13.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 77,
+          "endMs": 428
+        },
+        {
+          "text": "smart",
+          "startMs": 844,
+          "endMs": 1096
+        },
+        {
+          "text": "preparation",
+          "startMs": 1096,
+          "endMs": 1667
+        },
+        {
+          "text": "or",
+          "startMs": 2050,
+          "endMs": 2116
+        },
+        {
+          "text": "a",
+          "startMs": 2127,
+          "endMs": 2171
+        },
+        {
+          "text": "sign",
+          "startMs": 2171,
+          "endMs": 2522
+        },
+        {
+          "text": "of",
+          "startMs": 2522,
+          "endMs": 2643
+        },
+        {
+          "text": "real",
+          "startMs": 2654,
+          "endMs": 2884
+        },
+        {
+          "text": "trouble",
+          "startMs": 2895,
+          "endMs": 3290
+        }
+      ],
+      "durationMs": 3550
+    },
+    {
+      "type": "title",
+      "narration": "Comment yes or no: does a team that big make him look guilty?",
+      "emphasis": [
+        "yes"
+      ],
+      "props": {
+        "headline": "Prepared or in trouble?",
+        "highlight": [
+          "trouble?"
+        ],
+        "sub": "Comment yes or no"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Comment yes or no: does a team that big make him look guilty?",
+      "audio": "videos/jensen-huang-hearing-lawyers/scene-14.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 88,
+          "endMs": 482
+        },
+        {
+          "text": "yes",
+          "startMs": 493,
+          "endMs": 921
+        },
+        {
+          "text": "or",
+          "startMs": 1009,
+          "endMs": 1151
+        },
+        {
+          "text": "no",
+          "startMs": 1151,
+          "endMs": 1524
+        },
+        {
+          "text": "does",
+          "startMs": 1908,
+          "endMs": 2018
+        },
+        {
+          "text": "a",
+          "startMs": 2018,
+          "endMs": 2061
+        },
+        {
+          "text": "team",
+          "startMs": 2061,
+          "endMs": 2325
+        },
+        {
+          "text": "that",
+          "startMs": 2325,
+          "endMs": 2478
+        },
+        {
+          "text": "big",
+          "startMs": 2478,
+          "endMs": 2763
+        },
+        {
+          "text": "make",
+          "startMs": 2961,
+          "endMs": 3114
+        },
+        {
+          "text": "him",
+          "startMs": 3114,
+          "endMs": 3191
+        },
+        {
+          "text": "look",
+          "startMs": 3191,
+          "endMs": 3300
+        },
+        {
+          "text": "guilty",
+          "startMs": 3311,
+          "endMs": 3706
+        }
+      ],
+      "durationMs": 3966
+    }
+  ]
+}
