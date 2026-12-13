@@ -3,7 +3,7 @@
   "title": "China reportedly fired at a missile from orbit",
   "theme": "crimson",
   "caption": "Reports say China tried to shoot down a missile launched from Earth with a weapon fired from a satellite in October. Here's how a shot from orbit works, and why the hard part is being in the right place at the right minute.\n\n#tech #space #satellites #missiledefense #explained",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1281,5 +1281,10 @@
       ],
       "durationMs": 3878
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/Yx-kcwYbMtI"
+  },
+  "scheduled_for": "2026-12-15T10:00:00-05:00"
 }
