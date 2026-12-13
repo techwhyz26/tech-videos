@@ -51,6 +51,10 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
      from topics.json, run `python run.py mark-used <number>`.
    - Explainer: the technology behind something trending this week, found with WebSearch.
    - Check `public/videos/*/spec.json` titles so a subject is never repeated.
+   - What the channel's numbers show (`data/stats.json`, refreshed daily): videos about the viewer's own
+     phone, money, privacy or security hold people longest; distant science (planets, materials) loses
+     them in seconds. Prefer subjects that touch the viewer directly, and read `data/stats.json` before
+     choosing.
    - Facts: read the articles with WebFetch and use only facts stated by at least one source, keeping
      estimates as estimates ("an estimated ..."). Put the main article in `source`.
    - The `title` is the YouTube title: at most 60 characters, starting with the name or thing people
