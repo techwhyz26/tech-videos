@@ -3,7 +3,7 @@
   "title": "NASA's Mars Odyssey died with no fuel gauge",
   "theme": "ember",
   "caption": "After more than twenty-five years at Mars, NASA's Odyssey orbiter is done. Staying in orbit was free, but turning to face Earth took spinning wheels or fuel, and it had no fuel gauge to say how much was left.\n\n#space #nasa #mars #spacecraft #technews",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1296,5 +1296,10 @@
       ],
       "durationMs": 4394
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/qnRPwrMqlac"
+  },
+  "scheduled_for": "2026-12-14T15:00:00-05:00"
 }
