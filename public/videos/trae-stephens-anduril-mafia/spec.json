@@ -1,0 +1,1022 @@
+{
+  "slug": "trae-stephens-anduril-mafia",
+  "title": "Anduril co-founder won Mafia. Finding people was his job",
+  "theme": "crimson",
+  "caption": "Anduril co-founder Trae Stephens won Founders Fund's Mafia game as the secret mafia, at a table with Sam Altman, Palmer Luckey and Moxie Marlinspike.\n\nBefore Anduril, he built tools in US intelligence to match Arabic and Persian names, then worked on defense at Palantir. Anduril is now valued at sixty-one billion dollars.\n\nDoes winning at Mafia make you a better founder? Comment yes or no.\n\n#anduril #traestephens #foundersfund #mafiagame #defensetech",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "The Party Game Where Silicon Valley's Elite Pretend to Kill Each Other (The Wall Street Journal)",
+    "link": "https://www.tovima.com/wsj/the-party-game-where-silicon-valleys-elite-pretend-to-kill-each-other/amp/"
+  },
+  "thumbnail": {
+    "text": "HE WON MAFIA BY LYING",
+    "highlight": [
+      "MAFIA"
+    ],
+    "art": "hook"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "Trae Stephens beat Silicon Valley's sharpest minds at a game of lying.",
+      "emphasis": [
+        "lying"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Trae Stephens beat Silicon Valley's sharpest minds at a game of lying.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-01.mp3",
+      "words": [
+        {
+          "text": "Trae",
+          "startMs": 88,
+          "endMs": 263
+        },
+        {
+          "text": "Stephens",
+          "startMs": 263,
+          "endMs": 713
+        },
+        {
+          "text": "beat",
+          "startMs": 811,
+          "endMs": 1064
+        },
+        {
+          "text": "Silicon",
+          "startMs": 1129,
+          "endMs": 1524
+        },
+        {
+          "text": "Valley's",
+          "startMs": 1524,
+          "endMs": 1897
+        },
+        {
+          "text": "sharpest",
+          "startMs": 2083,
+          "endMs": 2555
+        },
+        {
+          "text": "minds",
+          "startMs": 2555,
+          "endMs": 3037
+        },
+        {
+          "text": "at",
+          "startMs": 3092,
+          "endMs": 3169
+        },
+        {
+          "text": "a",
+          "startMs": 3180,
+          "endMs": 3235
+        },
+        {
+          "text": "game",
+          "startMs": 3246,
+          "endMs": 3498
+        },
+        {
+          "text": "of",
+          "startMs": 3509,
+          "endMs": 3586
+        },
+        {
+          "text": "lying",
+          "startMs": 3596,
+          "endMs": 3947
+        }
+      ],
+      "durationMs": 4207
+    },
+    {
+      "type": "art",
+      "narration": "He's the co-founder and chairman of the defense company Anduril.",
+      "emphasis": [
+        "Anduril"
+      ],
+      "props": {
+        "art": "anduril"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|He's the co-founder and chairman of the defense company Anduril.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-02.mp3",
+      "words": [
+        {
+          "text": "He's",
+          "startMs": 88,
+          "endMs": 197
+        },
+        {
+          "text": "the",
+          "startMs": 197,
+          "endMs": 274
+        },
+        {
+          "text": "co-founder",
+          "startMs": 274,
+          "endMs": 932
+        },
+        {
+          "text": "and",
+          "startMs": 1009,
+          "endMs": 1086
+        },
+        {
+          "text": "chairman",
+          "startMs": 1096,
+          "endMs": 1590
+        },
+        {
+          "text": "of",
+          "startMs": 1601,
+          "endMs": 1689
+        },
+        {
+          "text": "the",
+          "startMs": 1700,
+          "endMs": 1765
+        },
+        {
+          "text": "defense",
+          "startMs": 1776,
+          "endMs": 2226
+        },
+        {
+          "text": "company",
+          "startMs": 2226,
+          "endMs": 2621
+        },
+        {
+          "text": "Anduril",
+          "startMs": 2632,
+          "endMs": 3125
+        }
+      ],
+      "durationMs": 3385
+    },
+    {
+      "type": "art",
+      "narration": "In June, Founders Fund filmed tech leaders playing the party game Mafia.",
+      "emphasis": [
+        "Mafia"
+      ],
+      "props": {
+        "art": "filmed"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|In June, Founders Fund filmed tech leaders playing the party game Mafia.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-03.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 77,
+          "endMs": 197
+        },
+        {
+          "text": "June",
+          "startMs": 197,
+          "endMs": 548
+        },
+        {
+          "text": "Founders",
+          "startMs": 888,
+          "endMs": 1272
+        },
+        {
+          "text": "Fund",
+          "startMs": 1283,
+          "endMs": 1634
+        },
+        {
+          "text": "filmed",
+          "startMs": 1689,
+          "endMs": 2050
+        },
+        {
+          "text": "tech",
+          "startMs": 2116,
+          "endMs": 2357
+        },
+        {
+          "text": "leaders",
+          "startMs": 2368,
+          "endMs": 2697
+        },
+        {
+          "text": "playing",
+          "startMs": 2708,
+          "endMs": 2961
+        },
+        {
+          "text": "the",
+          "startMs": 2961,
+          "endMs": 3026
+        },
+        {
+          "text": "party",
+          "startMs": 3026,
+          "endMs": 3289
+        },
+        {
+          "text": "game",
+          "startMs": 3289,
+          "endMs": 3487
+        },
+        {
+          "text": "Mafia",
+          "startMs": 3487,
+          "endMs": 3925
+        }
+      ],
+      "durationMs": 4185
+    },
+    {
+      "type": "art",
+      "narration": "Players included Sam Altman, Palmer Luckey and Signal's Moxie Marlinspike.",
+      "emphasis": [
+        "Altman"
+      ],
+      "props": {
+        "art": "players"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Players included Sam Altman, Palmer Luckey and Signal's Moxie Marlinspike.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-04.mp3",
+      "words": [
+        {
+          "text": "Players",
+          "startMs": 77,
+          "endMs": 351
+        },
+        {
+          "text": "included",
+          "startMs": 362,
+          "endMs": 778
+        },
+        {
+          "text": "Sam",
+          "startMs": 778,
+          "endMs": 1075
+        },
+        {
+          "text": "Altman",
+          "startMs": 1075,
+          "endMs": 1458
+        },
+        {
+          "text": "Palmer",
+          "startMs": 1787,
+          "endMs": 2094
+        },
+        {
+          "text": "Luckey",
+          "startMs": 2094,
+          "endMs": 2522
+        },
+        {
+          "text": "and",
+          "startMs": 2632,
+          "endMs": 2807
+        },
+        {
+          "text": "Signal's",
+          "startMs": 2818,
+          "endMs": 3344
+        },
+        {
+          "text": "Moxie",
+          "startMs": 3344,
+          "endMs": 3739
+        },
+        {
+          "text": "Marlinspike",
+          "startMs": 3739,
+          "endMs": 4485
+        }
+      ],
+      "durationMs": 4745
+    },
+    {
+      "type": "art",
+      "narration": "A few players are secretly the mafia. Everyone else must find them.",
+      "emphasis": [
+        "secretly"
+      ],
+      "props": {
+        "art": "rules"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|A few players are secretly the mafia. Everyone else must find them.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-05.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "few",
+          "startMs": 154,
+          "endMs": 318
+        },
+        {
+          "text": "players",
+          "startMs": 318,
+          "endMs": 636
+        },
+        {
+          "text": "are",
+          "startMs": 647,
+          "endMs": 778
+        },
+        {
+          "text": "secretly",
+          "startMs": 778,
+          "endMs": 1371
+        },
+        {
+          "text": "the",
+          "startMs": 1382,
+          "endMs": 1447
+        },
+        {
+          "text": "mafia",
+          "startMs": 1447,
+          "endMs": 1974
+        },
+        {
+          "text": "Everyone",
+          "startMs": 2325,
+          "endMs": 2588
+        },
+        {
+          "text": "else",
+          "startMs": 2588,
+          "endMs": 2807
+        },
+        {
+          "text": "must",
+          "startMs": 2807,
+          "endMs": 2960
+        },
+        {
+          "text": "find",
+          "startMs": 2972,
+          "endMs": 3235
+        },
+        {
+          "text": "them",
+          "startMs": 3246,
+          "endMs": 3432
+        }
+      ],
+      "durationMs": 3692
+    },
+    {
+      "type": "art",
+      "narration": "Stephens was secretly mafia. And he won the game.",
+      "emphasis": [
+        "won"
+      ],
+      "props": {
+        "art": "won"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Stephens was secretly mafia. And he won the game.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-06.mp3",
+      "words": [
+        {
+          "text": "Stephens",
+          "startMs": 88,
+          "endMs": 504
+        },
+        {
+          "text": "was",
+          "startMs": 515,
+          "endMs": 778
+        },
+        {
+          "text": "secretly",
+          "startMs": 888,
+          "endMs": 1349
+        },
+        {
+          "text": "mafia",
+          "startMs": 1349,
+          "endMs": 1875
+        },
+        {
+          "text": "And",
+          "startMs": 2237,
+          "endMs": 2281
+        },
+        {
+          "text": "he",
+          "startMs": 2292,
+          "endMs": 2379
+        },
+        {
+          "text": "won",
+          "startMs": 2379,
+          "endMs": 2511
+        },
+        {
+          "text": "the",
+          "startMs": 2511,
+          "endMs": 2566
+        },
+        {
+          "text": "game",
+          "startMs": 2577,
+          "endMs": 2917
+        }
+      ],
+      "durationMs": 3177
+    },
+    {
+      "type": "art",
+      "narration": "He took over the conversation and steered questions away from himself.",
+      "emphasis": [
+        "steered"
+      ],
+      "props": {
+        "art": "steer"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|He took over the conversation and steered questions away from himself.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-07.mp3",
+      "words": [
+        {
+          "text": "He",
+          "startMs": 88,
+          "endMs": 132
+        },
+        {
+          "text": "took",
+          "startMs": 132,
+          "endMs": 274
+        },
+        {
+          "text": "over",
+          "startMs": 274,
+          "endMs": 417
+        },
+        {
+          "text": "the",
+          "startMs": 417,
+          "endMs": 482
+        },
+        {
+          "text": "conversation",
+          "startMs": 493,
+          "endMs": 1173
+        },
+        {
+          "text": "and",
+          "startMs": 1338,
+          "endMs": 1480
+        },
+        {
+          "text": "steered",
+          "startMs": 1491,
+          "endMs": 1875
+        },
+        {
+          "text": "questions",
+          "startMs": 1875,
+          "endMs": 2368
+        },
+        {
+          "text": "away",
+          "startMs": 2434,
+          "endMs": 2807
+        },
+        {
+          "text": "from",
+          "startMs": 2818,
+          "endMs": 2972
+        },
+        {
+          "text": "himself",
+          "startMs": 2972,
+          "endMs": 3509
+        }
+      ],
+      "durationMs": 3769
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss: finding hidden people was his job.",
+      "emphasis": [
+        "hidden"
+      ],
+      "props": {
+        "art": "hidden"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss: finding hidden people was his job.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "here's",
+          "startMs": 143,
+          "endMs": 307
+        },
+        {
+          "text": "the",
+          "startMs": 307,
+          "endMs": 384
+        },
+        {
+          "text": "part",
+          "startMs": 384,
+          "endMs": 669
+        },
+        {
+          "text": "most",
+          "startMs": 735,
+          "endMs": 976
+        },
+        {
+          "text": "people",
+          "startMs": 976,
+          "endMs": 1239
+        },
+        {
+          "text": "miss",
+          "startMs": 1239,
+          "endMs": 1645
+        },
+        {
+          "text": "finding",
+          "startMs": 1897,
+          "endMs": 2193
+        },
+        {
+          "text": "hidden",
+          "startMs": 2193,
+          "endMs": 2423
+        },
+        {
+          "text": "people",
+          "startMs": 2434,
+          "endMs": 2719
+        },
+        {
+          "text": "was",
+          "startMs": 2719,
+          "endMs": 2840
+        },
+        {
+          "text": "his",
+          "startMs": 2851,
+          "endMs": 2950
+        },
+        {
+          "text": "job",
+          "startMs": 2961,
+          "endMs": 3311
+        }
+      ],
+      "durationMs": 3571
+    },
+    {
+      "type": "art",
+      "narration": "In US intelligence, he built tools to match Arabic and Persian names.",
+      "emphasis": [
+        "names"
+      ],
+      "props": {
+        "art": "names"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|In US intelligence, he built tools to match Arabic and Persian names.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-09.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 77,
+          "endMs": 175
+        },
+        {
+          "text": "US",
+          "startMs": 175,
+          "endMs": 515
+        },
+        {
+          "text": "intelligence",
+          "startMs": 515,
+          "endMs": 1162
+        },
+        {
+          "text": "he",
+          "startMs": 1228,
+          "endMs": 1349
+        },
+        {
+          "text": "built",
+          "startMs": 1349,
+          "endMs": 1568
+        },
+        {
+          "text": "tools",
+          "startMs": 1568,
+          "endMs": 1930
+        },
+        {
+          "text": "to",
+          "startMs": 1930,
+          "endMs": 2018
+        },
+        {
+          "text": "match",
+          "startMs": 2018,
+          "endMs": 2379
+        },
+        {
+          "text": "Arabic",
+          "startMs": 2500,
+          "endMs": 2917
+        },
+        {
+          "text": "and",
+          "startMs": 3037,
+          "endMs": 3103
+        },
+        {
+          "text": "Persian",
+          "startMs": 3103,
+          "endMs": 3443
+        },
+        {
+          "text": "names",
+          "startMs": 3443,
+          "endMs": 3882
+        }
+      ],
+      "durationMs": 4142
+    },
+    {
+      "type": "art",
+      "narration": "Then he joined Palantir, working on defense and intelligence.",
+      "emphasis": [
+        "Palantir"
+      ],
+      "props": {
+        "art": "palantir"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Then he joined Palantir, working on defense and intelligence.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-10.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 88,
+          "endMs": 164
+        },
+        {
+          "text": "he",
+          "startMs": 164,
+          "endMs": 263
+        },
+        {
+          "text": "joined",
+          "startMs": 263,
+          "endMs": 559
+        },
+        {
+          "text": "Palantir",
+          "startMs": 559,
+          "endMs": 1107
+        },
+        {
+          "text": "working",
+          "startMs": 1513,
+          "endMs": 1787
+        },
+        {
+          "text": "on",
+          "startMs": 1787,
+          "endMs": 1930
+        },
+        {
+          "text": "defense",
+          "startMs": 1941,
+          "endMs": 2664
+        },
+        {
+          "text": "and",
+          "startMs": 2675,
+          "endMs": 2785
+        },
+        {
+          "text": "intelligence",
+          "startMs": 2785,
+          "endMs": 3487
+        }
+      ],
+      "durationMs": 3747
+    },
+    {
+      "type": "art",
+      "narration": "In twenty seventeen, he co-founded Anduril with Palmer Luckey.",
+      "emphasis": [
+        "Anduril"
+      ],
+      "props": {
+        "art": "founded"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|In twenty seventeen, he co-founded Anduril with Palmer Luckey.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-11.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 77,
+          "endMs": 143
+        },
+        {
+          "text": "twenty",
+          "startMs": 143,
+          "endMs": 362
+        },
+        {
+          "text": "seventeen",
+          "startMs": 362,
+          "endMs": 910
+        },
+        {
+          "text": "he",
+          "startMs": 1261,
+          "endMs": 1327
+        },
+        {
+          "text": "co-founded",
+          "startMs": 1327,
+          "endMs": 1864
+        },
+        {
+          "text": "Anduril",
+          "startMs": 1875,
+          "endMs": 2489
+        },
+        {
+          "text": "with",
+          "startMs": 2610,
+          "endMs": 2719
+        },
+        {
+          "text": "Palmer",
+          "startMs": 2719,
+          "endMs": 3015
+        },
+        {
+          "text": "Luckey",
+          "startMs": 3015,
+          "endMs": 3366
+        }
+      ],
+      "durationMs": 3626
+    },
+    {
+      "type": "art",
+      "narration": "Its first big project: sensor towers that spot people crossing the border.",
+      "emphasis": [
+        "towers"
+      ],
+      "props": {
+        "art": "towers"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Its first big project: sensor towers that spot people crossing the border.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-12.mp3",
+      "words": [
+        {
+          "text": "Its",
+          "startMs": 88,
+          "endMs": 208
+        },
+        {
+          "text": "first",
+          "startMs": 208,
+          "endMs": 548
+        },
+        {
+          "text": "big",
+          "startMs": 592,
+          "endMs": 768
+        },
+        {
+          "text": "project",
+          "startMs": 768,
+          "endMs": 1283
+        },
+        {
+          "text": "sensor",
+          "startMs": 1524,
+          "endMs": 1820
+        },
+        {
+          "text": "towers",
+          "startMs": 1820,
+          "endMs": 2160
+        },
+        {
+          "text": "that",
+          "startMs": 2171,
+          "endMs": 2270
+        },
+        {
+          "text": "spot",
+          "startMs": 2270,
+          "endMs": 2577
+        },
+        {
+          "text": "people",
+          "startMs": 2588,
+          "endMs": 2917
+        },
+        {
+          "text": "crossing",
+          "startMs": 2928,
+          "endMs": 3344
+        },
+        {
+          "text": "the",
+          "startMs": 3344,
+          "endMs": 3399
+        },
+        {
+          "text": "border",
+          "startMs": 3410,
+          "endMs": 3794
+        }
+      ],
+      "durationMs": 4054
+    },
+    {
+      "type": "art",
+      "narration": "This May, investors valued Anduril at sixty-one billion dollars, double the year before.",
+      "emphasis": [
+        "double"
+      ],
+      "props": {
+        "art": "valuation"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|This May, investors valued Anduril at sixty-one billion dollars, double the year before.",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-13.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 88,
+          "endMs": 318
+        },
+        {
+          "text": "May",
+          "startMs": 329,
+          "endMs": 691
+        },
+        {
+          "text": "investors",
+          "startMs": 888,
+          "endMs": 1403
+        },
+        {
+          "text": "valued",
+          "startMs": 1414,
+          "endMs": 1875
+        },
+        {
+          "text": "Anduril",
+          "startMs": 1875,
+          "endMs": 2533
+        },
+        {
+          "text": "at",
+          "startMs": 2785,
+          "endMs": 2851
+        },
+        {
+          "text": "sixty-one",
+          "startMs": 2851,
+          "endMs": 3388
+        },
+        {
+          "text": "billion",
+          "startMs": 3454,
+          "endMs": 3783
+        },
+        {
+          "text": "dollars",
+          "startMs": 3783,
+          "endMs": 4309
+        },
+        {
+          "text": "double",
+          "startMs": 4474,
+          "endMs": 4660
+        },
+        {
+          "text": "the",
+          "startMs": 4660,
+          "endMs": 4704
+        },
+        {
+          "text": "year",
+          "startMs": 4704,
+          "endMs": 4912
+        },
+        {
+          "text": "before",
+          "startMs": 4912,
+          "endMs": 5384
+        }
+      ],
+      "durationMs": 5644
+    },
+    {
+      "type": "title",
+      "narration": "Comment yes or no: does winning at Mafia make you a better founder?",
+      "emphasis": [
+        "yes"
+      ],
+      "props": {
+        "headline": "Better founder?",
+        "highlight": [
+          "founder?"
+        ],
+        "sub": "Comment yes or no"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Comment yes or no: does winning at Mafia make you a better founder?",
+      "audio": "videos/trae-stephens-anduril-mafia/scene-14.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 77,
+          "endMs": 417
+        },
+        {
+          "text": "yes",
+          "startMs": 417,
+          "endMs": 877
+        },
+        {
+          "text": "or",
+          "startMs": 976,
+          "endMs": 1140
+        },
+        {
+          "text": "no",
+          "startMs": 1140,
+          "endMs": 1469
+        },
+        {
+          "text": "does",
+          "startMs": 1930,
+          "endMs": 2072
+        },
+        {
+          "text": "winning",
+          "startMs": 2072,
+          "endMs": 2325
+        },
+        {
+          "text": "at",
+          "startMs": 2325,
+          "endMs": 2368
+        },
+        {
+          "text": "Mafia",
+          "startMs": 2368,
+          "endMs": 2818
+        },
+        {
+          "text": "make",
+          "startMs": 3026,
+          "endMs": 3191
+        },
+        {
+          "text": "you",
+          "startMs": 3202,
+          "endMs": 3289
+        },
+        {
+          "text": "a",
+          "startMs": 3300,
+          "endMs": 3344
+        },
+        {
+          "text": "better",
+          "startMs": 3344,
+          "endMs": 3553
+        },
+        {
+          "text": "founder",
+          "startMs": 3553,
+          "endMs": 3925
+        }
+      ],
+      "durationMs": 4185
+    }
+  ]
+}
