@@ -22,7 +22,8 @@ from pathlib import Path
 import httpx
 
 REPO = "techwhyz26/tech-videos"
-SCOPE = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly"
+SCOPE = ("https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly "
+         "https://www.googleapis.com/auth/yt-analytics.readonly")  # analytics: retention and countries
 
 
 def gh() -> str:

@@ -1,10 +1,11 @@
-# Makes videos in the cloud (5 a day; 3 a day until 2026-12-20) with Claude Code (logged in with your Claude subscription) and
+# Makes videos in the cloud: 2 a day, or 5 a day once a video has reached schedule.boost_at_views views
+# (config.json -> automation.schedule.boosted_since, set by the Channel stats workflow). with Claude Code (logged in with your Claude subscription) and
 # sends it to Telegram for you to approve. Run it by hand: Actions -> "Make a video" -> Run workflow.
 name: Make a video
 
 on:
   schedule:
-    # Five times a day (UTC). Until RAMP_UNTIL only the 02, 10 and 18 o'clock runs make a video.
+    # Five times a day (UTC). Until the channel is boosted only the 06 and 14 o'clock runs make a video.
     - cron: "0 2 * * *"
     - cron: "0 6 * * *"
     - cron: "0 10 * * *"
@@ -15,7 +16,7 @@ on:
       kind:
         description: "What to make"
         type: choice
-        options: [alternate, news, explainer]
+        options: [alternate, news, explainer, story]
         default: alternate
       idea:
         description: "Optional - your own idea, for example How does Bluetooth work?"
@@ -40,15 +41,16 @@ jobs:
     outputs:
       go: ${{ steps.g.outputs.go }}
     steps:
+      - uses: actions/checkout@v4
       - id: g
         env:
           EVENT: ${{ github.event_name }}
           CRON: ${{ github.event.schedule }}
-          RAMP_UNTIL: "2026-12-20"
         run: |
           go=true
-          if [ "$EVENT" = "schedule" ] && [ "$(date -u +%F)" \< "$RAMP_UNTIL" ]; then
-            case "$CRON" in "0 6 * * *"|"0 14 * * *") go=false ;; esac
+          BOOSTED=$(python3 -c "import json; print(bool(json.load(open('config.json'))['automation']['schedule'].get('boosted_since')))")
+          if [ "$EVENT" = "schedule" ] && [ "$BOOSTED" != "True" ]; then
+            case "$CRON" in "0 6 * * *"|"0 14 * * *") ;; *) go=false ;; esac
           fi
           echo "go=$go" >> "$GITHUB_OUTPUT"
           echo "Make a video: $go"
@@ -91,12 +93,18 @@ jobs:
           IDEA: ${{ inputs.idea }}
         run: |
           if [ -n "$IDEA" ]; then
-            TASK="Make an explainer video about this idea from the channel owner: $IDEA"
+            if [ "$KIND" = "story" ]; then
+              TASK="Make a tech story video (format C in CLAUDE.md) about this idea from the channel owner. Check every fact in at least one current source and leave out anything you cannot confirm: $IDEA"
+            else
+              TASK="Make an explainer video about this idea from the channel owner: $IDEA"
+            fi
           else
             if [ "$KIND" = "alternate" ]; then
-              if [ $(( GITHUB_RUN_NUMBER % 2 )) -eq 0 ]; then KIND=news; else KIND=explainer; fi
+              KINDS=(story news explainer story); KIND=${KINDS[$(( GITHUB_RUN_NUMBER % 4 ))]}
             fi
-            if [ "$KIND" = "news" ]; then
+            if [ "$KIND" = "story" ]; then
+              TASK="Make a tech story video (format C in CLAUDE.md): the people, money or moves behind a tech headline people are talking about this week, with a shocking number or person in the first sentence. Check every fact in at least one source."
+            elif [ "$KIND" = "news" ]; then
               TASK="Make a tech-update video about the biggest tech or gaming story people are talking about right now."
             else
               TASK="Make a video about the surprising technology behind something trending this week."

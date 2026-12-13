@@ -31,11 +31,10 @@ DONE = {"completed", "failed"}
 
 
 def _slot_times(sched: dict, day: dt.date) -> list[dt.time]:
-    """Posting times for a day: schedule.ramp.times until schedule.ramp.until, then schedule.times."""
-    ramp = sched.get("ramp") or {}
-    if ramp.get("until") and day < dt.date.fromisoformat(ramp["until"]):
-        return sorted(dt.time.fromisoformat(t) for t in ramp.get("times", []))
-    return sorted(dt.time.fromisoformat(t) for t in sched.get("times", ["18:00"]))
+    """Posting times for a day: schedule.times, or schedule.boosted_times once a video has reached
+    schedule.boost_at_views (tools/channel_stats.py sets schedule.boosted_since)."""
+    times = sched.get("boosted_times") if sched.get("boosted_since") else None
+    return sorted(dt.time.fromisoformat(t) for t in (times or sched.get("times", ["18:00"])))
 
 
 def next_slot(now: dt.datetime | None = None) -> dt.datetime | None:

@@ -127,7 +127,7 @@ def cmd_auto(args: argparse.Namespace) -> None:
     """One unattended run: choose a topic, make the video, send it to Telegram for review."""
     kind = args.kind
     if kind == "alternate":  # news one day, a how-it-works explainer the next
-        kind = "news" if datetime.date.today().toordinal() % 2 == 0 else "explainer"
+        kind = ("news", "story", "explainer")[datetime.date.today().toordinal() % 3]
     source, idea = None, args.idea
     if not idea and kind == "news":
         found = topics.find_topics()
@@ -351,7 +351,7 @@ def main() -> None:
     make = sub.add_parser("make")
     make.add_argument("--topic", type=int)
     make.add_argument("--idea")
-    make.add_argument("--kind", choices=["explainer", "news"],
+    make.add_argument("--kind", choices=["explainer", "news", "story"],
                       help="how-it-works explainer or tech-update video (default: news for --topic, explainer for --idea)")
     make.add_argument("--script-only", action="store_true", help="stop after writing the script")
     make.set_defaults(fn=cmd_make)
@@ -363,7 +363,7 @@ def main() -> None:
     sub.add_parser("status").set_defaults(fn=cmd_status)
     sub.add_parser("voices").set_defaults(fn=cmd_voices)
     auto = sub.add_parser("auto", help="unattended run: pick a topic, make the video, send it for review")
-    auto.add_argument("--kind", choices=["alternate", "news", "explainer"], default="alternate")
+    auto.add_argument("--kind", choices=["alternate", "news", "explainer", "story"], default="alternate")
     auto.add_argument("--idea", help="make this idea instead of choosing one")
     auto.add_argument("--no-review", action="store_true", help="do not send to Telegram")
     auto.set_defaults(fn=cmd_auto)

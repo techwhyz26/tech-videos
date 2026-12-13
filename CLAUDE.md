@@ -27,9 +27,13 @@ The `qr-code-damage` and `microwave-wifi` videos are the approved look. Every ne
 ## Script format
 
 The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCRIPT" and "Other rules":
-- hook -> "So..." question -> one-line answer -> story with "But here's the part most people miss" ->
-  "So..." payoff -> "Follow, and send this to someone who ..." call to action
-- 12-18 scenes, 150-210 spoken words
+- explainers and news: hook -> "So..." question -> one-line answer -> story with "But here's the part
+  most people miss" -> "So..." payoff -> "Follow, and send this to someone who ..." call to action
+- tech stories (people, money and moves behind a headline, like the samples in `Sample videos/`):
+  shocking number or person -> fast context -> twist -> why it matters -> a question that splits people
+  and "Comment yes or no" call to action; 10-14 scenes, 110-160 words
+- the first sentence is at most twelve words with a number, name or concrete thing, and scene one draws it
+- 12-18 scenes, 150-210 spoken words (explainers and news)
 - numbers spelled out for the voice
 - for news, only facts from the source
 
@@ -42,12 +46,15 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
    how the console draws its world.
    - News: `python run.py topics`, then read `data/topics.json`. Also use WebSearch for what is trending
      in tech and gaming this week. Pick the story the most people will be curious about whose inner
-     workings can be drawn. Skip funding, lawsuits, politics, layoffs, executives, opinion. If it came
+     workings can be drawn. For explainers and news, skip funding, lawsuits, politics, layoffs and opinion; those people-and-money
+     stories go in the tech story format instead, when there is a real surprising detail to tell. If it came
      from topics.json, run `python run.py mark-used <number>`.
    - Explainer: the technology behind something trending this week, found with WebSearch.
    - Check `public/videos/*/spec.json` titles so a subject is never repeated.
    - Facts: read the articles with WebFetch and use only facts stated by at least one source, keeping
      estimates as estimates ("an estimated ..."). Put the main article in `source`.
+   - The `title` is the YouTube title: at most 60 characters, starting with the name or thing people
+     search for, and making them need the answer.
 2. **Pick a slug** (lowercase-hyphenated, at most 40 characters) and a theme different from the latest
    video's.
 3. **Write the drawings** as `tools/art_<slug_with_underscores>.py` in the style of `tools/art_microwave.py`.
@@ -55,7 +62,9 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
    Run it from the project root: `python tools/art_<name>.py`.
 4. **Write `public/videos/<slug>/spec.json`**. Copy the structure of
    `public/videos/microwave-wifi/spec.json` but leave out `audio`, `words`, `durationMs` and `posts`. Set
-   `"status": "scripted"`, `"brand": {"name": "TechWhyz"}`, a `caption` with 4-6 hashtags, and for news a
+   `"status": "scripted"`, `"brand": {"name": "TechWhyz"}`, a `caption` (first line: the hook with the
+   names people search for; then 1-2 sentences; then a question inviting comments; then 3-5 specific
+   hashtags), and for news a
    `"source": {"title": ..., "link": ...}`. Scenes use `{"type": "art", "props": {"art": "<name>"}}`.
    Add a cover: `"thumbnail": {"text": "<2-6 punchy words>", "highlight": ["<word>"], "art": "<drawing name>"}`.
    The text is a short hook, not the full title (e.g. "GTA 6 PC ISN'T REAL"), and the art is the drawing

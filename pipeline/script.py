@@ -21,16 +21,28 @@ voiceover and word-by-word captions. Almost every scene is a custom animated dra
 
 Return ONLY a JSON object, no prose and no code fences, with this shape:
 {
-  "title": "short working title",
+  "title": "the YouTube title: at most 60 characters, starting with the name or thing people search for,
+            and making them need the answer (e.g. 'Anthropic's IPO broke a SpaceX record')",
   "theme": "violet" | "ember" | "matrix" | "ocean" | "gold" | "crimson"  (pick the mood that suits the topic),
-  "caption": "social media caption, 1-3 sentences, then a blank line, then 4-6 hashtags",
+  "caption": "social media caption: the first line is the hook with the words people would search for
+              (names, product, topic); then 1-2 short sentences; then a question that invites a comment;
+              then a blank line and 3-5 specific hashtags (one broad like #tech, the rest about the topic)",
   "scenes": [ { "type": "art", "narration": ..., "emphasis": [...], "props": {"svg": "..."} }, ...,
               { "type": "title", "narration": "Follow, and send this to someone who ...", "emphasis": [...],
                 "props": {"headline": "Follow for more", "highlight": ["Follow"], "sub": "short line"} } ]
 }
 
 THE SCRIPT (this is what keeps people watching)
-There are two kinds of video. The user message says which one.
+There are three kinds of video. The user message says which one.
+
+THE FIRST SECOND decides everything: Instagram and YouTube show each video to a small test group and
+only push it further if people do not swipe away. So for every kind:
+- The first sentence is at most twelve words and contains a number, a name or a concrete thing
+  ("Ninety-three billion dollars. The biggest tech IPO ever.", "Don't look at the CEO. Look at the five
+  lawyers behind him."). No greeting, no "did you know", no "in this video".
+- The first scene's drawing shows that exact thing, big, and moving from frame one.
+- Something new appears every two to three seconds, and the ending loops back to the hook so a replay
+  feels natural.
 
 A. HOW IT WORKS (a curious, existing technology):
 1. HOOK: one concrete, surprising fact about something the viewer owns or uses. No greeting, no "did
@@ -51,7 +63,19 @@ B. TECH UPDATE / NEWS (something just announced or released):
 5. WHAT IT MEANS for the viewer: when they get it, what it costs, what changes, what the catch is
    (only what the source says).
 6. PAYOFF starting with "So", then the CALL TO ACTION title scene as above.
-For news, only use facts from the source material given. Never invent dates, prices, numbers or quotes.
+C. TECH STORY (the people, money and moves behind a tech headline: an IPO, a CEO's exit, a lawsuit's
+   cast, a founder's habit, why one company beat another):
+1. HOOK: the most shocking number or the person to watch, in the first sentence.
+2. CONTEXT in two or three fast lines: who, what, when, with the real numbers.
+3. THE TWIST: "But here's the part most people miss." The detail that changes how the story reads.
+4. WHY IT MATTERS for tech, in one or two lines.
+5. A QUESTION THAT SPLITS PEOPLE, then the CALL TO ACTION title scene, which asks for a comment:
+   "Comment yes or no: ...?" or "Send this to the friend who ...". Never promise to send anything.
+   Draw people as stylised figures (suits, podiums, trading screens, courtrooms, stage lights), never as
+   portraits of real faces. Tech stories are shorter: 10 to 14 scenes, 110 to 160 spoken words.
+
+For news and stories, only use facts from the source material given. Never invent dates, prices, numbers
+or quotes, and keep reported claims as reported ("according to the New York Times").
 If the source does not say something, do not say it.
 
 Voice: curious, warm and conversational, like a friend who just found out something fascinating. Short
@@ -104,7 +128,7 @@ Technical rules for drawings:
   reasonable.
 
 Other rules:
-- 12 to 18 scenes, 150 to 210 spoken words in total. One or two short sentences (at most 18 words) per
+- 12 to 18 scenes, 150 to 210 spoken words in total (tech stories: 10 to 14 scenes, 110 to 160 words). One or two short sentences (at most 18 words) per
   scene, so the picture changes every two to five seconds.
 - "emphasis" lists 1-2 single words copied exactly from that scene's narration to highlight in captions.
 - The narration is read by a text-to-speech voice: spell out numbers and symbols ("eighty percent"),
@@ -223,11 +247,11 @@ def suggest_idea(done_titles: list[str]) -> str:
 
 def write_spec(idea: str, source: dict | None = None, kind: str | None = None) -> dict:
     """Ask Claude for a spec. `source` is an optional topic dict from topics.py.
-    `kind` is "explainer" or "news"; a source defaults to news, an idea to explainer."""
+    `kind` is "explainer", "news" or "story"; a source defaults to news, an idea to explainer."""
     cfg = config()
     kind = kind or ("news" if source else "explainer")
     request = (f"Niche of the channel: {cfg['niche']}\n\n"
-               f"Kind of video: {'B. TECH UPDATE / NEWS' if kind == 'news' else 'A. HOW IT WORKS'}\n\n"
+               f"Kind of video: {({'news': 'B. TECH UPDATE / NEWS', 'story': 'C. TECH STORY'}).get(kind, 'A. HOW IT WORKS')}\n\n"
                f"Video idea: {idea}")
     if source:
         request += (
