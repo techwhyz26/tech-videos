@@ -1,0 +1,1027 @@
+{
+  "slug": "jensen-huang-nine-to-trillions",
+  "title": "Jensen Huang: toilet cleaner at 9, Nvidia's $1 CEO now",
+  "theme": "matrix",
+  "caption": "Jensen Huang and Nvidia: from cleaning toilets at nine to a five trillion dollar company, a resignation, and a thirty-one percent comeback.\n\nHe quit as CEO on November 11, Nvidia lost $1.16 trillion in value, and twelve days later the board took him back. His base salary is now $1.\n\nShould the board have taken him back? Comment yes or no.\n\n#nvidia #jensenhuang #nvda #stocks #technews",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Tech stocks see monster rally after Jensen Huang returns as Nvidia CEO",
+    "link": "https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html"
+  },
+  "thumbnail": {
+    "text": "FROM TOILETS TO TRILLIONS",
+    "highlight": [
+      "TRILLIONS"
+    ],
+    "art": "hook"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "At nine, Jensen Huang was cleaning toilets at a Kentucky boarding school.",
+      "emphasis": [
+        "toilets"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|At nine, Jensen Huang was cleaning toilets at a Kentucky boarding school.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-01.mp3",
+      "words": [
+        {
+          "text": "At",
+          "startMs": 88,
+          "endMs": 197
+        },
+        {
+          "text": "nine",
+          "startMs": 208,
+          "endMs": 559
+        },
+        {
+          "text": "Jensen",
+          "startMs": 822,
+          "endMs": 1129
+        },
+        {
+          "text": "Huang",
+          "startMs": 1129,
+          "endMs": 1436
+        },
+        {
+          "text": "was",
+          "startMs": 1447,
+          "endMs": 1568
+        },
+        {
+          "text": "cleaning",
+          "startMs": 1568,
+          "endMs": 1908
+        },
+        {
+          "text": "toilets",
+          "startMs": 1908,
+          "endMs": 2434
+        },
+        {
+          "text": "at",
+          "startMs": 2533,
+          "endMs": 2632
+        },
+        {
+          "text": "a",
+          "startMs": 2632,
+          "endMs": 2675
+        },
+        {
+          "text": "Kentucky",
+          "startMs": 2675,
+          "endMs": 3114
+        },
+        {
+          "text": "boarding",
+          "startMs": 3114,
+          "endMs": 3366
+        },
+        {
+          "text": "school",
+          "startMs": 3366,
+          "endMs": 3684
+        }
+      ],
+      "durationMs": 3944
+    },
+    {
+      "type": "art",
+      "narration": "As a teen, he washed dishes at Denny's.",
+      "emphasis": [
+        "dishes"
+      ],
+      "props": {
+        "art": "dishes"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|As a teen, he washed dishes at Denny's.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-02.mp3",
+      "words": [
+        {
+          "text": "As",
+          "startMs": 88,
+          "endMs": 186
+        },
+        {
+          "text": "a",
+          "startMs": 186,
+          "endMs": 230
+        },
+        {
+          "text": "teen",
+          "startMs": 230,
+          "endMs": 647
+        },
+        {
+          "text": "he",
+          "startMs": 888,
+          "endMs": 965
+        },
+        {
+          "text": "washed",
+          "startMs": 965,
+          "endMs": 1305
+        },
+        {
+          "text": "dishes",
+          "startMs": 1305,
+          "endMs": 1601
+        },
+        {
+          "text": "at",
+          "startMs": 1612,
+          "endMs": 1700
+        },
+        {
+          "text": "Denny's",
+          "startMs": 1700,
+          "endMs": 2193
+        }
+      ],
+      "durationMs": 2453
+    },
+    {
+      "type": "art",
+      "narration": "In nineteen ninety-three, three friends started Nvidia, planned in a Denny's booth.",
+      "emphasis": [
+        "Nvidia"
+      ],
+      "props": {
+        "art": "booth"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|In nineteen ninety-three, three friends started Nvidia, planned in a Denny's booth.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-03.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 77,
+          "endMs": 143
+        },
+        {
+          "text": "nineteen",
+          "startMs": 143,
+          "endMs": 450
+        },
+        {
+          "text": "ninety-three",
+          "startMs": 450,
+          "endMs": 1085
+        },
+        {
+          "text": "three",
+          "startMs": 1349,
+          "endMs": 1700
+        },
+        {
+          "text": "friends",
+          "startMs": 1711,
+          "endMs": 2050
+        },
+        {
+          "text": "started",
+          "startMs": 2061,
+          "endMs": 2336
+        },
+        {
+          "text": "Nvidia",
+          "startMs": 2336,
+          "endMs": 2862
+        },
+        {
+          "text": "planned",
+          "startMs": 3103,
+          "endMs": 3531
+        },
+        {
+          "text": "in",
+          "startMs": 3542,
+          "endMs": 3607
+        },
+        {
+          "text": "a",
+          "startMs": 3607,
+          "endMs": 3673
+        },
+        {
+          "text": "Denny's",
+          "startMs": 3684,
+          "endMs": 3980
+        },
+        {
+          "text": "booth",
+          "startMs": 3991,
+          "endMs": 4375
+        }
+      ],
+      "durationMs": 4635
+    },
+    {
+      "type": "art",
+      "narration": "By twenty twenty-five, it was the first public company worth five trillion dollars.",
+      "emphasis": [
+        "trillion"
+      ],
+      "props": {
+        "art": "five"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|By twenty twenty-five, it was the first public company worth five trillion dollars.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-04.mp3",
+      "words": [
+        {
+          "text": "By",
+          "startMs": 99,
+          "endMs": 164
+        },
+        {
+          "text": "twenty",
+          "startMs": 164,
+          "endMs": 384
+        },
+        {
+          "text": "twenty-five",
+          "startMs": 384,
+          "endMs": 1031
+        },
+        {
+          "text": "it",
+          "startMs": 1250,
+          "endMs": 1305
+        },
+        {
+          "text": "was",
+          "startMs": 1305,
+          "endMs": 1414
+        },
+        {
+          "text": "the",
+          "startMs": 1414,
+          "endMs": 1491
+        },
+        {
+          "text": "first",
+          "startMs": 1491,
+          "endMs": 1798
+        },
+        {
+          "text": "public",
+          "startMs": 1798,
+          "endMs": 2061
+        },
+        {
+          "text": "company",
+          "startMs": 2061,
+          "endMs": 2368
+        },
+        {
+          "text": "worth",
+          "startMs": 2368,
+          "endMs": 2675
+        },
+        {
+          "text": "five",
+          "startMs": 2763,
+          "endMs": 3257
+        },
+        {
+          "text": "trillion",
+          "startMs": 3344,
+          "endMs": 3695
+        },
+        {
+          "text": "dollars",
+          "startMs": 3695,
+          "endMs": 4232
+        }
+      ],
+      "durationMs": 4492
+    },
+    {
+      "type": "art",
+      "narration": "Then this November, he admitted to affairs, including with two Nvidia employees.",
+      "emphasis": [
+        "affairs"
+      ],
+      "props": {
+        "art": "memo"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Then this November, he admitted to affairs, including with two Nvidia employees.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-05.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 88,
+          "endMs": 241
+        },
+        {
+          "text": "this",
+          "startMs": 252,
+          "endMs": 406
+        },
+        {
+          "text": "November",
+          "startMs": 406,
+          "endMs": 954
+        },
+        {
+          "text": "he",
+          "startMs": 1294,
+          "endMs": 1360
+        },
+        {
+          "text": "admitted",
+          "startMs": 1360,
+          "endMs": 1743
+        },
+        {
+          "text": "to",
+          "startMs": 1743,
+          "endMs": 1864
+        },
+        {
+          "text": "affairs",
+          "startMs": 1864,
+          "endMs": 2456
+        },
+        {
+          "text": "including",
+          "startMs": 2785,
+          "endMs": 3257
+        },
+        {
+          "text": "with",
+          "startMs": 3257,
+          "endMs": 3377
+        },
+        {
+          "text": "two",
+          "startMs": 3388,
+          "endMs": 3662
+        },
+        {
+          "text": "Nvidia",
+          "startMs": 3673,
+          "endMs": 4090
+        },
+        {
+          "text": "employees",
+          "startMs": 4090,
+          "endMs": 4814
+        }
+      ],
+      "durationMs": 5074
+    },
+    {
+      "type": "art",
+      "narration": "Another was a Chinese executive American officials reportedly suspect of spying for China.",
+      "emphasis": [
+        "spying"
+      ],
+      "props": {
+        "art": "spy"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Another was a Chinese executive American officials reportedly suspect of spying for China.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-06.mp3",
+      "words": [
+        {
+          "text": "Another",
+          "startMs": 88,
+          "endMs": 329
+        },
+        {
+          "text": "was",
+          "startMs": 329,
+          "endMs": 450
+        },
+        {
+          "text": "a",
+          "startMs": 450,
+          "endMs": 493
+        },
+        {
+          "text": "Chinese",
+          "startMs": 493,
+          "endMs": 1042
+        },
+        {
+          "text": "executive",
+          "startMs": 1118,
+          "endMs": 1656
+        },
+        {
+          "text": "American",
+          "startMs": 1667,
+          "endMs": 2007
+        },
+        {
+          "text": "officials",
+          "startMs": 2007,
+          "endMs": 2500
+        },
+        {
+          "text": "reportedly",
+          "startMs": 2555,
+          "endMs": 3169
+        },
+        {
+          "text": "suspect",
+          "startMs": 3180,
+          "endMs": 3794
+        },
+        {
+          "text": "of",
+          "startMs": 3805,
+          "endMs": 3860
+        },
+        {
+          "text": "spying",
+          "startMs": 3860,
+          "endMs": 4287
+        },
+        {
+          "text": "for",
+          "startMs": 4287,
+          "endMs": 4397
+        },
+        {
+          "text": "China",
+          "startMs": 4408,
+          "endMs": 4814
+        }
+      ],
+      "durationMs": 5074
+    },
+    {
+      "type": "art",
+      "narration": "On November eleventh, he resigned as CEO.",
+      "emphasis": [
+        "resigned"
+      ],
+      "props": {
+        "art": "resign"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|On November eleventh, he resigned as CEO.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-07.mp3",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "November",
+          "startMs": 154,
+          "endMs": 472
+        },
+        {
+          "text": "eleventh",
+          "startMs": 472,
+          "endMs": 877
+        },
+        {
+          "text": "he",
+          "startMs": 1206,
+          "endMs": 1272
+        },
+        {
+          "text": "resigned",
+          "startMs": 1272,
+          "endMs": 1787
+        },
+        {
+          "text": "as",
+          "startMs": 1831,
+          "endMs": 1963
+        },
+        {
+          "text": "CEO",
+          "startMs": 1963,
+          "endMs": 2544
+        }
+      ],
+      "durationMs": 2804
+    },
+    {
+      "type": "art",
+      "narration": "Nvidia lost one point one six trillion dollars in value.",
+      "emphasis": [
+        "lost"
+      ],
+      "props": {
+        "art": "crash"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Nvidia lost one point one six trillion dollars in value.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-08.mp3",
+      "words": [
+        {
+          "text": "Nvidia",
+          "startMs": 88,
+          "endMs": 450
+        },
+        {
+          "text": "lost",
+          "startMs": 450,
+          "endMs": 768
+        },
+        {
+          "text": "one",
+          "startMs": 778,
+          "endMs": 1086
+        },
+        {
+          "text": "point",
+          "startMs": 1096,
+          "endMs": 1414
+        },
+        {
+          "text": "one",
+          "startMs": 1425,
+          "endMs": 1743
+        },
+        {
+          "text": "six",
+          "startMs": 1754,
+          "endMs": 2193
+        },
+        {
+          "text": "trillion",
+          "startMs": 2292,
+          "endMs": 2752
+        },
+        {
+          "text": "dollars",
+          "startMs": 2752,
+          "endMs": 3092
+        },
+        {
+          "text": "in",
+          "startMs": 3103,
+          "endMs": 3158
+        },
+        {
+          "text": "value",
+          "startMs": 3169,
+          "endMs": 3553
+        }
+      ],
+      "durationMs": 3813
+    },
+    {
+      "type": "art",
+      "narration": "Twelve days later, the board unanimously took him back.",
+      "emphasis": [
+        "back"
+      ],
+      "props": {
+        "art": "vote"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Twelve days later, the board unanimously took him back.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-09.mp3",
+      "words": [
+        {
+          "text": "Twelve",
+          "startMs": 88,
+          "endMs": 329
+        },
+        {
+          "text": "days",
+          "startMs": 329,
+          "endMs": 559
+        },
+        {
+          "text": "later",
+          "startMs": 559,
+          "endMs": 877
+        },
+        {
+          "text": "the",
+          "startMs": 1086,
+          "endMs": 1173
+        },
+        {
+          "text": "board",
+          "startMs": 1184,
+          "endMs": 1458
+        },
+        {
+          "text": "unanimously",
+          "startMs": 1458,
+          "endMs": 2204
+        },
+        {
+          "text": "took",
+          "startMs": 2215,
+          "endMs": 2379
+        },
+        {
+          "text": "him",
+          "startMs": 2379,
+          "endMs": 2445
+        },
+        {
+          "text": "back",
+          "startMs": 2445,
+          "endMs": 2818
+        }
+      ],
+      "durationMs": 3078
+    },
+    {
+      "type": "art",
+      "narration": "The stock jumped thirty-one percent, its best day since two thousand three.",
+      "emphasis": [
+        "thirty-one"
+      ],
+      "props": {
+        "art": "jump"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|The stock jumped thirty-one percent, its best day since two thousand three.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-10.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "stock",
+          "startMs": 143,
+          "endMs": 428
+        },
+        {
+          "text": "jumped",
+          "startMs": 428,
+          "endMs": 702
+        },
+        {
+          "text": "thirty-one",
+          "startMs": 713,
+          "endMs": 1118
+        },
+        {
+          "text": "percent",
+          "startMs": 1118,
+          "endMs": 1568
+        },
+        {
+          "text": "its",
+          "startMs": 1919,
+          "endMs": 2018
+        },
+        {
+          "text": "best",
+          "startMs": 2018,
+          "endMs": 2281
+        },
+        {
+          "text": "day",
+          "startMs": 2281,
+          "endMs": 2566
+        },
+        {
+          "text": "since",
+          "startMs": 2741,
+          "endMs": 2960
+        },
+        {
+          "text": "two",
+          "startMs": 2961,
+          "endMs": 3114
+        },
+        {
+          "text": "thousand",
+          "startMs": 3114,
+          "endMs": 3454
+        },
+        {
+          "text": "three",
+          "startMs": 3454,
+          "endMs": 3816
+        }
+      ],
+      "durationMs": 4076
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss: his salary is now one dollar.",
+      "emphasis": [
+        "dollar"
+      ],
+      "props": {
+        "art": "dollar"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss: his salary is now one dollar.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-11.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "here's",
+          "startMs": 143,
+          "endMs": 340
+        },
+        {
+          "text": "the",
+          "startMs": 340,
+          "endMs": 417
+        },
+        {
+          "text": "part",
+          "startMs": 417,
+          "endMs": 636
+        },
+        {
+          "text": "most",
+          "startMs": 636,
+          "endMs": 943
+        },
+        {
+          "text": "people",
+          "startMs": 943,
+          "endMs": 1206
+        },
+        {
+          "text": "miss",
+          "startMs": 1206,
+          "endMs": 1634
+        },
+        {
+          "text": "his",
+          "startMs": 2018,
+          "endMs": 2116
+        },
+        {
+          "text": "salary",
+          "startMs": 2116,
+          "endMs": 2643
+        },
+        {
+          "text": "is",
+          "startMs": 2643,
+          "endMs": 2752
+        },
+        {
+          "text": "now",
+          "startMs": 2763,
+          "endMs": 3037
+        },
+        {
+          "text": "one",
+          "startMs": 3048,
+          "endMs": 3224
+        },
+        {
+          "text": "dollar",
+          "startMs": 3224,
+          "endMs": 3629
+        }
+      ],
+      "durationMs": 3889
+    },
+    {
+      "type": "art",
+      "narration": "He also gave up about one hundred eighty-nine million dollars in stock awards.",
+      "emphasis": [
+        "million"
+      ],
+      "props": {
+        "art": "awards"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|He also gave up about one hundred eighty-nine million dollars in stock awards.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-12.mp3",
+      "words": [
+        {
+          "text": "He",
+          "startMs": 110,
+          "endMs": 164
+        },
+        {
+          "text": "also",
+          "startMs": 164,
+          "endMs": 417
+        },
+        {
+          "text": "gave",
+          "startMs": 417,
+          "endMs": 647
+        },
+        {
+          "text": "up",
+          "startMs": 658,
+          "endMs": 778
+        },
+        {
+          "text": "about",
+          "startMs": 778,
+          "endMs": 1042
+        },
+        {
+          "text": "one",
+          "startMs": 1053,
+          "endMs": 1184
+        },
+        {
+          "text": "hundred",
+          "startMs": 1184,
+          "endMs": 1557
+        },
+        {
+          "text": "eighty-nine",
+          "startMs": 1711,
+          "endMs": 2160
+        },
+        {
+          "text": "million",
+          "startMs": 2160,
+          "endMs": 2456
+        },
+        {
+          "text": "dollars",
+          "startMs": 2467,
+          "endMs": 2840
+        },
+        {
+          "text": "in",
+          "startMs": 2840,
+          "endMs": 2906
+        },
+        {
+          "text": "stock",
+          "startMs": 2906,
+          "endMs": 3180
+        },
+        {
+          "text": "awards",
+          "startMs": 3180,
+          "endMs": 3684
+        }
+      ],
+      "durationMs": 3944
+    },
+    {
+      "type": "art",
+      "narration": "And Nvidia now warns it could face fines over chip exports to China.",
+      "emphasis": [
+        "fines"
+      ],
+      "props": {
+        "art": "penalty"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|And Nvidia now warns it could face fines over chip exports to China.",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-13.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 88,
+          "endMs": 230
+        },
+        {
+          "text": "Nvidia",
+          "startMs": 230,
+          "endMs": 658
+        },
+        {
+          "text": "now",
+          "startMs": 658,
+          "endMs": 954
+        },
+        {
+          "text": "warns",
+          "startMs": 965,
+          "endMs": 1228
+        },
+        {
+          "text": "it",
+          "startMs": 1228,
+          "endMs": 1294
+        },
+        {
+          "text": "could",
+          "startMs": 1294,
+          "endMs": 1404
+        },
+        {
+          "text": "face",
+          "startMs": 1404,
+          "endMs": 1787
+        },
+        {
+          "text": "fines",
+          "startMs": 1798,
+          "endMs": 2357
+        },
+        {
+          "text": "over",
+          "startMs": 2368,
+          "endMs": 2533
+        },
+        {
+          "text": "chip",
+          "startMs": 2533,
+          "endMs": 2763
+        },
+        {
+          "text": "exports",
+          "startMs": 2829,
+          "endMs": 3278
+        },
+        {
+          "text": "to",
+          "startMs": 3278,
+          "endMs": 3344
+        },
+        {
+          "text": "China",
+          "startMs": 3344,
+          "endMs": 3805
+        }
+      ],
+      "durationMs": 4065
+    },
+    {
+      "type": "title",
+      "narration": "Comment yes or no: should Nvidia's board have taken him back?",
+      "emphasis": [
+        "yes"
+      ],
+      "props": {
+        "headline": "Should he be back?",
+        "highlight": [
+          "back?"
+        ],
+        "sub": "Comment yes or no"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Comment yes or no: should Nvidia's board have taken him back?",
+      "audio": "videos/jensen-huang-nine-to-trillions/scene-14.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 88,
+          "endMs": 395
+        },
+        {
+          "text": "yes",
+          "startMs": 395,
+          "endMs": 833
+        },
+        {
+          "text": "or",
+          "startMs": 932,
+          "endMs": 1086
+        },
+        {
+          "text": "no",
+          "startMs": 1086,
+          "endMs": 1371
+        },
+        {
+          "text": "should",
+          "startMs": 1820,
+          "endMs": 2028
+        },
+        {
+          "text": "Nvidia's",
+          "startMs": 2039,
+          "endMs": 2445
+        },
+        {
+          "text": "board",
+          "startMs": 2445,
+          "endMs": 2697
+        },
+        {
+          "text": "have",
+          "startMs": 2697,
+          "endMs": 2763
+        },
+        {
+          "text": "taken",
+          "startMs": 2774,
+          "endMs": 3004
+        },
+        {
+          "text": "him",
+          "startMs": 3004,
+          "endMs": 3070
+        },
+        {
+          "text": "back",
+          "startMs": 3070,
+          "endMs": 3410
+        }
+      ],
+      "durationMs": 3670
+    }
+  ]
+}
