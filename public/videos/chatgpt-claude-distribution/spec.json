@@ -1,0 +1,997 @@
+{
+  "slug": "chatgpt-claude-distribution",
+  "title": "ChatGPT vs Claude: pros pick Claude, phones pick ChatGPT",
+  "theme": "violet",
+  "caption": "ChatGPT was America's most downloaded iPhone app of 2026. Gemini was second. Claude was 13th.\n\nYet businesses send Anthropic an estimated 40% of their AI model spending, per Menlo Ventures, and Gemini climbed by being built into Android. Being first and being the default can beat being the favourite of the pros.\n\nDoes the best product usually win? Comment yes or no.\n\n#chatgpt #claude #gemini #anthropic #openai",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "ChatGPT and Gemini Top Apple's Most Downloaded iPhone Apps of 2026 (iDrop News)",
+    "link": "https://www.idropnews.com/news/chatgpt-gemini-top-apple-2026-app-store-charts/272411/"
+  },
+  "thumbnail": {
+    "text": "WHY CLAUDE IS 13TH",
+    "highlight": [
+      "13TH"
+    ],
+    "art": "podium"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "ChatGPT was America's most downloaded iPhone app of twenty twenty-six.",
+      "emphasis": [
+        "downloaded"
+      ],
+      "props": {
+        "art": "store"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|ChatGPT was America's most downloaded iPhone app of twenty twenty-six.",
+      "audio": "videos/chatgpt-claude-distribution/scene-01.mp3",
+      "words": [
+        {
+          "text": "ChatGPT",
+          "startMs": 88,
+          "endMs": 1009
+        },
+        {
+          "text": "was",
+          "startMs": 1020,
+          "endMs": 1173
+        },
+        {
+          "text": "America's",
+          "startMs": 1173,
+          "endMs": 1678
+        },
+        {
+          "text": "most",
+          "startMs": 1689,
+          "endMs": 2050
+        },
+        {
+          "text": "downloaded",
+          "startMs": 2149,
+          "endMs": 2643
+        },
+        {
+          "text": "iPhone",
+          "startMs": 2654,
+          "endMs": 3092
+        },
+        {
+          "text": "app",
+          "startMs": 3092,
+          "endMs": 3366
+        },
+        {
+          "text": "of",
+          "startMs": 3487,
+          "endMs": 3564
+        },
+        {
+          "text": "twenty",
+          "startMs": 3564,
+          "endMs": 3849
+        },
+        {
+          "text": "twenty-six",
+          "startMs": 3860,
+          "endMs": 4550
+        }
+      ],
+      "durationMs": 4810
+    },
+    {
+      "type": "art",
+      "narration": "Google's Gemini came second. Claude finished thirteenth.",
+      "emphasis": [
+        "thirteenth"
+      ],
+      "props": {
+        "art": "podium"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Google's Gemini came second. Claude finished thirteenth.",
+      "audio": "videos/chatgpt-claude-distribution/scene-02.mp3",
+      "words": [
+        {
+          "text": "Google's",
+          "startMs": 88,
+          "endMs": 428
+        },
+        {
+          "text": "Gemini",
+          "startMs": 439,
+          "endMs": 855
+        },
+        {
+          "text": "came",
+          "startMs": 866,
+          "endMs": 1096
+        },
+        {
+          "text": "second",
+          "startMs": 1107,
+          "endMs": 1491
+        },
+        {
+          "text": "Claude",
+          "startMs": 1842,
+          "endMs": 2094
+        },
+        {
+          "text": "finished",
+          "startMs": 2094,
+          "endMs": 2467
+        },
+        {
+          "text": "thirteenth",
+          "startMs": 2478,
+          "endMs": 3092
+        }
+      ],
+      "durationMs": 3352
+    },
+    {
+      "type": "art",
+      "narration": "But at work, it flips. Last year, businesses sent an estimated forty percent of their AI model spending to Anthropic.",
+      "emphasis": [
+        "flips"
+      ],
+      "props": {
+        "art": "spend"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But at work, it flips. Last year, businesses sent an estimated forty percent of their AI model spending to Anthropic.",
+      "audio": "videos/chatgpt-claude-distribution/scene-03.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "at",
+          "startMs": 143,
+          "endMs": 219
+        },
+        {
+          "text": "work",
+          "startMs": 219,
+          "endMs": 450
+        },
+        {
+          "text": "it",
+          "startMs": 461,
+          "endMs": 526
+        },
+        {
+          "text": "flips",
+          "startMs": 526,
+          "endMs": 1151
+        },
+        {
+          "text": "Last",
+          "startMs": 1502,
+          "endMs": 1776
+        },
+        {
+          "text": "year",
+          "startMs": 1776,
+          "endMs": 2039
+        },
+        {
+          "text": "businesses",
+          "startMs": 2237,
+          "endMs": 2675
+        },
+        {
+          "text": "sent",
+          "startMs": 2686,
+          "endMs": 2895
+        },
+        {
+          "text": "an",
+          "startMs": 2972,
+          "endMs": 3103
+        },
+        {
+          "text": "estimated",
+          "startMs": 3114,
+          "endMs": 3586
+        },
+        {
+          "text": "forty",
+          "startMs": 3586,
+          "endMs": 3969
+        },
+        {
+          "text": "percent",
+          "startMs": 3969,
+          "endMs": 4496
+        },
+        {
+          "text": "of",
+          "startMs": 4496,
+          "endMs": 4583
+        },
+        {
+          "text": "their",
+          "startMs": 4583,
+          "endMs": 4748
+        },
+        {
+          "text": "AI",
+          "startMs": 4868,
+          "endMs": 5219
+        },
+        {
+          "text": "model",
+          "startMs": 5230,
+          "endMs": 5625
+        },
+        {
+          "text": "spending",
+          "startMs": 5855,
+          "endMs": 6261
+        },
+        {
+          "text": "to",
+          "startMs": 6272,
+          "endMs": 6349
+        },
+        {
+          "text": "Anthropic",
+          "startMs": 6349,
+          "endMs": 7018
+        }
+      ],
+      "durationMs": 7278
+    },
+    {
+      "type": "art",
+      "narration": "OpenAI got twenty-seven. And in coding, Claude led fifty-four percent to twenty-one.",
+      "emphasis": [
+        "coding"
+      ],
+      "props": {
+        "art": "coding"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|OpenAI got twenty-seven. And in coding, Claude led fifty-four percent to twenty-one.",
+      "audio": "videos/chatgpt-claude-distribution/scene-04.mp3",
+      "words": [
+        {
+          "text": "OpenAI",
+          "startMs": 77,
+          "endMs": 570
+        },
+        {
+          "text": "got",
+          "startMs": 581,
+          "endMs": 746
+        },
+        {
+          "text": "twenty-seven",
+          "startMs": 746,
+          "endMs": 1327
+        },
+        {
+          "text": "And",
+          "startMs": 1689,
+          "endMs": 1765
+        },
+        {
+          "text": "in",
+          "startMs": 1765,
+          "endMs": 1875
+        },
+        {
+          "text": "coding",
+          "startMs": 1875,
+          "endMs": 2325
+        },
+        {
+          "text": "Claude",
+          "startMs": 2533,
+          "endMs": 3037
+        },
+        {
+          "text": "led",
+          "startMs": 3278,
+          "endMs": 3476
+        },
+        {
+          "text": "fifty-four",
+          "startMs": 3575,
+          "endMs": 4112
+        },
+        {
+          "text": "percent",
+          "startMs": 4112,
+          "endMs": 4528
+        },
+        {
+          "text": "to",
+          "startMs": 4539,
+          "endMs": 4594
+        },
+        {
+          "text": "twenty-one",
+          "startMs": 4594,
+          "endMs": 5077
+        }
+      ],
+      "durationMs": 5337
+    },
+    {
+      "type": "art",
+      "narration": "So why does the tool the pros pick lose on your phone?",
+      "emphasis": [
+        "pros"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So why does the tool the pros pick lose on your phone?",
+      "audio": "videos/chatgpt-claude-distribution/scene-05.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 241
+        },
+        {
+          "text": "why",
+          "startMs": 241,
+          "endMs": 384
+        },
+        {
+          "text": "does",
+          "startMs": 395,
+          "endMs": 504
+        },
+        {
+          "text": "the",
+          "startMs": 515,
+          "endMs": 592
+        },
+        {
+          "text": "tool",
+          "startMs": 592,
+          "endMs": 844
+        },
+        {
+          "text": "the",
+          "startMs": 844,
+          "endMs": 921
+        },
+        {
+          "text": "pros",
+          "startMs": 921,
+          "endMs": 1239
+        },
+        {
+          "text": "pick",
+          "startMs": 1250,
+          "endMs": 1447
+        },
+        {
+          "text": "lose",
+          "startMs": 1447,
+          "endMs": 1645
+        },
+        {
+          "text": "on",
+          "startMs": 1645,
+          "endMs": 1732
+        },
+        {
+          "text": "your",
+          "startMs": 1743,
+          "endMs": 1809
+        },
+        {
+          "text": "phone",
+          "startMs": 1820,
+          "endMs": 2160
+        }
+      ],
+      "durationMs": 2420
+    },
+    {
+      "type": "art",
+      "narration": "ChatGPT launched in November twenty twenty-two and hit a million users in five days.",
+      "emphasis": [
+        "million"
+      ],
+      "props": {
+        "art": "launch"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|ChatGPT launched in November twenty twenty-two and hit a million users in five days.",
+      "audio": "videos/chatgpt-claude-distribution/scene-06.mp3",
+      "words": [
+        {
+          "text": "ChatGPT",
+          "startMs": 88,
+          "endMs": 1064
+        },
+        {
+          "text": "launched",
+          "startMs": 1283,
+          "endMs": 1700
+        },
+        {
+          "text": "in",
+          "startMs": 1711,
+          "endMs": 1798
+        },
+        {
+          "text": "November",
+          "startMs": 1809,
+          "endMs": 2149
+        },
+        {
+          "text": "twenty",
+          "startMs": 2149,
+          "endMs": 2368
+        },
+        {
+          "text": "twenty-two",
+          "startMs": 2379,
+          "endMs": 2906
+        },
+        {
+          "text": "and",
+          "startMs": 3169,
+          "endMs": 3268
+        },
+        {
+          "text": "hit",
+          "startMs": 3278,
+          "endMs": 3432
+        },
+        {
+          "text": "a",
+          "startMs": 3443,
+          "endMs": 3465
+        },
+        {
+          "text": "million",
+          "startMs": 3465,
+          "endMs": 3925
+        },
+        {
+          "text": "users",
+          "startMs": 3925,
+          "endMs": 4342
+        },
+        {
+          "text": "in",
+          "startMs": 4342,
+          "endMs": 4408
+        },
+        {
+          "text": "five",
+          "startMs": 4419,
+          "endMs": 4726
+        },
+        {
+          "text": "days",
+          "startMs": 4726,
+          "endMs": 5175
+        }
+      ],
+      "durationMs": 5435
+    },
+    {
+      "type": "art",
+      "narration": "Claude didn't open to everyone until July twenty twenty-three.",
+      "emphasis": [
+        "July"
+      ],
+      "props": {
+        "art": "race"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Claude didn't open to everyone until July twenty twenty-three.",
+      "audio": "videos/chatgpt-claude-distribution/scene-07.mp3",
+      "words": [
+        {
+          "text": "Claude",
+          "startMs": 88,
+          "endMs": 482
+        },
+        {
+          "text": "didn't",
+          "startMs": 614,
+          "endMs": 789
+        },
+        {
+          "text": "open",
+          "startMs": 789,
+          "endMs": 987
+        },
+        {
+          "text": "to",
+          "startMs": 987,
+          "endMs": 1053
+        },
+        {
+          "text": "everyone",
+          "startMs": 1064,
+          "endMs": 1634
+        },
+        {
+          "text": "until",
+          "startMs": 1743,
+          "endMs": 2028
+        },
+        {
+          "text": "July",
+          "startMs": 2028,
+          "endMs": 2390
+        },
+        {
+          "text": "twenty",
+          "startMs": 2401,
+          "endMs": 2632
+        },
+        {
+          "text": "twenty-three",
+          "startMs": 2632,
+          "endMs": 3202
+        }
+      ],
+      "durationMs": 3462
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss: Gemini wasn't first either.",
+      "emphasis": [
+        "first"
+      ],
+      "props": {
+        "art": "conveyor"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss: Gemini wasn't first either.",
+      "audio": "videos/chatgpt-claude-distribution/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 153
+        },
+        {
+          "text": "here's",
+          "startMs": 154,
+          "endMs": 362
+        },
+        {
+          "text": "the",
+          "startMs": 362,
+          "endMs": 439
+        },
+        {
+          "text": "part",
+          "startMs": 439,
+          "endMs": 724
+        },
+        {
+          "text": "most",
+          "startMs": 735,
+          "endMs": 1064
+        },
+        {
+          "text": "people",
+          "startMs": 1064,
+          "endMs": 1349
+        },
+        {
+          "text": "miss",
+          "startMs": 1349,
+          "endMs": 1798
+        },
+        {
+          "text": "Gemini",
+          "startMs": 2149,
+          "endMs": 2544
+        },
+        {
+          "text": "wasn't",
+          "startMs": 2544,
+          "endMs": 2884
+        },
+        {
+          "text": "first",
+          "startMs": 2884,
+          "endMs": 3268
+        },
+        {
+          "text": "either",
+          "startMs": 3268,
+          "endMs": 3596
+        }
+      ],
+      "durationMs": 3856
+    },
+    {
+      "type": "art",
+      "narration": "Google built it into Android. In September, it replaced Google Assistant on phones.",
+      "emphasis": [
+        "Android"
+      ],
+      "props": {
+        "art": "android"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Google built it into Android. In September, it replaced Google Assistant on phones.",
+      "audio": "videos/chatgpt-claude-distribution/scene-09.mp3",
+      "words": [
+        {
+          "text": "Google",
+          "startMs": 77,
+          "endMs": 318
+        },
+        {
+          "text": "built",
+          "startMs": 318,
+          "endMs": 625
+        },
+        {
+          "text": "it",
+          "startMs": 625,
+          "endMs": 778
+        },
+        {
+          "text": "into",
+          "startMs": 877,
+          "endMs": 1053
+        },
+        {
+          "text": "Android",
+          "startMs": 1053,
+          "endMs": 1535
+        },
+        {
+          "text": "In",
+          "startMs": 1897,
+          "endMs": 1996
+        },
+        {
+          "text": "September",
+          "startMs": 2007,
+          "endMs": 2544
+        },
+        {
+          "text": "it",
+          "startMs": 2873,
+          "endMs": 2928
+        },
+        {
+          "text": "replaced",
+          "startMs": 2928,
+          "endMs": 3432
+        },
+        {
+          "text": "Google",
+          "startMs": 3498,
+          "endMs": 3827
+        },
+        {
+          "text": "Assistant",
+          "startMs": 3827,
+          "endMs": 4276
+        },
+        {
+          "text": "on",
+          "startMs": 4276,
+          "endMs": 4397
+        },
+        {
+          "text": "phones",
+          "startMs": 4397,
+          "endMs": 5000
+        }
+      ],
+      "durationMs": 5260
+    },
+    {
+      "type": "art",
+      "narration": "Being the default on your phone can beat being the best.",
+      "emphasis": [
+        "default"
+      ],
+      "props": {
+        "art": "default"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Being the default on your phone can beat being the best.",
+      "audio": "videos/chatgpt-claude-distribution/scene-10.mp3",
+      "words": [
+        {
+          "text": "Being",
+          "startMs": 77,
+          "endMs": 252
+        },
+        {
+          "text": "the",
+          "startMs": 263,
+          "endMs": 318
+        },
+        {
+          "text": "default",
+          "startMs": 318,
+          "endMs": 680
+        },
+        {
+          "text": "on",
+          "startMs": 680,
+          "endMs": 789
+        },
+        {
+          "text": "your",
+          "startMs": 789,
+          "endMs": 877
+        },
+        {
+          "text": "phone",
+          "startMs": 888,
+          "endMs": 1294
+        },
+        {
+          "text": "can",
+          "startMs": 1436,
+          "endMs": 1612
+        },
+        {
+          "text": "beat",
+          "startMs": 1732,
+          "endMs": 2083
+        },
+        {
+          "text": "being",
+          "startMs": 2094,
+          "endMs": 2325
+        },
+        {
+          "text": "the",
+          "startMs": 2325,
+          "endMs": 2390
+        },
+        {
+          "text": "best",
+          "startMs": 2390,
+          "endMs": 2884
+        }
+      ],
+      "durationMs": 3144
+    },
+    {
+      "type": "art",
+      "narration": "Claude's big moment came from culture: a fight with the Pentagon over surveillance limits.",
+      "emphasis": [
+        "culture"
+      ],
+      "props": {
+        "art": "pentagon"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Claude's big moment came from culture: a fight with the Pentagon over surveillance limits.",
+      "audio": "videos/chatgpt-claude-distribution/scene-11.mp3",
+      "words": [
+        {
+          "text": "Claude's",
+          "startMs": 66,
+          "endMs": 384
+        },
+        {
+          "text": "big",
+          "startMs": 515,
+          "endMs": 724
+        },
+        {
+          "text": "moment",
+          "startMs": 724,
+          "endMs": 1118
+        },
+        {
+          "text": "came",
+          "startMs": 1129,
+          "endMs": 1404
+        },
+        {
+          "text": "from",
+          "startMs": 1404,
+          "endMs": 1601
+        },
+        {
+          "text": "culture",
+          "startMs": 1601,
+          "endMs": 2050
+        },
+        {
+          "text": "a",
+          "startMs": 2489,
+          "endMs": 2511
+        },
+        {
+          "text": "fight",
+          "startMs": 2522,
+          "endMs": 2829
+        },
+        {
+          "text": "with",
+          "startMs": 2829,
+          "endMs": 2928
+        },
+        {
+          "text": "the",
+          "startMs": 2928,
+          "endMs": 3004
+        },
+        {
+          "text": "Pentagon",
+          "startMs": 3015,
+          "endMs": 3553
+        },
+        {
+          "text": "over",
+          "startMs": 3695,
+          "endMs": 3925
+        },
+        {
+          "text": "surveillance",
+          "startMs": 3936,
+          "endMs": 4408
+        },
+        {
+          "text": "limits",
+          "startMs": 4408,
+          "endMs": 4868
+        }
+      ],
+      "durationMs": 5128
+    },
+    {
+      "type": "art",
+      "narration": "That week, Claude hit number one on the App Store, past ChatGPT.",
+      "emphasis": [
+        "one"
+      ],
+      "props": {
+        "art": "number1"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|That week, Claude hit number one on the App Store, past ChatGPT.",
+      "audio": "videos/chatgpt-claude-distribution/scene-12.mp3",
+      "words": [
+        {
+          "text": "That",
+          "startMs": 88,
+          "endMs": 241
+        },
+        {
+          "text": "week",
+          "startMs": 252,
+          "endMs": 559
+        },
+        {
+          "text": "Claude",
+          "startMs": 757,
+          "endMs": 965
+        },
+        {
+          "text": "hit",
+          "startMs": 965,
+          "endMs": 1053
+        },
+        {
+          "text": "number",
+          "startMs": 1053,
+          "endMs": 1239
+        },
+        {
+          "text": "one",
+          "startMs": 1239,
+          "endMs": 1425
+        },
+        {
+          "text": "on",
+          "startMs": 1425,
+          "endMs": 1491
+        },
+        {
+          "text": "the",
+          "startMs": 1491,
+          "endMs": 1568
+        },
+        {
+          "text": "App",
+          "startMs": 1579,
+          "endMs": 1809
+        },
+        {
+          "text": "Store",
+          "startMs": 1820,
+          "endMs": 2226
+        },
+        {
+          "text": "past",
+          "startMs": 2412,
+          "endMs": 2730
+        },
+        {
+          "text": "ChatGPT",
+          "startMs": 2741,
+          "endMs": 3553
+        }
+      ],
+      "durationMs": 3813
+    },
+    {
+      "type": "title",
+      "narration": "Comment yes or no: does the best product usually win?",
+      "emphasis": [
+        "best"
+      ],
+      "props": {
+        "headline": "Does the best win?",
+        "highlight": [
+          "best"
+        ],
+        "sub": "Comment yes or no"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Comment yes or no: does the best product usually win?",
+      "audio": "videos/chatgpt-claude-distribution/scene-13.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 88,
+          "endMs": 439
+        },
+        {
+          "text": "yes",
+          "startMs": 439,
+          "endMs": 910
+        },
+        {
+          "text": "or",
+          "startMs": 1031,
+          "endMs": 1184
+        },
+        {
+          "text": "no",
+          "startMs": 1184,
+          "endMs": 1469
+        },
+        {
+          "text": "does",
+          "startMs": 1886,
+          "endMs": 2007
+        },
+        {
+          "text": "the",
+          "startMs": 2007,
+          "endMs": 2105
+        },
+        {
+          "text": "best",
+          "startMs": 2105,
+          "endMs": 2401
+        },
+        {
+          "text": "product",
+          "startMs": 2401,
+          "endMs": 2719
+        },
+        {
+          "text": "usually",
+          "startMs": 2719,
+          "endMs": 3059
+        },
+        {
+          "text": "win",
+          "startMs": 3059,
+          "endMs": 3300
+        }
+      ],
+      "durationMs": 3560
+    }
+  ]
+}
