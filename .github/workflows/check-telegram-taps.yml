@@ -1,9 +1,15 @@
-# Manual: shows why ✅ / ❌ taps might not be reaching the posting job (webhook set, pending taps).
-# Reads only. It does not confirm or remove any taps.
+# Manual: shows why ✅ / ❌ taps might not be reaching the posting job. Reads only: it never confirms or
+# removes a tap, so the posting job still gets every tap it sees.
+# With "watch minutes" it keeps looking for that long: tap a button in Telegram while it runs.
 name: Check Telegram taps
 
 on:
   workflow_dispatch:
+    inputs:
+      watch_minutes:
+        description: "Keep watching for taps this many minutes (0 = look once)"
+        type: number
+        default: 0
 
 permissions:
   contents: read
@@ -11,10 +17,11 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 40
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      WATCH: ${{ inputs.watch_minutes }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,8 +30,8 @@ jobs:
       - run: pip install -q httpx
       - name: Look at the bot
         run: |
-          python - <<'EOF'
-          import os, sys
+          python -u - <<'EOF'
+          import os, sys, time
           sys.path.insert(0, ".")
           from pipeline import notify
           me = notify._call("getMe")
@@ -32,14 +39,27 @@ jobs:
           hook = notify._call("getWebhookInfo")
           print("Webhook URL set:", bool(hook.get("url")), "| pending updates:", hook.get("pending_update_count"),
                 "| last error:", hook.get("last_error_message"), "| allowed:", hook.get("allowed_updates"))
-          if not hook.get("url"):
-              ups = notify._call("getUpdates", timeout=5)
-              chat = os.environ["TELEGRAM_CHAT_ID"]
-              print("Waiting updates:", len(ups))
+          chat = os.environ["TELEGRAM_CHAT_ID"]
+          end = time.time() + 60 * float(os.environ.get("WATCH") or 0)
+          seen, conflicts = set(), 0
+          while True:
+              try:
+                  ups = notify._call("getUpdates", timeout=20)
+              except RuntimeError as err:
+                  conflicts += 1
+                  print(time.strftime("%H:%M:%S"), "ERROR:", err)
+                  ups = []
               for u in ups:
+                  if u["update_id"] in seen:
+                      continue
+                  seen.add(u["update_id"])
                   q = u.get("callback_query") or {}
                   m = u.get("message") or {}
                   kind = "tap" if q else ("message" if m else "other")
                   from_chat = str((q.get("message") or m).get("chat", {}).get("id"))
-                  print(f"  {kind}: data={q.get('data')!r} same_chat={from_chat == chat}")
+                  print(time.strftime("%H:%M:%S"), f"{kind}: data={q.get('data')!r} same_chat={from_chat == chat}")
+              if time.time() >= end:
+                  break
+              time.sleep(2)
+          print(f"Done. Taps/messages seen: {len(seen)}. Errors (another program reading the bot?): {conflicts}")
           EOF
