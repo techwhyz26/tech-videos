@@ -1,0 +1,74 @@
+# Manual, read-only: prints follower counts and per-video numbers for Instagram and YouTube,
+# so posting times, topics and hooks can be judged on real data.
+name: Channel stats
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    env:
+      INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+      INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q httpx
+      - name: Instagram
+        continue-on-error: true
+        run: |
+          python -u - <<'EOF'
+          import sys
+          sys.path.insert(0, ".")
+          from pipeline import instagram as ig
+          uid = ig._user_id()
+          acct = ig._call("GET", uid, fields="username,followers_count,follows_count,media_count")
+          print("ACCOUNT", acct)
+          media = ig._call("GET", f"{uid}/media", fields="id,caption,timestamp,media_type,like_count,comments_count,permalink", limit=40)
+          for m in media.get("data", []):
+              row = {"t": m["timestamp"], "likes": m.get("like_count"), "comments": m.get("comments_count"),
+                     "cap": (m.get("caption") or "")[:60].replace("\n", " ")}
+              try:
+                  ins = ig._call("GET", f"{m['id']}/insights", metric="views,reach,saved,shares,ig_reels_avg_watch_time,total_interactions")
+                  row.update({d["name"]: d["values"][0]["value"] for d in ins.get("data", [])})
+              except Exception as err:
+                  row["insights"] = str(err)[:120]
+              print("REEL", row)
+          for metric, extra in (("online_followers", {"period": "lifetime"}),
+                                ("reach", {"period": "day"}),
+                                ("follower_demographics", {"period": "lifetime", "metric_type": "total_value", "breakdown": "country"})):
+              try:
+                  print("ACCOUNT_INSIGHT", metric, ig._call("GET", f"{uid}/insights", metric=metric, **extra))
+              except Exception as err:
+                  print("ACCOUNT_INSIGHT", metric, "unavailable:", str(err)[:200])
+          EOF
+      - name: YouTube
+        continue-on-error: true
+        run: |
+          python -u - <<'EOF'
+          import sys, httpx
+          sys.path.insert(0, ".")
+          from pipeline import youtube as yt
+          h = {"Authorization": f"Bearer {yt.access_token()}"}
+          api = "https://www.googleapis.com/youtube/v3"
+          ch = httpx.get(f"{api}/channels", params={"part": "statistics,contentDetails", "mine": "true"}, headers=h).json()["items"][0]
+          print("CHANNEL", ch["statistics"])
+          uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+          items = httpx.get(f"{api}/playlistItems", params={"part": "contentDetails", "playlistId": uploads, "maxResults": 50}, headers=h).json().get("items", [])
+          ids = ",".join(i["contentDetails"]["videoId"] for i in items)
+          if ids:
+              vids = httpx.get(f"{api}/videos", params={"part": "snippet,statistics,status", "id": ids}, headers=h).json().get("items", [])
+              for v in vids:
+                  s = v["statistics"]
+                  print("SHORT", v["status"]["privacyStatus"], v["snippet"]["publishedAt"], s.get("viewCount"), "views",
+                        s.get("likeCount"), "likes", s.get("commentCount"), "comments |", v["snippet"]["title"][:60])
+          EOF
