@@ -3,7 +3,7 @@
   "title": "Nothing's new earbuds take notes. The case does the listening",
   "theme": "crimson",
   "caption": "Nothing just launched the Ear (note): one hundred ninety-nine dollar earbuds that record and transcribe your meetings. The surprise is that the charging case is the recorder, with its own microphones and memory.\n\n#tech #earbuds #ai #gadgets #nothing",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1281,5 +1281,10 @@
       ],
       "durationMs": 3988
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/-rN0IvgPs_g"
+  },
+  "scheduled_for": "2026-12-14T20:00:00-05:00"
 }
