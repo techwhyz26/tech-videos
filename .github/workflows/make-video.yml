@@ -1,10 +1,15 @@
-# Makes one video a day in the cloud with Claude Code (logged in with your Claude subscription) and
+# Makes videos in the cloud (5 a day; 3 a day until 2026-12-20) with Claude Code (logged in with your Claude subscription) and
 # sends it to Telegram for you to approve. Run it by hand: Actions -> "Make a video" -> Run workflow.
 name: Make a video
 
 on:
   schedule:
-    - cron: "0 5 * * *"   # every day at 05:00 UTC. Change the hour to taste (times are UTC).
+    # Five times a day (UTC). Until RAMP_UNTIL only the 02, 10 and 18 o'clock runs make a video.
+    - cron: "0 2 * * *"
+    - cron: "0 6 * * *"
+    - cron: "0 10 * * *"
+    - cron: "0 14 * * *"
+    - cron: "0 18 * * *"
   workflow_dispatch:
     inputs:
       kind:
@@ -30,7 +35,27 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.g.outputs.go }}
+    steps:
+      - id: g
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+          RAMP_UNTIL: "2026-12-20"
+        run: |
+          go=true
+          if [ "$EVENT" = "schedule" ] && [ "$(date -u +%F)" \< "$RAMP_UNTIL" ]; then
+            case "$CRON" in "0 6 * * *"|"0 14 * * *") go=false ;; esac
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+          echo "Make a video: $go"
+
   make:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     env:
@@ -69,7 +94,7 @@ jobs:
             TASK="Make an explainer video about this idea from the channel owner: $IDEA"
           else
             if [ "$KIND" = "alternate" ]; then
-              if [ $(( $(date +%s) / 86400 % 2 )) -eq 0 ]; then KIND=news; else KIND=explainer; fi
+              if [ $(( GITHUB_RUN_NUMBER % 2 )) -eq 0 ]; then KIND=news; else KIND=explainer; fi
             fi
             if [ "$KIND" = "news" ]; then
               TASK="Make a tech-update video about the biggest tech or gaming story people are talking about right now."

@@ -1,10 +1,9 @@
-# Every two hours: read your Approve / Reject taps in Telegram and post the approved videos.
+# Every hour: read your Approve / Reject taps in Telegram and post the approved videos.
 name: Post approved videos
 
 on:
   schedule:
-    - cron: "17 */2 * * *"   # every two hours, at 17 minutes past
-    - cron: "3 22,23 * * *"  # just after the 6 pm New York posting slot (summer and winter time)
+    - cron: "7 * * * *"   # every hour, at 7 minutes past (Instagram posts go up within the hour of their slot)
   workflow_dispatch:
     inputs:
       slug:

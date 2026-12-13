@@ -30,10 +30,18 @@ HISTORY_URL = "https://api.upload-post.com/api/uploadposts/history"
 DONE = {"completed", "failed"}
 
 
+def _slot_times(sched: dict, day: dt.date) -> list[dt.time]:
+    """Posting times for a day: schedule.ramp.times until schedule.ramp.until, then schedule.times."""
+    ramp = sched.get("ramp") or {}
+    if ramp.get("until") and day < dt.date.fromisoformat(ramp["until"]):
+        return sorted(dt.time.fromisoformat(t) for t in ramp.get("times", []))
+    return sorted(dt.time.fromisoformat(t) for t in sched.get("times", ["18:00"]))
+
+
 def next_slot(now: dt.datetime | None = None) -> dt.datetime | None:
-    """The next posting time from config.json -> automation.schedule, at least `days_between` days after
-    the last scheduled post, so approved videos go out one at a time at the time of day that reaches
-    the most people. None means post straight away."""
+    """The next free posting time from config.json -> automation.schedule: the first slot of the day's
+    times that is at least `min_gap_hours` after the last scheduled post, so approved videos go out one
+    at a time at the times that reach the most people. None means post straight away."""
     sched = config().get("automation", {}).get("schedule")
     if not sched:
         return None
@@ -43,11 +51,11 @@ def next_slot(now: dt.datetime | None = None) -> dt.datetime | None:
     taken = [dt.datetime.fromisoformat(s["scheduled_for"]).astimezone(tz)
              for s in all_specs() if s.get("scheduled_for")]
     if taken:
-        earliest = max(earliest, max(taken) + dt.timedelta(days=sched.get("days_between", 1)) - dt.timedelta(hours=1))
-    times = sorted(dt.time.fromisoformat(t) for t in sched.get("times", ["18:00"]))
+        gap = dt.timedelta(hours=sched.get("min_gap_hours", 24 * sched.get("days_between", 1) - 1))
+        earliest = max(earliest, max(taken) + gap)
     day = earliest.date()
     while True:
-        for t in times:
+        for t in _slot_times(sched, day):
             slot = dt.datetime.combine(day, t, tz)
             if slot >= earliest:
                 return slot
@@ -258,7 +266,7 @@ def publish(spec: dict, video: Path | None = None, now: bool = False,
     return results
 
 
-CATCH_UP_GAP = dt.timedelta(hours=20)  # at most one Instagram post per this long while catching up
+CATCH_UP_GAP = dt.timedelta(hours=2)  # at least this long between two Instagram posts
 
 
 def _last_instagram_post() -> dt.datetime | None:
@@ -271,7 +279,7 @@ def post_due(now: dt.datetime | None = None) -> list[tuple[dict, str]]:
     the account was unavailable (automation.instagram_paused). Returns [(spec, result)].
 
     Held posts and posts that became due while Instagram was unavailable go out oldest first, one at a
-    time, at most one every CATCH_UP_GAP, so a backlog doesn't land on Instagram all at once."""
+    time (one per run, at least CATCH_UP_GAP apart), so a backlog doesn't land on Instagram all at once."""
     now = now or dt.datetime.now(dt.timezone.utc)
     waiting = []
     for spec in all_specs():
