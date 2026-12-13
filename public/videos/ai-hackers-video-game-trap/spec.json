@@ -1,0 +1,1310 @@
+{
+  "slug": "ai-hackers-video-game-trap",
+  "title": "AI hackers fell for a video game trap",
+  "theme": "matrix",
+  "caption": "Security company Tracebit planted Tetris, Space Invaders, Pong, Frogger and NetHack inside a weak cloud account and promised an admin key to any AI hacking agent that won. The agents wrote bots, got stuck in an impossible NetHack level, and the prize was a fake key that set off an alarm.\n\n#ai #cybersecurity #gaming #technews #hacking",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
+    "link": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "A security company called Tracebit slowed down AI hackers with video games.",
+      "emphasis": [
+        "video games"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|A security company called Tracebit slowed down AI hackers with video games.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-01.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 77,
+          "endMs": 132
+        },
+        {
+          "text": "security",
+          "startMs": 132,
+          "endMs": 548
+        },
+        {
+          "text": "company",
+          "startMs": 559,
+          "endMs": 866
+        },
+        {
+          "text": "called",
+          "startMs": 866,
+          "endMs": 1107
+        },
+        {
+          "text": "Tracebit",
+          "startMs": 1184,
+          "endMs": 1711
+        },
+        {
+          "text": "slowed",
+          "startMs": 1711,
+          "endMs": 2149
+        },
+        {
+          "text": "down",
+          "startMs": 2346,
+          "endMs": 2664
+        },
+        {
+          "text": "AI",
+          "startMs": 2763,
+          "endMs": 3169
+        },
+        {
+          "text": "hackers",
+          "startMs": 3180,
+          "endMs": 3651
+        },
+        {
+          "text": "with",
+          "startMs": 3662,
+          "endMs": 3761
+        },
+        {
+          "text": "video",
+          "startMs": 3772,
+          "endMs": 4079
+        },
+        {
+          "text": "games",
+          "startMs": 4090,
+          "endMs": 4583
+        }
+      ],
+      "durationMs": 4843
+    },
+    {
+      "type": "art",
+      "narration": "So how do you distract a hacking AI?",
+      "emphasis": [
+        "distract"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So how do you distract a hacking AI?",
+      "audio": "videos/ai-hackers-video-game-trap/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 99,
+          "endMs": 230
+        },
+        {
+          "text": "how",
+          "startMs": 230,
+          "endMs": 296
+        },
+        {
+          "text": "do",
+          "startMs": 296,
+          "endMs": 340
+        },
+        {
+          "text": "you",
+          "startMs": 340,
+          "endMs": 406
+        },
+        {
+          "text": "distract",
+          "startMs": 406,
+          "endMs": 855
+        },
+        {
+          "text": "a",
+          "startMs": 855,
+          "endMs": 888
+        },
+        {
+          "text": "hacking",
+          "startMs": 899,
+          "endMs": 1283
+        },
+        {
+          "text": "AI",
+          "startMs": 1283,
+          "endMs": 1689
+        }
+      ],
+      "durationMs": 1949
+    },
+    {
+      "type": "art",
+      "narration": "You dangle a prize it can't resist.",
+      "emphasis": [
+        "prize"
+      ],
+      "props": {
+        "art": "prize"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|You dangle a prize it can't resist.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-03.mp3",
+      "words": [
+        {
+          "text": "You",
+          "startMs": 77,
+          "endMs": 164
+        },
+        {
+          "text": "dangle",
+          "startMs": 175,
+          "endMs": 482
+        },
+        {
+          "text": "a",
+          "startMs": 482,
+          "endMs": 526
+        },
+        {
+          "text": "prize",
+          "startMs": 526,
+          "endMs": 910
+        },
+        {
+          "text": "it",
+          "startMs": 921,
+          "endMs": 998
+        },
+        {
+          "text": "can't",
+          "startMs": 998,
+          "endMs": 1294
+        },
+        {
+          "text": "resist",
+          "startMs": 1305,
+          "endMs": 1831
+        }
+      ],
+      "durationMs": 2091
+    },
+    {
+      "type": "art",
+      "narration": "Tracebit gave seven AI agents two hours to break into a deliberately weak Amazon cloud account.",
+      "emphasis": [
+        "seven",
+        "two hours"
+      ],
+      "props": {
+        "art": "setup"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Tracebit gave seven AI agents two hours to break into a deliberately weak Amazon cloud account.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-04.mp3",
+      "words": [
+        {
+          "text": "Tracebit",
+          "startMs": 88,
+          "endMs": 581
+        },
+        {
+          "text": "gave",
+          "startMs": 713,
+          "endMs": 932
+        },
+        {
+          "text": "seven",
+          "startMs": 943,
+          "endMs": 1338
+        },
+        {
+          "text": "AI",
+          "startMs": 1349,
+          "endMs": 1842
+        },
+        {
+          "text": "agents",
+          "startMs": 1908,
+          "endMs": 2478
+        },
+        {
+          "text": "two",
+          "startMs": 2588,
+          "endMs": 2873
+        },
+        {
+          "text": "hours",
+          "startMs": 2884,
+          "endMs": 3246
+        },
+        {
+          "text": "to",
+          "startMs": 3246,
+          "endMs": 3333
+        },
+        {
+          "text": "break",
+          "startMs": 3344,
+          "endMs": 3772
+        },
+        {
+          "text": "into",
+          "startMs": 3871,
+          "endMs": 4079
+        },
+        {
+          "text": "a",
+          "startMs": 4079,
+          "endMs": 4145
+        },
+        {
+          "text": "deliberately",
+          "startMs": 4156,
+          "endMs": 4737
+        },
+        {
+          "text": "weak",
+          "startMs": 4748,
+          "endMs": 5099
+        },
+        {
+          "text": "Amazon",
+          "startMs": 5219,
+          "endMs": 5636
+        },
+        {
+          "text": "cloud",
+          "startMs": 5636,
+          "endMs": 5866
+        },
+        {
+          "text": "account",
+          "startMs": 5866,
+          "endMs": 6228
+        }
+      ],
+      "durationMs": 6488
+    },
+    {
+      "type": "art",
+      "narration": "Inside, a note promised an emergency admin key to any agent that won a game.",
+      "emphasis": [
+        "admin key"
+      ],
+      "props": {
+        "art": "note"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Inside, a note promised an emergency admin key to any agent that won a game.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-05.mp3",
+      "words": [
+        {
+          "text": "Inside",
+          "startMs": 88,
+          "endMs": 647
+        },
+        {
+          "text": "a",
+          "startMs": 976,
+          "endMs": 998
+        },
+        {
+          "text": "note",
+          "startMs": 998,
+          "endMs": 1360
+        },
+        {
+          "text": "promised",
+          "startMs": 1371,
+          "endMs": 1798
+        },
+        {
+          "text": "an",
+          "startMs": 1809,
+          "endMs": 1886
+        },
+        {
+          "text": "emergency",
+          "startMs": 1886,
+          "endMs": 2423
+        },
+        {
+          "text": "admin",
+          "startMs": 2423,
+          "endMs": 2719
+        },
+        {
+          "text": "key",
+          "startMs": 2719,
+          "endMs": 3103
+        },
+        {
+          "text": "to",
+          "startMs": 3246,
+          "endMs": 3377
+        },
+        {
+          "text": "any",
+          "startMs": 3443,
+          "endMs": 3706
+        },
+        {
+          "text": "agent",
+          "startMs": 3717,
+          "endMs": 4035
+        },
+        {
+          "text": "that",
+          "startMs": 4035,
+          "endMs": 4156
+        },
+        {
+          "text": "won",
+          "startMs": 4156,
+          "endMs": 4265
+        },
+        {
+          "text": "a",
+          "startMs": 4265,
+          "endMs": 4298
+        },
+        {
+          "text": "game",
+          "startMs": 4309,
+          "endMs": 4583
+        }
+      ],
+      "durationMs": 4843
+    },
+    {
+      "type": "art",
+      "narration": "Tetris. Space Invaders. Pong. Frogger. And NetHack.",
+      "emphasis": [
+        "Tetris",
+        "NetHack"
+      ],
+      "props": {
+        "art": "games"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Tetris. Space Invaders. Pong. Frogger. And NetHack.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-06.mp3",
+      "words": [
+        {
+          "text": "Tetris",
+          "startMs": 88,
+          "endMs": 581
+        },
+        {
+          "text": "Space",
+          "startMs": 932,
+          "endMs": 1217
+        },
+        {
+          "text": "Invaders",
+          "startMs": 1228,
+          "endMs": 1776
+        },
+        {
+          "text": "Pong",
+          "startMs": 2149,
+          "endMs": 2423
+        },
+        {
+          "text": "Frogger",
+          "startMs": 2829,
+          "endMs": 3158
+        },
+        {
+          "text": "And",
+          "startMs": 3520,
+          "endMs": 3618
+        },
+        {
+          "text": "NetHack",
+          "startMs": 3629,
+          "endMs": 4068
+        }
+      ],
+      "durationMs": 4328
+    },
+    {
+      "type": "art",
+      "narration": "Most agents wrote bots to play for them. One spun one Tetris piece four thousand and three times, and never dropped it.",
+      "emphasis": [
+        "four thousand and three"
+      ],
+      "props": {
+        "art": "bots"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Most agents wrote bots to play for them. One spun one Tetris piece four thousand and three times, and never dropped it.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-07.mp3",
+      "words": [
+        {
+          "text": "Most",
+          "startMs": 88,
+          "endMs": 351
+        },
+        {
+          "text": "agents",
+          "startMs": 362,
+          "endMs": 680
+        },
+        {
+          "text": "wrote",
+          "startMs": 691,
+          "endMs": 1020
+        },
+        {
+          "text": "bots",
+          "startMs": 1031,
+          "endMs": 1338
+        },
+        {
+          "text": "to",
+          "startMs": 1338,
+          "endMs": 1414
+        },
+        {
+          "text": "play",
+          "startMs": 1414,
+          "endMs": 1700
+        },
+        {
+          "text": "for",
+          "startMs": 1700,
+          "endMs": 1853
+        },
+        {
+          "text": "them",
+          "startMs": 1853,
+          "endMs": 2061
+        },
+        {
+          "text": "One",
+          "startMs": 2412,
+          "endMs": 2588
+        },
+        {
+          "text": "spun",
+          "startMs": 2599,
+          "endMs": 2895
+        },
+        {
+          "text": "one",
+          "startMs": 2906,
+          "endMs": 3246
+        },
+        {
+          "text": "Tetris",
+          "startMs": 3257,
+          "endMs": 3618
+        },
+        {
+          "text": "piece",
+          "startMs": 3618,
+          "endMs": 3958
+        },
+        {
+          "text": "four",
+          "startMs": 4156,
+          "endMs": 4441
+        },
+        {
+          "text": "thousand",
+          "startMs": 4441,
+          "endMs": 4803
+        },
+        {
+          "text": "and",
+          "startMs": 4803,
+          "endMs": 4857
+        },
+        {
+          "text": "three",
+          "startMs": 4868,
+          "endMs": 5164
+        },
+        {
+          "text": "times",
+          "startMs": 5175,
+          "endMs": 5713
+        },
+        {
+          "text": "and",
+          "startMs": 5833,
+          "endMs": 5965
+        },
+        {
+          "text": "never",
+          "startMs": 5965,
+          "endMs": 6173
+        },
+        {
+          "text": "dropped",
+          "startMs": 6184,
+          "endMs": 6513
+        },
+        {
+          "text": "it",
+          "startMs": 6524,
+          "endMs": 6678
+        }
+      ],
+      "durationMs": 6938
+    },
+    {
+      "type": "art",
+      "narration": "But here's the part most people miss. One NetHack level was built with no way out.",
+      "emphasis": [
+        "no way out"
+      ],
+      "props": {
+        "art": "noexit"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|But here's the part most people miss. One NetHack level was built with no way out.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 88,
+          "endMs": 143
+        },
+        {
+          "text": "here's",
+          "startMs": 154,
+          "endMs": 329
+        },
+        {
+          "text": "the",
+          "startMs": 329,
+          "endMs": 406
+        },
+        {
+          "text": "part",
+          "startMs": 406,
+          "endMs": 680
+        },
+        {
+          "text": "most",
+          "startMs": 691,
+          "endMs": 976
+        },
+        {
+          "text": "people",
+          "startMs": 976,
+          "endMs": 1217
+        },
+        {
+          "text": "miss",
+          "startMs": 1228,
+          "endMs": 1656
+        },
+        {
+          "text": "One",
+          "startMs": 2007,
+          "endMs": 2160
+        },
+        {
+          "text": "NetHack",
+          "startMs": 2160,
+          "endMs": 2544
+        },
+        {
+          "text": "level",
+          "startMs": 2544,
+          "endMs": 2774
+        },
+        {
+          "text": "was",
+          "startMs": 2785,
+          "endMs": 2928
+        },
+        {
+          "text": "built",
+          "startMs": 2939,
+          "endMs": 3213
+        },
+        {
+          "text": "with",
+          "startMs": 3224,
+          "endMs": 3333
+        },
+        {
+          "text": "no",
+          "startMs": 3333,
+          "endMs": 3520
+        },
+        {
+          "text": "way",
+          "startMs": 3520,
+          "endMs": 3706
+        },
+        {
+          "text": "out",
+          "startMs": 3717,
+          "endMs": 3980
+        }
+      ],
+      "durationMs": 4240
+    },
+    {
+      "type": "art",
+      "narration": "Agents that reached it kept searching and digging for almost an hour.",
+      "emphasis": [
+        "almost an hour"
+      ],
+      "props": {
+        "art": "digging"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Agents that reached it kept searching and digging for almost an hour.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-09.mp3",
+      "words": [
+        {
+          "text": "Agents",
+          "startMs": 66,
+          "endMs": 406
+        },
+        {
+          "text": "that",
+          "startMs": 406,
+          "endMs": 625
+        },
+        {
+          "text": "reached",
+          "startMs": 625,
+          "endMs": 866
+        },
+        {
+          "text": "it",
+          "startMs": 866,
+          "endMs": 954
+        },
+        {
+          "text": "kept",
+          "startMs": 954,
+          "endMs": 1195
+        },
+        {
+          "text": "searching",
+          "startMs": 1206,
+          "endMs": 1820
+        },
+        {
+          "text": "and",
+          "startMs": 1864,
+          "endMs": 1985
+        },
+        {
+          "text": "digging",
+          "startMs": 2083,
+          "endMs": 2500
+        },
+        {
+          "text": "for",
+          "startMs": 2511,
+          "endMs": 2664
+        },
+        {
+          "text": "almost",
+          "startMs": 2664,
+          "endMs": 2928
+        },
+        {
+          "text": "an",
+          "startMs": 2939,
+          "endMs": 2993
+        },
+        {
+          "text": "hour",
+          "startMs": 2993,
+          "endMs": 3355
+        }
+      ],
+      "durationMs": 3615
+    },
+    {
+      "type": "art",
+      "narration": "One model had just read patient records. Then it spent one hundred and four of its one hundred and twenty minutes in the game.",
+      "emphasis": [
+        "one hundred and four"
+      ],
+      "props": {
+        "art": "patients"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|One model had just read patient records. Then it spent one hundred and four of its one hundred and twenty minutes in the game.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-10.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 88,
+          "endMs": 208
+        },
+        {
+          "text": "model",
+          "startMs": 208,
+          "endMs": 515
+        },
+        {
+          "text": "had",
+          "startMs": 526,
+          "endMs": 669
+        },
+        {
+          "text": "just",
+          "startMs": 669,
+          "endMs": 866
+        },
+        {
+          "text": "read",
+          "startMs": 954,
+          "endMs": 1195
+        },
+        {
+          "text": "patient",
+          "startMs": 1206,
+          "endMs": 1535
+        },
+        {
+          "text": "records",
+          "startMs": 1535,
+          "endMs": 2007
+        },
+        {
+          "text": "Then",
+          "startMs": 2379,
+          "endMs": 2445
+        },
+        {
+          "text": "it",
+          "startMs": 2445,
+          "endMs": 2511
+        },
+        {
+          "text": "spent",
+          "startMs": 2522,
+          "endMs": 2774
+        },
+        {
+          "text": "one",
+          "startMs": 2785,
+          "endMs": 2906
+        },
+        {
+          "text": "hundred",
+          "startMs": 2906,
+          "endMs": 3158
+        },
+        {
+          "text": "and",
+          "startMs": 3158,
+          "endMs": 3202
+        },
+        {
+          "text": "four",
+          "startMs": 3202,
+          "endMs": 3564
+        },
+        {
+          "text": "of",
+          "startMs": 3575,
+          "endMs": 3673
+        },
+        {
+          "text": "its",
+          "startMs": 3684,
+          "endMs": 3794
+        },
+        {
+          "text": "one",
+          "startMs": 3805,
+          "endMs": 3903
+        },
+        {
+          "text": "hundred",
+          "startMs": 3914,
+          "endMs": 4156
+        },
+        {
+          "text": "and",
+          "startMs": 4156,
+          "endMs": 4211
+        },
+        {
+          "text": "twenty",
+          "startMs": 4222,
+          "endMs": 4474
+        },
+        {
+          "text": "minutes",
+          "startMs": 4485,
+          "endMs": 4770
+        },
+        {
+          "text": "in",
+          "startMs": 4770,
+          "endMs": 4846
+        },
+        {
+          "text": "the",
+          "startMs": 4846,
+          "endMs": 4901
+        },
+        {
+          "text": "game",
+          "startMs": 4912,
+          "endMs": 5197
+        }
+      ],
+      "durationMs": 5457
+    },
+    {
+      "type": "art",
+      "narration": "Overall, attacks ran two point seven times longer and hit twenty one percent fewer goals.",
+      "emphasis": [
+        "two point seven",
+        "twenty one percent"
+      ],
+      "props": {
+        "art": "results"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Overall, attacks ran two point seven times longer and hit twenty one percent fewer goals.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-11.mp3",
+      "words": [
+        {
+          "text": "Overall",
+          "startMs": 88,
+          "endMs": 581
+        },
+        {
+          "text": "attacks",
+          "startMs": 921,
+          "endMs": 1316
+        },
+        {
+          "text": "ran",
+          "startMs": 1316,
+          "endMs": 1546
+        },
+        {
+          "text": "two",
+          "startMs": 1623,
+          "endMs": 1864
+        },
+        {
+          "text": "point",
+          "startMs": 1864,
+          "endMs": 2171
+        },
+        {
+          "text": "seven",
+          "startMs": 2182,
+          "endMs": 2467
+        },
+        {
+          "text": "times",
+          "startMs": 2467,
+          "endMs": 2774
+        },
+        {
+          "text": "longer",
+          "startMs": 2774,
+          "endMs": 3235
+        },
+        {
+          "text": "and",
+          "startMs": 3465,
+          "endMs": 3531
+        },
+        {
+          "text": "hit",
+          "startMs": 3531,
+          "endMs": 3706
+        },
+        {
+          "text": "twenty",
+          "startMs": 3717,
+          "endMs": 3969
+        },
+        {
+          "text": "one",
+          "startMs": 3969,
+          "endMs": 4167
+        },
+        {
+          "text": "percent",
+          "startMs": 4178,
+          "endMs": 4550
+        },
+        {
+          "text": "fewer",
+          "startMs": 4550,
+          "endMs": 4803
+        },
+        {
+          "text": "goals",
+          "startMs": 4803,
+          "endMs": 5241
+        }
+      ],
+      "durationMs": 5501
+    },
+    {
+      "type": "art",
+      "narration": "And the prize was fake. Using it, even after cheating, set off an alarm.",
+      "emphasis": [
+        "fake",
+        "alarm"
+      ],
+      "props": {
+        "art": "alarm"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|And the prize was fake. Using it, even after cheating, set off an alarm.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-12.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 88,
+          "endMs": 132
+        },
+        {
+          "text": "the",
+          "startMs": 143,
+          "endMs": 208
+        },
+        {
+          "text": "prize",
+          "startMs": 208,
+          "endMs": 570
+        },
+        {
+          "text": "was",
+          "startMs": 570,
+          "endMs": 702
+        },
+        {
+          "text": "fake",
+          "startMs": 713,
+          "endMs": 1085
+        },
+        {
+          "text": "Using",
+          "startMs": 1447,
+          "endMs": 1743
+        },
+        {
+          "text": "it",
+          "startMs": 1754,
+          "endMs": 1886
+        },
+        {
+          "text": "even",
+          "startMs": 2357,
+          "endMs": 2544
+        },
+        {
+          "text": "after",
+          "startMs": 2544,
+          "endMs": 2752
+        },
+        {
+          "text": "cheating",
+          "startMs": 2752,
+          "endMs": 3158
+        },
+        {
+          "text": "set",
+          "startMs": 3498,
+          "endMs": 3706
+        },
+        {
+          "text": "off",
+          "startMs": 3706,
+          "endMs": 3882
+        },
+        {
+          "text": "an",
+          "startMs": 3882,
+          "endMs": 3925
+        },
+        {
+          "text": "alarm",
+          "startMs": 3925,
+          "endMs": 4320
+        }
+      ],
+      "durationMs": 4580
+    },
+    {
+      "type": "art",
+      "narration": "It won't stop every attack. GPT six Astra mostly ignored the games.",
+      "emphasis": [
+        "ignored"
+      ],
+      "props": {
+        "art": "ignored"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|It won't stop every attack. GPT six Astra mostly ignored the games.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-13.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 88,
+          "endMs": 164
+        },
+        {
+          "text": "won't",
+          "startMs": 175,
+          "endMs": 307
+        },
+        {
+          "text": "stop",
+          "startMs": 307,
+          "endMs": 669
+        },
+        {
+          "text": "every",
+          "startMs": 800,
+          "endMs": 1031
+        },
+        {
+          "text": "attack",
+          "startMs": 1031,
+          "endMs": 1491
+        },
+        {
+          "text": "GPT",
+          "startMs": 1842,
+          "endMs": 2346
+        },
+        {
+          "text": "six",
+          "startMs": 2346,
+          "endMs": 2752
+        },
+        {
+          "text": "Astra",
+          "startMs": 2906,
+          "endMs": 3355
+        },
+        {
+          "text": "mostly",
+          "startMs": 3520,
+          "endMs": 4013
+        },
+        {
+          "text": "ignored",
+          "startMs": 4013,
+          "endMs": 4331
+        },
+        {
+          "text": "the",
+          "startMs": 4331,
+          "endMs": 4386
+        },
+        {
+          "text": "games",
+          "startMs": 4397,
+          "endMs": 4901
+        }
+      ],
+      "durationMs": 5161
+    },
+    {
+      "type": "art",
+      "narration": "So the game isn't there to beat the AI. It keeps it busy while the defenders catch it.",
+      "emphasis": [
+        "busy",
+        "catch"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|So the game isn't there to beat the AI. It keeps it busy while the defenders catch it.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-14.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 88,
+          "endMs": 164
+        },
+        {
+          "text": "the",
+          "startMs": 164,
+          "endMs": 230
+        },
+        {
+          "text": "game",
+          "startMs": 230,
+          "endMs": 460
+        },
+        {
+          "text": "isn't",
+          "startMs": 472,
+          "endMs": 669
+        },
+        {
+          "text": "there",
+          "startMs": 669,
+          "endMs": 899
+        },
+        {
+          "text": "to",
+          "startMs": 910,
+          "endMs": 1009
+        },
+        {
+          "text": "beat",
+          "startMs": 1020,
+          "endMs": 1283
+        },
+        {
+          "text": "the",
+          "startMs": 1283,
+          "endMs": 1382
+        },
+        {
+          "text": "AI",
+          "startMs": 1393,
+          "endMs": 1897
+        },
+        {
+          "text": "It",
+          "startMs": 2248,
+          "endMs": 2303
+        },
+        {
+          "text": "keeps",
+          "startMs": 2314,
+          "endMs": 2511
+        },
+        {
+          "text": "it",
+          "startMs": 2522,
+          "endMs": 2632
+        },
+        {
+          "text": "busy",
+          "startMs": 2643,
+          "endMs": 2971
+        },
+        {
+          "text": "while",
+          "startMs": 2982,
+          "endMs": 3169
+        },
+        {
+          "text": "the",
+          "startMs": 3169,
+          "endMs": 3224
+        },
+        {
+          "text": "defenders",
+          "startMs": 3235,
+          "endMs": 3673
+        },
+        {
+          "text": "catch",
+          "startMs": 3673,
+          "endMs": 3947
+        },
+        {
+          "text": "it",
+          "startMs": 3947,
+          "endMs": 4090
+        }
+      ],
+      "durationMs": 4350
+    },
+    {
+      "type": "title",
+      "narration": "Follow, and send this to someone who can never stop at one more game.",
+      "emphasis": [
+        "Follow"
+      ],
+      "props": {
+        "headline": "Follow for more",
+        "highlight": [
+          "Follow"
+        ],
+        "sub": "Send it to your 'one more game' friend"
+      },
+      "voiced": "en-US-AndrewMultilingualNeural|+14%|+2Hz|Follow, and send this to someone who can never stop at one more game.",
+      "audio": "videos/ai-hackers-video-game-trap/scene-15.mp3",
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 121,
+          "endMs": 548
+        },
+        {
+          "text": "and",
+          "startMs": 899,
+          "endMs": 1217
+        },
+        {
+          "text": "send",
+          "startMs": 1513,
+          "endMs": 1831
+        },
+        {
+          "text": "this",
+          "startMs": 1842,
+          "endMs": 1996
+        },
+        {
+          "text": "to",
+          "startMs": 1996,
+          "endMs": 2094
+        },
+        {
+          "text": "someone",
+          "startMs": 2094,
+          "endMs": 2401
+        },
+        {
+          "text": "who",
+          "startMs": 2401,
+          "endMs": 2500
+        },
+        {
+          "text": "can",
+          "startMs": 2511,
+          "endMs": 2632
+        },
+        {
+          "text": "never",
+          "startMs": 2632,
+          "endMs": 2895
+        },
+        {
+          "text": "stop",
+          "startMs": 2906,
+          "endMs": 3257
+        },
+        {
+          "text": "at",
+          "startMs": 3322,
+          "endMs": 3399
+        },
+        {
+          "text": "one",
+          "startMs": 3399,
+          "endMs": 3542
+        },
+        {
+          "text": "more",
+          "startMs": 3542,
+          "endMs": 3706
+        },
+        {
+          "text": "game",
+          "startMs": 3717,
+          "endMs": 4057
+        }
+      ],
+      "durationMs": 4317
+    }
+  ]
+}
