@@ -3,7 +3,7 @@
   "title": "NASA fixed Voyager 1 by turning it off and on again",
   "theme": "violet",
   "caption": "Voyager 1 went quiet on November 14, sending only a carrier tone from about 16 billion miles away. Engineers reset its 1970s flight data computer, fixed scrambled state vectors using notes from 1981, and engineering data came back on December 8.\n\n#voyager #nasa #space #technews #engineering",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1289,5 +1289,10 @@
       ],
       "durationMs": 4865
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/yntzgD3KdRs"
+  },
+  "scheduled_for": "2026-12-13T20:00:00-05:00"
 }
