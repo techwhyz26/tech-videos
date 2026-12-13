@@ -3,7 +3,7 @@
   "title": "AI hackers fell for a video game trap",
   "theme": "matrix",
   "caption": "Security company Tracebit planted Tetris, Space Invaders, Pong, Frogger and NetHack inside a weak cloud account and promised an admin key to any AI hacking agent that won. The agents wrote bots, got stuck in an impossible NetHack level, and the prize was a fake key that set off an alarm.\n\n#ai #cybersecurity #gaming #technews #hacking",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1306,5 +1306,10 @@
       ],
       "durationMs": 4317
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/ZWZOFjOQgXU"
+  },
+  "scheduled_for": "2026-12-13T15:00:00-05:00"
 }
