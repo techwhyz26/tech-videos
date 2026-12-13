@@ -51,4 +51,6 @@ export type SceneProps = {
   accent: string;
   /** Length of this scene in frames. */
   frames: number;
+  /** Spoken word timings of this scene (doc scenes cut on them). */
+  words?: Word[];
 };

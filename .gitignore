@@ -6,3 +6,4 @@ public/videos/*/spec.render.json
 data/topics.json
 .env
 public/videos/*/media/
+models/

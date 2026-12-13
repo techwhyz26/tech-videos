@@ -1,6 +1,7 @@
 {
   "brand": {"name": "TechWhyz"},
   "voice": {"name": "en-US-AndrewMultilingualNeural", "rate": "+14%", "pitch": "+2Hz"},
+  "doc_voice": {"engine": "kokoro", "name": "am_michael", "speed": 1.05},
   "script_model": "claude-opus-5-5",
   "automation": {
     "upload_post_user": "default",

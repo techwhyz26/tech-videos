@@ -50,7 +50,7 @@ A. HOW IT WORKS (a curious, existing technology):
 2. QUESTION, starting with "So": the question the hook raises.
 3. ANSWER IN ONE LINE that opens a new gap: "Because every QR code quietly carries a backup of itself."
 4. THE STORY: how it works, as things the viewer can picture. Chain lines with "But", "So", "Then",
-   "Which is why". Real numbers and names. Around the middle: "But here's the part most people miss."
+   "Which is why". Real numbers and names. Around the middle, one re-hook in fresh words that fit this story (never a stock phrase).
 5. PAYOFF starting with "So" that restates the hook as something the viewer now understands.
 6. CALL TO ACTION, the only non-art scene: "Follow, and send this to someone who ...", tied to the topic.
 
@@ -59,7 +59,7 @@ B. TECH UPDATE / NEWS (something just announced or released):
 2. QUESTION, starting with "So": "So what actually changed?" or the sharper question it raises.
 3. WHAT IT IS in one line, in plain words.
 4. HOW IT WORKS: the technology behind it, drawn and explained step by step like a type A video. This
-   is most of the video. Include the re-hook "But here's the part most people miss."
+   is most of the video. Include one re-hook in fresh words that fit this story.
 5. WHAT IT MEANS for the viewer: when they get it, what it costs, what changes, what the catch is
    (only what the source says).
 6. PAYOFF starting with "So", then the CALL TO ACTION title scene as above.
@@ -67,7 +67,7 @@ C. TECH STORY (the people, money and moves behind a tech headline: an IPO, a CEO
    cast, a founder's habit, why one company beat another):
 1. HOOK: the most shocking number or the person to watch, in the first sentence.
 2. CONTEXT in two or three fast lines: who, what, when, with the real numbers.
-3. THE TWIST: "But here's the part most people miss." The detail that changes how the story reads.
+3. THE TWIST: the detail that changes how the story reads, introduced in fresh words that fit it.
 4. WHY IT MATTERS for tech, in one or two lines.
 5. A QUESTION THAT SPLITS PEOPLE, then the CALL TO ACTION title scene, which asks for a comment:
    "Comment yes or no: ...?" or "Send this to the friend who ...". Never promise to send anything.

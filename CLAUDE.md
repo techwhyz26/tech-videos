@@ -27,11 +27,12 @@ The `qr-code-damage` and `microwave-wifi` videos are the approved look. Every ne
 ## Script format
 
 The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCRIPT" and "Other rules":
-- explainers and news: hook -> "So..." question -> one-line answer -> story with "But here's the part
-  most people miss" -> "So..." payoff -> "Follow, and send this to someone who ..." call to action
+- explainers and news: hook -> "So..." question -> one-line answer -> story with one mid-video re-hook -> "So..." payoff -> "Follow, and send this to someone who ..." call to action
 - tech stories (people, money and moves behind a headline, like the samples in `Sample videos/`):
   shocking number or person -> fast context -> twist -> why it matters -> a question that splits people
   and "Comment yes or no" call to action; 10-14 scenes, 110-160 words
+- never use stock phrases like "here's the part most people miss", "did you know" or "let's dive in"; every
+  line is written fresh for this story
 - the first sentence is at most twelve words with a number, name or concrete thing, and scene one draws it
 - 12-18 scenes, 150-210 spoken words (explainers and news)
 - numbers spelled out for the voice

@@ -116,12 +116,14 @@ const DocVideo: React.FC<Spec> = (spec) => {
         const Comp = SCENES[s.type] ?? DocScene;
         return (
           <Sequence key={i} from={s.from} durationInFrames={s.frames}>
-            <Comp props={s.props ?? {}} accent={theme.accent} frames={s.frames} />
+            <Comp props={s.props ?? {}} accent={theme.accent} frames={s.frames} words={s.words} />
             <Captions words={s.words} emphasis={s.emphasis ?? []} accent={theme.accent} style="doc" />
             {s.audio ? <Audio src={staticFile(s.audio)} /> : null}
           </Sequence>
         );
       })}
+      {/* background music bed, quiet under the voice */}
+      <Audio src={staticFile((spec as any).music ?? 'sfx/music.mp3')} volume={(f) => interpolate(f, [0, 20], [0, 0.13], clamp)} />
       {spec.brand?.name ? <Brand name={spec.brand.name} /> : null}
       <Progress accent={theme.accent} />
     </AbsoluteFill>

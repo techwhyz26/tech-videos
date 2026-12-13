@@ -10,6 +10,38 @@ import edge_tts.exceptions
 from .common import VIDEOS, config, save_spec
 
 TAIL_MS = 260  # breathing room after the last word of each scene
+MODELS = VIDEOS.parent.parent / "models"
+_KOKORO: dict = {}
+
+
+def _kokoro_speak(text: str, path, voice: str, speed: float) -> list[dict]:
+    """Free local voice (Kokoro, runs on this machine, no service or key). Word timings are spread over
+    the spoken part of the audio by word length, with pauses after punctuation."""
+    import subprocess
+    import numpy as np
+    import soundfile as sf
+    from kokoro_onnx import Kokoro
+    if "k" not in _KOKORO:
+        _KOKORO["k"] = Kokoro(str(MODELS / "kokoro-v1.0.int8.onnx"), str(MODELS / "voices-v1.0.bin"))
+    audio, sr = _KOKORO["k"].create(text, voice=voice, speed=speed, lang="en-us")
+    wav = str(path) + ".wav"
+    sf.write(wav, audio, sr)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-b:a", "160k", str(path)], check=True)
+    import os
+    os.remove(wav)
+    loud = np.flatnonzero(np.abs(audio) > 0.02)
+    start = (loud[0] / sr * 1000) if len(loud) else 0
+    stop = (loud[-1] / sr * 1000) if len(loud) else len(audio) / sr * 1000
+    tokens = text.split()
+    weights = [len(w.strip(".,!?;:")) + 2 + (5 if w[-1] in ".!?" else 3 if w[-1] in ",;:" else 0) for w in tokens]
+    scale = (stop - start) / max(1, sum(weights))
+    words, t = [], start
+    for w, wt in zip(tokens, weights):
+        dur = wt * scale
+        speak = (len(w.strip(".,!?;:")) + 2) * scale
+        words.append({"text": w, "startMs": round(t), "endMs": round(t + speak)})
+        t += dur
+    return words
 
 AUDITION_VOICES = [
     "en-US-AndrewMultilingualNeural",
@@ -68,14 +100,24 @@ async def _speak(text: str, path, voice: str, rate: str, pitch: str = "+0Hz") ->
 
 
 async def _voice_all(spec: dict) -> None:
-    cfg = config()["voice"]
+    cfg = dict(config()["voice"])
+    if spec.get("style") == "doc" and config().get("doc_voice"):
+        cfg = dict(config()["doc_voice"])
+    cfg.update(spec.get("voice") or {})
     folder = VIDEOS / spec["slug"]
     folder.mkdir(parents=True, exist_ok=True)
     for i, scene in enumerate(spec["scenes"]):
         name = f"scene-{i + 1:02d}.mp3"
         # Resume: keep audio from an earlier run if the narration and voice have not changed.
         pitch = cfg.get("pitch", "+0Hz")
-        stamp = f"{cfg['name']}|{cfg['rate']}|{pitch}|{scene['narration']}"
+        stamp = f"{cfg.get('engine', 'edge')}|{cfg['name']}|{cfg.get('rate', cfg.get('speed'))}|{pitch}|{scene['narration']}"
+        if cfg.get("engine") == "kokoro":
+            if not (scene.get("voiced") == stamp and scene.get("words") and (folder / name).exists()):
+                words = _kokoro_speak(scene["narration"], folder / name, cfg["name"], float(cfg.get("speed", 1.05)))
+                scene.update({"voiced": stamp, "audio": f"videos/{spec['slug']}/{name}", "words": words,
+                              "durationMs": words[-1]["endMs"] + TAIL_MS})
+                save_spec(spec)
+            continue
         if scene.get("voiced") == stamp and scene.get("words") and (folder / name).exists():
             continue
         words: list[dict] = []

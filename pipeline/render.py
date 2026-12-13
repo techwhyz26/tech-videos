@@ -54,6 +54,16 @@ def add_credits(spec: dict) -> None:
     spec["caption"] = caption
 
 
+def _loudness(video) -> None:
+    """Bring the sound to the loudness Instagram and YouTube play at (about -14 LUFS), video untouched."""
+    tmp = str(video) + ".loud.mp4"
+    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-c:v", "copy",
+                        "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k",
+                        "-movflags", "+faststart", tmp])
+    if r.returncode == 0:
+        shutil.move(tmp, str(video))
+
+
 def render(spec: dict) -> str:
     add_credits(spec)
     refresh_path()
@@ -71,6 +81,7 @@ def render(spec: dict) -> str:
     )
     if result.returncode != 0:
         raise SystemExit("Render failed, see the messages above.")
+    _loudness(ROOT / out)
     (OUTPUT / f"{slug}.txt").write_text(spec.get("caption", spec["title"]), encoding="utf-8")
     render_thumbnail(spec, props_file)
     spec["status"] = "rendered"

@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Img, OffthreadVideo, Sequence, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
 import type {SceneProps} from '../types';
 import {clamp} from '../theme';
 
@@ -140,7 +140,7 @@ const Word: React.FC<{s: any; frames: number}> = ({s, frames}) => {
 /** Film look over every shot: grain, vignette and a 2-frame flash on each cut. */
 export const FilmLook: React.FC<{cut: number}> = ({cut}) => {
   const f = useCurrentFrame();
-  const flash = interpolate(f - cut, [0, 1.5], [0.16, 0], clamp);
+  const flash = interpolate(f - cut, [0, 3], [0.1, 0], clamp);
   return (
     <AbsoluteFill style={{pointerEvents: 'none'}}>
       <svg width="1080" height="1920" style={{position: 'absolute', inset: 0, opacity: 0.16, mixBlendMode: 'overlay'}}>
@@ -156,34 +156,107 @@ export const FilmLook: React.FC<{cut: number}> = ({cut}) => {
   );
 };
 
-export const DocScene: React.FC<SceneProps> = ({props, frames}) => {
+const norm = (w: string) => w.toLowerCase().replace(/[^a-z0-9$%]/g, '');
+const ease = (x: number) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
+const TRANS = 8; // frames a transition lasts
+
+/** When each shot starts: by weight, snapped to the nearest spoken word so cuts land on the voice;
+ *  a shot with "on": "<word>" starts exactly when that word is said. */
+const shotStarts = (shots: any[], frames: number, words: {text: string; startMs: number}[]) => {
+  const weights = shots.map((s) => s.weight ?? 1);
+  const total = weights.reduce((a, b) => a + b, 0);
+  const wf = words.map((w) => Math.round((w.startMs / 1000) * 30));
+  let acc = 0;
+  const starts: number[] = [];
+  shots.forEach((s, k) => {
+    let st = Math.round((acc / total) * frames);
+    acc += weights[k];
+    if (k > 0) {
+      const named = s.on ? words.findIndex((w, j) => norm(w.text) === norm(s.on) && wf[j] > starts[k - 1] + 6) : -1;
+      if (named >= 0) st = wf[named];
+      else if (wf.length) {
+        const near = wf.reduce((b, x) => (Math.abs(x - st) < Math.abs(b - st) ? x : b), wf[0]);
+        if (Math.abs(near - st) < 18 && near > starts[k - 1] + 8) st = near;
+      }
+      st = Math.max(st, starts[k - 1] + 8);
+    } else st = 0;
+    starts.push(Math.min(st, frames - 4));
+  });
+  return starts;
+};
+
+const kindOf = (s: any) => s.kind ?? (s.src && /\.(mp4|webm|mov)$/i.test(s.src) ? 'video' : s.src ? 'photo' : 'word');
+
+const transitionOf = (s: any, k: number) =>
+  s.transition ?? (kindOf(s) === 'word' ? (k % 2 ? 'glitch' : 'zoom') : kindOf(s) === 'headline' ? 'slide' : k % 3 === 0 ? 'zoom' : 'whip');
+
+const SFX: Record<string, string> = {whip: 'sfx/whoosh.wav', slide: 'sfx/whoosh.wav', zoom: 'sfx/whoosh.wav', glitch: 'sfx/glitch.wav'};
+
+export const DocScene: React.FC<SceneProps> = ({props, frames, words}) => {
   const f = useCurrentFrame();
   const shots: any[] = props.shots ?? [];
   if (!shots.length) return null;
-  const weights = shots.map((s) => s.weight ?? 1);
-  const total = weights.reduce((a, b) => a + b, 0);
-  let acc = 0;
-  const starts = weights.map((w) => {
-    const st = Math.round((acc / total) * frames);
-    acc += w;
-    return st;
-  });
+  const starts = shotStarts(shots, frames, words ?? []);
   let i = starts.length - 1;
   while (i > 0 && f < starts[i]) i--;
-  const s = shots[i];
-  const len = (i + 1 < starts.length ? starts[i + 1] : frames) - starts[i];
-  const local = <ShotAt s={s} len={len} seed={i} from={starts[i]} />;
+  const end = (k: number) => (k + 1 < starts.length ? starts[k + 1] : frames);
+  const lf = f - starts[i];
+  const tr = transitionOf(shots[i], i);
+  const inTrans = i > 0 && lf < TRANS;
+  const p = ease(lf / TRANS);
+  const dir = i % 2 ? 1 : -1;
+
+  let curStyle: React.CSSProperties = {};
+  let prevStyle: React.CSSProperties = {};
+  if (inTrans) {
+    if (tr === 'whip') {
+      curStyle = {transform: `translateX(${dir * (1 - p) * 1080}px)`, filter: `blur(${(1 - p) * 22}px)`};
+      prevStyle = {transform: `translateX(${-dir * p * 1080}px)`, filter: `blur(${p * 22}px)`};
+    } else if (tr === 'zoom') {
+      curStyle = {transform: `scale(${1.35 - 0.35 * p})`, filter: `blur(${(1 - p) * 16}px)`, opacity: p};
+      prevStyle = {transform: `scale(${1 + 0.25 * p})`, filter: `blur(${p * 10}px)`};
+    } else if (tr === 'slide') {
+      curStyle = {transform: `translateY(${(1 - p) * 1920}px)`};
+      prevStyle = {transform: `translateY(${-p * 500}px)`, filter: `brightness(${1 - p * 0.6})`};
+    } else if (tr === 'glitch') {
+      const j = (random(`g${f}`) - 0.5) * 60 * (1 - p);
+      curStyle = {transform: `translate(${j}px, ${-j / 3}px)`, filter: `hue-rotate(${(1 - p) * 90}deg) contrast(${1 + (1 - p)})`,
+        opacity: lf % 2 === 0 || p > 0.6 ? 1 : 0.3};
+    } else {
+      curStyle = {opacity: p};
+    }
+  }
+  const kind = kindOf(shots[i]);
+  const hit = kind === 'word' || shots[i].text ? 'sfx/impact.wav' : kind === 'headline' ? 'sfx/typing.wav' : kind === 'card' ? 'sfx/pop.wav' : null;
   return (
-    <AbsoluteFill style={{backgroundColor: '#000'}}>
-      {local}
+    <AbsoluteFill style={{backgroundColor: '#000', overflow: 'hidden'}}>
+      {inTrans ? (
+        <AbsoluteFill style={prevStyle}>
+          <ShotAt s={shots[i - 1]} len={end(i - 1) - starts[i - 1] + TRANS} seed={i - 1} from={starts[i - 1]} />
+        </AbsoluteFill>
+      ) : null}
+      <AbsoluteFill style={curStyle}>
+        <ShotAt s={shots[i]} len={end(i) - starts[i]} seed={i} from={starts[i]} />
+      </AbsoluteFill>
       <FilmLook cut={starts[i]} />
+      {starts.map((st, k) => (
+        <Sequence key={k} from={st} durationInFrames={45} layout="none">
+          {k > 0 || props.first_sound ? <Audio src={staticFile(SFX[transitionOf(shots[k], k)] ?? 'sfx/whoosh.wav')} volume={0.32} /> : null}
+          {(() => {
+            const kk = kindOf(shots[k]);
+            const h = kk === 'word' || shots[k].text ? 'sfx/impact.wav' : kk === 'headline' ? 'sfx/typing.wav' : kk === 'card' ? 'sfx/pop.wav' : null;
+            return h ? <Audio src={staticFile(h)} volume={h.includes('impact') ? 0.45 : 0.4} /> : null;
+          })()}
+        </Sequence>
+      ))}
+      {hit ? null : null}
     </AbsoluteFill>
   );
 };
 
-/** Renders one shot with its own clock starting at 0. */
+/** Renders one shot with its own clock starting at its start frame. */
 const ShotAt: React.FC<{s: any; len: number; seed: number; from: number}> = ({s, len, seed, from}) => {
-  const kind = s.kind ?? (s.src && /\.(mp4|webm|mov)$/i.test(s.src) ? 'video' : s.src ? 'photo' : 'word');
+  const kind = kindOf(s);
   const Comp =
     kind === 'video' ? <Video s={s} frames={len} /> :
     kind === 'card' ? <Card s={s} frames={len} seed={seed} /> :
