@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T18:08+00:00",
+ "at": "2026-12-13T18:15+00:00",
  "instagram": {
   "videos": [
    {
@@ -300,6 +300,77 @@
     "comments": 0
    }
   ],
-  "analytics_missing": "403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 1031871079318 before or it is disabled. Enable it by visiting"
+  "retention": {
+   "Nh50c3XtfA0": {
+    "views": 76,
+    "avg_view_pct": 40.46,
+    "avg_view_sec": 24
+   },
+   "ir_rslIckOg": {
+    "views": 76,
+    "avg_view_pct": 43.94,
+    "avg_view_sec": 29
+   },
+   "bhGRxrCHrpc": {
+    "views": 67,
+    "avg_view_pct": 44.41,
+    "avg_view_sec": 28
+   },
+   "LzFSFBf0qv8": {
+    "views": 54,
+    "avg_view_pct": 66.17,
+    "avg_view_sec": 43
+   },
+   "k9RdPuzwVzw": {
+    "views": 43,
+    "avg_view_pct": 52.7,
+    "avg_view_sec": 38
+   },
+   "sHG3AqJSQEg": {
+    "views": 22,
+    "avg_view_pct": 58.97,
+    "avg_view_sec": 41
+   },
+   "tfU7NU5PvnA": {
+    "views": 12,
+    "avg_view_pct": 21.31,
+    "avg_view_sec": 14
+   },
+   "vh-DxXcHgOM": {
+    "views": 8,
+    "avg_view_pct": 17.66,
+    "avg_view_sec": 11
+   },
+   "-gmYoEyY64A": {
+    "views": 4,
+    "avg_view_pct": 18.64,
+    "avg_view_sec": 13
+   },
+   "rhay1reE6yU": {
+    "views": 4,
+    "avg_view_pct": 60.53000000000001,
+    "avg_view_sec": 39
+   },
+   "630kA9ZpvP4": {
+    "views": 3,
+    "avg_view_pct": 52.77,
+    "avg_view_sec": 37
+   },
+   "ieupLpL6XhY": {
+    "views": 2,
+    "avg_view_pct": 0,
+    "avg_view_sec": 0
+   }
+  },
+  "countries": [
+   [
+    "DE",
+    43
+   ],
+   [
+    "US",
+    35
+   ]
+  ]
  }
 }
