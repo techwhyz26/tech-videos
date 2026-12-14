@@ -1,0 +1,1328 @@
+{
+  "slug": "vay-remote-driving",
+  "title": "Vay: the rental car that shows up with nobody inside",
+  "theme": "gold",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Vay is bringing its remotely driven cars to robotaxi country",
+    "link": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/"
+  },
+  "caption": "Vay's rental cars arrive in Austin with nobody inside: a remote driver steers them to your door from an office.\n\nCameras stream the street to the driver's screens, the car rides several cell networks at once, and if the link fails it brakes to a safe stop on its own. Las Vegas: about 200 cars, over 200,000 trips.\n\nWould you take the keys from a driver who was never in the car? Yes or no in the comments.\n\n#vay #remotedriving #austin #lasvegas #carsharing\n\nFootage: Thai PBS, Autoline, Vay press images, Wikimedia Commons.\n\nPhotos & footage: Quintin Soloviev (CC BY 4.0); Steve (CC BY-SA 2.0); the Dronalist (CC BY 3.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "ITS DRIVER IS IN AN OFFICE",
+    "highlight": [
+      "OFFICE"
+    ],
+    "src": "videos/vay-remote-driving/media/vay-front-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "A car with nobody inside just rolled into Austin.",
+      "emphasis": [
+        "nobody",
+        "Austin."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/auto-wheel.mp4",
+            "focus": "25% 50%",
+            "text": "NOBODY INSIDE"
+          },
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/empty-wheel-2.mp4",
+            "on": "inside"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/austin-tx-skyline-2026-jpg.jpg",
+            "move": "in",
+            "on": "Austin.",
+            "text": "AUSTIN, TEXAS"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|A car with nobody inside just rolled into Austin.",
+      "audio": "videos/vay-remote-driving/scene-01.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 35,
+          "endMs": 175
+        },
+        {
+          "text": "car",
+          "startMs": 175,
+          "endMs": 408
+        },
+        {
+          "text": "with",
+          "startMs": 408,
+          "endMs": 687
+        },
+        {
+          "text": "nobody",
+          "startMs": 687,
+          "endMs": 1060
+        },
+        {
+          "text": "inside",
+          "startMs": 1060,
+          "endMs": 1433
+        },
+        {
+          "text": "just",
+          "startMs": 1433,
+          "endMs": 1713
+        },
+        {
+          "text": "rolled",
+          "startMs": 1713,
+          "endMs": 2086
+        },
+        {
+          "text": "into",
+          "startMs": 2086,
+          "endMs": 2366
+        },
+        {
+          "text": "Austin.",
+          "startMs": 2366,
+          "endMs": 2739
+        }
+      ],
+      "durationMs": 2999
+    },
+    {
+      "type": "doc",
+      "narration": "It's not a robotaxi. A human is driving it, from an office.",
+      "emphasis": [
+        "human",
+        "office."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/vay-turn.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/inside-waymo-dtla-jan-2026-webm.mp4",
+            "on": "robotaxi."
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/station-lv.webp",
+            "focus": "40% 50%",
+            "move": "in",
+            "on": "human",
+            "text": "A HUMAN DRIVER"
+          },
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/vay-street-1.mp4",
+            "start": 2,
+            "on": "office."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It's not a robotaxi. A human is driving it, from an office.",
+      "audio": "videos/vay-remote-driving/scene-02.mp3",
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 37,
+          "endMs": 296
+        },
+        {
+          "text": "not",
+          "startMs": 296,
+          "endMs": 511
+        },
+        {
+          "text": "a",
+          "startMs": 511,
+          "endMs": 640
+        },
+        {
+          "text": "robotaxi.",
+          "startMs": 640,
+          "endMs": 1071
+        },
+        {
+          "text": "A",
+          "startMs": 1286,
+          "endMs": 1415
+        },
+        {
+          "text": "human",
+          "startMs": 1415,
+          "endMs": 1717
+        },
+        {
+          "text": "is",
+          "startMs": 1717,
+          "endMs": 1889
+        },
+        {
+          "text": "driving",
+          "startMs": 1889,
+          "endMs": 2276
+        },
+        {
+          "text": "it,",
+          "startMs": 2276,
+          "endMs": 2449
+        },
+        {
+          "text": "from",
+          "startMs": 2578,
+          "endMs": 2836
+        },
+        {
+          "text": "an",
+          "startMs": 2836,
+          "endMs": 3008
+        },
+        {
+          "text": "office.",
+          "startMs": 3008,
+          "endMs": 3353
+        }
+      ],
+      "durationMs": 3613
+    },
+    {
+      "type": "doc",
+      "narration": "The startup Vay just brought its remotely driven cars to Texas.",
+      "emphasis": [
+        "Vay",
+        "remotely"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "TechCrunch",
+            "date": "Dec 14, 2026",
+            "text": "Vay is bringing its remotely driven cars to robotaxi country",
+            "highlight": "remotely driven cars"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/dsc1.webp",
+            "focus": "45% 50%",
+            "move": "left",
+            "on": "remotely"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/austin-texas-skyline-december-2023-eveni.jpg",
+            "focus": "50% 40%",
+            "move": "right",
+            "on": "Texas."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The startup Vay just brought its remotely driven cars to Texas.",
+      "audio": "videos/vay-remote-driving/scene-03.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 43,
+          "endMs": 257
+        },
+        {
+          "text": "startup",
+          "startMs": 257,
+          "endMs": 641
+        },
+        {
+          "text": "Vay",
+          "startMs": 641,
+          "endMs": 855
+        },
+        {
+          "text": "just",
+          "startMs": 855,
+          "endMs": 1111
+        },
+        {
+          "text": "brought",
+          "startMs": 1111,
+          "endMs": 1495
+        },
+        {
+          "text": "its",
+          "startMs": 1495,
+          "endMs": 1708
+        },
+        {
+          "text": "remotely",
+          "startMs": 1708,
+          "endMs": 2135
+        },
+        {
+          "text": "driven",
+          "startMs": 2135,
+          "endMs": 2477
+        },
+        {
+          "text": "cars",
+          "startMs": 2477,
+          "endMs": 2733
+        },
+        {
+          "text": "to",
+          "startMs": 2733,
+          "endMs": 2904
+        },
+        {
+          "text": "Texas.",
+          "startMs": 2904,
+          "endMs": 3202
+        }
+      ],
+      "durationMs": 3462
+    },
+    {
+      "type": "doc",
+      "narration": "The remote driver sits at a real steering wheel, with pedals and screens.",
+      "emphasis": [
+        "steering",
+        "screens."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/station-1.webp",
+            "focus": "35% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/station-lv.webp",
+            "focus": "50% 70%",
+            "move": "out",
+            "on": "pedals"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The remote driver sits at a real steering wheel, with pedals and screens.",
+      "audio": "videos/vay-remote-driving/scene-04.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 238
+        },
+        {
+          "text": "remote",
+          "startMs": 238,
+          "endMs": 578
+        },
+        {
+          "text": "driver",
+          "startMs": 578,
+          "endMs": 917
+        },
+        {
+          "text": "sits",
+          "startMs": 917,
+          "endMs": 1172
+        },
+        {
+          "text": "at",
+          "startMs": 1172,
+          "endMs": 1341
+        },
+        {
+          "text": "a",
+          "startMs": 1341,
+          "endMs": 1468
+        },
+        {
+          "text": "real",
+          "startMs": 1468,
+          "endMs": 1723
+        },
+        {
+          "text": "steering",
+          "startMs": 1723,
+          "endMs": 2147
+        },
+        {
+          "text": "wheel,",
+          "startMs": 2147,
+          "endMs": 2444
+        },
+        {
+          "text": "with",
+          "startMs": 2571,
+          "endMs": 2826
+        },
+        {
+          "text": "pedals",
+          "startMs": 2826,
+          "endMs": 3165
+        },
+        {
+          "text": "and",
+          "startMs": 3165,
+          "endMs": 3377
+        },
+        {
+          "text": "screens.",
+          "startMs": 3377,
+          "endMs": 3759
+        }
+      ],
+      "durationMs": 4019
+    },
+    {
+      "type": "doc",
+      "narration": "Cameras on the car stream the street to those screens, and microphones catch the sirens.",
+      "emphasis": [
+        "Cameras",
+        "sirens."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/dsc1.webp",
+            "focus": "48% 40%",
+            "move": "in",
+            "text": "LIVE CAMERAS"
+          },
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/vay-street-1.mp4",
+            "start": 1.8,
+            "on": "street"
+          },
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/vay-front.mp4",
+            "on": "microphones"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Cameras on the car stream the street to those screens, and microphones catch the sirens.",
+      "audio": "videos/vay-remote-driving/scene-05.mp3",
+      "words": [
+        {
+          "text": "Cameras",
+          "startMs": 31,
+          "endMs": 409
+        },
+        {
+          "text": "on",
+          "startMs": 409,
+          "endMs": 577
+        },
+        {
+          "text": "the",
+          "startMs": 577,
+          "endMs": 787
+        },
+        {
+          "text": "car",
+          "startMs": 787,
+          "endMs": 997
+        },
+        {
+          "text": "stream",
+          "startMs": 997,
+          "endMs": 1333
+        },
+        {
+          "text": "the",
+          "startMs": 1333,
+          "endMs": 1543
+        },
+        {
+          "text": "street",
+          "startMs": 1543,
+          "endMs": 1879
+        },
+        {
+          "text": "to",
+          "startMs": 1879,
+          "endMs": 2047
+        },
+        {
+          "text": "those",
+          "startMs": 2047,
+          "endMs": 2341
+        },
+        {
+          "text": "screens,",
+          "startMs": 2341,
+          "endMs": 2719
+        },
+        {
+          "text": "and",
+          "startMs": 2845,
+          "endMs": 3055
+        },
+        {
+          "text": "microphones",
+          "startMs": 3055,
+          "endMs": 3601
+        },
+        {
+          "text": "catch",
+          "startMs": 3601,
+          "endMs": 3895
+        },
+        {
+          "text": "the",
+          "startMs": 3895,
+          "endMs": 4105
+        },
+        {
+          "text": "sirens.",
+          "startMs": 4105,
+          "endMs": 4441
+        }
+      ],
+      "durationMs": 4701
+    },
+    {
+      "type": "doc",
+      "narration": "You tap the app, and a remote driver brings the car to your door.",
+      "emphasis": [
+        "app,",
+        "door."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/app-phone.mp4"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/dsc3.webp",
+            "focus": "45% 50%",
+            "move": "in",
+            "on": "remote"
+          },
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/street-arrive.mp4",
+            "on": "brings"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|You tap the app, and a remote driver brings the car to your door.",
+      "audio": "videos/vay-remote-driving/scene-06.mp3",
+      "words": [
+        {
+          "text": "You",
+          "startMs": 52,
+          "endMs": 236
+        },
+        {
+          "text": "tap",
+          "startMs": 236,
+          "endMs": 421
+        },
+        {
+          "text": "the",
+          "startMs": 421,
+          "endMs": 606
+        },
+        {
+          "text": "app,",
+          "startMs": 606,
+          "endMs": 790
+        },
+        {
+          "text": "and",
+          "startMs": 901,
+          "endMs": 1086
+        },
+        {
+          "text": "a",
+          "startMs": 1086,
+          "endMs": 1197
+        },
+        {
+          "text": "remote",
+          "startMs": 1197,
+          "endMs": 1492
+        },
+        {
+          "text": "driver",
+          "startMs": 1492,
+          "endMs": 1787
+        },
+        {
+          "text": "brings",
+          "startMs": 1787,
+          "endMs": 2083
+        },
+        {
+          "text": "the",
+          "startMs": 2083,
+          "endMs": 2267
+        },
+        {
+          "text": "car",
+          "startMs": 2267,
+          "endMs": 2452
+        },
+        {
+          "text": "to",
+          "startMs": 2452,
+          "endMs": 2600
+        },
+        {
+          "text": "your",
+          "startMs": 2600,
+          "endMs": 2821
+        },
+        {
+          "text": "door.",
+          "startMs": 2821,
+          "endMs": 3043
+        }
+      ],
+      "durationMs": 3303
+    },
+    {
+      "type": "doc",
+      "narration": "Then they disconnect. You drive it yourself, and they park it when you're done.",
+      "emphasis": [
+        "disconnect.",
+        "yourself,"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/vay-side.mp4",
+            "text": "DISCONNECTED"
+          },
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/empty-wheel-1.mp4",
+            "on": "drive"
+          },
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/vay-parked.mp4",
+            "on": "park"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then they disconnect. You drive it yourself, and they park it when you're done.",
+      "audio": "videos/vay-remote-driving/scene-07.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 68,
+          "endMs": 270
+        },
+        {
+          "text": "they",
+          "startMs": 270,
+          "endMs": 472
+        },
+        {
+          "text": "disconnect.",
+          "startMs": 472,
+          "endMs": 876
+        },
+        {
+          "text": "You",
+          "startMs": 1044,
+          "endMs": 1213
+        },
+        {
+          "text": "drive",
+          "startMs": 1213,
+          "endMs": 1448
+        },
+        {
+          "text": "it",
+          "startMs": 1448,
+          "endMs": 1583
+        },
+        {
+          "text": "yourself,",
+          "startMs": 1583,
+          "endMs": 1919
+        },
+        {
+          "text": "and",
+          "startMs": 2020,
+          "endMs": 2188
+        },
+        {
+          "text": "they",
+          "startMs": 2188,
+          "endMs": 2390
+        },
+        {
+          "text": "park",
+          "startMs": 2390,
+          "endMs": 2592
+        },
+        {
+          "text": "it",
+          "startMs": 2592,
+          "endMs": 2727
+        },
+        {
+          "text": "when",
+          "startMs": 2727,
+          "endMs": 2929
+        },
+        {
+          "text": "you're",
+          "startMs": 2929,
+          "endMs": 3198
+        },
+        {
+          "text": "done.",
+          "startMs": 3198,
+          "endMs": 3400
+        }
+      ],
+      "durationMs": 3660
+    },
+    {
+      "type": "doc",
+      "narration": "But what if the signal drops? The car stays on several cell networks at once.",
+      "emphasis": [
+        "signal",
+        "several"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/4k-drone-las-vegas-strip-webm.mp4",
+            "start": 12
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/car-night.webp",
+            "focus": "55% 50%",
+            "move": "left",
+            "on": "car"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/car-redrock.webp",
+            "focus": "62% 50%",
+            "move": "in",
+            "on": "several",
+            "text": "SEVERAL NETWORKS"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But what if the signal drops? The car stays on several cell networks at once.",
+      "audio": "videos/vay-remote-driving/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 40,
+          "endMs": 254
+        },
+        {
+          "text": "what",
+          "startMs": 254,
+          "endMs": 510
+        },
+        {
+          "text": "if",
+          "startMs": 510,
+          "endMs": 680
+        },
+        {
+          "text": "the",
+          "startMs": 680,
+          "endMs": 893
+        },
+        {
+          "text": "signal",
+          "startMs": 893,
+          "endMs": 1235
+        },
+        {
+          "text": "drops?",
+          "startMs": 1235,
+          "endMs": 1533
+        },
+        {
+          "text": "The",
+          "startMs": 1746,
+          "endMs": 1960
+        },
+        {
+          "text": "car",
+          "startMs": 1960,
+          "endMs": 2173
+        },
+        {
+          "text": "stays",
+          "startMs": 2173,
+          "endMs": 2471
+        },
+        {
+          "text": "on",
+          "startMs": 2471,
+          "endMs": 2642
+        },
+        {
+          "text": "several",
+          "startMs": 2642,
+          "endMs": 3026
+        },
+        {
+          "text": "cell",
+          "startMs": 3026,
+          "endMs": 3282
+        },
+        {
+          "text": "networks",
+          "startMs": 3282,
+          "endMs": 3708
+        },
+        {
+          "text": "at",
+          "startMs": 3708,
+          "endMs": 3879
+        },
+        {
+          "text": "once.",
+          "startMs": 3879,
+          "endMs": 4135
+        }
+      ],
+      "durationMs": 4395
+    },
+    {
+      "type": "doc",
+      "narration": "And if the link fails anyway, it brakes to a safe stop on its own.",
+      "emphasis": [
+        "fails",
+        "safe"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/vay-street-2.mp4"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/dsc5.webp",
+            "focus": "80% 55%",
+            "move": "in",
+            "on": "brakes"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/car-arts.webp",
+            "move": "in",
+            "on": "safe",
+            "text": "SAFE STOP"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And if the link fails anyway, it brakes to a safe stop on its own.",
+      "audio": "videos/vay-remote-driving/scene-09.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 45,
+          "endMs": 249
+        },
+        {
+          "text": "if",
+          "startMs": 249,
+          "endMs": 412
+        },
+        {
+          "text": "the",
+          "startMs": 412,
+          "endMs": 616
+        },
+        {
+          "text": "link",
+          "startMs": 616,
+          "endMs": 861
+        },
+        {
+          "text": "fails",
+          "startMs": 861,
+          "endMs": 1146
+        },
+        {
+          "text": "anyway,",
+          "startMs": 1146,
+          "endMs": 1473
+        },
+        {
+          "text": "it",
+          "startMs": 1595,
+          "endMs": 1758
+        },
+        {
+          "text": "brakes",
+          "startMs": 1758,
+          "endMs": 2084
+        },
+        {
+          "text": "to",
+          "startMs": 2084,
+          "endMs": 2248
+        },
+        {
+          "text": "a",
+          "startMs": 2248,
+          "endMs": 2370
+        },
+        {
+          "text": "safe",
+          "startMs": 2370,
+          "endMs": 2615
+        },
+        {
+          "text": "stop",
+          "startMs": 2615,
+          "endMs": 2860
+        },
+        {
+          "text": "on",
+          "startMs": 2860,
+          "endMs": 3023
+        },
+        {
+          "text": "its",
+          "startMs": 3023,
+          "endMs": 3227
+        },
+        {
+          "text": "own.",
+          "startMs": 3227,
+          "endMs": 3431
+        }
+      ],
+      "durationMs": 3691
+    },
+    {
+      "type": "doc",
+      "narration": "There are no three D maps, so Vay says a new city takes weeks, not months.",
+      "emphasis": [
+        "weeks,",
+        "months."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/flight-over-the-las-vegas-strip-in-the-e.mp4",
+            "start": 4
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/austin-texas-skyline-december-2023-eveni.jpg",
+            "focus": "45% 40%",
+            "move": "in",
+            "on": "city",
+            "text": "WEEKS, NOT MONTHS"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/car-redrock.webp",
+            "move": "right",
+            "on": "months."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|There are no three D maps, so Vay says a new city takes weeks, not months.",
+      "audio": "videos/vay-remote-driving/scene-10.mp3",
+      "words": [
+        {
+          "text": "There",
+          "startMs": 35,
+          "endMs": 310
+        },
+        {
+          "text": "are",
+          "startMs": 310,
+          "endMs": 507
+        },
+        {
+          "text": "no",
+          "startMs": 507,
+          "endMs": 665
+        },
+        {
+          "text": "three",
+          "startMs": 665,
+          "endMs": 940
+        },
+        {
+          "text": "D",
+          "startMs": 940,
+          "endMs": 1058
+        },
+        {
+          "text": "maps,",
+          "startMs": 1058,
+          "endMs": 1294
+        },
+        {
+          "text": "so",
+          "startMs": 1412,
+          "endMs": 1570
+        },
+        {
+          "text": "Vay",
+          "startMs": 1570,
+          "endMs": 1767
+        },
+        {
+          "text": "says",
+          "startMs": 1767,
+          "endMs": 2003
+        },
+        {
+          "text": "a",
+          "startMs": 2003,
+          "endMs": 2121
+        },
+        {
+          "text": "new",
+          "startMs": 2121,
+          "endMs": 2318
+        },
+        {
+          "text": "city",
+          "startMs": 2318,
+          "endMs": 2554
+        },
+        {
+          "text": "takes",
+          "startMs": 2554,
+          "endMs": 2830
+        },
+        {
+          "text": "weeks,",
+          "startMs": 2830,
+          "endMs": 3105
+        },
+        {
+          "text": "not",
+          "startMs": 3223,
+          "endMs": 3420
+        },
+        {
+          "text": "months.",
+          "startMs": 3420,
+          "endMs": 3735
+        }
+      ],
+      "durationMs": 3995
+    },
+    {
+      "type": "doc",
+      "narration": "In Las Vegas, about two hundred cars have made over two hundred thousand trips.",
+      "emphasis": [
+        "Vegas,",
+        "thousand"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/dsc2.webp",
+            "focus": "45% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/4k-drone-las-vegas-strip-webm.mp4",
+            "start": 2,
+            "on": "cars",
+            "text": "200 CARS"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/dsc4.webp",
+            "focus": "50% 50%",
+            "move": "left",
+            "on": "over",
+            "text": "200,000+ TRIPS"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|In Las Vegas, about two hundred cars have made over two hundred thousand trips.",
+      "audio": "videos/vay-remote-driving/scene-11.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 36,
+          "endMs": 207
+        },
+        {
+          "text": "Las",
+          "startMs": 207,
+          "endMs": 422
+        },
+        {
+          "text": "Vegas,",
+          "startMs": 422,
+          "endMs": 722
+        },
+        {
+          "text": "about",
+          "startMs": 851,
+          "endMs": 1151
+        },
+        {
+          "text": "two",
+          "startMs": 1151,
+          "endMs": 1365
+        },
+        {
+          "text": "hundred",
+          "startMs": 1365,
+          "endMs": 1751
+        },
+        {
+          "text": "cars",
+          "startMs": 1751,
+          "endMs": 2009
+        },
+        {
+          "text": "have",
+          "startMs": 2009,
+          "endMs": 2266
+        },
+        {
+          "text": "made",
+          "startMs": 2266,
+          "endMs": 2523
+        },
+        {
+          "text": "over",
+          "startMs": 2523,
+          "endMs": 2780
+        },
+        {
+          "text": "two",
+          "startMs": 2780,
+          "endMs": 2995
+        },
+        {
+          "text": "hundred",
+          "startMs": 2995,
+          "endMs": 3381
+        },
+        {
+          "text": "thousand",
+          "startMs": 3381,
+          "endMs": 3810
+        },
+        {
+          "text": "trips.",
+          "startMs": 3810,
+          "endMs": 4110
+        }
+      ],
+      "durationMs": 4370
+    },
+    {
+      "type": "doc",
+      "narration": "Austin starts with about twenty, at about half the price of ride-hailing.",
+      "emphasis": [
+        "twenty,",
+        "half"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/austin-tx-skyline-2026-jpg.jpg",
+            "focus": "60% 50%",
+            "move": "right",
+            "text": "ABOUT 20 CARS"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/car-night.webp",
+            "focus": "55% 50%",
+            "move": "in",
+            "on": "half",
+            "text": "HALF THE PRICE",
+            "sub": "of ride-hailing, Vay says"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Austin starts with about twenty, at about half the price of ride-hailing.",
+      "audio": "videos/vay-remote-driving/scene-12.mp3",
+      "words": [
+        {
+          "text": "Austin",
+          "startMs": 40,
+          "endMs": 360
+        },
+        {
+          "text": "starts",
+          "startMs": 360,
+          "endMs": 681
+        },
+        {
+          "text": "with",
+          "startMs": 681,
+          "endMs": 921
+        },
+        {
+          "text": "about",
+          "startMs": 921,
+          "endMs": 1202
+        },
+        {
+          "text": "twenty,",
+          "startMs": 1202,
+          "endMs": 1522
+        },
+        {
+          "text": "at",
+          "startMs": 1642,
+          "endMs": 1802
+        },
+        {
+          "text": "about",
+          "startMs": 1802,
+          "endMs": 2083
+        },
+        {
+          "text": "half",
+          "startMs": 2083,
+          "endMs": 2323
+        },
+        {
+          "text": "the",
+          "startMs": 2323,
+          "endMs": 2523
+        },
+        {
+          "text": "price",
+          "startMs": 2523,
+          "endMs": 2804
+        },
+        {
+          "text": "of",
+          "startMs": 2804,
+          "endMs": 2964
+        },
+        {
+          "text": "ride-hailing.",
+          "startMs": 2964,
+          "endMs": 3525
+        }
+      ],
+      "durationMs": 3785
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no. Would you take the keys to",
+      "emphasis": [
+        "yes",
+        "no."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/vay-remote-driving/media/car-berlin.webp",
+            "move": "in",
+            "text": "WOULD YOU RIDE?",
+            "sub": "comment yes or no"
+          },
+          {
+            "kind": "video",
+            "src": "videos/vay-remote-driving/media/auto-wheel.mp4",
+            "focus": "25% 50%",
+            "on": "keys"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no. Would you take the keys to",
+      "audio": "videos/vay-remote-driving/scene-13.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 26,
+          "endMs": 386
+        },
+        {
+          "text": "yes",
+          "startMs": 386,
+          "endMs": 586
+        },
+        {
+          "text": "or",
+          "startMs": 586,
+          "endMs": 746
+        },
+        {
+          "text": "no.",
+          "startMs": 746,
+          "endMs": 906
+        },
+        {
+          "text": "Would",
+          "startMs": 1106,
+          "endMs": 1386
+        },
+        {
+          "text": "you",
+          "startMs": 1386,
+          "endMs": 1586
+        },
+        {
+          "text": "take",
+          "startMs": 1586,
+          "endMs": 1825
+        },
+        {
+          "text": "the",
+          "startMs": 1825,
+          "endMs": 2025
+        },
+        {
+          "text": "keys",
+          "startMs": 2025,
+          "endMs": 2265
+        },
+        {
+          "text": "to",
+          "startMs": 2265,
+          "endMs": 2425
+        }
+      ],
+      "durationMs": 2465
+    }
+  ]
+}

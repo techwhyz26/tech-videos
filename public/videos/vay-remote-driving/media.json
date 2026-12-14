@@ -1,0 +1,533 @@
+[
+ {
+  "title": "Inside Waymo, DTLA, Jan 2026.webm",
+  "source": "https://commons.wikimedia.org/wiki/File:Inside_Waymo,_DTLA,_Jan_2026.webm",
+  "author": "Alexis Doine",
+  "license": "CC0",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/inside-waymo-dtla-jan-2026-webm.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "app-phone",
+  "source": "https://archive.org/download/youtube-uduuKr-mq4U/uduuKr-mq4U.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/app-phone.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "street-arrive",
+  "source": "https://archive.org/download/youtube-uduuKr-mq4U/uduuKr-mq4U.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/street-arrive.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "vay-street-1",
+  "source": "https://archive.org/download/youtube-uduuKr-mq4U/uduuKr-mq4U.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/vay-street-1.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "vay-street-2",
+  "source": "https://archive.org/download/youtube-uduuKr-mq4U/uduuKr-mq4U.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/vay-street-2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "vay-turn",
+  "source": "https://archive.org/download/youtube-uduuKr-mq4U/uduuKr-mq4U.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/vay-turn.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "empty-wheel-1",
+  "source": "https://archive.org/download/youtube-uduuKr-mq4U/uduuKr-mq4U.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/empty-wheel-1.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "empty-wheel-2",
+  "source": "https://archive.org/download/youtube-uduuKr-mq4U/uduuKr-mq4U.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/empty-wheel-2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "vay-side",
+  "source": "https://archive.org/download/youtube-uduuKr-mq4U/uduuKr-mq4U.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/vay-side.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "vay-front",
+  "source": "https://archive.org/download/youtube-uduuKr-mq4U/uduuKr-mq4U.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/vay-front.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "vay-parked",
+  "source": "https://archive.org/download/youtube-uduuKr-mq4U/uduuKr-mq4U.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/vay-parked.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of app-phone",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/app-phone-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of street-arrive",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/street-arrive-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of vay-parked",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/vay-parked-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of empty-wheel-1",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/empty-wheel-1-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of vay-street-2",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/vay-street-2-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of vay-turn",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/vay-turn-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of empty-wheel-2",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/empty-wheel-2-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of vay-side",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/vay-side-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of vay-front",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/vay-front-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "auto-a",
+  "source": "https://archive.org/download/wd7bq0nbfit17iwurso0r2kdmbn67qyoofpr67s8/2b4n2sa97wavvav-daily011724-podcast.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/auto-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "auto-b",
+  "source": "https://archive.org/download/wd7bq0nbfit17iwurso0r2kdmbn67qyoofpr67s8/2b4n2sa97wavvav-daily011724-podcast.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/auto-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "chk-a1",
+  "source": "channel owner's clips",
+  "author": "",
+  "license": "supplied by the channel owner",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/chk-a1-v.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "chk-a2",
+  "source": "channel owner's clips",
+  "author": "",
+  "license": "supplied by the channel owner",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/chk-a2-v.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "chk-b1",
+  "source": "channel owner's clips",
+  "author": "",
+  "license": "supplied by the channel owner",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/chk-b1-v.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "chk-b2",
+  "source": "channel owner's clips",
+  "author": "",
+  "license": "supplied by the channel owner",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/chk-b2-v.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "chk-b3",
+  "source": "channel owner's clips",
+  "author": "",
+  "license": "supplied by the channel owner",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/chk-b3-v.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of auto-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/auto-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of chk-a1-v",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/chk-a1-v-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of chk-b1-v",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/chk-b1-v-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of chk-b2-v",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/chk-b2-v-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of auto-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/auto-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of chk-a2-v",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/chk-a2-v-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "auto-wheel",
+  "source": "https://archive.org/download/wd7bq0nbfit17iwurso0r2kdmbn67qyoofpr67s8/2b4n2sa97wavvav-daily011724-podcast.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/auto-wheel.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "auto-app",
+  "source": "https://archive.org/download/wd7bq0nbfit17iwurso0r2kdmbn67qyoofpr67s8/2b4n2sa97wavvav-daily011724-podcast.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/auto-app.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "station-lv",
+  "source": "https://vay.io/wp-content/smush-webp/2025/11/Remote-Driving-Station-Las-Vegas-scaled.jpeg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/station-lv.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "station-1",
+  "source": "https://vay.io/wp-content/smush-webp/2025/11/11_Teledrive_Station_1.jpg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/station-1.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "car-arts",
+  "source": "https://vay.io/wp-content/smush-webp/2025/11/Vay-car-Arts-District-scaled.jpeg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/car-arts.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "car-night",
+  "source": "https://vay.io/wp-content/smush-webp/2025/11/Vay-Car-at-Night-scaled.jpeg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/car-night.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "car-redrock",
+  "source": "https://vay.io/wp-content/smush-webp/2025/11/Vay-car-Red-Rock-Canyon-scaled.jpeg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/car-redrock.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "car-berlin",
+  "source": "https://vay.io/wp-content/smush-webp/2025/11/07_Vay_car_Berlin.jpg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/car-berlin.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "ceo",
+  "source": "https://vay.io/wp-content/smush-webp/2025/11/CEO_Thomas-von-der-Ohe.jpg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/ceo.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "dsc1",
+  "source": "https://vay.io/wp-content/smush-webp/2026/08/DSC08802-1.jpg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/dsc1.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "dsc2",
+  "source": "https://vay.io/wp-content/smush-webp/2026/08/DSC0412_1080p-2.jpg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/dsc2.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "dsc3",
+  "source": "https://vay.io/wp-content/smush-webp/2026/08/DSC08221.jpg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/dsc3.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "dsc4",
+  "source": "https://vay.io/wp-content/smush-webp/2026/08/DSC0578_1080p.jpg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/dsc4.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "dsc5",
+  "source": "https://vay.io/wp-content/smush-webp/2026/08/DSC09045-copy-1.jpg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/dsc5.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "app-android",
+  "source": "https://vay.io/wp-content/smush-webp/2025/11/Vay-app-Android-scaled.jpeg.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/app-android.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "Austin, Texas filmed with a drone.webm",
+  "source": "https://commons.wikimedia.org/wiki/File:Austin,_Texas_filmed_with_a_drone.webm",
+  "author": "Lars Plougmann",
+  "license": "CC BY-SA 2.0",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/austin-texas-filmed-with-a-drone-webm.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "4k Drone Las Vegas Strip.webm",
+  "source": "https://commons.wikimedia.org/wiki/File:4k_Drone_Las_Vegas_Strip.webm",
+  "author": "the Dronalist",
+  "license": "CC BY 3.0",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/4k-drone-las-vegas-strip-webm.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "Flight over the Las Vegas strip in the early morning.webm",
+  "source": "https://commons.wikimedia.org/wiki/File:Flight_over_the_Las_Vegas_strip_in_the_early_morning.webm",
+  "author": "the Dronalist",
+  "license": "CC BY 3.0",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/flight-over-the-las-vegas-strip-in-the-e.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of 4k-drone-las-vegas-strip-webm",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/4k-drone-las-vegas-strip-webm-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of flight-over-the-las-vegas-strip-in-the-e",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/flight-over-the-las-vegas-strip-in-the-e-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Congress Avenue Austin Texas 1980s.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Congress_Avenue_Austin_Texas_1980s.jpg",
+  "author": "Larry D. Moore",
+  "license": "CC BY 4.0",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/congress-avenue-austin-texas-1980s-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Austin, TX skyline 2026.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Austin,_TX_skyline_2026.jpg",
+  "author": "Quintin Soloviev",
+  "license": "CC BY 4.0",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/austin-tx-skyline-2026-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Austin Texas skyline, December 2023 - Evening.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Austin_Texas_skyline,_December_2023_-_Evening.jpg",
+  "author": "Steve",
+  "license": "CC BY-SA 2.0",
+  "credit_needed": true,
+  "file": "videos/vay-remote-driving/media/austin-texas-skyline-december-2023-eveni.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of auto-wheel",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/auto-wheel-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of auto-app",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/auto-app-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of vay-street-1",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/vay-remote-driving/media/vay-street-1-still.jpg",
+  "kind": "photo"
+ }
+]
