@@ -1,28 +1,28 @@
 # TechWhyz video pipeline
 
 Short vertical (1080x1920) videos for the TechWhyz channel: the surprising technology behind what is trending
-right now (launches, new tech, tech news). Remotion renders them, edge-tts voices them, and `run.py` drives everything.
+right now (launches, new tech, tech news). Remotion renders them, Kokoro voices them, and `run.py` drives everything.
 The README covers the commands, scene types and spec format.
 
 ## The standard (non-negotiable)
 
-The `qr-code-damage` and `microwave-wifi` videos are the approved look. Every new video must match them:
+Every video is a **documentary-style short** like the channel owner's samples in `Sample videos/`, and
+`public/videos/anthropic-ipo-doc` is the approved example. Read its `spec.json` before making a video.
 
-- **Every scene except the closing "Follow" title card is an `art` scene**: a custom animated SVG that
-  draws the real thing the sentence talks about. A QR video shows a real QR code being torn, dirtied and
-  scanned at an angle. A microwave video shows a microwave with a turning, steaming bowl next to a router
-  with blinking LEDs and expanding waves. People, phones and screens are drawn when the sentence is
-  about them.
-- No generic icon-in-a-circle, no pills/hub/crowd/bar-chart templates standing in for a thing.
-- Objects are big and solid, with gradients (`url(#metal)`, `url(#steel)`, `url(#screen)`, `url(#paper)`),
-  soft ground shadows (`shadow()`), highlights and recognisable details. Each main object is drawn once as
-  a function and reused across scenes at different sizes and positions with `place()`.
-- Every scene moves (SMIL only): waves expanding, parts popping in, rotation, steam, LEDs, lines drawing.
-- There are at most one or two short labels or a badge per scene. Labels never overlap the drawing,
-  and nothing is cut off at the canvas edge.
+- **Real footage of the real thing in every scene**: the actual people (the CEO speaking, the founder on
+  stage), the actual place (the Nasdaq bell, the factory, the launch pad), the actual product and the
+  actual documents. A line about Sam Altman shows Sam Altman; a line about a filing shows the filing.
+  Never a generic stock shot standing in for something specific, never a drawing.
+- Mostly `video` shots (short clips cut with `tools/media.py clip`); a `photo` only when no clip exists;
+  one `headline` card from the source article per video; `word` punch cards are rare (at most one).
+- 1-3 shots per scene, so the picture changes every 1.5-3 seconds. Cuts land on the spoken word
+  (`"on": "<word>"`).
+- Big numbers and short phrases go on the footage as `text` (+ `sub`), at most 3 words, never over a
+  face or on-screen text from the source clip.
+- No clip may show another channel's title graphics, another creator's face, or a cut to something off
+  topic. Look at the contact sheet of every clip (`peek`) and pick seconds where the picture is clean.
+- Voice, music, sounds, transitions and captions are automatic (style `doc`); do not change them.
 - The theme varies from video to video (`violet ember matrix ocean gold crimson`).
-
-`tools/art_qr.py` and `tools/art_microwave.py` are the reference. Read both before drawing anything new.
 
 ## Script format
 
@@ -33,7 +33,7 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
   and "Comment yes or no" call to action; 10-14 scenes, 110-160 words
 - never use stock phrases like "here's the part most people miss", "did you know" or "let's dive in"; every
   line is written fresh for this story
-- the first sentence is at most twelve words with a number, name or concrete thing, and scene one draws it
+- the first sentence is at most twelve words with a number, name or concrete thing, and scene one shows it
 - 12-18 scenes, 150-210 spoken words (explainers and news)
 - numbers spelled out for the voice
 - for news, only facts from the source
@@ -46,10 +46,9 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
    codes work). The angle is the surprising technology inside the trending thing, e.g. for a new game,
    how the console draws its world.
    - News: `python run.py topics`, then read `data/topics.json`. Also use WebSearch for what is trending
-     in tech and gaming this week. Pick the story the most people will be curious about whose inner
-     workings can be drawn. For explainers and news, skip funding, lawsuits, politics, layoffs and opinion; those people-and-money
-     stories go in the tech story format instead, when there is a real surprising detail to tell. If it came
-     from topics.json, run `python run.py mark-used <number>`.
+     in tech and gaming this week. Pick the story the most people will be curious about **that has real
+     footage online** (keynotes, interviews, launches, news reports). If it came from topics.json, run
+     `python run.py mark-used <number>`.
    - Explainer: the technology behind something trending this week, found with WebSearch.
    - Check `public/videos/*/spec.json` titles so a subject is never repeated.
    - What the channel's numbers show (`data/stats.json`, refreshed daily): videos about the viewer's own
@@ -62,34 +61,43 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
      search for, and making them need the answer.
 2. **Pick a slug** (lowercase-hyphenated, at most 40 characters) and a theme different from the latest
    video's.
-3. **Write the drawings** as `tools/art_<slug_with_underscores>.py` in the style of `tools/art_microwave.py`.
-   Import from `artlib`, set `SLUG`, define reusable object functions, and `save()` one drawing per scene.
-   Run it from the project root: `python tools/art_<name>.py`.
+3. **Get the footage** with `tools/media.py` (files go to `public/videos/<slug>/media/`):
+   - `python tools/media.py find <slug> "<search>" -n 6` lists online videos (id | seconds | channel |
+     title). Search for each person, place, product and event the script names. Prefer official channels
+     and big news outlets (the company, Nasdaq, CNBC, Bloomberg, Reuters, AP, NASA, the event's own stream).
+   - `python tools/media.py peek <slug> <id>` writes a contact sheet; open it with Read. Frame k is at
+     k*step seconds (the step is printed).
+   - `python tools/media.py clip <slug> <id> <start> <end> <name>` cuts 3-5 seconds, muted. Take 12-20
+     clips per video, each from a moment where the picture is clean.
+   - Fallbacks: `wiki` (Wikimedia Commons photos/video, `--video`), `nasa`, `pexels` (when
+     PEXELS_API_KEY is set; only for generic b-roll like a city or a server room).
+   - Cover photo: `python tools/media.py still <slug> <clip name> <second>` saves a frame as a jpg.
+   - If clips cannot be downloaded at all, make the best video possible from `wiki` and `nasa` photos
+     and video.
 4. **Write `public/videos/<slug>/spec.json`**. Copy the structure of
-   `public/videos/microwave-wifi/spec.json` but leave out `audio`, `words`, `durationMs` and `posts`. Set
-   `"status": "scripted"`, `"brand": {"name": "TechWhyz"}`, a `caption` (first line: the hook with the
-   names people search for; then 1-2 sentences; then a question inviting comments; then 3-5 specific
-   hashtags), and for news a
-   `"source": {"title": ..., "link": ...}`. Scenes use `{"type": "art", "props": {"art": "<name>"}}`.
-   Add a cover: `"thumbnail": {"text": "<2-6 punchy words>", "highlight": ["<word>"], "art": "<drawing name>"}`.
-   The text is a short hook, not the full title (e.g. "GTA 6 PC ISN'T REAL"), and the art is the drawing
-   that shows the subject best. The build renders it to `output/<slug>.jpg`, which becomes the Instagram
-   cover and the YouTube thumbnail.
+   `public/videos/anthropic-ipo-doc/spec.json` but leave out `audio`, `words`, `durationMs`, `voiced` and
+   `posts`. Set `"style": "doc"`, `"status": "scripted"`, `"kind"`, `"brand": {"name": "TechWhyz"}`, a
+   `caption` (first line: the hook with the names people search for; then 1-2 sentences; then a question
+   inviting comments; then 3-5 specific hashtags; last line "Footage: <the channels used>."), and
+   `"source": {"title": ..., "link": ...}`. Every scene is `{"type": "doc", "narration": ..., "emphasis":
+   [...], "props": {"shots": [...]}}`; shot kinds are `video` (`src`, optional `start` seconds into the
+   clip, `focus`, `text`, `sub`, `color`, `on`), `photo` (same plus `move` in/out/left/right),
+   `headline` (`source`, `date`, `text`, `highlight`) and `word` (`text`). Paths are
+   `videos/<slug>/media/<file>`. Cover: `"thumbnail": {"text": "<2-6 punchy words>", "highlight":
+   ["<word>"], "src": "videos/<slug>/media/<still>.jpg"}`, a still with the main person or thing large.
 5. **Build**: `python run.py build <slug>` (voice + render, several minutes).
 6. **Check by eye**: `python run.py frames <slug>`, then open the contact sheet PNG it prints. Look at
    every scene for:
-   - objects cut off at the edges
-   - labels overlapping drawings
-   - text too small to read on a phone
-   - empty or near-empty scenes
-   - a drawing that does not show what its sentence says
-   - anything that looks like a template rather than the real thing
+   - a picture that does not show what its sentence says (wrong person, wrong place, generic shot)
+   - another channel's title text, logos over the middle, or another creator's face
+   - overlay text cut off at the edges, over a face, or unreadable on a busy background
+   - a black, blurry or frozen shot (clip shorter than the shot: use `start` or a longer clip)
 
    Also open `output/<slug>.jpg` (the cover): the headline must be readable at phone-grid size and the
-   drawing must show the subject. To change only the cover, edit `thumbnail` in the spec and run
+   photo must show the subject. To change only the cover, edit `thumbnail` and run
    `python run.py thumbnail <slug>`.
 
-   Fix the art script, rerun it, and build again. Do at most two fix rounds.
+   Swap clips or cut new ones, and build again. Do at most two fix rounds.
 7. **Finish**: write `output/last.json` as `{"slug": "<slug>", "title": "<title>"}`. The workflow then
    commits, stores the video and sends it to Telegram. Do not commit, push or send anything yourself.
 

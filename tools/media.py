@@ -12,6 +12,7 @@
                                                                      so you can pick the right moments
     python tools/media.py clip   <slug> <video id or url> <start> <end> [name]
                                                                      download only that part (seconds), muted
+    python tools/media.py still  <slug> <clip name> <second>        save one frame of a clip as a photo (for the cover)
 
 Everything goes to public/videos/<slug>/media/. Each download is listed in public/videos/<slug>/media.json
 with its source page, author and licence; the build adds the credits that need it to the caption.
@@ -239,6 +240,15 @@ def clip(slug: str, url: str, start: float, end: float, name: str | None) -> Non
                                "credit_needed": False})
 
 
+def still(slug: str, name: str, sec: float) -> None:
+    src = media_dir(slug) / (name if name.endswith(".mp4") else name + ".mp4")
+    out = media_dir(slug) / f"{src.stem}-still.jpg"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(sec), "-i", str(src), "-frames:v", "1", "-q:v", "2", str(out)],
+                   check=True)
+    _done(slug, out, "photo", {"title": f"frame of {src.stem}", "source": "frame of a clip", "author": "", "license": "news clip (short excerpt)",
+                               "credit_needed": False})
+
+
 def main() -> None:
     a = sys.argv[1:]
     if len(a) < 3:
@@ -260,6 +270,8 @@ def main() -> None:
         find(what, n)
     elif cmd == "peek":
         peek(slug, what)
+    elif cmd == "still":
+        still(slug, what, float(a[3]))
     elif cmd == "clip":
         clip(slug, what, float(a[3]), float(a[4]), a[5] if len(a) > 5 else None)
     else:
