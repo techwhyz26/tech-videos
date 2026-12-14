@@ -222,12 +222,21 @@ def archive(query: str, n: int) -> None:
     shown = 0
     for doc in r.json()["response"]["docs"]:
         meta = httpx.get(f"https://archive.org/metadata/{doc['identifier']}", headers=UA, timeout=60).json()
+        if meta.get("is_dark") or str(meta.get("metadata", {}).get("access-restricted-item", "")).lower() == "true":
+            continue
         files = [f for f in meta.get("files", []) if f.get("name", "").lower().endswith(".mp4")]
         if not files:
             continue
         f = max(files, key=lambda f: int(f.get("size", 0) or 0))
         lic = meta.get("metadata", {}).get("licenseurl", "see page")
-        print(f"https://archive.org/download/{doc['identifier']}/{f['name'].replace(' ', '%20')} | "
+        link = f"https://archive.org/download/{doc['identifier']}/{f['name'].replace(' ', '%20')}"
+        try:
+            ok = httpx.head(link, headers=UA, timeout=30, follow_redirects=True).status_code == 200
+        except httpx.HTTPError:
+            ok = False
+        if not ok:
+            continue
+        print(f"{link} | "
               f"{float(f.get('length', 0) or 0):.0f}s | {doc.get('title', '')[:80]} | licence: {lic}")
         shown += 1
         if shown >= n:

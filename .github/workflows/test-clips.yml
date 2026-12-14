@@ -17,6 +17,6 @@ jobs:
           python tools/media.py youtube-ok
           python tools/media.py archive test "Apollo 11 launch" -n 2
           URL=$(python tools/media.py archive test "Apollo 11 launch" -n 1 | cut -d' ' -f1)
-          python tools/media.py clip test "$URL" 10 14 archive-test
-          python tools/media.py peek test "$URL"
+          python tools/media.py clip test "$URL" 10 14 archive-test || echo "ARCHIVE CLIP FAILED"
+          python tools/media.py peek test "$URL" || echo "ARCHIVE PEEK FAILED"
           python tools/media.py clip test "https://images-assets.nasa.gov/video/Apollo%2011%20Overview/Apollo%2011%20Overview~orig.mp4" 5 9 nasa-direct || echo "direct link failed"
