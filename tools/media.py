@@ -294,7 +294,7 @@ def peek(slug: str, url: str) -> None:
     """Low-res copy of the whole video turned into a numbered contact sheet (one frame every 10 s)."""
     tmp = media_dir(slug).parent / "peek"
     tmp.mkdir(exist_ok=True)
-    low = tmp / "low.mp4"
+    low = tmp / f"low-{os.getpid()}.mp4"
     if _direct(url):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", url, "-an", "-vf", "scale=-2:240", "-r", "2",
                         "-c:v", "libx264", "-preset", "ultrafast", str(low)], check=True)

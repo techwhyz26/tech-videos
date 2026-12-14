@@ -42,15 +42,14 @@
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/bell-team-logo.mp4",
+            "src": "videos/anthropic-ipo-doc/media/ap-team-wide.mp4",
             "on": "biggest",
             "text": "BIGGEST IPO EVER",
             "color": "#ff4d6d"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/nyse-floor.mp4",
-            "start": 1,
+            "src": "videos/anthropic-ipo-doc/media/ap-exec-podium.mp4",
             "on": "record."
           }
         ]
@@ -126,11 +125,11 @@
         "shots": [
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/ipo-phone.mp4"
+            "src": "videos/anthropic-ipo-doc/media/hackathon-hall.mp4"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/dario-speech-1.mp4",
+            "src": "videos/anthropic-ipo-doc/media/dario-office-walk.mp4",
             "on": "Claude's"
           },
           {
@@ -208,17 +207,17 @@
         "shots": [
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/ticker-screens.mp4"
+            "src": "videos/anthropic-ipo-doc/media/hackathon-people.mp4"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/traders-floor.mp4",
+            "src": "videos/anthropic-ipo-doc/media/dario-street.mp4",
             "on": "eighty",
             "text": "$380B"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/stock-charts.mp4",
+            "src": "videos/anthropic-ipo-doc/media/ipo-phone.mp4",
             "on": "nine",
             "text": "$965B",
             "color": "#ff4d6d"
@@ -295,13 +294,13 @@
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/dario-speech-2.mp4",
+            "src": "videos/anthropic-ipo-doc/media/dario-speech-1.mp4",
             "on": "company"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/ipo-phone.mp4",
-            "start": 1,
+            "src": "videos/anthropic-ipo-doc/media/ap-tower-day.mp4",
+            "start": 2.5,
             "on": "never",
             "text": "NEVER TRADED"
           }
@@ -398,19 +397,17 @@
         "shots": [
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/traders-floor.mp4",
-            "start": 1
+            "src": "videos/anthropic-ipo-doc/media/traders-floor.mp4"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/ticker-screens.mp4",
-            "start": 0.5,
+            "src": "videos/anthropic-ipo-doc/media/ap-clap-side.mp4",
+            "start": 2,
             "on": "demand"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/nyse-floor.mp4",
-            "start": 2,
+            "src": "videos/anthropic-ipo-doc/media/stock-charts.mp4",
             "on": "six",
             "text": "6X",
             "sub": "more demand than shares"
@@ -507,7 +504,6 @@
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/bell-team-logo.mp4",
-            "start": 1,
             "on": "eighty-three",
             "text": "$83",
             "sub": "per share"
@@ -585,13 +581,12 @@
         "shots": [
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/traders-floor.mp4",
-            "start": 2.5
+            "src": "videos/anthropic-ipo-doc/media/ap-daniela-side.mp4"
           },
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/stock-charts.mp4",
-            "start": 1,
+            "start": 2,
             "on": "got",
             "text": "NOTHING",
             "color": "#ff4d6d"
@@ -668,8 +663,7 @@
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/nyse-floor.mp4",
-            "start": 0.5,
+            "src": "videos/anthropic-ipo-doc/media/stargate-dig.mp4",
             "on": "investor"
           },
           {
@@ -752,20 +746,20 @@
         "shots": [
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/bell-applause.mp4",
-            "start": 2
+            "src": "videos/anthropic-ipo-doc/media/ap-clap-side.mp4"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/stock-charts.mp4",
+            "src": "videos/anthropic-ipo-doc/media/traders-floor.mp4",
+            "start": 2,
             "on": "opened",
             "text": "$111",
             "sub": "open"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/stock-charts.mp4",
-            "start": 2.5,
+            "src": "videos/anthropic-ipo-doc/media/times-square-tower.mp4",
+            "start": 2,
             "on": "closed",
             "text": "$97",
             "sub": "close",
@@ -840,21 +834,21 @@
         "shots": [
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/times-square-tower.mp4",
-            "start": 1,
+            "src": "videos/anthropic-ipo-doc/media/ap-team-wide.mp4",
+            "start": 2,
             "text": "$1.8 TRILLION"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/bell-applause.mp4",
-            "start": 2.5,
+            "src": "videos/anthropic-ipo-doc/media/hackathon-people.mp4",
+            "start": 2,
             "on": "America's",
             "text": "#7",
             "sub": "most valuable in America"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/bell-team-logo.mp4",
+            "src": "videos/anthropic-ipo-doc/media/ap-exec-podium.mp4",
             "start": 2,
             "on": "company."
           }
@@ -1024,13 +1018,10 @@
             "sub": "sales"
           },
           {
-            "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/stock-charts.mp4",
-            "start": 2,
-            "on": "Loss:",
-            "text": "-$104B",
-            "sub": "loss",
-            "color": "#ff4d6d"
+            "kind": "word",
+            "text": "-$104B LOSS",
+            "color": "#ff4d6d",
+            "on": "Loss:"
           }
         ]
       },
@@ -1135,18 +1126,17 @@
         "shots": [
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/s1-filing.mp4",
-            "start": 1
+            "src": "videos/anthropic-ipo-doc/media/dc-workers.mp4"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/sun-sunchronous-orbit-of-ai-data-centers.mp4",
+            "src": "videos/anthropic-ipo-doc/media/altman-stargate.mp4",
             "on": "promised"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/sun-sunchronous-orbit-of-ai-data-centers.mp4",
-            "start": 3,
+            "src": "videos/anthropic-ipo-doc/media/dc-racks.mp4",
+            "start": 1.8,
             "on": "nine",
             "text": "$900B",
             "sub": "for computing power"
@@ -1306,6 +1296,12 @@
             "src": "videos/anthropic-ipo-doc/media/bite-altman-public.mp4",
             "who": "Sam Altman",
             "role": "OpenAI CEO"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/stargate-dig.mp4",
+            "start": 2,
+            "on": "some"
           }
         ]
       },
@@ -1391,13 +1387,12 @@
         "shots": [
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/dario-speech-2.mp4",
-            "start": 1
+            "src": "videos/anthropic-ipo-doc/media/dario-speech-2.mp4"
           },
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/dario-speech-4.mp4",
-            "start": 1,
+            "src": "videos/anthropic-ipo-doc/media/hackathon-hall.mp4",
+            "start": 2,
             "on": "or",
             "text": "BET OR HYPE?"
           }

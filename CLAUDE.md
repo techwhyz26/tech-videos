@@ -16,7 +16,12 @@ Every video is a **documentary-style short** like the channel owner's samples in
 - Mostly `video` shots (short clips cut with `tools/media.py clip`); a `photo` only when no clip exists;
   one `headline` card from the source article per video; `word` punch cards are rare (at most one).
 - **Fast cuts**: 2-4 shots per scene, so the picture changes about every 1-1.5 seconds. Cuts land on the
-  spoken word (`"on": "<word>"`). Reuse a clip at a different `start` rather than holding a shot long.
+  spoken word (`"on": "<word>"`).
+- **Variety**: at least 25 different clips per video, from at least 6 different source videos (the
+  event itself, interviews, offices, factories or data centers, the product, the documents). A clip
+  carries at most 2 shots (the build refuses more) and never in neighbouring scenes. News clips often
+  cut to a presenter or a YouTuber halfway: check each clip's first and last second, and set `start`
+  past any cut.
 - **The real people speak in their own voice**: whenever the story names a person (a CEO, founder,
   engineer), find them saying something relevant (`hear` shows what is said, with times) and add 1-3
   sound bites of 2-6 seconds as their own scenes (see step 3). A bite is a complete sentence, starts

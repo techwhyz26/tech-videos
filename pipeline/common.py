@@ -75,6 +75,13 @@ def validate(spec: dict) -> list[str]:
     for field in ("slug", "title", "scenes"):
         if not spec.get(field):
             errors.append(f"missing '{field}'")
+    if spec.get("style") == "doc":  # variety: no clip may carry more than two shots
+        from collections import Counter
+        uses = Counter(sh.get("src") for sc in spec.get("scenes") or [] for sh in (sc.get("props") or {}).get("shots") or []
+                       if sh.get("src") and not (sh.get("src") == sc.get("bite")))
+        for src, n in uses.items():
+            if n > 2:
+                errors.append(f"{src} is used in {n} shots (at most 2): cut more different clips")
     for i, scene in enumerate(spec.get("scenes") or []):
         where = f"scene {i + 1}"
         if scene.get("type") not in SCENE_TYPES:
