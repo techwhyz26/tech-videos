@@ -1,0 +1,19 @@
+# Checks that the cloud runner can find, preview and cut news clips (tools/media.py find/peek/clip).
+name: Test clip downloads
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -r requirements.txt
+          python tools/media.py find test "Anthropic Nasdaq opening bell" -n 3
+          python tools/media.py clip test 9xVJSgy2qo0 26 30 bell
+          python tools/media.py peek test 9xVJSgy2qo0
