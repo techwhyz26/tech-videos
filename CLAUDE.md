@@ -83,7 +83,7 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
      and big news outlets (the company, Nasdaq, CNBC, Bloomberg, Reuters, AP, NASA, the event's own stream).
    - `python tools/media.py peek <slug> <id>` writes a contact sheet; open it with Read. Frame k is at
      k*step seconds (the step is printed).
-   - `python tools/media.py clip <slug> <id> <start> <end> <name>` cuts 3-5 seconds, muted. Take 12-20
+   - `python tools/media.py clip <slug> <id> <start> <end> <name>` cuts 3-5 seconds, muted. Take 25-35
      clips per video, each from a moment where the picture is clean.
    - `python tools/media.py archive <slug> "<search>"` lists Archive.org videos as direct links.
    - Also: `wiki` (Wikimedia Commons photos/video, `--video`), `nasa`, `pexels` (when PEXELS_API_KEY is
