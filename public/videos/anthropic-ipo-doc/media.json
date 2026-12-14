@@ -358,5 +358,32 @@
   "credit_needed": false,
   "file": "videos/anthropic-ipo-doc/media/bell-applause-still.jpg",
   "kind": "photo"
+ },
+ {
+  "title": "bite-altman-public",
+  "source": "https://www.youtube.com/watch?v=F8sEH_vLhL4",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/anthropic-ipo-doc/media/bite-altman-public.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-dario-bend",
+  "source": "https://www.youtube.com/watch?v=FgAtTAgBT2Q",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/anthropic-ipo-doc/media/bite-dario-bend.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-altman-demand",
+  "source": "https://www.youtube.com/watch?v=F8sEH_vLhL4",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/anthropic-ipo-doc/media/bite-altman-demand.mp4",
+  "kind": "video"
  }
 ]

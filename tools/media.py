@@ -13,6 +13,10 @@
     python tools/media.py clip   <slug> <video id or url> <start> <end> [name]
                                                                      download only that part (seconds), muted
     python tools/media.py still  <slug> <clip name> <second>        save one frame of a clip as a photo (for the cover)
+    python tools/media.py hear   <slug> <video id or url> <start> <end>
+                                                                     what is said there, word by word with times
+                                                                     (to find a sound bite of the person speaking)
+    python tools/media.py clip ... --audio                          keep the person's voice (a sound bite)
     python tools/media.py youtube-ok                                 prints "yes" if YouTube clips can be downloaded
                                                                      here (on the PC), "no" on cloud servers
     python tools/media.py archive <slug> "<search>" [-n 6]          Archive.org videos: prints direct .mp4 links
@@ -243,6 +247,40 @@ def archive(query: str, n: int) -> None:
             break
 
 
+def _audio_part(url: str, start: float, end: float, out: Path) -> None:
+    if _direct(url):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(start), "-i", url, "-t", str(end - start), "-vn",
+                        "-ac", "1", "-ar", "16000", str(out)], check=True)
+    else:
+        raw = out.with_suffix(".part.m4a")
+        subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings", "-f", "ba/b", "--download-sections",
+                        f"*{start}-{end}", "-o", str(raw), "--force-overwrites", _yt(url)], check=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-vn", "-ac", "1", "-ar", "16000", str(out)],
+                       check=True)
+        raw.unlink(missing_ok=True)
+
+
+def _pcm(wav: Path):
+    import soundfile
+    data, _ = soundfile.read(str(wav), dtype="float32")
+    return data
+
+
+def hear(slug: str, url: str, start: float, end: float) -> list[dict]:
+    """Transcribe part of a video locally (faster-whisper) and print each word with its time in the video."""
+    from faster_whisper import WhisperModel
+    wav = media_dir(slug).parent / "peek" / "hear.wav"
+    wav.parent.mkdir(exist_ok=True)
+    _audio_part(url, start, end, wav)
+    model = WhisperModel("small.en", device="cpu", compute_type="int8")
+    segs, _ = model.transcribe(_pcm(wav), word_timestamps=True, vad_filter=True)
+    words = []
+    for seg in segs:
+        print(f"{start + seg.start:7.2f}-{start + seg.end:7.2f}  {seg.text.strip()}")
+        words += [{"text": w.word.strip(), "startMs": round(w.start * 1000), "endMs": round(w.end * 1000)} for w in seg.words]
+    return words
+
+
 def _yt(url_or_id: str) -> str:
     return url_or_id if url_or_id.startswith("http") else f"https://www.youtube.com/watch?v={url_or_id}"
 
@@ -274,21 +312,33 @@ def peek(slug: str, url: str) -> None:
     print(f"Contact sheet: {sheet}  (left to right, top to bottom: frame k is at k*{step} s, starting at 0)")
 
 
-def clip(slug: str, url: str, start: float, end: float, name: str | None) -> None:
+def clip(slug: str, url: str, start: float, end: float, name: str | None, audio: bool = False) -> None:
     out = media_dir(slug) / _name(name or f"clip-{url[-11:]}-{int(start)}", ".mp4")
     raw = out.with_suffix(".raw.mp4")
     if _direct(url):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(start), "-i", url, "-t", str(end - start),
-                        "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", str(raw)], check=True)
+                        *([] if audio else ["-an"]), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", str(raw)], check=True)
     else:
         subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings",
-                        "-f", "bv*[height<=1080][ext=mp4]/bv*[height<=1080]/best",
+                        "-f", ("bv*[height<=1080][ext=mp4]+ba[ext=m4a]/bv*[height<=1080]+ba/best" if audio
+                               else "bv*[height<=1080][ext=mp4]/bv*[height<=1080]/best"),
+                        "--merge-output-format", "mp4",
                         "--download-sections", f"*{start}-{end}", "--force-keyframes-at-cuts",
                         "-o", str(raw), "--force-overwrites", _yt(url)], check=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-an", "-vf", "scale=-2:1080",
+    sound = ["-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-16:TP=-1.5"] if audio else ["-an"]
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), *sound, "-vf", "scale=-2:1080",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
                     "-movflags", "+faststart", str(out)], check=True)
     raw.unlink(missing_ok=True)
+    if audio:  # word timings of the bite, for the on-screen captions
+        from faster_whisper import WhisperModel
+        wav = out.with_suffix(".wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out), "-vn", "-ac", "1", "-ar", "16000", str(wav)], check=True)
+        segs, _ = WhisperModel("small.en", device="cpu", compute_type="int8").transcribe(_pcm(wav), word_timestamps=True)
+        words = [{"text": w.word.strip(), "startMs": round(w.start * 1000), "endMs": round(w.end * 1000)} for g in segs for w in g.words]
+        wav.unlink(missing_ok=True)
+        out.with_suffix(".words.json").write_text(json.dumps(words, indent=1), encoding="utf-8")
+        print("Said:", " ".join(w["text"] for w in words))
     _done(slug, out, "video", {"title": name or url, "source": url if _direct(url) else _yt(url), "author": "",
                                "license": "see source" if _direct(url) else "news clip (short excerpt)",
                                "credit_needed": False})
@@ -331,7 +381,10 @@ def main() -> None:
     elif cmd == "still":
         still(slug, what, float(a[3]))
     elif cmd == "clip":
-        clip(slug, what, float(a[3]), float(a[4]), a[5] if len(a) > 5 else None)
+        pos = [x for x in a[3:] if not x.startswith("--")]
+        clip(slug, what, float(pos[0]), float(pos[1]), pos[2] if len(pos) > 2 else None, "--audio" in a)
+    elif cmd == "hear":
+        hear(slug, what, float(a[3]), float(a[4]))
     else:
         sys.exit(__doc__)
 

@@ -79,7 +79,7 @@ def validate(spec: dict) -> list[str]:
         where = f"scene {i + 1}"
         if scene.get("type") not in SCENE_TYPES:
             errors.append(f"{where}: unknown type {scene.get('type')!r}")
-        if not str(scene.get("narration", "")).strip():
+        if not str(scene.get("narration", "")).strip() and not scene.get("bite"):
             errors.append(f"{where}: empty narration")
         props = scene.get("props") or {}
         kind = scene.get("type")

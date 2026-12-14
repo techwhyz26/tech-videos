@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, Easing, random, staticFile, useCurrentFrame} from 'remotion';
 import type {SceneProps} from '../types';
 import {clamp} from '../theme';
 
@@ -35,6 +35,20 @@ const Overlay: React.FC<{s: any}> = ({s}) => {
   );
 };
 
+/** Lower-third name tag for a person speaking in their own voice. */
+const NameTag: React.FC<{who: string; role?: string}> = ({who, role}) => {
+  const f = useCurrentFrame();
+  const x = interpolate(f, [2, 12], [-700, 0], {...clamp, easing: Easing.out(Easing.cubic)});
+  return (
+    <div style={{position: 'absolute', left: 60, top: 1180, transform: `translateX(${x}px)`}}>
+      <div style={{display: 'inline-block', background: 'var(--accent)', color: '#fff', fontFamily: 'var(--display)', fontSize: 64,
+        padding: '6px 22px', textTransform: 'uppercase', letterSpacing: 1}}>{who}</div>
+      {role ? <div style={{marginTop: 6, display: 'inline-block', background: 'rgba(0,0,0,0.75)', color: '#fff', fontSize: 38,
+        fontWeight: 700, padding: '6px 22px'}}>{role}</div> : null}
+    </div>
+  );
+};
+
 const Video: React.FC<{s: any; frames: number}> = ({s, frames}) => {
   const f = useCurrentFrame();
   const z = 1.08 + (f / Math.max(1, frames)) * 0.1;
@@ -47,6 +61,7 @@ const Video: React.FC<{s: any; frames: number}> = ({s, frames}) => {
         style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: s.focus ?? '50% 50%', transform: `scale(${z})`}}
       />
       <Overlay s={s} />
+      {s.who ? <NameTag who={s.who} role={s.role} /> : null}
     </AbsoluteFill>
   );
 };
@@ -194,7 +209,7 @@ const transitionOf = (s: any, k: number) =>
  * scene's first big number or punch word, paper for headline and card shots. */
 const sounds = (shots: any[], k: number, seed: number) => {
   const out: [string, number][] = [];
-  if (k > 0) out.push([`sfx/swish${((k + seed) % 3) + 1}.wav`, 0.24]);
+  out.push([`sfx/cut${((k + seed) % 3) + 1}.wav`, 0.3]);
   const s = shots[k];
   const kind = kindOf(s);
   const firstNumber = shots.findIndex((x) => x.text && /\d/.test(x.text));
@@ -249,7 +264,7 @@ export const DocScene: React.FC<SceneProps> = ({props, frames, words}) => {
       </AbsoluteFill>
       <FilmLook cut={starts[i]} />
       {starts.map((st, k) => (
-        <Sequence key={k} from={Math.max(0, st - 4)} durationInFrames={75} layout="none">
+        <Sequence key={k} from={st} durationInFrames={75} layout="none">
           {sounds(shots, k, frames).map(([src, v], j) => <Audio key={j} src={staticFile(src)} volume={v} />)}
         </Sequence>
       ))}

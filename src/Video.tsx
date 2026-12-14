@@ -122,10 +122,11 @@ const DocVideo: React.FC<Spec> = (spec) => {
           </Sequence>
         );
       })}
-      {/* background music bed, quiet under the voice */}
-      <Audio src={staticFile((spec as any).music ?? 'sfx/music.mp3')} volume={(f) => interpolate(f, [0, 20], [0, 0.13], clamp)} />
+      {/* Music bed under the voice, starting at full level (no fade-in, no progress bar: the video loops),
+          dipping while a real person speaks (a sound bite). */}
+      <Audio src={staticFile((spec as any).music ?? 'sfx/music.mp3')} startFrom={60}
+        volume={(f) => (timeline.some((s: any) => s.bite && f >= s.from - 4 && f < s.from + s.frames + 4) ? 0.05 : 0.13)} />
       {spec.brand?.name ? <Brand name={spec.brand.name} /> : null}
-      <Progress accent={theme.accent} />
     </AbsoluteFill>
   );
 };

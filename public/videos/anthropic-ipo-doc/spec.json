@@ -12,7 +12,7 @@
     "title": "Anthropic IPO raises over $81 billion in largest offering on record, topping SpaceX",
     "link": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
   },
-  "caption": "Anthropic IPO: the maker of Claude raised $81.3 billion on Nasdaq, the biggest IPO on record.\n\nIt was worth $61.5 billion in March 2025. Demand was about six times the shares on sale, the price jumped to $83, and half the big funds that ordered got nothing.\n\nOnce-in-a-generation bet or peak AI hype? Tell us in the comments.\n\n#anthropic #ipo #claude #nasdaq #ai\n\nFootage: Nasdaq, Bloomberg Television, CNBC, NDTV Profit.\n\nPhotos & footage: UK Prime Minister (CC BY 2.0), via Wikimedia Commons",
+  "caption": "Anthropic IPO: the maker of Claude raised $81.3 billion on Nasdaq, the biggest IPO on record.\n\nIt was worth $61.5 billion in March 2025. Demand was about six times the shares on sale, the price jumped to $83, and half the big funds that ordered got nothing.\n\nOnce-in-a-generation bet or peak AI hype? Tell us in the comments.\n\n#anthropic #ipo #claude #nasdaq #ai\n\nFootage: Nasdaq, Bloomberg Television, CNBC, NDTV Profit.",
   "thumbnail": {
     "text": "$81 BILLION IPO",
     "highlight": [
@@ -38,9 +38,20 @@
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/times-square-tower.mp4",
-            "text": "BIGGEST IPO EVER",
-            "color": "#ff4d6d",
             "on": "Anthropic"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/bell-team-logo.mp4",
+            "on": "biggest",
+            "text": "BIGGEST IPO EVER",
+            "color": "#ff4d6d"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/nyse-floor.mp4",
+            "start": 1,
+            "on": "record."
           }
         ]
       },
@@ -115,14 +126,19 @@
         "shots": [
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/dario-speech-1.mp4"
+            "src": "videos/anthropic-ipo-doc/media/ipo-phone.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/dario-speech-1.mp4",
+            "on": "Claude's"
           },
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/dario-speech-3.mp4",
+            "on": "sixty-one",
             "text": "$61B",
-            "sub": "March 2025",
-            "on": "sixty-one"
+            "sub": "March 2025"
           }
         ]
       },
@@ -192,15 +208,20 @@
         "shots": [
           {
             "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/ticker-screens.mp4"
+          },
+          {
+            "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/traders-floor.mp4",
+            "on": "eighty",
             "text": "$380B"
           },
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/stock-charts.mp4",
+            "on": "nine",
             "text": "$965B",
-            "color": "#ff4d6d",
-            "on": "nine"
+            "color": "#ff4d6d"
           }
         ]
       },
@@ -274,9 +295,15 @@
           },
           {
             "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/dario-speech-2.mp4",
+            "on": "company"
+          },
+          {
+            "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/ipo-phone.mp4",
-            "text": "NEVER TRADED",
-            "on": "never"
+            "start": 1,
+            "on": "never",
+            "text": "NEVER TRADED"
           }
         ]
       },
@@ -371,15 +398,22 @@
         "shots": [
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/traders-floor.mp4"
+            "src": "videos/anthropic-ipo-doc/media/traders-floor.mp4",
+            "start": 1
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/ticker-screens.mp4",
+            "start": 0.5,
+            "on": "demand"
           },
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/nyse-floor.mp4",
             "start": 2,
+            "on": "six",
             "text": "6X",
-            "sub": "more demand than shares",
-            "on": "six"
+            "sub": "more demand than shares"
           }
         ]
       },
@@ -473,9 +507,10 @@
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/bell-team-logo.mp4",
+            "start": 1,
+            "on": "eighty-three",
             "text": "$83",
-            "sub": "per share",
-            "on": "eighty-three"
+            "sub": "per share"
           }
         ]
       },
@@ -551,15 +586,15 @@
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/traders-floor.mp4",
-            "start": 2
+            "start": 2.5
           },
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/stock-charts.mp4",
             "start": 1,
+            "on": "got",
             "text": "NOTHING",
-            "color": "#ff4d6d",
-            "on": "got"
+            "color": "#ff4d6d"
           }
         ]
       },
@@ -621,6 +656,93 @@
     },
     {
       "type": "doc",
+      "bite": "videos/anthropic-ipo-doc/media/bite-altman-demand.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/bite-altman-demand.mp4",
+            "who": "Sam Altman",
+            "role": "OpenAI CEO"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/nyse-floor.mp4",
+            "start": 0.5,
+            "on": "investor"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/bite-altman-demand.mp4",
+            "start": 3.2,
+            "on": "not"
+          }
+        ]
+      },
+      "audio": "videos/anthropic-ipo-doc/media/bite-altman-demand.mp4",
+      "words": [
+        {
+          "text": "there's",
+          "startMs": 0,
+          "endMs": 280
+        },
+        {
+          "text": "been",
+          "startMs": 280,
+          "endMs": 400
+        },
+        {
+          "text": "way",
+          "startMs": 400,
+          "endMs": 840
+        },
+        {
+          "text": "too",
+          "startMs": 840,
+          "endMs": 1020
+        },
+        {
+          "text": "much",
+          "startMs": 1020,
+          "endMs": 1200
+        },
+        {
+          "text": "investor",
+          "startMs": 1200,
+          "endMs": 1720
+        },
+        {
+          "text": "demand",
+          "startMs": 1720,
+          "endMs": 2940
+        },
+        {
+          "text": "and",
+          "startMs": 2940,
+          "endMs": 3200
+        },
+        {
+          "text": "not",
+          "startMs": 3200,
+          "endMs": 3360
+        },
+        {
+          "text": "enough",
+          "startMs": 3360,
+          "endMs": 3560
+        },
+        {
+          "text": "supply.",
+          "startMs": 3560,
+          "endMs": 3920
+        }
+      ],
+      "durationMs": 4300,
+      "narration": "there's been way too much investor demand and not enough supply."
+    },
+    {
+      "type": "doc",
       "narration": "Day one: opened at one hundred eleven, closed at ninety-seven.",
       "emphasis": [
         "opened",
@@ -630,8 +752,13 @@
         "shots": [
           {
             "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/bell-applause.mp4",
+            "start": 2
+          },
+          {
+            "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/stock-charts.mp4",
-            "start": 1,
+            "on": "opened",
             "text": "$111",
             "sub": "open"
           },
@@ -639,15 +766,15 @@
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/stock-charts.mp4",
             "start": 2.5,
+            "on": "closed",
             "text": "$97",
             "sub": "close",
-            "color": "#ff4d6d",
-            "on": "closed"
+            "color": "#ff4d6d"
           }
         ]
       },
       "voiced": "kokoro|af_heart|1.05|+0Hz|Day one: opened at one hundred eleven, closed at ninety-seven.",
-      "audio": "videos/anthropic-ipo-doc/scene-08.mp3",
+      "audio": "videos/anthropic-ipo-doc/scene-09.mp3",
       "words": [
         {
           "text": "Day",
@@ -720,15 +847,21 @@
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/bell-applause.mp4",
-            "start": 2,
+            "start": 2.5,
+            "on": "America's",
             "text": "#7",
-            "sub": "most valuable in America",
-            "on": "America's"
+            "sub": "most valuable in America"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/bell-team-logo.mp4",
+            "start": 2,
+            "on": "company."
           }
         ]
       },
       "voiced": "kokoro|af_heart|1.05|+0Hz|About one point eight trillion dollars. America's seventh most valuable company.",
-      "audio": "videos/anthropic-ipo-doc/scene-09.mp3",
+      "audio": "videos/anthropic-ipo-doc/scene-10.mp3",
       "words": [
         {
           "text": "About",
@@ -790,6 +923,81 @@
     },
     {
       "type": "doc",
+      "bite": "videos/anthropic-ipo-doc/media/bite-dario-bend.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/bite-dario-bend.mp4",
+            "who": "Dario Amodei",
+            "role": "Anthropic CEO"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/dario-speech-4.mp4",
+            "on": "business"
+          }
+        ]
+      },
+      "audio": "videos/anthropic-ipo-doc/media/bite-dario-bend.mp4",
+      "words": [
+        {
+          "text": "We",
+          "startMs": 0,
+          "endMs": 240
+        },
+        {
+          "text": "will",
+          "startMs": 240,
+          "endMs": 380
+        },
+        {
+          "text": "not",
+          "startMs": 380,
+          "endMs": 660
+        },
+        {
+          "text": "bend",
+          "startMs": 660,
+          "endMs": 960
+        },
+        {
+          "text": "to",
+          "startMs": 960,
+          "endMs": 1200
+        },
+        {
+          "text": "either",
+          "startMs": 1200,
+          "endMs": 1400
+        },
+        {
+          "text": "business",
+          "startMs": 1400,
+          "endMs": 1860
+        },
+        {
+          "text": "nor",
+          "startMs": 1860,
+          "endMs": 2460
+        },
+        {
+          "text": "political",
+          "startMs": 2460,
+          "endMs": 2920
+        },
+        {
+          "text": "pressure.",
+          "startMs": 2920,
+          "endMs": 3340
+        }
+      ],
+      "durationMs": 3754,
+      "narration": "We will not bend to either business nor political pressure."
+    },
+    {
+      "type": "doc",
       "narration": "Then the filing showed something strange. Nine months of sales: thirty-three billion. Loss: one hundred four billion.",
       "emphasis": [
         "strange",
@@ -805,23 +1013,29 @@
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/revenue-chart.mp4",
+            "on": "Nine"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/revenue-chart.mp4",
+            "start": 2,
+            "on": "thirty-three",
             "text": "$33B",
-            "sub": "sales",
-            "on": "thirty-three"
+            "sub": "sales"
           },
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/stock-charts.mp4",
             "start": 2,
+            "on": "Loss:",
             "text": "-$104B",
             "sub": "loss",
-            "color": "#ff4d6d",
-            "on": "Loss:"
+            "color": "#ff4d6d"
           }
         ]
       },
       "voiced": "kokoro|af_heart|1.05|+0Hz|Then the filing showed something strange. Nine months of sales: thirty-three billion. Loss: one hundred four billion.",
-      "audio": "videos/anthropic-ipo-doc/scene-10.mp3",
+      "audio": "videos/anthropic-ipo-doc/scene-12.mp3",
       "words": [
         {
           "text": "Then",
@@ -922,19 +1136,25 @@
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/s1-filing.mp4",
-            "start": 2
+            "start": 1
           },
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/sun-sunchronous-orbit-of-ai-data-centers.mp4",
+            "on": "promised"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/sun-sunchronous-orbit-of-ai-data-centers.mp4",
+            "start": 3,
+            "on": "nine",
             "text": "$900B",
-            "sub": "for computing power",
-            "on": "nine"
+            "sub": "for computing power"
           }
         ]
       },
       "voiced": "kokoro|af_heart|1.05|+0Hz|Mostly accounting, but it also promised about nine hundred billion for computing power.",
-      "audio": "videos/anthropic-ipo-doc/scene-11.mp3",
+      "audio": "videos/anthropic-ipo-doc/scene-13.mp3",
       "words": [
         {
           "text": "Mostly",
@@ -1019,13 +1239,13 @@
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/altman-2.mp4",
-            "text": "OPENAI IS NEXT",
-            "on": "public"
+            "on": "public",
+            "text": "OPENAI IS NEXT"
           }
         ]
       },
       "voiced": "kokoro|af_heart|1.05|+0Hz|And OpenAI has quietly filed to go public next.",
-      "audio": "videos/anthropic-ipo-doc/scene-12.mp3",
+      "audio": "videos/anthropic-ipo-doc/scene-14.mp3",
       "words": [
         {
           "text": "And",
@@ -1077,6 +1297,91 @@
     },
     {
       "type": "doc",
+      "bite": "videos/anthropic-ipo-doc/media/bite-altman-public.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/bite-altman-public.mp4",
+            "who": "Sam Altman",
+            "role": "OpenAI CEO"
+          }
+        ]
+      },
+      "audio": "videos/anthropic-ipo-doc/media/bite-altman-public.mp4",
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 0,
+          "endMs": 440
+        },
+        {
+          "text": "I",
+          "startMs": 440,
+          "endMs": 580
+        },
+        {
+          "text": "want",
+          "startMs": 580,
+          "endMs": 700
+        },
+        {
+          "text": "to",
+          "startMs": 700,
+          "endMs": 800
+        },
+        {
+          "text": "go",
+          "startMs": 800,
+          "endMs": 900
+        },
+        {
+          "text": "public?",
+          "startMs": 900,
+          "endMs": 1080
+        },
+        {
+          "text": "We",
+          "startMs": 1240,
+          "endMs": 1300
+        },
+        {
+          "text": "will",
+          "startMs": 1300,
+          "endMs": 1700
+        },
+        {
+          "text": "go",
+          "startMs": 1700,
+          "endMs": 1880
+        },
+        {
+          "text": "public",
+          "startMs": 1880,
+          "endMs": 2240
+        },
+        {
+          "text": "at",
+          "startMs": 2240,
+          "endMs": 2440
+        },
+        {
+          "text": "some",
+          "startMs": 2440,
+          "endMs": 2620
+        },
+        {
+          "text": "point.",
+          "startMs": 2620,
+          "endMs": 2840
+        }
+      ],
+      "durationMs": 3000,
+      "narration": "Do I want to go public? We will go public at some point."
+    },
+    {
+      "type": "doc",
       "narration": "So is this a once-in-a-generation bet, or peak AI hype?",
       "emphasis": [
         "bet",
@@ -1086,18 +1391,20 @@
         "shots": [
           {
             "kind": "video",
-            "src": "videos/anthropic-ipo-doc/media/dario-speech-2.mp4"
+            "src": "videos/anthropic-ipo-doc/media/dario-speech-2.mp4",
+            "start": 1
           },
           {
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/dario-speech-4.mp4",
-            "text": "BET OR HYPE?",
-            "on": "or"
+            "start": 1,
+            "on": "or",
+            "text": "BET OR HYPE?"
           }
         ]
       },
       "voiced": "kokoro|af_heart|1.05|+0Hz|So is this a once-in-a-generation bet, or peak AI hype?",
-      "audio": "videos/anthropic-ipo-doc/scene-13.mp3",
+      "audio": "videos/anthropic-ipo-doc/scene-16.mp3",
       "words": [
         {
           "text": "So",
@@ -1154,7 +1461,7 @@
     },
     {
       "type": "doc",
-      "narration": "Comment yes or no: would you have bought at eighty-three dollars?",
+      "narration": "Comment yes or no: would you have bought in on the day they raised",
       "emphasis": [
         "yes",
         "no"
@@ -1165,71 +1472,92 @@
             "kind": "video",
             "src": "videos/anthropic-ipo-doc/media/bell-team-logo.mp4",
             "start": 1,
-            "text": "WOULD YOU BUY AT $83?",
+            "text": "WOULD YOU BUY IN?",
             "sub": "comment yes or no"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ipo-doc/media/bell-applause.mp4",
+            "on": "day"
           }
         ]
       },
-      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you have bought at eighty-three dollars?",
-      "audio": "videos/anthropic-ipo-doc/scene-14.mp3",
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you have bought in on the day they raised",
+      "audio": "videos/anthropic-ipo-doc/scene-17.mp3",
       "words": [
         {
           "text": "Comment",
-          "startMs": 28,
-          "endMs": 382
+          "startMs": 26,
+          "endMs": 366
         },
         {
           "text": "yes",
-          "startMs": 382,
-          "endMs": 578
+          "startMs": 366,
+          "endMs": 555
         },
         {
           "text": "or",
-          "startMs": 578,
-          "endMs": 736
+          "startMs": 555,
+          "endMs": 706
         },
         {
           "text": "no:",
-          "startMs": 736,
-          "endMs": 893
+          "startMs": 706,
+          "endMs": 857
         },
         {
           "text": "would",
-          "startMs": 1011,
-          "endMs": 1287
+          "startMs": 971,
+          "endMs": 1235
         },
         {
           "text": "you",
-          "startMs": 1287,
-          "endMs": 1483
+          "startMs": 1235,
+          "endMs": 1424
         },
         {
           "text": "have",
-          "startMs": 1483,
-          "endMs": 1719
+          "startMs": 1424,
+          "endMs": 1651
         },
         {
           "text": "bought",
-          "startMs": 1719,
-          "endMs": 2034
+          "startMs": 1651,
+          "endMs": 1954
         },
         {
-          "text": "at",
-          "startMs": 2034,
-          "endMs": 2191
+          "text": "in",
+          "startMs": 1954,
+          "endMs": 2105
         },
         {
-          "text": "eighty-three",
-          "startMs": 2191,
-          "endMs": 2742
+          "text": "on",
+          "startMs": 2105,
+          "endMs": 2256
         },
         {
-          "text": "dollars?",
-          "startMs": 2742,
-          "endMs": 3096
+          "text": "the",
+          "startMs": 2256,
+          "endMs": 2445
+        },
+        {
+          "text": "day",
+          "startMs": 2445,
+          "endMs": 2634
+        },
+        {
+          "text": "they",
+          "startMs": 2634,
+          "endMs": 2861
+        },
+        {
+          "text": "raised",
+          "startMs": 2861,
+          "endMs": 3164
         }
       ],
-      "durationMs": 3356
+      "durationMs": 3204
     }
   ]
 }

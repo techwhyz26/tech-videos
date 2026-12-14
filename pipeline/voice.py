@@ -107,6 +107,9 @@ async def _voice_all(spec: dict) -> None:
     folder = VIDEOS / spec["slug"]
     folder.mkdir(parents=True, exist_ok=True)
     for i, scene in enumerate(spec["scenes"]):
+        if scene.get("bite"):  # the person's own voice: the clip's sound, words from media.py clip --audio
+            _bite(scene)
+            continue
         name = f"scene-{i + 1:02d}.mp3"
         # Resume: keep audio from an earlier run if the narration and voice have not changed.
         pitch = cfg.get("pitch", "+0Hz")
@@ -115,7 +118,7 @@ async def _voice_all(spec: dict) -> None:
             if not (scene.get("voiced") == stamp and scene.get("words") and (folder / name).exists()):
                 words = _kokoro_speak(scene["narration"], folder / name, cfg["name"], float(cfg.get("speed", 1.05)))
                 scene.update({"voiced": stamp, "audio": f"videos/{spec['slug']}/{name}", "words": words,
-                              "durationMs": words[-1]["endMs"] + TAIL_MS})
+                              "durationMs": words[-1]["endMs"] + scene.get("tail_ms", TAIL_MS)})
                 save_spec(spec)
             continue
         if scene.get("voiced") == stamp and scene.get("words") and (folder / name).exists():
@@ -141,6 +144,17 @@ async def _voice_all(spec: dict) -> None:
         scene["words"] = words
         scene["durationMs"] = words[-1]["endMs"] + TAIL_MS
         save_spec(spec)  # so a failed run can pick up where it stopped
+
+
+def _bite(scene: dict) -> None:
+    import json
+    import subprocess
+    clip = VIDEOS.parent / scene["bite"]
+    words = json.loads(clip.with_suffix(".words.json").read_text(encoding="utf-8"))
+    ms = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(clip)],
+                              capture_output=True, text=True, check=True).stdout.strip()) * 1000
+    scene.update({"audio": scene["bite"], "words": words, "durationMs": round(ms), "narration": scene.get("narration") or
+                  " ".join(w["text"] for w in words)})
 
 
 def add_voice(spec: dict) -> dict:

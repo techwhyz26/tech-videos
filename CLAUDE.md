@@ -15,8 +15,15 @@ Every video is a **documentary-style short** like the channel owner's samples in
   Never a generic stock shot standing in for something specific, never a drawing.
 - Mostly `video` shots (short clips cut with `tools/media.py clip`); a `photo` only when no clip exists;
   one `headline` card from the source article per video; `word` punch cards are rare (at most one).
-- 1-3 shots per scene, so the picture changes every 1.5-3 seconds. Cuts land on the spoken word
-  (`"on": "<word>"`).
+- **Fast cuts**: 2-4 shots per scene, so the picture changes about every 1-1.5 seconds. Cuts land on the
+  spoken word (`"on": "<word>"`). Reuse a clip at a different `start` rather than holding a shot long.
+- **The real people speak in their own voice**: whenever the story names a person (a CEO, founder,
+  engineer), find them saying something relevant (`hear` shows what is said, with times) and add 1-3
+  sound bites of 2-6 seconds as their own scenes (see step 3). A bite is a complete sentence, starts
+  exactly on its first word, and follows the narrator's line it answers or proves.
+- **The video loops**: the last line is an unfinished sentence that the first line completes (the
+  example ends "...would you have bought in on the day they raised" and starts "Eighty-one billion
+  dollars."). The last scene has `"tail_ms": 40` and ends on the same clip as the first shot of scene one.
 - Big numbers and short phrases go on the footage as `text` (+ `sub`), at most 3 words, never over a
   face or on-screen text from the source clip.
 - No clip may show another channel's title graphics, another creator's face, or a cut to something off
@@ -76,6 +83,10 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
    - `python tools/media.py archive <slug> "<search>"` lists Archive.org videos as direct links.
    - Also: `wiki` (Wikimedia Commons photos/video, `--video`), `nasa`, `pexels` (when PEXELS_API_KEY is
      set; only for generic b-roll like a city or a server room).
+   - Sound bites: `python tools/media.py hear <slug> <id> <start> <end>` prints what is said with times
+     (transcribe the whole talk, then pick); `python tools/media.py clip <slug> <id> <start> <end>
+     <name> --audio` keeps the voice and prints what the clip says ("Said: ..."). If it starts or ends
+     mid-word, cut again with adjusted times until "Said" is exactly the sentence.
    - Cover photo: `python tools/media.py still <slug> <clip name> <second>` saves a frame as a jpg.
    - If clips cannot be downloaded at all, make the best video possible from `wiki` and `nasa` photos
      and video.
@@ -87,7 +98,11 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
    `"source": {"title": ..., "link": ...}`. Every scene is `{"type": "doc", "narration": ..., "emphasis":
    [...], "props": {"shots": [...]}}`; shot kinds are `video` (`src`, optional `start` seconds into the
    clip, `focus`, `text`, `sub`, `color`, `on`), `photo` (same plus `move` in/out/left/right),
-   `headline` (`source`, `date`, `text`, `highlight`) and `word` (`text`). Paths are
+   `headline` (`source`, `date`, `text`, `highlight`) and `word` (`text`). A sound bite scene is
+   `{"type": "doc", "bite": "videos/<slug>/media/<bite>.mp4", "emphasis": [], "props": {"shots":
+   [{"kind": "video", "src": "<same bite>", "who": "Sam Altman", "role": "OpenAI CEO"}, ...]}}` with no
+   narration: the build plays the person's voice, captions their words and shows the name tag. Later
+   shots in a bite scene may cut away to other footage (`"on"` a word they say) while the voice goes on. Paths are
    `videos/<slug>/media/<file>`. Cover: `"thumbnail": {"text": "<2-6 punchy words>", "highlight":
    ["<word>"], "src": "videos/<slug>/media/<still>.jpg"}`, a still with the main person or thing large.
 5. **Build**: `python run.py build <slug>` (voice + render, several minutes).
@@ -95,7 +110,8 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
    every scene for:
    - a picture that does not show what its sentence says (wrong person, wrong place, generic shot)
    - another channel's title text, logos over the middle, or another creator's face
-   - overlay text cut off at the edges, over a face, or unreadable on a busy background
+   - overlay text cut off at the edges, over a face, or unreadable on a busy background (text, tickers)
+   - the last frame and the first frame: they must look like one continuous shot (the loop)
    - a black, blurry or frozen shot (clip shorter than the shot: use `start` or a longer clip)
 
    Also open `output/<slug>.jpg` (the cover): the headline must be readable at phone-grid size and the

@@ -137,6 +137,18 @@ def paper(sec=0.5):
     return stereo(norm(reverb(x, 0.4, 0.15)[: len(n)], 0.45))
 
 
+def cut(pitch=1.0, sec=0.5):
+    """Clean, catchy cut sound: a muted wooden knock with a crisp click and a short room tail (no hiss)."""
+    n = t(sec)
+    f = (190 * np.exp(-n * 40) + 105) * pitch
+    knock = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-n * 28)
+    body = np.sin(2 * np.pi * 420 * pitch * n) * np.exp(-n * 60) * 0.35
+    click = bandpass(rng.standard_normal(len(n)), 2500, 9000) * np.exp(-n * 400) * 0.5
+    x = knock + body + click
+    x = reverb(x, 0.35, 0.18)[: len(n)]
+    return stereo(norm(x, 0.8))
+
+
 def music(sec=95.0, bpm=96):
     """A dark, steady documentary bed: low drone chords, soft kick, ticking hats, slow pad swell."""
     n = t(sec)
@@ -176,7 +188,8 @@ def main() -> None:
     for name, fn in [("whoosh", whoosh), ("impact", impact), ("pop", pop), ("typing", typing),
                      ("glitch", glitch), ("riser", riser), ("music", music),
                      ("swish1", lambda: swish(0.36, 1, (-0.6, 0.6))), ("swish2", lambda: swish(0.42, 2, (0.6, -0.6))),
-                     ("swish3", lambda: swish(0.32, 3, (-0.2, 0.3))), ("sub", sub), ("paper", paper)]:
+                     ("swish3", lambda: swish(0.32, 3, (-0.2, 0.3))), ("sub", sub), ("paper", paper),
+                     ("cut1", lambda: cut(1.0)), ("cut2", lambda: cut(1.12)), ("cut3", lambda: cut(0.9))]:
         if only and name not in only:
             continue
         sf.write(OUT / f"{name}.wav", fn(), SR)
