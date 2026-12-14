@@ -52,6 +52,12 @@ jobs:
           if [ "$EVENT" = "schedule" ] && [ "$BOOSTED" != "True" ]; then
             case "$CRON" in "0 6 * * *"|"0 14 * * *") ;; *) go=false ;; esac
           fi
+          # The channel owner's PC makes the video (with YouTube clips) when it is on: it pushes data/pc_run.json
+          # half an hour before this slot. Skip if that happened in the last 3 hours.
+          if [ "$EVENT" = "schedule" ] && [ -f data/pc_run.json ]; then
+            PC=$(python3 -c "import json,datetime as d; t=d.datetime.fromisoformat(json.load(open('data/pc_run.json'))['started'].replace('Z','+00:00')); print((d.datetime.now(d.timezone.utc)-t).total_seconds()<3*3600)")
+            if [ "$PC" = "True" ]; then go=false; echo "The PC is making this slot's video."; fi
+          fi
           echo "go=$go" >> "$GITHUB_OUTPUT"
           echo "Make a video: $go"
 
@@ -74,8 +80,17 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      - name: Cache the voice model
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0-int8
       - name: Install tools
         run: |
+          mkdir -p models
+          for f in kokoro-v1.0.int8.onnx voices-v1.0.bin; do
+            [ -f "models/$f" ] || curl -fsSL -o "models/$f" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"
+          done
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           npm ci
           pip install -r requirements.txt
@@ -120,7 +135,7 @@ jobs:
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
-          claude -p "$TASK Follow the section 'Making one video' in CLAUDE.md exactly, including checking the frames. The standard in CLAUDE.md is non-negotiable. Finish by writing output/last.json." \
+          claude -p "$TASK This runs on a cloud server, where YouTube clips cannot be downloaded: get real footage from company press pages and newsrooms (direct video links), Archive.org, Wikimedia Commons, NASA and Pexels. Follow the section 'Making one video' in CLAUDE.md exactly, including checking the frames. The standard in CLAUDE.md is non-negotiable. Finish by writing output/last.json." \
             --model opus \
             --max-turns 200 \
             --permission-mode default \
@@ -144,11 +159,11 @@ jobs:
           git checkout -- . && git clean -fdq -- public/videos tools data
           rm -f output/last.json
           agy --dangerously-skip-permissions --output-format text -p "You are making one short video for the TechWhyz channel in this repository. \
-          First read CLAUDE.md completely, then read tools/art_qr.py, tools/art_microwave.py, tools/artlib.py and \
-          public/videos/microwave-wifi/spec.json. $TASK Follow the section 'Making one video' in CLAUDE.md exactly, \
-          step by step: choose a trending subject with web search, write tools/art_<slug>.py and run it, write the \
-          spec.json, run 'python run.py build <slug>', then 'python run.py frames <slug>' and look at the contact sheet \
-          image, fixing the art at most twice. The visual standard in CLAUDE.md is non-negotiable. Do not commit, push \
+          First read CLAUDE.md completely, then public/videos/anthropic-ipo-doc/spec.json. $TASK Follow the section \
+          'Making one video' in CLAUDE.md exactly, step by step: choose a trending subject with web search, get real \
+          footage with tools/media.py (no YouTube here: press pages, archive, wiki, nasa), write the spec.json, run \
+          'python run.py build <slug>', then 'python run.py frames <slug>' and look at the contact sheet image, \
+          fixing it at most twice. The standard in CLAUDE.md is non-negotiable. Do not commit, push \
           or send anything. Finish by writing output/last.json."
           test -f output/last.json || { echo "Gemini did not finish the video (no output/last.json)"; exit 1; }
 

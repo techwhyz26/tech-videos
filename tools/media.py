@@ -13,6 +13,13 @@
     python tools/media.py clip   <slug> <video id or url> <start> <end> [name]
                                                                      download only that part (seconds), muted
     python tools/media.py still  <slug> <clip name> <second>        save one frame of a clip as a photo (for the cover)
+    python tools/media.py youtube-ok                                 prints "yes" if YouTube clips can be downloaded
+                                                                     here (on the PC), "no" on cloud servers
+    python tools/media.py archive <slug> "<search>" [-n 6]          Archive.org videos: prints direct .mp4 links
+                                                                     (use them with peek and clip)
+
+peek and clip also take a direct video link (.mp4/.webm/.mov), e.g. B-roll from a company's press page or
+newsroom, an Archive.org file, a NASA or DVIDS video.
 
 Everything goes to public/videos/<slug>/media/. Each download is listed in public/videos/<slug>/media.json
 with its source page, author and licence; the build adds the credits that need it to the caption.
@@ -199,6 +206,34 @@ def from_file(slug: str, path: str, name: str | None) -> None:
                              "license": "supplied by the channel owner", "credit_needed": False})
 
 
+def _direct(u: str) -> bool:
+    return u.startswith("http") and not re.search(r"youtube\.com|youtu\.be", u)
+
+
+def youtube_ok() -> None:
+    r = subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings", "--simulate", "-f", "bv*",
+                        "https://www.youtube.com/watch?v=jNQXAC9IVRw"], capture_output=True, text=True, timeout=120)
+    print("yes" if r.returncode == 0 else "no")
+
+
+def archive(query: str, n: int) -> None:
+    r = httpx.get("https://archive.org/advancedsearch.php", headers=UA, timeout=60, params={
+        "q": f"({query}) AND mediatype:movies", "fl[]": ["identifier", "title"], "rows": n * 2, "output": "json"})
+    shown = 0
+    for doc in r.json()["response"]["docs"]:
+        meta = httpx.get(f"https://archive.org/metadata/{doc['identifier']}", headers=UA, timeout=60).json()
+        files = [f for f in meta.get("files", []) if f.get("name", "").lower().endswith(".mp4")]
+        if not files:
+            continue
+        f = max(files, key=lambda f: int(f.get("size", 0) or 0))
+        lic = meta.get("metadata", {}).get("licenseurl", "see page")
+        print(f"https://archive.org/download/{doc['identifier']}/{f['name'].replace(' ', '%20')} | "
+              f"{float(f.get('length', 0) or 0):.0f}s | {doc.get('title', '')[:80]} | licence: {lic}")
+        shown += 1
+        if shown >= n:
+            break
+
+
 def _yt(url_or_id: str) -> str:
     return url_or_id if url_or_id.startswith("http") else f"https://www.youtube.com/watch?v={url_or_id}"
 
@@ -213,9 +248,14 @@ def peek(slug: str, url: str) -> None:
     tmp = media_dir(slug).parent / "peek"
     tmp.mkdir(exist_ok=True)
     low = tmp / "low.mp4"
-    subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings", "-f", "wv*[height>=240][ext=mp4]/wv*[height>=240]/worst",
-                    "-o", str(low), "--force-overwrites", _yt(url)], check=True)
-    sheet = tmp / f"{re.sub(r'[^A-Za-z0-9_-]', '', url)[-11:]}.png"
+    if _direct(url):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", url, "-an", "-vf", "scale=-2:240", "-r", "2",
+                        "-c:v", "libx264", "-preset", "ultrafast", str(low)], check=True)
+    else:
+        subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings", "-f",
+                        "wv*[height>=240][ext=mp4]/wv*[height>=240]/worst", "-o", str(low), "--force-overwrites", _yt(url)],
+                       check=True)
+    sheet = tmp / f"{re.sub(r'[^A-Za-z0-9_-]', '', url.rsplit('/', 1)[-1].rsplit('.', 1)[0])[-24:] or 'video'}.png"
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(low)],
                                capture_output=True, text=True).stdout.strip() or 60)
     step = max(2, round(dur / 48))
@@ -228,15 +268,20 @@ def peek(slug: str, url: str) -> None:
 def clip(slug: str, url: str, start: float, end: float, name: str | None) -> None:
     out = media_dir(slug) / _name(name or f"clip-{url[-11:]}-{int(start)}", ".mp4")
     raw = out.with_suffix(".raw.mp4")
-    subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings",
-                    "-f", "bv*[height<=1080][ext=mp4]/bv*[height<=1080]/best",
-                    "--download-sections", f"*{start}-{end}", "--force-keyframes-at-cuts",
-                    "-o", str(raw), "--force-overwrites", _yt(url)], check=True)
+    if _direct(url):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(start), "-i", url, "-t", str(end - start),
+                        "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", str(raw)], check=True)
+    else:
+        subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings",
+                        "-f", "bv*[height<=1080][ext=mp4]/bv*[height<=1080]/best",
+                        "--download-sections", f"*{start}-{end}", "--force-keyframes-at-cuts",
+                        "-o", str(raw), "--force-overwrites", _yt(url)], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-an", "-vf", "scale=-2:1080",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
                     "-movflags", "+faststart", str(out)], check=True)
     raw.unlink(missing_ok=True)
-    _done(slug, out, "video", {"title": name or url, "source": _yt(url), "author": "", "license": "news clip (short excerpt)",
+    _done(slug, out, "video", {"title": name or url, "source": url if _direct(url) else _yt(url), "author": "",
+                               "license": "see source" if _direct(url) else "news clip (short excerpt)",
                                "credit_needed": False})
 
 
@@ -251,6 +296,8 @@ def still(slug: str, name: str, sec: float) -> None:
 
 def main() -> None:
     a = sys.argv[1:]
+    if a[:1] == ["youtube-ok"]:
+        return youtube_ok()
     if len(a) < 3:
         sys.exit(__doc__)
     cmd, slug, what = a[0], a[1], a[2]
@@ -270,6 +317,8 @@ def main() -> None:
         find(what, n)
     elif cmd == "peek":
         peek(slug, what)
+    elif cmd == "archive":
+        archive(what, n)
     elif cmd == "still":
         still(slug, what, float(a[3]))
     elif cmd == "clip":

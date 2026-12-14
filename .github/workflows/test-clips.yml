@@ -14,6 +14,9 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -r requirements.txt
-          python tools/media.py find test "Anthropic Nasdaq opening bell" -n 3
-          python tools/media.py clip test 9xVJSgy2qo0 26 30 bell
-          python tools/media.py peek test 9xVJSgy2qo0
+          python tools/media.py youtube-ok
+          python tools/media.py archive test "Apollo 11 launch" -n 2
+          URL=$(python tools/media.py archive test "Apollo 11 launch" -n 1 | cut -d' ' -f1)
+          python tools/media.py clip test "$URL" 10 14 archive-test
+          python tools/media.py peek test "$URL"
+          python tools/media.py clip test "https://images-assets.nasa.gov/video/Apollo%2011%20Overview/Apollo%2011%20Overview~orig.mp4" 5 9 nasa-direct || echo "direct link failed"

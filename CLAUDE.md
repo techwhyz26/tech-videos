@@ -61,7 +61,11 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
      search for, and making them need the answer.
 2. **Pick a slug** (lowercase-hyphenated, at most 40 characters) and a theme different from the latest
    video's.
-3. **Get the footage** with `tools/media.py` (files go to `public/videos/<slug>/media/`):
+3. **Get the footage** with `tools/media.py` (files go to `public/videos/<slug>/media/`). First run
+   `python tools/media.py youtube-ok`. "yes" (the owner's PC): use YouTube clips as below. "no" (cloud
+   server): use the other sources: the company's press page or newsroom B-roll (find it with WebSearch,
+   e.g. "<company> newsroom b-roll video", and read the page with WebFetch for direct .mp4 links),
+   `archive` (Archive.org), `wiki --video`, `nasa` and `pexels`. Direct links work with `peek` and `clip`.
    - `python tools/media.py find <slug> "<search>" -n 6` lists online videos (id | seconds | channel |
      title). Search for each person, place, product and event the script names. Prefer official channels
      and big news outlets (the company, Nasdaq, CNBC, Bloomberg, Reuters, AP, NASA, the event's own stream).
@@ -69,8 +73,9 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
      k*step seconds (the step is printed).
    - `python tools/media.py clip <slug> <id> <start> <end> <name>` cuts 3-5 seconds, muted. Take 12-20
      clips per video, each from a moment where the picture is clean.
-   - Fallbacks: `wiki` (Wikimedia Commons photos/video, `--video`), `nasa`, `pexels` (when
-     PEXELS_API_KEY is set; only for generic b-roll like a city or a server room).
+   - `python tools/media.py archive <slug> "<search>"` lists Archive.org videos as direct links.
+   - Also: `wiki` (Wikimedia Commons photos/video, `--video`), `nasa`, `pexels` (when PEXELS_API_KEY is
+     set; only for generic b-roll like a city or a server room).
    - Cover photo: `python tools/media.py still <slug> <clip name> <second>` saves a frame as a jpg.
    - If clips cannot be downloaded at all, make the best video possible from `wiki` and `nasa` photos
      and video.
