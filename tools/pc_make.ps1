@@ -10,15 +10,27 @@ New-Item -ItemType Directory -Force output | Out-Null
 Start-Transcript -Path "output\pc_make.log" -Append | Out-Null
 $gh = "C:\Program Files\GitHub CLI\gh.exe"
 $repo = "techwhyz26/tech-videos"
+# Builds must finish inside Claude's run (it used to quit while a render was still going).
+$env:CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS = "0"
+# Give up on a stalled network instead of hanging for half an hour.
+$env:GIT_HTTP_LOW_SPEED_LIMIT = "1000"; $env:GIT_HTTP_LOW_SPEED_TIME = "60"
 try {
+    # Decide the slot from the start time (the PC may wake late or the network may be slow).
+    $hour = (Get-Date).Hour
+    $inSlot = ($hour -ge 11 -and $hour -le 14) -or ($hour -ge 19 -and $hour -le 22)
     git pull --rebase --autostash -q
     $cfg = Get-Content config.json -Raw | ConvertFrom-Json
     $boosted = [bool]$cfg.automation.schedule.boosted_since
-    $hour = (Get-Date).Hour
-    if (-not $Force -and -not $boosted -and $hour -ne 11 -and $hour -ne 19) { Write-Host "Not a slot today (2 a day)."; return }
+    if (-not $Force -and -not $boosted -and -not $inSlot) { Write-Host "Not a slot now (2 a day: 11:00 and 19:00)."; return }
+    # Skip if this slot's video was already started (by an earlier trigger of this task).
+    if (-not $Force -and (Test-Path data\pc_run.json)) {
+        $last = [datetime]::Parse((Get-Content data\pc_run.json -Raw | ConvertFrom-Json).started).ToUniversalTime()
+        if (((Get-Date).ToUniversalTime() - $last).TotalHours -lt 3.5) { Write-Host "This slot's video was already started at $last UTC."; return }
+    }
 
     # Claim this slot so the cloud skips it.
-    @{started = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")} | ConvertTo-Json | Set-Content -Encoding utf8 data\pc_run.json
+    $json = @{started = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")} | ConvertTo-Json
+    [IO.File]::WriteAllText((Join-Path $Root "data\pc_run.json"), $json, (New-Object Text.UTF8Encoding $false))
     git add data/pc_run.json; git commit -q -m "PC is making a video" -- data/pc_run.json; git push -q
 
     if ($Kind -eq "alternate") { $Kind = @("story", "news", "explainer", "story")[((Get-Date).DayOfYear * 2 + [int]($hour -ge 15)) % 4] }
@@ -28,7 +40,7 @@ try {
         default { "Make a video about the surprising technology behind something trending this week." }
     }
     Remove-Item output\last.json -ErrorAction SilentlyContinue
-    claude -p "$task This runs on the channel owner's PC, where YouTube clips can be downloaded: use real YouTube footage. Follow the section 'Making one video' in CLAUDE.md exactly, including checking the frames. The standard in CLAUDE.md is non-negotiable. Finish by writing output/last.json." `
+    claude -p "$task This runs on the channel owner's PC, where YouTube clips can be downloaded: use real YouTube footage. Follow the section 'Making one video' in CLAUDE.md exactly, including checking the frames. The standard in CLAUDE.md is non-negotiable. Run every build in the foreground (never in the background) and wait for it to finish. Finish by writing output/last.json." `
         --model opus --max-turns 200 --permission-mode default `
         --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python run.py *),Bash(python tools/*)" `
         --output-format text

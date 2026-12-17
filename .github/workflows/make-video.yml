@@ -55,7 +55,7 @@ jobs:
           # The channel owner's PC makes the video (with YouTube clips) when it is on: it pushes data/pc_run.json
           # half an hour before this slot. Skip if that happened in the last 3 hours.
           if [ "$EVENT" = "schedule" ] && [ -f data/pc_run.json ]; then
-            PC=$(python3 -c "import json,datetime as d; t=d.datetime.fromisoformat(json.load(open('data/pc_run.json'))['started'].replace('Z','+00:00')); print((d.datetime.now(d.timezone.utc)-t).total_seconds()<3*3600)")
+            PC=$(python3 -c "import json,datetime as d; t=d.datetime.fromisoformat(json.load(open('data/pc_run.json',encoding='utf-8-sig'))['started'].replace('Z','+00:00')); print((d.datetime.now(d.timezone.utc)-t).total_seconds()<3*3600)" || echo False)
             if [ "$PC" = "True" ]; then go=false; echo "The PC is making this slot's video."; fi
           fi
           echo "go=$go" >> "$GITHUB_OUTPUT"
