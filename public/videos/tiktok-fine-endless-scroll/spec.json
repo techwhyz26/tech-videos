@@ -1,0 +1,1145 @@
+{
+  "slug": "tiktok-fine-endless-scroll",
+  "title": "TikTok was fined $2 billion for a feed with no bottom",
+  "theme": "violet",
+  "kind": "news",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "TikTok was just fined €1.91 billion (about $2 billion) by the EU over its endless scroll.\nThe European Commission says TikTok's infinite scroll and autoplay drive compulsive use, and its tech chief Henna Virkkunen said the app works like a slot machine. TikTok must send a plan to limit infinite scrolling, add screen-time breaks and keep minors off at night by May 31, 2027, and says it will appeal.\nWould a feed with a bottom make you scroll less?\n\n#tiktok #eu #digitalservicesact #socialmedia #technews #shorts",
+  "source": {
+    "title": "TikTok fined $2B by EU over harmful impact of its 'addictive design'",
+    "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+  },
+  "thumbnail": {
+    "text": "THE $2 BILLION SCROLL",
+    "highlight": [
+      "BILLION"
+    ],
+    "art": "scroll"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "TikTok was just fined two billion dollars over its endless scroll.",
+      "emphasis": [
+        "billion"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|TikTok was just fined two billion dollars over its endless scroll.",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-01.mp3",
+      "words": [
+        {
+          "text": "TikTok",
+          "startMs": 40,
+          "endMs": 363
+        },
+        {
+          "text": "was",
+          "startMs": 363,
+          "endMs": 565
+        },
+        {
+          "text": "just",
+          "startMs": 565,
+          "endMs": 807
+        },
+        {
+          "text": "fined",
+          "startMs": 807,
+          "endMs": 1090
+        },
+        {
+          "text": "two",
+          "startMs": 1090,
+          "endMs": 1291
+        },
+        {
+          "text": "billion",
+          "startMs": 1291,
+          "endMs": 1655
+        },
+        {
+          "text": "dollars",
+          "startMs": 1655,
+          "endMs": 2018
+        },
+        {
+          "text": "over",
+          "startMs": 2018,
+          "endMs": 2260
+        },
+        {
+          "text": "its",
+          "startMs": 2260,
+          "endMs": 2462
+        },
+        {
+          "text": "endless",
+          "startMs": 2462,
+          "endMs": 2825
+        },
+        {
+          "text": "scroll.",
+          "startMs": 2825,
+          "endMs": 3148
+        }
+      ],
+      "durationMs": 3408
+    },
+    {
+      "type": "art",
+      "narration": "So what makes that feed so hard to put down?",
+      "emphasis": [
+        "down"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So what makes that feed so hard to put down?",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 48,
+          "endMs": 194
+        },
+        {
+          "text": "what",
+          "startMs": 194,
+          "endMs": 414
+        },
+        {
+          "text": "makes",
+          "startMs": 414,
+          "endMs": 671
+        },
+        {
+          "text": "that",
+          "startMs": 671,
+          "endMs": 891
+        },
+        {
+          "text": "feed",
+          "startMs": 891,
+          "endMs": 1111
+        },
+        {
+          "text": "so",
+          "startMs": 1111,
+          "endMs": 1258
+        },
+        {
+          "text": "hard",
+          "startMs": 1258,
+          "endMs": 1478
+        },
+        {
+          "text": "to",
+          "startMs": 1478,
+          "endMs": 1625
+        },
+        {
+          "text": "put",
+          "startMs": 1625,
+          "endMs": 1808
+        },
+        {
+          "text": "down?",
+          "startMs": 1808,
+          "endMs": 2028
+        }
+      ],
+      "durationMs": 2288
+    },
+    {
+      "type": "art",
+      "narration": "Three tricks, and your own thumb powers all of them.",
+      "emphasis": [
+        "thumb"
+      ],
+      "props": {
+        "art": "three"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Three tricks, and your own thumb powers all of them.",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-03.mp3",
+      "words": [
+        {
+          "text": "Three",
+          "startMs": 90,
+          "endMs": 328
+        },
+        {
+          "text": "tricks,",
+          "startMs": 328,
+          "endMs": 600
+        },
+        {
+          "text": "and",
+          "startMs": 702,
+          "endMs": 872
+        },
+        {
+          "text": "your",
+          "startMs": 872,
+          "endMs": 1076
+        },
+        {
+          "text": "own",
+          "startMs": 1076,
+          "endMs": 1247
+        },
+        {
+          "text": "thumb",
+          "startMs": 1247,
+          "endMs": 1485
+        },
+        {
+          "text": "powers",
+          "startMs": 1485,
+          "endMs": 1757
+        },
+        {
+          "text": "all",
+          "startMs": 1757,
+          "endMs": 1927
+        },
+        {
+          "text": "of",
+          "startMs": 1927,
+          "endMs": 2063
+        },
+        {
+          "text": "them.",
+          "startMs": 2063,
+          "endMs": 2267
+        }
+      ],
+      "durationMs": 2527
+    },
+    {
+      "type": "art",
+      "narration": "First, infinite scroll. The feed has no bottom, so there's no place to stop.",
+      "emphasis": [
+        "bottom"
+      ],
+      "props": {
+        "art": "scroll"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|First, infinite scroll. The feed has no bottom, so there's no place to stop.",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-04.mp3",
+      "words": [
+        {
+          "text": "First,",
+          "startMs": 96,
+          "endMs": 393
+        },
+        {
+          "text": "infinite",
+          "startMs": 520,
+          "endMs": 945
+        },
+        {
+          "text": "scroll.",
+          "startMs": 945,
+          "endMs": 1284
+        },
+        {
+          "text": "The",
+          "startMs": 1496,
+          "endMs": 1708
+        },
+        {
+          "text": "feed",
+          "startMs": 1708,
+          "endMs": 1963
+        },
+        {
+          "text": "has",
+          "startMs": 1963,
+          "endMs": 2175
+        },
+        {
+          "text": "no",
+          "startMs": 2175,
+          "endMs": 2345
+        },
+        {
+          "text": "bottom,",
+          "startMs": 2345,
+          "endMs": 2684
+        },
+        {
+          "text": "so",
+          "startMs": 2812,
+          "endMs": 2981
+        },
+        {
+          "text": "there's",
+          "startMs": 2981,
+          "endMs": 3363
+        },
+        {
+          "text": "no",
+          "startMs": 3363,
+          "endMs": 3533
+        },
+        {
+          "text": "place",
+          "startMs": 3533,
+          "endMs": 3830
+        },
+        {
+          "text": "to",
+          "startMs": 3830,
+          "endMs": 4000
+        },
+        {
+          "text": "stop.",
+          "startMs": 4000,
+          "endMs": 4254
+        }
+      ],
+      "durationMs": 4514
+    },
+    {
+      "type": "art",
+      "narration": "Second, autoplay. The next video starts before you decide anything.",
+      "emphasis": [
+        "autoplay"
+      ],
+      "props": {
+        "art": "autoplay"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Second, autoplay. The next video starts before you decide anything.",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-05.mp3",
+      "words": [
+        {
+          "text": "Second,",
+          "startMs": 39,
+          "endMs": 390
+        },
+        {
+          "text": "autoplay.",
+          "startMs": 522,
+          "endMs": 961
+        },
+        {
+          "text": "The",
+          "startMs": 1180,
+          "endMs": 1400
+        },
+        {
+          "text": "next",
+          "startMs": 1400,
+          "endMs": 1663
+        },
+        {
+          "text": "video",
+          "startMs": 1663,
+          "endMs": 1971
+        },
+        {
+          "text": "starts",
+          "startMs": 1971,
+          "endMs": 2322
+        },
+        {
+          "text": "before",
+          "startMs": 2322,
+          "endMs": 2673
+        },
+        {
+          "text": "you",
+          "startMs": 2673,
+          "endMs": 2893
+        },
+        {
+          "text": "decide",
+          "startMs": 2893,
+          "endMs": 3244
+        },
+        {
+          "text": "anything.",
+          "startMs": 3244,
+          "endMs": 3683
+        }
+      ],
+      "durationMs": 3943
+    },
+    {
+      "type": "art",
+      "narration": "Europe says together, they put your brain on autopilot.",
+      "emphasis": [
+        "autopilot"
+      ],
+      "props": {
+        "art": "autopilot"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Europe says together, they put your brain on autopilot.",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-06.mp3",
+      "words": [
+        {
+          "text": "Europe",
+          "startMs": 35,
+          "endMs": 362
+        },
+        {
+          "text": "says",
+          "startMs": 362,
+          "endMs": 608
+        },
+        {
+          "text": "together,",
+          "startMs": 608,
+          "endMs": 1018
+        },
+        {
+          "text": "they",
+          "startMs": 1140,
+          "endMs": 1386
+        },
+        {
+          "text": "put",
+          "startMs": 1386,
+          "endMs": 1591
+        },
+        {
+          "text": "your",
+          "startMs": 1591,
+          "endMs": 1836
+        },
+        {
+          "text": "brain",
+          "startMs": 1836,
+          "endMs": 2123
+        },
+        {
+          "text": "on",
+          "startMs": 2123,
+          "endMs": 2287
+        },
+        {
+          "text": "autopilot.",
+          "startMs": 2287,
+          "endMs": 2737
+        }
+      ],
+      "durationMs": 2997
+    },
+    {
+      "type": "art",
+      "narration": "But the real engine is the third trick. It watches how you watch.",
+      "emphasis": [
+        "watches"
+      ],
+      "props": {
+        "art": "engine"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But the real engine is the third trick. It watches how you watch.",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-07.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 37,
+          "endMs": 235
+        },
+        {
+          "text": "the",
+          "startMs": 235,
+          "endMs": 434
+        },
+        {
+          "text": "real",
+          "startMs": 434,
+          "endMs": 672
+        },
+        {
+          "text": "engine",
+          "startMs": 672,
+          "endMs": 990
+        },
+        {
+          "text": "is",
+          "startMs": 990,
+          "endMs": 1149
+        },
+        {
+          "text": "the",
+          "startMs": 1149,
+          "endMs": 1347
+        },
+        {
+          "text": "third",
+          "startMs": 1347,
+          "endMs": 1626
+        },
+        {
+          "text": "trick.",
+          "startMs": 1626,
+          "endMs": 1904
+        },
+        {
+          "text": "It",
+          "startMs": 2102,
+          "endMs": 2261
+        },
+        {
+          "text": "watches",
+          "startMs": 2261,
+          "endMs": 2619
+        },
+        {
+          "text": "how",
+          "startMs": 2619,
+          "endMs": 2817
+        },
+        {
+          "text": "you",
+          "startMs": 2817,
+          "endMs": 3016
+        },
+        {
+          "text": "watch.",
+          "startMs": 3016,
+          "endMs": 3294
+        }
+      ],
+      "durationMs": 3554
+    },
+    {
+      "type": "art",
+      "narration": "TikTok says watching a longer video to the very end is a strong signal.",
+      "emphasis": [
+        "strong"
+      ],
+      "props": {
+        "art": "signal"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|TikTok says watching a longer video to the very end is a strong signal.",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-08.mp3",
+      "words": [
+        {
+          "text": "TikTok",
+          "startMs": 38,
+          "endMs": 402
+        },
+        {
+          "text": "says",
+          "startMs": 402,
+          "endMs": 675
+        },
+        {
+          "text": "watching",
+          "startMs": 675,
+          "endMs": 1130
+        },
+        {
+          "text": "a",
+          "startMs": 1130,
+          "endMs": 1267
+        },
+        {
+          "text": "longer",
+          "startMs": 1267,
+          "endMs": 1631
+        },
+        {
+          "text": "video",
+          "startMs": 1631,
+          "endMs": 1950
+        },
+        {
+          "text": "to",
+          "startMs": 1950,
+          "endMs": 2132
+        },
+        {
+          "text": "the",
+          "startMs": 2132,
+          "endMs": 2359
+        },
+        {
+          "text": "very",
+          "startMs": 2359,
+          "endMs": 2632
+        },
+        {
+          "text": "end",
+          "startMs": 2632,
+          "endMs": 2860
+        },
+        {
+          "text": "is",
+          "startMs": 2860,
+          "endMs": 3042
+        },
+        {
+          "text": "a",
+          "startMs": 3042,
+          "endMs": 3178
+        },
+        {
+          "text": "strong",
+          "startMs": 3178,
+          "endMs": 3542
+        },
+        {
+          "text": "signal.",
+          "startMs": 3542,
+          "endMs": 3906
+        }
+      ],
+      "durationMs": 4166
+    },
+    {
+      "type": "art",
+      "narration": "Every like, share and replay teaches it more, then it picks your next video.",
+      "emphasis": [
+        "next"
+      ],
+      "props": {
+        "art": "learn"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Every like, share and replay teaches it more, then it picks your next video.",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-09.mp3",
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 41,
+          "endMs": 307
+        },
+        {
+          "text": "like,",
+          "startMs": 307,
+          "endMs": 535
+        },
+        {
+          "text": "share",
+          "startMs": 650,
+          "endMs": 916
+        },
+        {
+          "text": "and",
+          "startMs": 916,
+          "endMs": 1106
+        },
+        {
+          "text": "replay",
+          "startMs": 1106,
+          "endMs": 1410
+        },
+        {
+          "text": "teaches",
+          "startMs": 1410,
+          "endMs": 1752
+        },
+        {
+          "text": "it",
+          "startMs": 1752,
+          "endMs": 1904
+        },
+        {
+          "text": "more,",
+          "startMs": 1904,
+          "endMs": 2133
+        },
+        {
+          "text": "then",
+          "startMs": 2247,
+          "endMs": 2475
+        },
+        {
+          "text": "it",
+          "startMs": 2475,
+          "endMs": 2627
+        },
+        {
+          "text": "picks",
+          "startMs": 2627,
+          "endMs": 2893
+        },
+        {
+          "text": "your",
+          "startMs": 2893,
+          "endMs": 3121
+        },
+        {
+          "text": "next",
+          "startMs": 3121,
+          "endMs": 3349
+        },
+        {
+          "text": "video.",
+          "startMs": 3349,
+          "endMs": 3616
+        }
+      ],
+      "durationMs": 3876
+    },
+    {
+      "type": "art",
+      "narration": "Europe's tech chief said the app works like a slot machine. Every swipe pulls the lever.",
+      "emphasis": [
+        "slot"
+      ],
+      "props": {
+        "art": "slot"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Europe's tech chief said the app works like a slot machine. Every swipe pulls the lever.",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-10.mp3",
+      "words": [
+        {
+          "text": "Europe's",
+          "startMs": 53,
+          "endMs": 443
+        },
+        {
+          "text": "tech",
+          "startMs": 443,
+          "endMs": 677
+        },
+        {
+          "text": "chief",
+          "startMs": 677,
+          "endMs": 950
+        },
+        {
+          "text": "said",
+          "startMs": 950,
+          "endMs": 1184
+        },
+        {
+          "text": "the",
+          "startMs": 1184,
+          "endMs": 1379
+        },
+        {
+          "text": "app",
+          "startMs": 1379,
+          "endMs": 1575
+        },
+        {
+          "text": "works",
+          "startMs": 1575,
+          "endMs": 1848
+        },
+        {
+          "text": "like",
+          "startMs": 1848,
+          "endMs": 2082
+        },
+        {
+          "text": "a",
+          "startMs": 2082,
+          "endMs": 2199
+        },
+        {
+          "text": "slot",
+          "startMs": 2199,
+          "endMs": 2433
+        },
+        {
+          "text": "machine.",
+          "startMs": 2433,
+          "endMs": 2784
+        },
+        {
+          "text": "Every",
+          "startMs": 2979,
+          "endMs": 3252
+        },
+        {
+          "text": "swipe",
+          "startMs": 3252,
+          "endMs": 3526
+        },
+        {
+          "text": "pulls",
+          "startMs": 3526,
+          "endMs": 3799
+        },
+        {
+          "text": "the",
+          "startMs": 3799,
+          "endMs": 3994
+        },
+        {
+          "text": "lever.",
+          "startMs": 3994,
+          "endMs": 4267
+        }
+      ],
+      "durationMs": 4527
+    },
+    {
+      "type": "art",
+      "narration": "About fifteen percent of minors on TikTok spend over four hours a day there.",
+      "emphasis": [
+        "four"
+      ],
+      "props": {
+        "art": "hours"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|About fifteen percent of minors on TikTok spend over four hours a day there.",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-11.mp3",
+      "words": [
+        {
+          "text": "About",
+          "startMs": 40,
+          "endMs": 355
+        },
+        {
+          "text": "fifteen",
+          "startMs": 355,
+          "endMs": 759
+        },
+        {
+          "text": "percent",
+          "startMs": 759,
+          "endMs": 1164
+        },
+        {
+          "text": "of",
+          "startMs": 1164,
+          "endMs": 1343
+        },
+        {
+          "text": "minors",
+          "startMs": 1343,
+          "endMs": 1703
+        },
+        {
+          "text": "on",
+          "startMs": 1703,
+          "endMs": 1883
+        },
+        {
+          "text": "TikTok",
+          "startMs": 1883,
+          "endMs": 2242
+        },
+        {
+          "text": "spend",
+          "startMs": 2242,
+          "endMs": 2557
+        },
+        {
+          "text": "over",
+          "startMs": 2557,
+          "endMs": 2827
+        },
+        {
+          "text": "four",
+          "startMs": 2827,
+          "endMs": 3096
+        },
+        {
+          "text": "hours",
+          "startMs": 3096,
+          "endMs": 3411
+        },
+        {
+          "text": "a",
+          "startMs": 3411,
+          "endMs": 3546
+        },
+        {
+          "text": "day",
+          "startMs": 3546,
+          "endMs": 3771
+        },
+        {
+          "text": "there.",
+          "startMs": 3771,
+          "endMs": 4085
+        }
+      ],
+      "durationMs": 4345
+    },
+    {
+      "type": "art",
+      "narration": "Now TikTok must plan to limit the scroll, add real breaks, and keep kids off at night. It says it will appeal.",
+      "emphasis": [
+        "breaks"
+      ],
+      "props": {
+        "art": "changes"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Now TikTok must plan to limit the scroll, add real breaks, and keep kids off at night. It says it will appeal.",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-12.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 43,
+          "endMs": 257
+        },
+        {
+          "text": "TikTok",
+          "startMs": 257,
+          "endMs": 600
+        },
+        {
+          "text": "must",
+          "startMs": 600,
+          "endMs": 857
+        },
+        {
+          "text": "plan",
+          "startMs": 857,
+          "endMs": 1115
+        },
+        {
+          "text": "to",
+          "startMs": 1115,
+          "endMs": 1286
+        },
+        {
+          "text": "limit",
+          "startMs": 1286,
+          "endMs": 1586
+        },
+        {
+          "text": "the",
+          "startMs": 1586,
+          "endMs": 1801
+        },
+        {
+          "text": "scroll,",
+          "startMs": 1801,
+          "endMs": 2144
+        },
+        {
+          "text": "add",
+          "startMs": 2272,
+          "endMs": 2486
+        },
+        {
+          "text": "real",
+          "startMs": 2486,
+          "endMs": 2744
+        },
+        {
+          "text": "breaks,",
+          "startMs": 2744,
+          "endMs": 3087
+        },
+        {
+          "text": "and",
+          "startMs": 3215,
+          "endMs": 3430
+        },
+        {
+          "text": "keep",
+          "startMs": 3430,
+          "endMs": 3687
+        },
+        {
+          "text": "kids",
+          "startMs": 3687,
+          "endMs": 3944
+        },
+        {
+          "text": "off",
+          "startMs": 3944,
+          "endMs": 4159
+        },
+        {
+          "text": "at",
+          "startMs": 4159,
+          "endMs": 4330
+        },
+        {
+          "text": "night.",
+          "startMs": 4330,
+          "endMs": 4630
+        },
+        {
+          "text": "It",
+          "startMs": 4844,
+          "endMs": 5016
+        },
+        {
+          "text": "says",
+          "startMs": 5016,
+          "endMs": 5273
+        },
+        {
+          "text": "it",
+          "startMs": 5273,
+          "endMs": 5445
+        },
+        {
+          "text": "will",
+          "startMs": 5445,
+          "endMs": 5702
+        },
+        {
+          "text": "appeal.",
+          "startMs": 5702,
+          "endMs": 6045
+        }
+      ],
+      "durationMs": 6305
+    },
+    {
+      "type": "art",
+      "narration": "So that feed isn't endless by accident. It learns from every second you watch.",
+      "emphasis": [
+        "second"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So that feed isn't endless by accident. It learns from every second you watch.",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-13.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 34,
+          "endMs": 213
+        },
+        {
+          "text": "that",
+          "startMs": 213,
+          "endMs": 482
+        },
+        {
+          "text": "feed",
+          "startMs": 482,
+          "endMs": 750
+        },
+        {
+          "text": "isn't",
+          "startMs": 750,
+          "endMs": 1064
+        },
+        {
+          "text": "endless",
+          "startMs": 1064,
+          "endMs": 1467
+        },
+        {
+          "text": "by",
+          "startMs": 1467,
+          "endMs": 1646
+        },
+        {
+          "text": "accident.",
+          "startMs": 1646,
+          "endMs": 2094
+        },
+        {
+          "text": "It",
+          "startMs": 2317,
+          "endMs": 2496
+        },
+        {
+          "text": "learns",
+          "startMs": 2496,
+          "endMs": 2855
+        },
+        {
+          "text": "from",
+          "startMs": 2855,
+          "endMs": 3123
+        },
+        {
+          "text": "every",
+          "startMs": 3123,
+          "endMs": 3437
+        },
+        {
+          "text": "second",
+          "startMs": 3437,
+          "endMs": 3795
+        },
+        {
+          "text": "you",
+          "startMs": 3795,
+          "endMs": 4019
+        },
+        {
+          "text": "watch.",
+          "startMs": 4019,
+          "endMs": 4332
+        }
+      ],
+      "durationMs": 4592
+    },
+    {
+      "type": "art",
+      "narration": "Follow, and send this to the friend who's still scrolling, because",
+      "emphasis": [
+        "Follow"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Follow, and send this to the friend who's still scrolling, because",
+      "audio": "videos/tiktok-fine-endless-scroll/scene-14.mp3",
+      "words": [
+        {
+          "text": "Follow,",
+          "startMs": 108,
+          "endMs": 411
+        },
+        {
+          "text": "and",
+          "startMs": 525,
+          "endMs": 714
+        },
+        {
+          "text": "send",
+          "startMs": 714,
+          "endMs": 942
+        },
+        {
+          "text": "this",
+          "startMs": 942,
+          "endMs": 1169
+        },
+        {
+          "text": "to",
+          "startMs": 1169,
+          "endMs": 1320
+        },
+        {
+          "text": "the",
+          "startMs": 1320,
+          "endMs": 1510
+        },
+        {
+          "text": "friend",
+          "startMs": 1510,
+          "endMs": 1812
+        },
+        {
+          "text": "who's",
+          "startMs": 1812,
+          "endMs": 2078
+        },
+        {
+          "text": "still",
+          "startMs": 2078,
+          "endMs": 2343
+        },
+        {
+          "text": "scrolling,",
+          "startMs": 2343,
+          "endMs": 2759
+        },
+        {
+          "text": "because",
+          "startMs": 2873,
+          "endMs": 3214
+        }
+      ],
+      "durationMs": 3254
+    }
+  ]
+}
