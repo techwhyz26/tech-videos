@@ -33,7 +33,10 @@ DONE = {"completed", "failed"}
 def _slot_times(sched: dict, day: dt.date) -> list[dt.time]:
     """Posting times for a day: schedule.times, or schedule.boosted_times once a video has reached
     schedule.boost_at_views (tools/channel_stats.py sets schedule.boosted_since)."""
-    times = sched.get("boosted_times") if sched.get("boosted_since") else None
+    # tools/best_times.py rewrites times_by_day every day from the channel's results.
+    times = (sched.get("times_by_day") or {}).get(day.strftime("%a"))
+    if not times:
+        times = sched.get("boosted_times") if sched.get("boosted_since") else None
     return sorted(dt.time.fromisoformat(t) for t in (times or sched.get("times", ["18:00"])))
 
 

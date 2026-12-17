@@ -33,6 +33,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -q httpx
       - run: python tools/channel_stats.py --boost
+      - run: python tools/best_times.py   # posting times for the week, from the results
       - name: Save
         run: |
           git config user.name "techwhyz-bot"

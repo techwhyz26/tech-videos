@@ -1,21 +1,79 @@
 {
-  "brand": {"name": "TechWhyz"},
-  "voice": {"name": "en-US-AndrewMultilingualNeural", "rate": "+14%", "pitch": "+2Hz"},
-  "doc_voice": {"engine": "kokoro", "name": "af_heart", "speed": 1.05},
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "voice": {
+    "name": "en-US-AndrewMultilingualNeural",
+    "rate": "+14%",
+    "pitch": "+2Hz"
+  },
+  "doc_voice": {
+    "engine": "kokoro",
+    "name": "af_heart",
+    "speed": 1.05
+  },
   "script_model": "claude-opus-5-5",
   "automation": {
     "upload_post_user": "default",
-    "platforms": ["instagram", "youtube"],
+    "platforms": [
+      "instagram",
+      "youtube"
+    ],
     "instagram_direct": true,
     "instagram_paused": false,
     "instagram_user_id": "17841454266463531",
     "youtube_mode": "auto",
     "youtube_direct": true,
     "youtube_audited": true,
-    "schedule": {"timezone": "America/New_York", "times": ["12:00", "19:00"],
-                 "boosted_times": ["09:00", "12:00", "15:00", "18:00", "21:00"],
-                 "boost_at_views": 1000, "boosted_since": null,
-                 "min_gap_hours": 2.5, "your_timezone": "Asia/Colombo"}
+    "schedule": {
+      "timezone": "America/New_York",
+      "times": [
+        "12:00",
+        "19:00"
+      ],
+      "boosted_times": [
+        "09:00",
+        "12:00",
+        "15:00",
+        "18:00",
+        "21:00"
+      ],
+      "boost_at_views": 1000,
+      "boosted_since": null,
+      "min_gap_hours": 2.5,
+      "your_timezone": "Asia/Colombo",
+      "times_by_day": {
+        "Mon": [
+          "16:00",
+          "20:00"
+        ],
+        "Tue": [
+          "16:00",
+          "20:00"
+        ],
+        "Wed": [
+          "16:00",
+          "20:00"
+        ],
+        "Thu": [
+          "16:00",
+          "20:00"
+        ],
+        "Fri": [
+          "17:00",
+          "20:00"
+        ],
+        "Sat": [
+          "12:00",
+          "16:00"
+        ],
+        "Sun": [
+          "12:00",
+          "16:00"
+        ]
+      },
+      "times_updated": "2026-12-18"
+    }
   },
   "niche": "how everyday technology works, new technology updates, and technology news, explained simply for a general audience",
   "feeds": [
