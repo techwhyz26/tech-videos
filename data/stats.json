@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T13:35+00:00",
+ "at": "2026-12-17T18:01+00:00",
  "instagram": {
   "videos": [
    {
@@ -146,7 +146,7 @@
  },
  "youtube": {
   "channel": {
-   "viewCount": "909",
+   "viewCount": "919",
    "subscriberCount": "3",
    "hiddenSubscriberCount": false,
    "videoCount": "19"
@@ -157,7 +157,7 @@
     "status": "public",
     "when": "2026-12-15T15:00:11Z",
     "title": "China reportedly fired at a missile from orbit",
-    "views": 2,
+    "views": 7,
     "likes": 0,
     "comments": 0
    },
@@ -229,7 +229,7 @@
     "status": "public",
     "when": "2026-12-08T23:00:20Z",
     "title": "Free AI models on Hugging Face were hiding malware",
-    "views": 23,
+    "views": 24,
     "likes": 0,
     "comments": 0
    },
@@ -292,7 +292,7 @@
     "status": "public",
     "when": "2026-11-29T09:10:21Z",
     "title": "The 209 GB 'GTA 6 for PC' isn't a PC port",
-    "views": 44,
+    "views": 45,
     "likes": 1,
     "comments": 0
    },
@@ -301,7 +301,7 @@
     "status": "public",
     "when": "2026-11-28T23:00:20Z",
     "title": "Prisons can now jam phones. Your phone might notice",
-    "views": 69,
+    "views": 71,
     "likes": 4,
     "comments": 2
    },
@@ -343,13 +343,18 @@
    }
   ],
   "retention": {
+   "qnRPwrMqlac": {
+    "views": 306,
+    "avg_view_pct": 88.82,
+    "avg_view_sec": 62
+   },
    "yntzgD3KdRs": {
-    "views": 131,
-    "avg_view_pct": 183.53,
-    "avg_view_sec": 126
+    "views": 135,
+    "avg_view_pct": 179.1,
+    "avg_view_sec": 123
    },
    "ir_rslIckOg": {
-    "views": 77,
+    "views": 79,
     "avg_view_pct": 43.94,
     "avg_view_sec": 29
    },
@@ -364,24 +369,29 @@
     "avg_view_sec": 29
    },
    "LzFSFBf0qv8": {
-    "views": 56,
+    "views": 59,
     "avg_view_pct": 66.17,
     "avg_view_sec": 43
+   },
+   "ZWZOFjOQgXU": {
+    "views": 46,
+    "avg_view_pct": 59.599999999999994,
+    "avg_view_sec": 41
    },
    "k9RdPuzwVzw": {
     "views": 43,
     "avg_view_pct": 52.7,
     "avg_view_sec": 38
    },
-   "ZWZOFjOQgXU": {
-    "views": 41,
-    "avg_view_pct": 63.33,
-    "avg_view_sec": 43
-   },
    "sHG3AqJSQEg": {
-    "views": 22,
+    "views": 23,
     "avg_view_pct": 58.97,
     "avg_view_sec": 41
+   },
+   "1B2hZ7_ZvzY": {
+    "views": 21,
+    "avg_view_pct": 57.37,
+    "avg_view_sec": 39
    },
    "tfU7NU5PvnA": {
     "views": 16,
@@ -417,16 +427,25 @@
     "views": 2,
     "avg_view_pct": 0,
     "avg_view_sec": 0
+   },
+   "-rN0IvgPs_g": {
+    "views": 1,
+    "avg_view_pct": 0,
+    "avg_view_sec": 0
    }
   },
   "countries": [
    [
     "US",
-    164
+    396
    ],
    [
     "DE",
     43
+   ],
+   [
+    "GB",
+    20
    ]
   ]
  }
