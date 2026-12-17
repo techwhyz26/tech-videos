@@ -4,10 +4,50 @@ Short vertical (1080x1920) videos for the TechWhyz channel: the surprising techn
 right now (launches, new tech, tech news). Remotion renders them, Kokoro voices them, and `run.py` drives everything.
 The README covers the commands, scene types and spec format.
 
-## The standard (non-negotiable)
+## Two styles, both on the channel (the task says which one)
 
-Every video is a **documentary-style short** like the channel owner's samples in `Sample videos/`, and
-`public/videos/anthropic-ipo-doc` is the approved example. Read its `spec.json` before making a video.
+- **Doc style** (`"style": "doc"`): tech stories and news about companies and people (IPOs, CEOs, launches,
+  deals) told with real footage and the real people's own voices. Approved example:
+  `public/videos/anthropic-ipo-doc`. Needs YouTube clips, so the owner's PC makes these.
+- **Drawn style** (no `style` field): technology explainers and reviews (how a product, chip, game engine or
+  gadget works) told with custom animated SVG drawings. Approved examples: `voyager-1-restart` (the channel's
+  best: 184% average viewed), `qr-code-damage` and `microwave-wifi`; `tools/art_qr.py`,
+  `tools/art_microwave.py` and `tools/art_voyager_1_restart.py` are the reference drawings.
+
+Both styles share: the Heart voice, music and cut sounds (automatic), the **loop**, the **key terms** and the
+**packaging** rules below.
+
+## Rules for every video (non-negotiable)
+
+- **The video loops**: the last line is an unfinished sentence that the first line completes, with the call
+  to action inside it (doc example: ends "...would you have bought in on the day they raised", starts
+  "Eighty-one billion dollars."; drawn example: ends "Follow, because the fix nobody expected was", starts
+  "Voyager One is sixteen billion miles away."). The last scene has `"tail_ms": 40` and ends on the same
+  picture as the first frame (doc: the same clip; drawn: the same drawing). There is no closing "Follow"
+  title card.
+- **Key terms**: the name people search for (product, company, person, game) is spoken in the first
+  sentence, shown on screen in scene one (text on the footage, or a label in the drawing), and used again in
+  the title, the first caption line and a hashtag.
+- **First second**: the first sentence is at most twelve words with a number, name or concrete thing, and
+  the first frame already shows it big and moving. No greeting.
+- **Short**: 35-60 seconds. Every line earns its place.
+
+## Packaging (titles, captions, hashtags, cover)
+
+- `title` (YouTube title): at most 60 characters, the searched name first, then the curiosity gap
+  ("NASA fixed Voyager 1 by turning it off and on again", "Anthropic's IPO broke a SpaceX record"). No
+  clickbait the video does not pay off, no ALL CAPS sentences, no emoji.
+- `caption` (YouTube description and Instagram caption):
+  1. the hook with the names people search for (one line);
+  2. 1-2 sentences with the most surprising facts and the key terms written out (people search these);
+  3. a question that invites a comment;
+  4. a blank line, then 4-6 hashtags: the specific names first (#voyager1 #nasa), then the topic
+     (#space #ai #gaming), then #technews and #shorts;
+  5. doc style only: a last line "Footage: <the channels used>."
+- `thumbnail`: 2-6 punchy words (e.g. "TURNED IT OFF AND ON") with one highlighted word, over the picture
+  that shows the subject largest.
+
+## The doc style
 
 - **Real footage of the real thing in every scene**: the actual people (the CEO speaking, the founder on
   stage), the actual place (the Nasdaq bell, the factory, the launch pad), the actual product and the
@@ -39,10 +79,10 @@ Every video is a **documentary-style short** like the channel owner's samples in
 ## Script format
 
 The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCRIPT" and "Other rules":
-- explainers and news: hook -> "So..." question -> one-line answer -> story with one mid-video re-hook -> "So..." payoff -> "Follow, and send this to someone who ..." call to action
+- explainers and news: hook -> "So..." question -> one-line answer -> story with one mid-video re-hook -> "So..." payoff -> the unfinished loop line with the call to action ("Follow, because ..."), which the first line completes
 - tech stories (people, money and moves behind a headline, like the samples in `Sample videos/`):
   shocking number or person -> fast context -> twist -> why it matters -> a question that splits people
-  and "Comment yes or no" call to action; 10-14 scenes, 110-160 words
+  as the unfinished loop line ("Comment yes or no: would you ..."); 10-14 scenes, 110-160 words
 - never use stock phrases like "here's the part most people miss", "did you know" or "let's dive in"; every
   line is written fresh for this story
 - the first sentence is at most twelve words with a number, name or concrete thing, and scene one shows it
@@ -50,7 +90,23 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
 - numbers spelled out for the voice
 - for news, only facts from the source
 
-## Making one video (the daily cloud job follows this)
+## The drawn style
+
+- **Every scene is an `art` scene**: a custom animated SVG that draws the real thing the sentence talks
+  about. A QR video shows a real QR code being torn, dirtied and scanned at an angle; a Voyager video shows
+  the probe, the dish in Australia and the signal crossing space. People, phones and screens are drawn when
+  the sentence is about them (people as stylised figures, never portraits of real faces).
+- No generic icon-in-a-circle, no pills/hub/crowd/bar-chart templates standing in for a thing.
+- Objects are big and solid, with gradients (`url(#metal)`, `url(#steel)`, `url(#screen)`, `url(#paper)`),
+  soft ground shadows (`shadow()`), highlights and recognisable details. Each main object is drawn once as a
+  function and reused across scenes at different sizes and positions with `place()`.
+- Every scene moves (SMIL only): waves expanding, parts popping in, rotation, steam, LEDs, lines drawing.
+- At most one or two short labels or a badge per scene. Labels never overlap the drawing, and nothing is cut
+  off at the canvas edge. Scene one carries the key term as a big label.
+- Consecutive scenes look different (whole object, close-up, cut-away, side by side, before and after).
+- The theme varies from video to video (`violet ember matrix ocean gold crimson`).
+
+## Making one video (the daily jobs follow this)
 
 1. **Choose the subject.** The channel lives on what people are talking about *right now*: big launches
    (games, phones, consoles, AI models, rockets, cars), viral gadgets, and tech in the headlines this
@@ -69,11 +125,17 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
      choosing.
    - Facts: read the articles with WebFetch and use only facts stated by at least one source, keeping
      estimates as estimates ("an estimated ..."). Put the main article in `source`.
-   - The `title` is the YouTube title: at most 60 characters, starting with the name or thing people
-     search for, and making them need the answer.
+   - The `title` follows the packaging rules above.
+   - Drawn style: pick technology whose inner workings can be drawn (a chip, an engine, a gadget, a
+     security trick, a space probe). Doc style: pick a story with real footage and people speaking online.
 2. **Pick a slug** (lowercase-hyphenated, at most 40 characters) and a theme different from the latest
    video's.
-3. **Get the footage** with `tools/media.py` (files go to `public/videos/<slug>/media/`). First run
+3. **Drawn style: write the drawings** as `tools/art_<slug_with_underscores>.py` in the style of
+   `tools/art_voyager_1_restart.py`. Import from `artlib`, set `SLUG`, define reusable object functions, and
+   `save()` one drawing per scene; the last scene reuses scene one's drawing. Run it from the project root:
+   `python tools/art_<name>.py`. Then skip to step 4.
+
+   **Doc style: get the footage** with `tools/media.py` (files go to `public/videos/<slug>/media/`). First run
    `python tools/media.py youtube-ok`. "yes" (the owner's PC): use YouTube clips as below. "no" (cloud
    server): use the other sources: the company's press page or newsroom B-roll (find it with WebSearch,
    e.g. "<company> newsroom b-roll video", and read the page with WebFetch for direct .mp4 links),
@@ -95,11 +157,14 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
    - Cover photo: `python tools/media.py still <slug> <clip name> <second>` saves a frame as a jpg.
    - If clips cannot be downloaded at all, make the best video possible from `wiki` and `nasa` photos
      and video.
-4. **Write `public/videos/<slug>/spec.json`**. Copy the structure of
+4. **Write `public/videos/<slug>/spec.json`**. Drawn style: copy the structure of
+   `public/videos/voyager-1-restart/spec.json` (scenes `{"type": "art", "narration": ..., "emphasis": [...],
+   "props": {"art": "<name>"}}`, no closing title card, the last scene with `"tail_ms": 40`; cover
+   `"thumbnail": {"text": ..., "highlight": [...], "art": "<drawing name>"}`), with `"status": "scripted"`,
+   `"kind"`, `"brand"`, `caption` and `source` as below. Doc style: copy the structure of
    `public/videos/anthropic-ipo-doc/spec.json` but leave out `audio`, `words`, `durationMs`, `voiced` and
    `posts`. Set `"style": "doc"`, `"status": "scripted"`, `"kind"`, `"brand": {"name": "TechWhyz"}`, a
-   `caption` (first line: the hook with the names people search for; then 1-2 sentences; then a question
-   inviting comments; then 3-5 specific hashtags; last line "Footage: <the channels used>."), and
+   `caption` (see Packaging), and
    `"source": {"title": ..., "link": ...}`. Every scene is `{"type": "doc", "narration": ..., "emphasis":
    [...], "props": {"shots": [...]}}`; shot kinds are `video` (`src`, optional `start` seconds into the
    clip, `focus`, `text`, `sub`, `color`, `on`), `photo` (same plus `move` in/out/left/right),
@@ -113,17 +178,20 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
 5. **Build**: `python run.py build <slug>` (voice + render, several minutes).
 6. **Check by eye**: `python run.py frames <slug>`, then open the contact sheet PNG it prints. Look at
    every scene for:
-   - a picture that does not show what its sentence says (wrong person, wrong place, generic shot)
+   - both styles: the last frame and the first frame must look like one continuous picture, and the last
+     line must run straight into the first (the loop); the key term must be on screen in scene one
+   - drawn style: objects cut off at the edges, labels overlapping drawings, text too small for a phone,
+     empty scenes, a drawing that does not show what its sentence says, anything template-like
+   - doc style: a picture that does not show what its sentence says (wrong person, wrong place, generic shot)
    - another channel's title text, logos over the middle, or another creator's face
    - overlay text cut off at the edges, over a face, or unreadable on a busy background (text, tickers)
-   - the last frame and the first frame: they must look like one continuous shot (the loop)
    - a black, blurry or frozen shot (clip shorter than the shot: use `start` or a longer clip)
 
    Also open `output/<slug>.jpg` (the cover): the headline must be readable at phone-grid size and the
    photo must show the subject. To change only the cover, edit `thumbnail` and run
    `python run.py thumbnail <slug>`.
 
-   Swap clips or cut new ones, and build again. Do at most two fix rounds.
+   Fix the drawings or swap clips, and build again. Do at most two fix rounds.
 7. **Finish**: write `output/last.json` as `{"slug": "<slug>", "title": "<title>"}`. The workflow then
    commits, stores the video and sends it to Telegram. Do not commit, push or send anything yourself.
 

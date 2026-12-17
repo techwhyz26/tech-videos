@@ -33,14 +33,16 @@ try {
     [IO.File]::WriteAllText((Join-Path $Root "data\pc_run.json"), $json, (New-Object Text.UTF8Encoding $false))
     git add data/pc_run.json; git commit -q -m "PC is making a video" -- data/pc_run.json; git push -q
 
-    if ($Kind -eq "alternate") { $Kind = @("story", "news", "explainer", "story")[((Get-Date).DayOfYear * 2 + [int]($hour -ge 15)) % 4] }
+    # Both styles every day: the midday slot is a doc story (real footage, real voices), the evening slot a
+    # drawn technology explainer (animated SVG).
+    if ($Kind -eq "alternate") { $Kind = $(if ($hour -ge 15) { "explainer" } else { @("story", "news")[(Get-Date).DayOfYear % 2] }) }
     $task = switch ($Kind) {
-        "story" { "Make a tech story video (format C in CLAUDE.md): the people, money or moves behind a tech headline people are talking about this week, with a shocking number or person in the first sentence. Check every fact in at least one source." }
-        "news" { "Make a tech-update video about the biggest tech or gaming story people are talking about right now." }
-        default { "Make a video about the surprising technology behind something trending this week." }
+        "story" { "Make a DOC STYLE tech story video (format C in CLAUDE.md): the people, money or moves behind a tech headline people are talking about this week, with a shocking number or person in the first sentence, real footage and the real people's own voices. Check every fact in at least one source." }
+        "news" { "Make a DOC STYLE tech-update video about the biggest tech or gaming story people are talking about right now, with real footage and the real people's own voices." }
+        default { "Make a DRAWN STYLE video (animated SVG drawings, see 'The drawn style' in CLAUDE.md) about the surprising technology behind something trending this week: how it works or what is inside it." }
     }
     Remove-Item output\last.json -ErrorAction SilentlyContinue
-    claude -p "$task This runs on the channel owner's PC, where YouTube clips can be downloaded: use real YouTube footage. Follow the section 'Making one video' in CLAUDE.md exactly, including checking the frames. The standard in CLAUDE.md is non-negotiable. Run every build in the foreground (never in the background) and wait for it to finish. Finish by writing output/last.json." `
+    claude -p "$task This runs on the channel owner's PC, where YouTube clips can be downloaded: use real YouTube footage for doc style videos. Follow the section 'Making one video' in CLAUDE.md exactly, including checking the frames. The standard in CLAUDE.md is non-negotiable. Run every build in the foreground (never in the background) and wait for it to finish. Finish by writing output/last.json." `
         --model opus --max-turns 200 --permission-mode default `
         --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python run.py *),Bash(python tools/*)" `
         --output-format text

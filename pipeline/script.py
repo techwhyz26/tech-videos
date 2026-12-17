@@ -1,7 +1,7 @@
 """Step 2 - turn an idea or news story into a video spec (script + drawings) with Claude.
 
 The standard every video must meet is the 'qr-code-damage' and 'microwave-wifi' videos: every scene
-except the closing call to action is a custom animated drawing of the real thing being talked about.
+is a custom animated drawing of the real thing being talked about.
 """
 from __future__ import annotations
 
@@ -28,8 +28,8 @@ Return ONLY a JSON object, no prose and no code fences, with this shape:
               (names, product, topic); then 1-2 short sentences; then a question that invites a comment;
               then a blank line and 3-5 specific hashtags (one broad like #tech, the rest about the topic)",
   "scenes": [ { "type": "art", "narration": ..., "emphasis": [...], "props": {"svg": "..."} }, ...,
-              { "type": "title", "narration": "Follow, and send this to someone who ...", "emphasis": [...],
-                "props": {"headline": "Follow for more", "highlight": ["Follow"], "sub": "short line"} } ]
+              { "type": "art", "narration": "<the unfinished loop line>", "emphasis": [...], "tail_ms": 40,
+                "props": {"svg": "<the same drawing as scene one>"} } ]
 }
 
 THE SCRIPT (this is what keeps people watching)
@@ -41,8 +41,18 @@ only push it further if people do not swipe away. So for every kind:
   ("Ninety-three billion dollars. The biggest tech IPO ever.", "Don't look at the CEO. Look at the five
   lawyers behind him."). No greeting, no "did you know", no "in this video".
 - The first scene's drawing shows that exact thing, big, and moving from frame one.
-- Something new appears every two to three seconds, and the ending loops back to the hook so a replay
-  feels natural.
+- Something new appears every two to three seconds.
+- THE LOOP (this is what multiplies views): the video has no ending. The last scene's narration is an
+  unfinished sentence that the first sentence completes, so the replay sounds like one continuous line
+  and viewers watch it twice before noticing. Examples: last "Comment yes or no: would you have bought in
+  on the day they raised" -> first "Eighty-one billion dollars."; last "Follow, because the fix nobody
+  expected was" -> first "Voyager One is sixteen billion miles away..."; last "So next time your phone
+  freezes, remember" -> first "The oldest computer in space was fixed by turning it off and on." The
+  call to action lives inside that last line. The last scene is an art scene with "tail_ms": 40 and shows
+  the same drawing as scene one, so the picture also joins up.
+- KEY TERMS: say the name people search for (the product, company, person) in the first sentence, write
+  it as a label or big text in scene one's drawing, and use it again in the title, the first caption
+  line and a hashtag.
 
 A. HOW IT WORKS (a curious, existing technology):
 1. HOOK: one concrete, surprising fact about something the viewer owns or uses. No greeting, no "did
@@ -52,7 +62,8 @@ A. HOW IT WORKS (a curious, existing technology):
 4. THE STORY: how it works, as things the viewer can picture. Chain lines with "But", "So", "Then",
    "Which is why". Real numbers and names. Around the middle, one re-hook in fresh words that fit this story (never a stock phrase).
 5. PAYOFF starting with "So" that restates the hook as something the viewer now understands.
-6. CALL TO ACTION, the only non-art scene: "Follow, and send this to someone who ...", tied to the topic.
+6. LOOP LINE: the unfinished call to action that runs into the first sentence ("Follow, and send this to
+   the friend who still thinks ..."), as in THE LOOP above.
 
 B. TECH UPDATE / NEWS (something just announced or released):
 1. HOOK: the news as a concrete, surprising change to something the viewer uses. Name who did it.
@@ -62,15 +73,15 @@ B. TECH UPDATE / NEWS (something just announced or released):
    is most of the video. Include one re-hook in fresh words that fit this story.
 5. WHAT IT MEANS for the viewer: when they get it, what it costs, what changes, what the catch is
    (only what the source says).
-6. PAYOFF starting with "So", then the CALL TO ACTION title scene as above.
+6. PAYOFF starting with "So", then the LOOP LINE as above.
 C. TECH STORY (the people, money and moves behind a tech headline: an IPO, a CEO's exit, a lawsuit's
    cast, a founder's habit, why one company beat another):
 1. HOOK: the most shocking number or the person to watch, in the first sentence.
 2. CONTEXT in two or three fast lines: who, what, when, with the real numbers.
 3. THE TWIST: the detail that changes how the story reads, introduced in fresh words that fit it.
 4. WHY IT MATTERS for tech, in one or two lines.
-5. A QUESTION THAT SPLITS PEOPLE, then the CALL TO ACTION title scene, which asks for a comment:
-   "Comment yes or no: ...?" or "Send this to the friend who ...". Never promise to send anything.
+5. A QUESTION THAT SPLITS PEOPLE as the LOOP LINE, which asks for a comment and runs into the first
+   sentence: "Comment yes or no: would you ..." Never promise to send anything.
    Draw people as stylised figures (suits, podiums, trading screens, courtrooms, stage lights), never as
    portraits of real faces. Tech stories are shorter: 10 to 14 scenes, 110 to 160 spoken words.
 
@@ -82,7 +93,7 @@ Voice: curious, warm and conversational, like a friend who just found out someth
 sentences. Second person ("your phone"). No hype words, no jargon without explaining it.
 
 THE DRAWINGS
-Every scene except the last is "type": "art" with "props": {"svg": "..."}. "svg" is the INNER markup
+Every scene is "type": "art" with "props": {"svg": "..."}. "svg" is the INNER markup
 of an <svg viewBox="0 0 1000 1000"> (no outer <svg> tag).
 
 The bar to meet (an approved scene is shown at the end of this prompt):
@@ -155,14 +166,14 @@ def _extract_json(text: str) -> dict:
 
 
 def _standard_problems(spec: dict) -> list[str]:
-    """Checks that the spec meets the house standard: drawings everywhere except the closing CTA."""
+    """Checks that the spec meets the house standard: drawings everywhere and a looping ending."""
     scenes = spec.get("scenes", [])
     problems = []
-    for i, sc in enumerate(scenes[:-1]):
+    for i, sc in enumerate(scenes):
         if sc.get("type") != "art" or not str(sc.get("props", {}).get("svg", "")).strip():
-            problems.append(f"scene {i + 1} is '{sc.get('type')}' - every scene except the last must be an art drawing")
-    if scenes and scenes[-1].get("type") != "title":
-        problems.append("the last scene must be the 'title' call to action")
+            problems.append(f"scene {i + 1} is '{sc.get('type')}' - every scene must be an art drawing")
+    if scenes and scenes[-1].get("tail_ms") != 40:
+        problems.append('the last scene must loop into the first: an unfinished line with "tail_ms": 40')
     return problems
 
 

@@ -100,9 +100,8 @@ async def _speak(text: str, path, voice: str, rate: str, pitch: str = "+0Hz") ->
 
 
 async def _voice_all(spec: dict) -> None:
-    cfg = dict(config()["voice"])
-    if spec.get("style") == "doc" and config().get("doc_voice"):
-        cfg = dict(config()["doc_voice"])
+    # Every video uses the channel voice (Kokoro "Heart"); the old edge-tts voice is the fallback.
+    cfg = dict(config().get("doc_voice") or config()["voice"])
     cfg.update(spec.get("voice") or {})
     folder = VIDEOS / spec["slug"]
     folder.mkdir(parents=True, exist_ok=True)
@@ -142,7 +141,7 @@ async def _voice_all(spec: dict) -> None:
         scene["voiced"] = stamp
         scene["audio"] = f"videos/{spec['slug']}/{name}"
         scene["words"] = words
-        scene["durationMs"] = words[-1]["endMs"] + TAIL_MS
+        scene["durationMs"] = words[-1]["endMs"] + scene.get("tail_ms", TAIL_MS)
         save_spec(spec)  # so a failed run can pick up where it stopped
 
 

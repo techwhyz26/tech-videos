@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame}
 import type {SceneProps, SceneType, Spec} from './types';
 import {resolveTimeline} from './timeline';
 import {clamp, pickTheme} from './theme';
-import {Background, Brand, Progress} from './components/Background';
+import {Background, Brand} from './components/Background';
 import {Captions} from './components/Captions';
 import {TitleScene} from './scenes/TitleScene';
 import {CrowdScene} from './scenes/CrowdScene';
@@ -42,15 +42,17 @@ const SCENES: Record<SceneType, React.FC<SceneProps>> = {
 };
 
 /** Entrance (rotates between fade, rise and zoom), slow camera push, and exit fade for one scene. */
-const Shell: React.FC<{frames: number; index: number; children: React.ReactNode}> = ({
+const Shell: React.FC<{frames: number; index: number; last?: boolean; children: React.ReactNode}> = ({
   frames,
   index,
+  last,
   children,
 }) => {
   const frame = useCurrentFrame();
   const out = Math.max(9, frames - 5);
-  const opacity = frames < 16 ? 1 : interpolate(frame, [0, 6, out, frames], [0, 1, 1, 0], clamp);
-  const enter = interpolate(frame, [0, 9], [1, 0], clamp);
+  // The video loops: the first scene starts fully visible and the last one never fades out, so the seam is invisible.
+  const opacity = frames < 16 ? 1 : interpolate(frame, [0, 6, out, frames], [index === 0 ? 1 : 0, 1, 1, last ? 1 : 0], clamp);
+  const enter = index === 0 ? 0 : interpolate(frame, [0, 9], [1, 0], clamp);
   const push = 1 + (frame / Math.max(1, frames)) * 0.045;
   const mode = index % 3;
   const transform =
@@ -84,17 +86,20 @@ export const Video: React.FC<Spec> = (spec) => {
             {/* An inverted scene flips to a light background while keeping its hues. */}
             <AbsoluteFill style={s.invert ? {filter: 'invert(1) hue-rotate(180deg)'} : undefined}>
               {s.invert ? <AbsoluteFill style={{backgroundColor: theme.bg}} /> : null}
-              <Shell frames={s.frames} index={i}>
+              <Shell frames={s.frames} index={i} last={i === timeline.length - 1}>
                 <Comp props={s.props ?? {}} accent={theme.accent} frames={s.frames} />
               </Shell>
               <Captions words={s.words} emphasis={s.emphasis ?? []} accent={theme.accent} style={theme.caption} />
             </AbsoluteFill>
             {s.audio ? <Audio src={staticFile(s.audio)} /> : null}
+            {/* A soft wooden cut sound on every scene change (the same one the doc style uses). */}
+            <Audio src={staticFile(`sfx/cut${(i % 3) + 1}.wav`)} volume={0.22} />
           </Sequence>
         );
       })}
+      {/* Music bed from the first frame at full level (no fade-in, no progress bar: the video loops). */}
+      <Audio src={staticFile((spec as any).music ?? 'sfx/music.mp3')} startFrom={60} volume={0.12} />
       {spec.brand?.name ? <Brand name={spec.brand.name} /> : null}
-      <Progress accent={theme.accent} />
     </AbsoluteFill>
   );
 };
