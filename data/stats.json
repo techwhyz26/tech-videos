@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T18:01+00:00",
+ "at": "2026-12-18T17:52+00:00",
  "instagram": {
   "videos": [
    {
@@ -146,18 +146,36 @@
  },
  "youtube": {
   "channel": {
-   "viewCount": "919",
+   "viewCount": "929",
    "subscriberCount": "3",
    "hiddenSubscriberCount": false,
    "videoCount": "19"
   },
   "videos": [
    {
+    "id": "KMFJGPy_K50",
+    "status": "private",
+    "when": "2026-12-18T06:35:43Z",
+    "title": "TikTok was fined $2 billion for a feed with no bottom",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "i6Kx0FG0MLA",
+    "status": "private",
+    "when": "2026-12-18T06:34:53Z",
+    "title": "Google will pay $1B for switching Gemini on for kids",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
     "id": "Yx-kcwYbMtI",
     "status": "public",
     "when": "2026-12-15T15:00:11Z",
     "title": "China reportedly fired at a missile from orbit",
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0
    },
@@ -166,7 +184,7 @@
     "status": "public",
     "when": "2026-12-15T01:00:00Z",
     "title": "Nothing's new earbuds take notes. The case does the listening",
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0
    },
@@ -238,7 +256,7 @@
     "status": "public",
     "when": "2026-12-07T23:00:36Z",
     "title": "Google's new translator talks in your ear while they speak",
-    "views": 80,
+    "views": 81,
     "likes": 1,
     "comments": 0
    },
@@ -283,7 +301,7 @@
     "status": "public",
     "when": "2026-11-29T09:51:35Z",
     "title": "Signal is hiding your chats from your phone's AI",
-    "views": 59,
+    "views": 60,
     "likes": 0,
     "comments": 0
    },
@@ -301,7 +319,7 @@
     "status": "public",
     "when": "2026-11-28T23:00:20Z",
     "title": "Prisons can now jam phones. Your phone might notice",
-    "views": 71,
+    "views": 73,
     "likes": 4,
     "comments": 2
    },
@@ -344,19 +362,19 @@
   ],
   "retention": {
    "qnRPwrMqlac": {
-    "views": 306,
-    "avg_view_pct": 88.82,
-    "avg_view_sec": 62
+    "views": 314,
+    "avg_view_pct": 88.1,
+    "avg_view_sec": 61
    },
    "yntzgD3KdRs": {
-    "views": 135,
+    "views": 133,
     "avg_view_pct": 179.1,
     "avg_view_sec": 123
    },
    "ir_rslIckOg": {
-    "views": 79,
-    "avg_view_pct": 43.94,
-    "avg_view_sec": 29
+    "views": 80,
+    "avg_view_pct": 42.58,
+    "avg_view_sec": 28
    },
    "Nh50c3XtfA0": {
     "views": 76,
@@ -364,8 +382,8 @@
     "avg_view_sec": 24
    },
    "bhGRxrCHrpc": {
-    "views": 68,
-    "avg_view_pct": 45.62,
+    "views": 69,
+    "avg_view_pct": 46.8,
     "avg_view_sec": 29
    },
    "LzFSFBf0qv8": {
@@ -379,22 +397,22 @@
     "avg_view_sec": 41
    },
    "k9RdPuzwVzw": {
-    "views": 43,
+    "views": 44,
     "avg_view_pct": 52.7,
     "avg_view_sec": 38
+   },
+   "1B2hZ7_ZvzY": {
+    "views": 24,
+    "avg_view_pct": 51.04,
+    "avg_view_sec": 35
    },
    "sHG3AqJSQEg": {
     "views": 23,
     "avg_view_pct": 58.97,
     "avg_view_sec": 41
    },
-   "1B2hZ7_ZvzY": {
-    "views": 21,
-    "avg_view_pct": 57.37,
-    "avg_view_sec": 39
-   },
    "tfU7NU5PvnA": {
-    "views": 16,
+    "views": 17,
     "avg_view_pct": 20.05,
     "avg_view_sec": 13
    },
@@ -402,6 +420,11 @@
     "views": 8,
     "avg_view_pct": 17.66,
     "avg_view_sec": 11
+   },
+   "-rN0IvgPs_g": {
+    "views": 7,
+    "avg_view_pct": 10.13,
+    "avg_view_sec": 6
    },
    "-gmYoEyY64A": {
     "views": 4,
@@ -428,7 +451,7 @@
     "avg_view_pct": 0,
     "avg_view_sec": 0
    },
-   "-rN0IvgPs_g": {
+   "Yx-kcwYbMtI": {
     "views": 1,
     "avg_view_pct": 0,
     "avg_view_sec": 0
