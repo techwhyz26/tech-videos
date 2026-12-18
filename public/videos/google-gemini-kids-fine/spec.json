@@ -1,0 +1,1281 @@
+{
+  "slug": "google-gemini-kids-fine",
+  "title": "Google will pay $1B for switching Gemini on for kids",
+  "theme": "ocean",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children",
+    "link": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+  },
+  "caption": "Google will pay a record $1 billion to the FTC over Gemini and kids under 13.\n\nThe FTC says Google switched its Gemini chatbot on for children under 13 in May 2025 without parental consent, hid the notice behind \"show more\" buttons, and that its own tests showed kids could get information on vaping and sexual encounters. Google must now delete that data and give parents and schools a Google Search with no AI chatbot.\n\nReal punishment or pocket change for Google?\n\n#google #gemini #ftc #privacy #technews #shorts\n\nFootage: Google, Google for Education, Reuters, CNBC, The Wall Street Journal, FOX 13 Seattle, FRANCE 24, GBH News, VISION, Family Online Safety Institute, NADA.",
+  "thumbnail": {
+    "text": "$1 BILLION OVER KIDS",
+    "highlight": [
+      "$1"
+    ],
+    "src": "videos/google-gemini-kids-fine/media/google-g-sign-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Google just agreed to pay one billion dollars over Gemini and kids.",
+      "emphasis": [
+        "billion",
+        "kids"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/google-logo.mp4",
+            "text": "$1 BILLION",
+            "sub": "Google"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/gemini-star.mp4",
+            "on": "Gemini",
+            "text": "GEMINI"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/kid-phone.mp4",
+            "on": "kids."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Google just agreed to pay one billion dollars over Gemini and kids.",
+      "audio": "videos/google-gemini-kids-fine/scene-01.mp3",
+      "words": [
+        {
+          "text": "Google",
+          "startMs": 35,
+          "endMs": 408
+        },
+        {
+          "text": "just",
+          "startMs": 408,
+          "endMs": 687
+        },
+        {
+          "text": "agreed",
+          "startMs": 687,
+          "endMs": 1060
+        },
+        {
+          "text": "to",
+          "startMs": 1060,
+          "endMs": 1246
+        },
+        {
+          "text": "pay",
+          "startMs": 1246,
+          "endMs": 1479
+        },
+        {
+          "text": "one",
+          "startMs": 1479,
+          "endMs": 1712
+        },
+        {
+          "text": "billion",
+          "startMs": 1712,
+          "endMs": 2131
+        },
+        {
+          "text": "dollars",
+          "startMs": 2131,
+          "endMs": 2551
+        },
+        {
+          "text": "over",
+          "startMs": 2551,
+          "endMs": 2830
+        },
+        {
+          "text": "Gemini",
+          "startMs": 2830,
+          "endMs": 3203
+        },
+        {
+          "text": "and",
+          "startMs": 3203,
+          "endMs": 3436
+        },
+        {
+          "text": "kids.",
+          "startMs": 3436,
+          "endMs": 3715
+        }
+      ],
+      "durationMs": 3975
+    },
+    {
+      "type": "doc",
+      "narration": "The biggest penalty ever under America's kids' privacy law.",
+      "emphasis": [
+        "biggest"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/ftc-room.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/mufarrige-podium.mp4",
+            "on": "America's",
+            "text": "RECORD",
+            "sub": "kids' privacy law"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The biggest penalty ever under America's kids' privacy law.",
+      "audio": "videos/google-gemini-kids-fine/scene-02.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 248
+        },
+        {
+          "text": "biggest",
+          "startMs": 248,
+          "endMs": 647
+        },
+        {
+          "text": "penalty",
+          "startMs": 647,
+          "endMs": 1046
+        },
+        {
+          "text": "ever",
+          "startMs": 1046,
+          "endMs": 1312
+        },
+        {
+          "text": "under",
+          "startMs": 1312,
+          "endMs": 1622
+        },
+        {
+          "text": "America's",
+          "startMs": 1622,
+          "endMs": 2109
+        },
+        {
+          "text": "kids'",
+          "startMs": 2109,
+          "endMs": 2420
+        },
+        {
+          "text": "privacy",
+          "startMs": 2420,
+          "endMs": 2818
+        },
+        {
+          "text": "law.",
+          "startMs": 2818,
+          "endMs": 3040
+        }
+      ],
+      "durationMs": 3300
+    },
+    {
+      "type": "doc",
+      "narration": "TikTok paid four hundred million. YouTube, one hundred seventy.",
+      "emphasis": [
+        "four",
+        "seventy"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/tiktok-logo.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/tiktok-phone.mp4",
+            "on": "four",
+            "text": "$400M",
+            "sub": "TikTok, 2026"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/ftc-simons.mp4",
+            "on": "YouTube,",
+            "text": "$170M",
+            "sub": "YouTube, 2019"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|TikTok paid four hundred million. YouTube, one hundred seventy.",
+      "audio": "videos/google-gemini-kids-fine/scene-03.mp3",
+      "words": [
+        {
+          "text": "TikTok",
+          "startMs": 32,
+          "endMs": 399
+        },
+        {
+          "text": "paid",
+          "startMs": 399,
+          "endMs": 674
+        },
+        {
+          "text": "four",
+          "startMs": 674,
+          "endMs": 949
+        },
+        {
+          "text": "hundred",
+          "startMs": 949,
+          "endMs": 1362
+        },
+        {
+          "text": "million.",
+          "startMs": 1362,
+          "endMs": 1774
+        },
+        {
+          "text": "YouTube,",
+          "startMs": 2004,
+          "endMs": 2416
+        },
+        {
+          "text": "one",
+          "startMs": 2554,
+          "endMs": 2783
+        },
+        {
+          "text": "hundred",
+          "startMs": 2783,
+          "endMs": 3196
+        },
+        {
+          "text": "seventy.",
+          "startMs": 3196,
+          "endMs": 3608
+        }
+      ],
+      "durationMs": 3868
+    },
+    {
+      "type": "doc",
+      "narration": "So what did Google actually do?",
+      "emphasis": [
+        "actually"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/android-statue.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/google-g-sign.mp4",
+            "on": "Google"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So what did Google actually do?",
+      "audio": "videos/google-gemini-kids-fine/scene-04.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 36,
+          "endMs": 195
+        },
+        {
+          "text": "what",
+          "startMs": 195,
+          "endMs": 433
+        },
+        {
+          "text": "did",
+          "startMs": 433,
+          "endMs": 632
+        },
+        {
+          "text": "Google",
+          "startMs": 632,
+          "endMs": 950
+        },
+        {
+          "text": "actually",
+          "startMs": 950,
+          "endMs": 1347
+        },
+        {
+          "text": "do?",
+          "startMs": 1347,
+          "endMs": 1506
+        }
+      ],
+      "durationMs": 1766
+    },
+    {
+      "type": "doc",
+      "narration": "In May twenty twenty-five, it switched Gemini on for kids under thirteen.",
+      "emphasis": [
+        "switched",
+        "thirteen"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/gemini-android.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/hi-gemini.mp4",
+            "on": "switched"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/laptop-hands.mp4",
+            "on": "kids",
+            "text": "UNDER 13"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|In May twenty twenty-five, it switched Gemini on for kids under thirteen.",
+      "audio": "videos/google-gemini-kids-fine/scene-05.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 32,
+          "endMs": 210
+        },
+        {
+          "text": "May",
+          "startMs": 210,
+          "endMs": 433
+        },
+        {
+          "text": "twenty",
+          "startMs": 433,
+          "endMs": 789
+        },
+        {
+          "text": "twenty-five,",
+          "startMs": 789,
+          "endMs": 1367
+        },
+        {
+          "text": "it",
+          "startMs": 1500,
+          "endMs": 1678
+        },
+        {
+          "text": "switched",
+          "startMs": 1678,
+          "endMs": 2123
+        },
+        {
+          "text": "Gemini",
+          "startMs": 2123,
+          "endMs": 2479
+        },
+        {
+          "text": "on",
+          "startMs": 2479,
+          "endMs": 2657
+        },
+        {
+          "text": "for",
+          "startMs": 2657,
+          "endMs": 2880
+        },
+        {
+          "text": "kids",
+          "startMs": 2880,
+          "endMs": 3146
+        },
+        {
+          "text": "under",
+          "startMs": 3146,
+          "endMs": 3458
+        },
+        {
+          "text": "thirteen.",
+          "startMs": 3458,
+          "endMs": 3903
+        }
+      ],
+      "durationMs": 4163
+    },
+    {
+      "type": "doc",
+      "narration": "No parent had to say yes. And Google was in a rush.",
+      "emphasis": [
+        "No",
+        "rush"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/tablet-hands.mp4",
+            "text": "NO CONSENT"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/hq-campus.mp4",
+            "on": "Google"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|No parent had to say yes. And Google was in a rush.",
+      "audio": "videos/google-gemini-kids-fine/scene-06.mp3",
+      "words": [
+        {
+          "text": "No",
+          "startMs": 41,
+          "endMs": 203
+        },
+        {
+          "text": "parent",
+          "startMs": 203,
+          "endMs": 527
+        },
+        {
+          "text": "had",
+          "startMs": 527,
+          "endMs": 729
+        },
+        {
+          "text": "to",
+          "startMs": 729,
+          "endMs": 891
+        },
+        {
+          "text": "say",
+          "startMs": 891,
+          "endMs": 1094
+        },
+        {
+          "text": "yes.",
+          "startMs": 1094,
+          "endMs": 1296
+        },
+        {
+          "text": "And",
+          "startMs": 1498,
+          "endMs": 1701
+        },
+        {
+          "text": "Google",
+          "startMs": 1701,
+          "endMs": 2024
+        },
+        {
+          "text": "was",
+          "startMs": 2024,
+          "endMs": 2227
+        },
+        {
+          "text": "in",
+          "startMs": 2227,
+          "endMs": 2389
+        },
+        {
+          "text": "a",
+          "startMs": 2389,
+          "endMs": 2510
+        },
+        {
+          "text": "rush.",
+          "startMs": 2510,
+          "endMs": 2753
+        }
+      ],
+      "durationMs": 3013
+    },
+    {
+      "type": "doc",
+      "bite": "videos/google-gemini-kids-fine/media/bite-sundar-users.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/bite-sundar-users.mp4",
+            "who": "Sundar Pichai",
+            "role": "Google CEO, May 2025"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/hi-gemini.mp4",
+            "start": 1.5,
+            "on": "million"
+          }
+        ]
+      },
+      "audio": "videos/google-gemini-kids-fine/media/bite-sundar-users.mp4",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 0,
+          "endMs": 360
+        },
+        {
+          "text": "Gemini",
+          "startMs": 360,
+          "endMs": 660
+        },
+        {
+          "text": "app",
+          "startMs": 660,
+          "endMs": 1080
+        },
+        {
+          "text": "now",
+          "startMs": 1080,
+          "endMs": 1440
+        },
+        {
+          "text": "has",
+          "startMs": 1440,
+          "endMs": 1680
+        },
+        {
+          "text": "over",
+          "startMs": 1680,
+          "endMs": 1940
+        },
+        {
+          "text": "400",
+          "startMs": 1940,
+          "endMs": 2460
+        },
+        {
+          "text": "million",
+          "startMs": 2460,
+          "endMs": 2860
+        },
+        {
+          "text": "monthly",
+          "startMs": 2860,
+          "endMs": 3220
+        },
+        {
+          "text": "active",
+          "startMs": 3220,
+          "endMs": 3560
+        },
+        {
+          "text": "users.",
+          "startMs": 3560,
+          "endMs": 3960
+        }
+      ],
+      "durationMs": 4438,
+      "narration": "The Gemini app now has over 400 million monthly active users."
+    },
+    {
+      "type": "doc",
+      "narration": "The notice to parents was hidden behind show more buttons.",
+      "emphasis": [
+        "hidden"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "FTC",
+            "date": "Dec 16, 2026",
+            "text": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law",
+            "highlight": "Record $1 Billion",
+            "weight": 1.6
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/ai-overview.mp4",
+            "on": "show",
+            "text": "\"SHOW MORE\""
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The notice to parents was hidden behind show more buttons.",
+      "audio": "videos/google-gemini-kids-fine/scene-08.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 43,
+          "endMs": 251
+        },
+        {
+          "text": "notice",
+          "startMs": 251,
+          "endMs": 583
+        },
+        {
+          "text": "to",
+          "startMs": 583,
+          "endMs": 748
+        },
+        {
+          "text": "parents",
+          "startMs": 748,
+          "endMs": 1122
+        },
+        {
+          "text": "was",
+          "startMs": 1122,
+          "endMs": 1329
+        },
+        {
+          "text": "hidden",
+          "startMs": 1329,
+          "endMs": 1661
+        },
+        {
+          "text": "behind",
+          "startMs": 1661,
+          "endMs": 1992
+        },
+        {
+          "text": "show",
+          "startMs": 1992,
+          "endMs": 2241
+        },
+        {
+          "text": "more",
+          "startMs": 2241,
+          "endMs": 2490
+        },
+        {
+          "text": "buttons.",
+          "startMs": 2490,
+          "endMs": 2863
+        }
+      ],
+      "durationMs": 3123
+    },
+    {
+      "type": "doc",
+      "narration": "And Google's own tests showed kids could get answers on vaping and sexual encounters.",
+      "emphasis": [
+        "own",
+        "vaping"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/gemini-chat.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/gemini-prompt.mp4",
+            "on": "kids"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/tablet-hands.mp4",
+            "start": 1.5,
+            "on": "vaping",
+            "text": "VAPING",
+            "color": "#ff4d6d"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/gemini-live.mp4",
+            "on": "sexual"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And Google's own tests showed kids could get answers on vaping and sexual encounters.",
+      "audio": "videos/google-gemini-kids-fine/scene-09.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 31,
+          "endMs": 271
+        },
+        {
+          "text": "Google's",
+          "startMs": 271,
+          "endMs": 752
+        },
+        {
+          "text": "own",
+          "startMs": 752,
+          "endMs": 992
+        },
+        {
+          "text": "tests",
+          "startMs": 992,
+          "endMs": 1328
+        },
+        {
+          "text": "showed",
+          "startMs": 1328,
+          "endMs": 1713
+        },
+        {
+          "text": "kids",
+          "startMs": 1713,
+          "endMs": 2001
+        },
+        {
+          "text": "could",
+          "startMs": 2001,
+          "endMs": 2338
+        },
+        {
+          "text": "get",
+          "startMs": 2338,
+          "endMs": 2578
+        },
+        {
+          "text": "answers",
+          "startMs": 2578,
+          "endMs": 3010
+        },
+        {
+          "text": "on",
+          "startMs": 3010,
+          "endMs": 3203
+        },
+        {
+          "text": "vaping",
+          "startMs": 3203,
+          "endMs": 3587
+        },
+        {
+          "text": "and",
+          "startMs": 3587,
+          "endMs": 3827
+        },
+        {
+          "text": "sexual",
+          "startMs": 3827,
+          "endMs": 4212
+        },
+        {
+          "text": "encounters.",
+          "startMs": 4212,
+          "endMs": 4789
+        }
+      ],
+      "durationMs": 5049
+    },
+    {
+      "type": "doc",
+      "narration": "Employees warned. Google dropped its plan to build a kids' version first.",
+      "emphasis": [
+        "warned",
+        "dropped"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/hq-aerial.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/bayview-sign.mp4",
+            "on": "dropped"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/classroom.mp4",
+            "on": "kids'",
+            "text": "NO KIDS' VERSION"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Employees warned. Google dropped its plan to build a kids' version first.",
+      "audio": "videos/google-gemini-kids-fine/scene-10.mp3",
+      "words": [
+        {
+          "text": "Employees",
+          "startMs": 32,
+          "endMs": 518
+        },
+        {
+          "text": "warned.",
+          "startMs": 518,
+          "endMs": 872
+        },
+        {
+          "text": "Google",
+          "startMs": 1093,
+          "endMs": 1447
+        },
+        {
+          "text": "dropped",
+          "startMs": 1447,
+          "endMs": 1845
+        },
+        {
+          "text": "its",
+          "startMs": 1845,
+          "endMs": 2066
+        },
+        {
+          "text": "plan",
+          "startMs": 2066,
+          "endMs": 2331
+        },
+        {
+          "text": "to",
+          "startMs": 2331,
+          "endMs": 2508
+        },
+        {
+          "text": "build",
+          "startMs": 2508,
+          "endMs": 2817
+        },
+        {
+          "text": "a",
+          "startMs": 2817,
+          "endMs": 2950
+        },
+        {
+          "text": "kids'",
+          "startMs": 2950,
+          "endMs": 3259
+        },
+        {
+          "text": "version",
+          "startMs": 3259,
+          "endMs": 3657
+        },
+        {
+          "text": "first.",
+          "startMs": 3657,
+          "endMs": 3967
+        }
+      ],
+      "durationMs": 4227
+    },
+    {
+      "type": "doc",
+      "bite": "videos/google-gemini-kids-fine/media/bite-ferguson-children.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/bite-ferguson-children.mp4",
+            "who": "Andrew Ferguson",
+            "role": "FTC Chairman"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/ai-apps-phone.mp4",
+            "on": "innovation"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/laptop-hands.mp4",
+            "start": 1.5,
+            "on": "children."
+          }
+        ]
+      },
+      "audio": "videos/google-gemini-kids-fine/media/bite-ferguson-children.mp4",
+      "words": [
+        {
+          "text": "but",
+          "startMs": 0,
+          "endMs": 840
+        },
+        {
+          "text": "we",
+          "startMs": 840,
+          "endMs": 1480
+        },
+        {
+          "text": "also",
+          "startMs": 1480,
+          "endMs": 1880
+        },
+        {
+          "text": "don't",
+          "startMs": 1880,
+          "endMs": 2500
+        },
+        {
+          "text": "want",
+          "startMs": 2500,
+          "endMs": 2700
+        },
+        {
+          "text": "to",
+          "startMs": 2700,
+          "endMs": 3060
+        },
+        {
+          "text": "sort",
+          "startMs": 3060,
+          "endMs": 3320
+        },
+        {
+          "text": "of",
+          "startMs": 3320,
+          "endMs": 3480
+        },
+        {
+          "text": "create",
+          "startMs": 3480,
+          "endMs": 3780
+        },
+        {
+          "text": "a",
+          "startMs": 3780,
+          "endMs": 3980
+        },
+        {
+          "text": "system",
+          "startMs": 3980,
+          "endMs": 4280
+        },
+        {
+          "text": "where",
+          "startMs": 4280,
+          "endMs": 4560
+        },
+        {
+          "text": "the",
+          "startMs": 4560,
+          "endMs": 4740
+        },
+        {
+          "text": "trade",
+          "startMs": 4740,
+          "endMs": 5140
+        },
+        {
+          "text": "-off",
+          "startMs": 5140,
+          "endMs": 5380
+        },
+        {
+          "text": "for",
+          "startMs": 5380,
+          "endMs": 5620
+        },
+        {
+          "text": "innovation",
+          "startMs": 5620,
+          "endMs": 6080
+        },
+        {
+          "text": "is",
+          "startMs": 6080,
+          "endMs": 6600
+        },
+        {
+          "text": "children.",
+          "startMs": 6600,
+          "endMs": 7120
+        }
+      ],
+      "durationMs": 7808,
+      "narration": "but we also don't want to sort of create a system where the trade -off for innovation is children."
+    },
+    {
+      "type": "doc",
+      "narration": "Now Google must delete that data, and offer Search with no AI chatbot.",
+      "emphasis": [
+        "delete",
+        "no"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/kid-phone.mp4",
+            "start": 2
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/aimode-meet.mp4",
+            "on": "delete",
+            "text": "DELETE IT"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/search-gemini3.mp4",
+            "on": "Search",
+            "text": "AI OFF SWITCH"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Now Google must delete that data, and offer Search with no AI chatbot.",
+      "audio": "videos/google-gemini-kids-fine/scene-12.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 56,
+          "endMs": 289
+        },
+        {
+          "text": "Google",
+          "startMs": 289,
+          "endMs": 662
+        },
+        {
+          "text": "must",
+          "startMs": 662,
+          "endMs": 941
+        },
+        {
+          "text": "delete",
+          "startMs": 941,
+          "endMs": 1314
+        },
+        {
+          "text": "that",
+          "startMs": 1314,
+          "endMs": 1594
+        },
+        {
+          "text": "data,",
+          "startMs": 1594,
+          "endMs": 1873
+        },
+        {
+          "text": "and",
+          "startMs": 2013,
+          "endMs": 2246
+        },
+        {
+          "text": "offer",
+          "startMs": 2246,
+          "endMs": 2572
+        },
+        {
+          "text": "Search",
+          "startMs": 2572,
+          "endMs": 2945
+        },
+        {
+          "text": "with",
+          "startMs": 2945,
+          "endMs": 3224
+        },
+        {
+          "text": "no",
+          "startMs": 3224,
+          "endMs": 3411
+        },
+        {
+          "text": "AI",
+          "startMs": 3411,
+          "endMs": 3597
+        },
+        {
+          "text": "chatbot.",
+          "startMs": 3597,
+          "endMs": 4016
+        }
+      ],
+      "durationMs": 4276
+    },
+    {
+      "type": "doc",
+      "narration": "So is a billion real punishment, or pocket change for Google?",
+      "emphasis": [
+        "punishment",
+        "pocket"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/ftc-podium.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/aimode-answer.mp4",
+            "on": "or"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/hq-campus.mp4",
+            "start": 2,
+            "on": "change",
+            "text": "POCKET CHANGE?"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So is a billion real punishment, or pocket change for Google?",
+      "audio": "videos/google-gemini-kids-fine/scene-13.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 50,
+          "endMs": 226
+        },
+        {
+          "text": "is",
+          "startMs": 226,
+          "endMs": 403
+        },
+        {
+          "text": "a",
+          "startMs": 403,
+          "endMs": 535
+        },
+        {
+          "text": "billion",
+          "startMs": 535,
+          "endMs": 931
+        },
+        {
+          "text": "real",
+          "startMs": 931,
+          "endMs": 1196
+        },
+        {
+          "text": "punishment,",
+          "startMs": 1196,
+          "endMs": 1725
+        },
+        {
+          "text": "or",
+          "startMs": 1857,
+          "endMs": 2033
+        },
+        {
+          "text": "pocket",
+          "startMs": 2033,
+          "endMs": 2386
+        },
+        {
+          "text": "change",
+          "startMs": 2386,
+          "endMs": 2738
+        },
+        {
+          "text": "for",
+          "startMs": 2738,
+          "endMs": 2959
+        },
+        {
+          "text": "Google?",
+          "startMs": 2959,
+          "endMs": 3311
+        }
+      ],
+      "durationMs": 3571
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you let your kid use Gemini, now that",
+      "emphasis": [
+        "yes",
+        "no"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/classroom.mp4",
+            "start": 1.5,
+            "text": "WOULD YOU?",
+            "sub": "comment yes or no"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/gemini-star.mp4",
+            "start": 1,
+            "on": "Gemini,"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-kids-fine/media/google-logo.mp4",
+            "on": "that"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you let your kid use Gemini, now that",
+      "audio": "videos/google-gemini-kids-fine/scene-14.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 26,
+          "endMs": 399
+        },
+        {
+          "text": "yes",
+          "startMs": 399,
+          "endMs": 606
+        },
+        {
+          "text": "or",
+          "startMs": 606,
+          "endMs": 771
+        },
+        {
+          "text": "no:",
+          "startMs": 771,
+          "endMs": 937
+        },
+        {
+          "text": "would",
+          "startMs": 1061,
+          "endMs": 1352
+        },
+        {
+          "text": "you",
+          "startMs": 1352,
+          "endMs": 1559
+        },
+        {
+          "text": "let",
+          "startMs": 1559,
+          "endMs": 1766
+        },
+        {
+          "text": "your",
+          "startMs": 1766,
+          "endMs": 2014
+        },
+        {
+          "text": "kid",
+          "startMs": 2014,
+          "endMs": 2222
+        },
+        {
+          "text": "use",
+          "startMs": 2222,
+          "endMs": 2429
+        },
+        {
+          "text": "Gemini,",
+          "startMs": 2429,
+          "endMs": 2760
+        },
+        {
+          "text": "now",
+          "startMs": 2884,
+          "endMs": 3092
+        },
+        {
+          "text": "that",
+          "startMs": 3092,
+          "endMs": 3340
+        }
+      ],
+      "durationMs": 3380
+    }
+  ]
+}
