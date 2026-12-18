@@ -1,0 +1,1267 @@
+{
+  "slug": "netflix-world-cup-deal",
+  "title": "Netflix bought the World Cup. Its Tyson stream froze",
+  "theme": "crimson",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "FIFA announces 2030, 2034 men's World Cups will air on Netflix in U.S.",
+    "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html"
+  },
+  "caption": "Netflix World Cup: FIFA just gave Netflix every US match of the 2030 and 2034 men's World Cups, for a reported $3.8 billion.\n\nAll 104 matches stream on Netflix in English and Spanish, on every plan, and Fox lost the rights. Its first giant live sports night, Jake Paul vs Mike Tyson in 2024, peaked at 65 million streams at once and left many viewers buffering.\n\nWould you pay for Netflix to watch the World Cup? Yes or no in the comments.\n\n#netflix #worldcup #fifa #streaming #technews #shorts\n\nFootage: The White House, Netflix, Wikimedia Commons.\n\nPhotos & footage: Bryan Berlin (CC BY-SA 4.0); Coolcaesar (CC BY-SA 4.0); Coolcaesar at English Wikipedia (CC BY-SA 3.0); Erik Drost (CC BY 2.0); Frankie Fouganthin (CC BY-SA 4.0); Kstanhope of Netflix (CC BY-SA 4.0); MiracleMiles (CC BY 4.0); ProtoplasmaKid (CC BY 4.0); Sry85 (CC BY-SA 4.0); Super Festivals (CC BY 2.0); Wotancito (CC BY 4.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "NETFLIX BOUGHT THE WORLD CUP",
+    "highlight": [
+      "NETFLIX"
+    ],
+    "src": "videos/netflix-world-cup-deal/media/final-spain-trophy.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Netflix bought the World Cup for a reported three point eight billion.",
+      "emphasis": [
+        "Netflix",
+        "billion."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/tudum-2.jpg",
+            "focus": "50% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "video",
+            "src": "videos/netflix-world-cup-deal/media/final-stadium.mp4",
+            "start": 3,
+            "on": "three",
+            "text": "$3.8 BILLION"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Netflix bought the World Cup for a reported three point eight billion.",
+      "audio": "videos/netflix-world-cup-deal/scene-01.mp3",
+      "words": [
+        {
+          "text": "Netflix",
+          "startMs": 40,
+          "endMs": 409
+        },
+        {
+          "text": "bought",
+          "startMs": 409,
+          "endMs": 737
+        },
+        {
+          "text": "the",
+          "startMs": 737,
+          "endMs": 942
+        },
+        {
+          "text": "World",
+          "startMs": 942,
+          "endMs": 1229
+        },
+        {
+          "text": "Cup",
+          "startMs": 1229,
+          "endMs": 1434
+        },
+        {
+          "text": "for",
+          "startMs": 1434,
+          "endMs": 1639
+        },
+        {
+          "text": "a",
+          "startMs": 1639,
+          "endMs": 1762
+        },
+        {
+          "text": "reported",
+          "startMs": 1762,
+          "endMs": 2172
+        },
+        {
+          "text": "three",
+          "startMs": 2172,
+          "endMs": 2459
+        },
+        {
+          "text": "point",
+          "startMs": 2459,
+          "endMs": 2746
+        },
+        {
+          "text": "eight",
+          "startMs": 2746,
+          "endMs": 3032
+        },
+        {
+          "text": "billion.",
+          "startMs": 3032,
+          "endMs": 3401
+        }
+      ],
+      "durationMs": 3661
+    },
+    {
+      "type": "doc",
+      "narration": "FIFA made it official this week: every US match of twenty thirty and twenty thirty-four.",
+      "emphasis": [
+        "official",
+        "every"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "CNBC",
+            "date": "Dec 17, 2026",
+            "text": "FIFA announces 2030, 2034 men's World Cups will air on Netflix in U.S.",
+            "highlight": "air on Netflix"
+          },
+          {
+            "kind": "video",
+            "src": "videos/netflix-world-cup-deal/media/wh-task-force.mp4",
+            "start": 6,
+            "on": "every"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/wh-final-photo-2.jpg",
+            "focus": "50% 40%",
+            "move": "left",
+            "on": "twenty"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|FIFA made it official this week: every US match of twenty thirty and twenty thirty-four.",
+      "audio": "videos/netflix-world-cup-deal/scene-02.mp3",
+      "words": [
+        {
+          "text": "FIFA",
+          "startMs": 88,
+          "endMs": 361
+        },
+        {
+          "text": "made",
+          "startMs": 361,
+          "endMs": 634
+        },
+        {
+          "text": "it",
+          "startMs": 634,
+          "endMs": 816
+        },
+        {
+          "text": "official",
+          "startMs": 816,
+          "endMs": 1270
+        },
+        {
+          "text": "this",
+          "startMs": 1270,
+          "endMs": 1543
+        },
+        {
+          "text": "week:",
+          "startMs": 1543,
+          "endMs": 1816
+        },
+        {
+          "text": "every",
+          "startMs": 1952,
+          "endMs": 2270
+        },
+        {
+          "text": "US",
+          "startMs": 2270,
+          "endMs": 2452
+        },
+        {
+          "text": "match",
+          "startMs": 2452,
+          "endMs": 2770
+        },
+        {
+          "text": "of",
+          "startMs": 2770,
+          "endMs": 2952
+        },
+        {
+          "text": "twenty",
+          "startMs": 2952,
+          "endMs": 3316
+        },
+        {
+          "text": "thirty",
+          "startMs": 3316,
+          "endMs": 3680
+        },
+        {
+          "text": "and",
+          "startMs": 3680,
+          "endMs": 3907
+        },
+        {
+          "text": "twenty",
+          "startMs": 3907,
+          "endMs": 4271
+        },
+        {
+          "text": "thirty-four.",
+          "startMs": 4271,
+          "endMs": 4862
+        }
+      ],
+      "durationMs": 5122
+    },
+    {
+      "type": "doc",
+      "narration": "All one hundred and four games, in English and Spanish, only on Netflix.",
+      "emphasis": [
+        "hundred",
+        "Netflix."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/netflix-world-cup-deal/media/swiss-match.mp4",
+            "text": "104 GAMES"
+          },
+          {
+            "kind": "video",
+            "src": "videos/netflix-world-cup-deal/media/angel-cdmx-3.mp4",
+            "start": 1,
+            "on": "English"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/netflix-los-angeles-office-jpg.jpg",
+            "focus": "40% 45%",
+            "move": "in",
+            "on": "only"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|All one hundred and four games, in English and Spanish, only on Netflix.",
+      "audio": "videos/netflix-world-cup-deal/scene-03.mp3",
+      "words": [
+        {
+          "text": "All",
+          "startMs": 47,
+          "endMs": 265
+        },
+        {
+          "text": "one",
+          "startMs": 265,
+          "endMs": 484
+        },
+        {
+          "text": "hundred",
+          "startMs": 484,
+          "endMs": 877
+        },
+        {
+          "text": "and",
+          "startMs": 877,
+          "endMs": 1095
+        },
+        {
+          "text": "four",
+          "startMs": 1095,
+          "endMs": 1357
+        },
+        {
+          "text": "games,",
+          "startMs": 1357,
+          "endMs": 1663
+        },
+        {
+          "text": "in",
+          "startMs": 1794,
+          "endMs": 1969
+        },
+        {
+          "text": "English",
+          "startMs": 1969,
+          "endMs": 2362
+        },
+        {
+          "text": "and",
+          "startMs": 2362,
+          "endMs": 2580
+        },
+        {
+          "text": "Spanish,",
+          "startMs": 2580,
+          "endMs": 2973
+        },
+        {
+          "text": "only",
+          "startMs": 3104,
+          "endMs": 3366
+        },
+        {
+          "text": "on",
+          "startMs": 3366,
+          "endMs": 3541
+        },
+        {
+          "text": "Netflix.",
+          "startMs": 3541,
+          "endMs": 3934
+        }
+      ],
+      "durationMs": 4194
+    },
+    {
+      "type": "doc",
+      "narration": "Every plan gets them, even the cheapest one.",
+      "emphasis": [
+        "Every",
+        "cheapest"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/netflix-ad-station.jpg",
+            "focus": "60% 30%",
+            "move": "in"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/tudum-1.jpg",
+            "focus": "57% 40%",
+            "move": "right",
+            "on": "cheapest",
+            "text": "EVERY PLAN"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Every plan gets them, even the cheapest one.",
+      "audio": "videos/netflix-world-cup-deal/scene-04.mp3",
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 36,
+          "endMs": 309
+        },
+        {
+          "text": "plan",
+          "startMs": 309,
+          "endMs": 543
+        },
+        {
+          "text": "gets",
+          "startMs": 543,
+          "endMs": 776
+        },
+        {
+          "text": "them,",
+          "startMs": 776,
+          "endMs": 1010
+        },
+        {
+          "text": "even",
+          "startMs": 1127,
+          "endMs": 1361
+        },
+        {
+          "text": "the",
+          "startMs": 1361,
+          "endMs": 1556
+        },
+        {
+          "text": "cheapest",
+          "startMs": 1556,
+          "endMs": 1945
+        },
+        {
+          "text": "one.",
+          "startMs": 1945,
+          "endMs": 2140
+        }
+      ],
+      "durationMs": 2400
+    },
+    {
+      "type": "doc",
+      "narration": "Fox, which aired this summer's World Cup, lost the bidding.",
+      "emphasis": [
+        "Fox,",
+        "lost"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/metlife-exterior.jpg",
+            "focus": "45% 50%",
+            "move": "left"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/final-spain-trophy.jpg",
+            "focus": "50% 40%",
+            "move": "in",
+            "on": "summer's"
+          },
+          {
+            "kind": "video",
+            "src": "videos/netflix-world-cup-deal/media/wh-task-force.mp4",
+            "start": 10,
+            "on": "lost",
+            "text": "FOX LOST"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Fox, which aired this summer's World Cup, lost the bidding.",
+      "audio": "videos/netflix-world-cup-deal/scene-05.mp3",
+      "words": [
+        {
+          "text": "Fox,",
+          "startMs": 105,
+          "endMs": 286
+        },
+        {
+          "text": "which",
+          "startMs": 394,
+          "endMs": 648
+        },
+        {
+          "text": "aired",
+          "startMs": 648,
+          "endMs": 901
+        },
+        {
+          "text": "this",
+          "startMs": 901,
+          "endMs": 1118
+        },
+        {
+          "text": "summer's",
+          "startMs": 1118,
+          "endMs": 1480
+        },
+        {
+          "text": "World",
+          "startMs": 1480,
+          "endMs": 1733
+        },
+        {
+          "text": "Cup,",
+          "startMs": 1733,
+          "endMs": 1914
+        },
+        {
+          "text": "lost",
+          "startMs": 2023,
+          "endMs": 2240
+        },
+        {
+          "text": "the",
+          "startMs": 2240,
+          "endMs": 2421
+        },
+        {
+          "text": "bidding.",
+          "startMs": 2421,
+          "endMs": 2746
+        }
+      ],
+      "durationMs": 3006
+    },
+    {
+      "type": "doc",
+      "narration": "Fox says a paywall makes the World Cup costlier for American fans.",
+      "emphasis": [
+        "paywall",
+        "costlier"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/netflix-world-cup-deal/media/mexico-fans-2.mp4",
+            "start": 1
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/tudum-1.jpg",
+            "focus": "20% 50%",
+            "move": "left",
+            "on": "World",
+            "text": "PAYWALL"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/final-tackle.jpg",
+            "focus": "50% 40%",
+            "move": "in",
+            "on": "American"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Fox says a paywall makes the World Cup costlier for American fans.",
+      "audio": "videos/netflix-world-cup-deal/scene-06.mp3",
+      "words": [
+        {
+          "text": "Fox",
+          "startMs": 84,
+          "endMs": 321
+        },
+        {
+          "text": "says",
+          "startMs": 321,
+          "endMs": 605
+        },
+        {
+          "text": "a",
+          "startMs": 605,
+          "endMs": 747
+        },
+        {
+          "text": "paywall",
+          "startMs": 747,
+          "endMs": 1174
+        },
+        {
+          "text": "makes",
+          "startMs": 1174,
+          "endMs": 1506
+        },
+        {
+          "text": "the",
+          "startMs": 1506,
+          "endMs": 1743
+        },
+        {
+          "text": "World",
+          "startMs": 1743,
+          "endMs": 2074
+        },
+        {
+          "text": "Cup",
+          "startMs": 2074,
+          "endMs": 2311
+        },
+        {
+          "text": "costlier",
+          "startMs": 2311,
+          "endMs": 2785
+        },
+        {
+          "text": "for",
+          "startMs": 2785,
+          "endMs": 3022
+        },
+        {
+          "text": "American",
+          "startMs": 3022,
+          "endMs": 3496
+        },
+        {
+          "text": "fans.",
+          "startMs": 3496,
+          "endMs": 3780
+        }
+      ],
+      "durationMs": 4040
+    },
+    {
+      "type": "doc",
+      "narration": "FIFA's president, Gianni Infantino, called it a landmark agreement.",
+      "emphasis": [
+        "Infantino,",
+        "landmark"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/infantino-final.jpg",
+            "focus": "50% 30%",
+            "move": "in"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/wh-final-photo-1.jpg",
+            "focus": "45% 60%",
+            "move": "in",
+            "on": "landmark",
+            "text": "LANDMARK DEAL",
+            "sub": "FIFA's Gianni Infantino"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|FIFA's president, Gianni Infantino, called it a landmark agreement.",
+      "audio": "videos/netflix-world-cup-deal/scene-07.mp3",
+      "words": [
+        {
+          "text": "FIFA's",
+          "startMs": 82,
+          "endMs": 446
+        },
+        {
+          "text": "president,",
+          "startMs": 446,
+          "endMs": 948
+        },
+        {
+          "text": "Gianni",
+          "startMs": 1085,
+          "endMs": 1449
+        },
+        {
+          "text": "Infantino,",
+          "startMs": 1449,
+          "endMs": 1951
+        },
+        {
+          "text": "called",
+          "startMs": 2088,
+          "endMs": 2453
+        },
+        {
+          "text": "it",
+          "startMs": 2453,
+          "endMs": 2635
+        },
+        {
+          "text": "a",
+          "startMs": 2635,
+          "endMs": 2772
+        },
+        {
+          "text": "landmark",
+          "startMs": 2772,
+          "endMs": 3228
+        },
+        {
+          "text": "agreement.",
+          "startMs": 3228,
+          "endMs": 3729
+        }
+      ],
+      "durationMs": 3989
+    },
+    {
+      "type": "doc",
+      "narration": "But Netflix has stumbled live before.",
+      "emphasis": [
+        "stumbled"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/sunnyvale-netflix-jpg.jpg",
+            "focus": "50% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/tyson-paul-billboard.jpg",
+            "focus": "50% 30%",
+            "move": "out",
+            "on": "live"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But Netflix has stumbled live before.",
+      "audio": "videos/netflix-world-cup-deal/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 37,
+          "endMs": 225
+        },
+        {
+          "text": "Netflix",
+          "startMs": 225,
+          "endMs": 564
+        },
+        {
+          "text": "has",
+          "startMs": 564,
+          "endMs": 752
+        },
+        {
+          "text": "stumbled",
+          "startMs": 752,
+          "endMs": 1129
+        },
+        {
+          "text": "live",
+          "startMs": 1129,
+          "endMs": 1355
+        },
+        {
+          "text": "before.",
+          "startMs": 1355,
+          "endMs": 1656
+        }
+      ],
+      "durationMs": 1916
+    },
+    {
+      "type": "doc",
+      "narration": "Jake Paul versus Mike Tyson peaked at sixty-five million streams at once.",
+      "emphasis": [
+        "Tyson",
+        "sixty-five"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/jake-paul.jpg",
+            "focus": "50% 30%",
+            "move": "in"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/mike-tyson.jpg",
+            "focus": "50% 30%",
+            "move": "in",
+            "on": "Mike"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/paul-tyson-card.png",
+            "fit": "contain",
+            "move": "in",
+            "on": "sixty-five",
+            "text": "65 MILLION",
+            "sub": "streams at once"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Jake Paul versus Mike Tyson peaked at sixty-five million streams at once.",
+      "audio": "videos/netflix-world-cup-deal/scene-09.mp3",
+      "words": [
+        {
+          "text": "Jake",
+          "startMs": 23,
+          "endMs": 317
+        },
+        {
+          "text": "Paul",
+          "startMs": 317,
+          "endMs": 610
+        },
+        {
+          "text": "versus",
+          "startMs": 610,
+          "endMs": 1002
+        },
+        {
+          "text": "Mike",
+          "startMs": 1002,
+          "endMs": 1296
+        },
+        {
+          "text": "Tyson",
+          "startMs": 1296,
+          "endMs": 1639
+        },
+        {
+          "text": "peaked",
+          "startMs": 1639,
+          "endMs": 2031
+        },
+        {
+          "text": "at",
+          "startMs": 2031,
+          "endMs": 2227
+        },
+        {
+          "text": "sixty-five",
+          "startMs": 2227,
+          "endMs": 2814
+        },
+        {
+          "text": "million",
+          "startMs": 2814,
+          "endMs": 3255
+        },
+        {
+          "text": "streams",
+          "startMs": 3255,
+          "endMs": 3696
+        },
+        {
+          "text": "at",
+          "startMs": 3696,
+          "endMs": 3892
+        },
+        {
+          "text": "once.",
+          "startMs": 3892,
+          "endMs": 4185
+        }
+      ],
+      "durationMs": 4445
+    },
+    {
+      "type": "doc",
+      "narration": "Streams froze and buffered, and tens of thousands reported outages.",
+      "emphasis": [
+        "froze",
+        "outages."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/101-albright-way-jpg.jpg",
+            "focus": "20% 60%",
+            "move": "in",
+            "text": "BUFFERING"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/tyson-paul-billboard.jpg",
+            "focus": "50% 60%",
+            "move": "in",
+            "on": "tens"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Streams froze and buffered, and tens of thousands reported outages.",
+      "audio": "videos/netflix-world-cup-deal/scene-10.mp3",
+      "words": [
+        {
+          "text": "Streams",
+          "startMs": 37,
+          "endMs": 449
+        },
+        {
+          "text": "froze",
+          "startMs": 449,
+          "endMs": 769
+        },
+        {
+          "text": "and",
+          "startMs": 769,
+          "endMs": 997
+        },
+        {
+          "text": "buffered,",
+          "startMs": 997,
+          "endMs": 1454
+        },
+        {
+          "text": "and",
+          "startMs": 1591,
+          "endMs": 1820
+        },
+        {
+          "text": "tens",
+          "startMs": 1820,
+          "endMs": 2094
+        },
+        {
+          "text": "of",
+          "startMs": 2094,
+          "endMs": 2277
+        },
+        {
+          "text": "thousands",
+          "startMs": 2277,
+          "endMs": 2780
+        },
+        {
+          "text": "reported",
+          "startMs": 2780,
+          "endMs": 3237
+        },
+        {
+          "text": "outages.",
+          "startMs": 3237,
+          "endMs": 3648
+        }
+      ],
+      "durationMs": 3908
+    },
+    {
+      "type": "doc",
+      "narration": "Now it must stream every match of two World Cups without a freeze.",
+      "emphasis": [
+        "every",
+        "freeze."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/final-action.jpg",
+            "focus": "50% 40%",
+            "move": "in"
+          },
+          {
+            "kind": "video",
+            "src": "videos/netflix-world-cup-deal/media/final-stadium.mp4",
+            "start": 12,
+            "on": "two"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/final-ferran-goal.jpg",
+            "focus": "50% 40%",
+            "move": "in",
+            "on": "without"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Now it must stream every match of two World Cups without a freeze.",
+      "audio": "videos/netflix-world-cup-deal/scene-11.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 60,
+          "endMs": 252
+        },
+        {
+          "text": "it",
+          "startMs": 252,
+          "endMs": 405
+        },
+        {
+          "text": "must",
+          "startMs": 405,
+          "endMs": 635
+        },
+        {
+          "text": "stream",
+          "startMs": 635,
+          "endMs": 942
+        },
+        {
+          "text": "every",
+          "startMs": 942,
+          "endMs": 1210
+        },
+        {
+          "text": "match",
+          "startMs": 1210,
+          "endMs": 1478
+        },
+        {
+          "text": "of",
+          "startMs": 1478,
+          "endMs": 1632
+        },
+        {
+          "text": "two",
+          "startMs": 1632,
+          "endMs": 1823
+        },
+        {
+          "text": "World",
+          "startMs": 1823,
+          "endMs": 2092
+        },
+        {
+          "text": "Cups",
+          "startMs": 2092,
+          "endMs": 2322
+        },
+        {
+          "text": "without",
+          "startMs": 2322,
+          "endMs": 2667
+        },
+        {
+          "text": "a",
+          "startMs": 2667,
+          "endMs": 2782
+        },
+        {
+          "text": "freeze.",
+          "startMs": 2782,
+          "endMs": 3089
+        }
+      ],
+      "durationMs": 3349
+    },
+    {
+      "type": "doc",
+      "narration": "Its other promise: free watch parties at tens of thousands of bars and venues.",
+      "emphasis": [
+        "free",
+        "bars"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/netflix-world-cup-deal/media/stockholm-bar.mp4",
+            "start": 9,
+            "text": "FREE IN BARS"
+          },
+          {
+            "kind": "video",
+            "src": "videos/netflix-world-cup-deal/media/mexico-fans.mp4",
+            "start": 2,
+            "on": "tens"
+          },
+          {
+            "kind": "video",
+            "src": "videos/netflix-world-cup-deal/media/stockholm-bar.mp4",
+            "start": 15,
+            "on": "venues."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Its other promise: free watch parties at tens of thousands of bars and venues.",
+      "audio": "videos/netflix-world-cup-deal/scene-12.mp3",
+      "words": [
+        {
+          "text": "Its",
+          "startMs": 39,
+          "endMs": 262
+        },
+        {
+          "text": "other",
+          "startMs": 262,
+          "endMs": 574
+        },
+        {
+          "text": "promise:",
+          "startMs": 574,
+          "endMs": 975
+        },
+        {
+          "text": "free",
+          "startMs": 1108,
+          "endMs": 1376
+        },
+        {
+          "text": "watch",
+          "startMs": 1376,
+          "endMs": 1688
+        },
+        {
+          "text": "parties",
+          "startMs": 1688,
+          "endMs": 2089
+        },
+        {
+          "text": "at",
+          "startMs": 2089,
+          "endMs": 2267
+        },
+        {
+          "text": "tens",
+          "startMs": 2267,
+          "endMs": 2534
+        },
+        {
+          "text": "of",
+          "startMs": 2534,
+          "endMs": 2712
+        },
+        {
+          "text": "thousands",
+          "startMs": 2712,
+          "endMs": 3203
+        },
+        {
+          "text": "of",
+          "startMs": 3203,
+          "endMs": 3381
+        },
+        {
+          "text": "bars",
+          "startMs": 3381,
+          "endMs": 3648
+        },
+        {
+          "text": "and",
+          "startMs": 3648,
+          "endMs": 3871
+        },
+        {
+          "text": "venues.",
+          "startMs": 3871,
+          "endMs": 4227
+        }
+      ],
+      "durationMs": 4487
+    },
+    {
+      "type": "doc",
+      "narration": "Netflix's content chief, Peter Rice, promises every match, in one place.",
+      "emphasis": [
+        "Rice,",
+        "every"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/netflix-los-angeles-office-jpg.jpg",
+            "focus": "30% 50%",
+            "move": "right"
+          },
+          {
+            "kind": "video",
+            "src": "videos/netflix-world-cup-deal/media/angel-cdmx.mp4",
+            "start": 2,
+            "on": "every",
+            "text": "ONE PLACE",
+            "sub": "Peter Rice, Netflix"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Netflix's content chief, Peter Rice, promises every match, in one place.",
+      "audio": "videos/netflix-world-cup-deal/scene-13.mp3",
+      "words": [
+        {
+          "text": "Netflix's",
+          "startMs": 38,
+          "endMs": 554
+        },
+        {
+          "text": "content",
+          "startMs": 554,
+          "endMs": 976
+        },
+        {
+          "text": "chief,",
+          "startMs": 976,
+          "endMs": 1304
+        },
+        {
+          "text": "Peter",
+          "startMs": 1445,
+          "endMs": 1774
+        },
+        {
+          "text": "Rice,",
+          "startMs": 1774,
+          "endMs": 2055
+        },
+        {
+          "text": "promises",
+          "startMs": 2196,
+          "endMs": 2665
+        },
+        {
+          "text": "every",
+          "startMs": 2665,
+          "endMs": 2994
+        },
+        {
+          "text": "match,",
+          "startMs": 2994,
+          "endMs": 3322
+        },
+        {
+          "text": "in",
+          "startMs": 3463,
+          "endMs": 3651
+        },
+        {
+          "text": "one",
+          "startMs": 3651,
+          "endMs": 3885
+        },
+        {
+          "text": "place.",
+          "startMs": 3885,
+          "endMs": 4214
+        }
+      ],
+      "durationMs": 4474
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you subscribe, now that",
+      "emphasis": [
+        "yes",
+        "no:"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/netflix-world-cup-deal/media/angel-cdmx-2.mp4",
+            "start": 1,
+            "text": "WOULD YOU PAY?",
+            "sub": "comment yes or no"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/netflix-world-cup-deal/media/tudum-2.jpg",
+            "focus": "50% 50%",
+            "move": "in",
+            "on": "now"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you subscribe, now that",
+      "audio": "videos/netflix-world-cup-deal/scene-14.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 26,
+          "endMs": 387
+        },
+        {
+          "text": "yes",
+          "startMs": 387,
+          "endMs": 588
+        },
+        {
+          "text": "or",
+          "startMs": 588,
+          "endMs": 748
+        },
+        {
+          "text": "no:",
+          "startMs": 748,
+          "endMs": 909
+        },
+        {
+          "text": "would",
+          "startMs": 1029,
+          "endMs": 1310
+        },
+        {
+          "text": "you",
+          "startMs": 1310,
+          "endMs": 1511
+        },
+        {
+          "text": "subscribe,",
+          "startMs": 1511,
+          "endMs": 1953
+        },
+        {
+          "text": "now",
+          "startMs": 2073,
+          "endMs": 2274
+        },
+        {
+          "text": "that",
+          "startMs": 2274,
+          "endMs": 2515
+        }
+      ],
+      "durationMs": 2555
+    }
+  ]
+}
