@@ -64,8 +64,8 @@ def channel() -> dict:
 
 def upload_short(video: Path, title: str, description: str, tags: list[str],
                  publish_at: dt.datetime | None = None, private: bool = False,
-                 thumbnail: Path | None = None) -> str:
-    """Upload a Short. With `publish_at` it stays private until then and YouTube makes it public by
+                 thumbnail: Path | None = None, short: bool = True) -> str:
+    """Upload a Short (or, with short=False, a normal long video). With `publish_at` it stays private until then and YouTube makes it public by
     itself. Returns the video's link."""
     status: dict = {"selfDeclaredMadeForKids": False, "embeddable": True}
     if publish_at:
@@ -104,7 +104,7 @@ def upload_short(video: Path, title: str, description: str, tags: list[str],
         problem = set_thumbnail(video_id, thumbnail)
         if problem:
             print(f"  YouTube kept its own thumbnail ({problem})")
-    return f"https://www.youtube.com/shorts/{video_id}"
+    return f"https://www.youtube.com/shorts/{video_id}" if short else f"https://www.youtube.com/watch?v={video_id}"
 
 
 THUMB_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"

@@ -1,0 +1,222 @@
+# How to write a long story video (for agy and Claude)
+
+Read `docs/longform-style.md` first: it is the style to match (studied from Crayon Capital). This file is the
+format. A finished story is two things in `public/stories/<slug>/`:
+- `story.json`: the script, the cast and the shots;
+- `bg/*.svg`: the background drawings.
+
+`python tools/story.py voice <slug>` checks it, voices it and prints the length.
+`python tools/story.py still <slug> <second>` renders one frame as a PNG to look at.
+`python tools/story.py render <slug>` makes the video.
+
+## The script (most important)
+
+- **8-10 minutes for now**, about 150 words a minute: **1,200-1,500 spoken words**.
+- **Facts:** only from sources you read (search the web). Keep the numbers and years exact. Never invent a
+  quote and put it in a real person's mouth as if they said it.
+  - Dialogue scenes may dramatise a real moment ("Jensen pitches the idea"), but the facts inside them must be
+    true.
+  - Famous real quotes go in as quotes.
+  - List your sources in `story.json` under `"sources"`.
+- **Structure:**
+  1. **Cold open (20-30 s):** "This [humble description] built a $[X] empire from [a humble place]..." with
+     the most shocking number, what it took over, and the threat that came next.
+  2. **The start:** "[Place], [year]." Then the person's childhood or origin as scenes.
+  3. **5-7 chapters.** Each is one gamble, crisis or turning point and opens with a `card` shot.
+  4. **A mid-video beat around minute 4:** a short, joking "subscribe" moment inside the story, one line.
+  5. **The ending:** today's number, a callback to the opening detail, the person's real famous quote,
+     then "This isn't the end of the story." Last shot: a `card` with the TechWhyz sign-off.
+- **Tone:** a warm storyteller with dry humour every 20-30 seconds.
+  - Understatement and sarcasm ("a level of obsession that was, frankly, a little alarming").
+  - Short punches on big beats ("Two years. Every dollar.").
+  - Write everything fresh. Never copy lines from the example videos.
+- **About 40% dialogue:** the real people talk in short, natural lines (3-15 words) with funny reactions from
+  the others.
+- **Write numbers as words** for the voice: "nineteen ninety three", "five trillion dollars".
+
+## story.json
+
+```json
+{
+  "title": "How Nvidia Went From a Denny's Booth to $5 Trillion",
+  "narrator": "am_michael",
+  "sources": ["https://...", "https://..."],
+  "cast": {
+    "jensen": {"name": "Jensen Huang", "voice": "am_fenrir",
+               "look": {"hair": "side", "glasses": true, "outfit": "leather", "skin": "#efcfa6"}}
+  },
+  "shots": [ ... ]
+}
+```
+
+**Voices:**
+- The best voices are the Microsoft neural ones (free, online). Use them for the narrator and every character:
+  - US male: `en-US-BrianMultilingualNeural en-US-AndrewNeural en-US-GuyNeural en-US-RogerNeural
+    en-US-ChristopherNeural en-US-EricNeural en-US-SteffanNeural`
+  - other male: `en-GB-OliverNeural en-AU-WilliamMultilingualNeural en-IE-ConnorNeural en-CA-LiamNeural`
+  - Add `|-4Hz` or `|+6Hz` after a name to shift its pitch, e.g. for an old man or a kid.
+- Kokoro voices run locally (a fallback):
+  - US male: `am_michael am_fenrir am_onyx am_adam am_echo am_eric am_liam am_puck`
+  - UK male: `bm_george bm_lewis bm_daniel bm_fable`
+  - US female: `af_heart af_bella af_nicole af_sarah af_sky af_nova af_alloy af_aoede af_jessica af_kore af_river`
+  - UK female: `bf_emma bf_isabella bf_alice bf_lily`
+- Give each person a different voice from the narrator's.
+
+**Character looks (`look`):**
+- `skin`: a colour.
+- `hair`: `none short side curly bald long bun swoop spiky buzz`, with `hairColor`.
+- `glasses`: true/false.
+- `beard`: `none stubble full moustache`, with `beardColor`.
+- `outfit`: `shirt suit leather hoodie apron dress turtleneck lab`, with `color` (and `tie` for suit).
+- `hat`: `none cap hardhat grad`, with `hatColor`.
+- `height`: 1 for adults, 0.7 for children.
+- `width`: 0.9-1.2.
+- Make each real person recognisable by one or two features. A shot can override the look, for example a
+  child version.
+
+**Shots.** Each shot has `lines`, a list of `{"who": "narrator" | <cast id>, "text": "..."}`. A line can
+also carry `"set": {"<cast id>": {"pose": ..., "face": ..., "stress": true, "look2": -1, "x": 900}}` to change
+a character from that line on (`x` makes them walk there).
+- Poses: `idle point wave shrug think cross hold hips up facepalm present`.
+- Faces: `neutral happy worried angry shock smug sad determined`.
+- **Actions** (`"action"`, looping): `eat drink wash type write walk cheer nod phone clap count`.
+- **Props** (`"prop"`, in the hands): `burger plate mug phone paper money fries chip pen trophy`.
+  - Eating holds a burger to the mouth with bites and chewing.
+  - Washing scrubs a plate with soap bubbles.
+  - Walking moves the legs. Use it together with `"x"` to walk somewhere.
+  - Set `"action": "none"` when someone starts talking with their hands (pointing, shrugging).
+
+1. **`scene`**: `"bg": "<name>"` (file `bg/<name>.svg`) and an optional `"overlay": "<name>"` drawn in front
+   of the characters (a table, a counter, a car door).
+   - `"chars"`: `[{"id", "x", "y", "scale", "flip", "sit", "back", "pose", "face"}]`. Feet sit at (x, y) on the
+     1920x1080 stage, usually y = 900-980, and `scale` 1 means about 470 px tall.
+   - `flip: true` makes a character face left (use it for the person on the right in a conversation).
+   - The camera cuts by itself on every line: a close-up on whoever speaks, wide or medium for the narrator.
+   - Keep 1-4 lines per scene shot, then start a new shot (a new place, or the same place with a different
+     background or overlay), so the picture changes every 3-8 seconds.
+2. **`card`**: `"text"` in white handwriting on black. Use it for chapter titles and 1-3 punchline fragments
+   per chapter. Lines are optional (the narrator can read it).
+3. **`number`**: `"label"`, `"value"` (a number), `"prefix"` ("$") and `"suffix"`, plus an optional `"sub"`.
+   The number counts up on dark green. Use it for every big money moment.
+4. **`headline`**: `"paper"`, `"date"`, `"text"`, `"sub"`. A newspaper front page.
+- **Room sounds only where the place's sound is part of the moment:** `"amb": "kitchen | crowd | street | lab"`.
+  Examples: the dish-washing kitchen, a cheering crowd, a busy street the character walks down. Never put one
+  under people talking at a table or in an office (the owner heard it as road noise in a restaurant). Quiet
+  scenes rely on music plus sound effects on actions (clink, typing, paper).
+- Any shot can add `"sfx": [{"name": "whoosh|impact|pop|paper|typing|riser|glitch|sub|swish1|clink|plate|clang", "line": 0}]`.
+- Aim for **90-140 shots** in 9 minutes. Scenes should be about 60% of them, then cards, numbers and
+  headlines.
+
+## The quality bar (the owner checks every video against the examples)
+
+- **Show the action the sentence describes, never people just standing.**
+  - "He washed dishes at Denny's": the boy at a sink in a restaurant kitchen, scrubbing a plate, with
+    kitchen sounds.
+  - "They planned it over burgers": all three sitting together in one booth, eating, then talking.
+  - Pick the action and prop for every character in every scene.
+- **Sound fills every second:** music underneath, sound effects on actions (plates, clinks, paper, impacts),
+  and a room sound only where it belongs (see above). There is never dead air.
+- **Voices:** the narrator is deep, warm and unhurried like the examples (about 100 Hz, about 155 words a
+  minute): `"narrator": "en-US-BrianMultilingualNeural|-25Hz"`. Characters are pitched down slightly too
+  (`|-10Hz`), except kids.
+- **Look:** like the examples: muted colours (greys, blue-greys, wood browns; the renderer mutes the drawings),
+  big round heads on egg-shaped bodies, thick dark outlines, rooms seen from a corner with real furniture.
+- **Every place is its own detailed drawing,** with an overlay when people sit or stand behind something
+  (a table, a sink, a desk, a counter). Put the overlay's top edge low enough that hands and props stay
+  visible.
+- **New pictures every 3-8 seconds.**
+
+## Background drawings (bg/<name>.svg)
+
+**The file:**
+- It holds the *inner* markup of a 1920x1080 SVG: no `<svg>` tag, just shapes, starting with `<defs>` if
+  needed.
+- Give `defs` ids a unique prefix per file (`dnWall`, `ofSky`), because all drawings share one page.
+- Look at `public/stories/test-nvidia/bg/kitchen.svg` + `sink.svg`, `dennys.svg` + `dennys_table.svg` and
+  `office.svg` as the standard.
+
+**How it should look:**
+- Flat colours with **thick dark outlines** (`stroke="#2a2622"`, 6-7 px) and soft, muted, real colours.
+- One darker shade side on big shapes (`fill="#000" opacity="0.1"`).
+- **Detailed and specific:** the real place with real labels. A Denny's has a booth and a sign; the Sega
+  office in Tokyo has a Sega logo and a city view; the Stanford arch says Stanford.
+- Leave the **floor band (y 760-1080) and the middle (x 300-1620, y 380-760) clear enough** for characters
+  to stand in front.
+- **Something always moves (SMIL):** a flickering sign, steam, a ticking clock, drifting clouds, a blinking
+  LED, a chart drawing itself (`<animate>`, `<animateTransform>`, `begin` in seconds from the shot start).
+- Text in drawings uses `font-family="Kalam, cursive"`.
+- **Reuse drawings:** one office for many shots is fine. Most stories need 15-25 backgrounds. Make some
+  close-up props (a chip on a desk, an email on a monitor, a contract) as full-frame backgrounds, and some
+  metaphor scenes (a chessboard, a storm, a rocket).
+- **Never draw a real company's logo as an exact copy:** a simple stylised name in our own font is fine.
+
+## Check before you finish
+
+1. `python tools/story.py voice <slug>`: it must print 8-10 minutes and must not fail.
+2. `python tools/story.py still <slug> <s>` at 5-6 moments, including two dialogue moments, and look at the
+   PNGs. Check that:
+   - text is not cut off;
+   - characters are not hidden behind the drawing;
+   - nothing is empty.
+
+## Humour and irony in the dialogue (every video)
+
+- Every character exchange has a joke or an irony, built from the real facts: the guard who breaks the
+  building, the recovery keys stored on the crashed server, the apology gift card blocked by fraud protection.
+- Shapes that work: the deadpan one-word answer ("And the server?" "Blue."), the "So the thing that... is
+  the thing that..." paradox, the overconfident line before the disaster ("What's the worst that could
+  happen?"), and a callback near the end that pays off an early line.
+- Jokes stay inside the facts: they never invent quotes for real people beyond their known stance.
+- About one funny line every 20-30 seconds; the narrator stays simple and warm, the characters carry the jokes.
+
+## Characters never stand still
+
+The renderer animates this automatically (src/story/Character.tsx): breathing, blinks and double blinks,
+weight shifts, upper-body lean, head tilts, glances, listener nods and hand beats on words while talking.
+Still give each line a `set` with a new pose or face, and give listeners an action (eat, type, nod) when
+the scene has one.
+
+## Character-driven storytelling (the approved standard, 2026-12-19)
+
+The approved reference is `public/stories/crowdstrike-outage` (read its story.json before writing). The
+story is told **through characters, not by the narrator**:
+- **Follow 2-3 characters through the whole video**: an everyday person who lives through the event (Sam,
+  the IT guy woken at 1 a.m.; Maya, stuck at the airport), the real person at the centre (George Kurtz),
+  and, when the topic is technical, a personified thing that acts out how it works (the guard in the basement).
+  Everyday people are invented and named; real people are drawn as our own cartoons.
+- **Scenes are conversations**: most shots have two characters talking to each other, 3-6 short lines, each
+  line with its own `set` (pose and face). The narrator only links scenes, gives dates and numbers, and
+  explains in one or two sentences what the characters are about to show.
+- **The technical explanation is acted out** (the guard counting boxes, finding box twenty one missing).
+- **Every exchange has a joke or irony from the real facts** (see "Humour and irony" above).
+- **Come back to the opening at the end**: the last scene mirrors the first (Sam's phone rings at 1 a.m. again).
+- 45-60 shots, 900-1,300 words, 6-9 minutes. Background drawings are new for each story, plus at least
+  one home or everyday place for the main character.
+
+## Packaging (every long video)
+
+In story.json:
+- `"title"`: at most 70 characters, the searched name first ("The CrowdStrike Outage Explained Like You're 5").
+- `"caption"`: the hook line; 1-2 sentences with the key facts and names; a question for the comments;
+  then 4-6 hashtags (specific names first, then the topic, then #technews #explained).
+- `"thumbnail"`: `{"at": <second of a frame with the main character big>, "top": "<2-3 words>",
+  "bottom": "<2-4 words>"}`.
+- Chapter cards: `"text": "Chapter One", "sub": "<name>"`, or `"chapter": "<name>"` on any other card.
+- `"sources"`: every link you used.
+
+Then `python tools/story.py package <slug>` writes the YouTube description (with chapters and sources)
+and the thumbnail `output/stories/<slug>.jpg`. Open the thumbnail and check it.
+
+## Making one long video (the weekly PC job, tools/pc_story.ps1)
+
+1. Choose a story people are curious about right now that has people, money and a twist (a famous outage,
+   a company's rise or fall, a big launch, a hack). Check `public/stories/*/story.json` titles so a story
+   is never repeated, and read `data/stats.json` for what holds viewers.
+2. Read at least three sources (WebSearch, WebFetch). Only facts from them.
+3. Pick a slug (lowercase-hyphenated, at most 40 characters). Write `public/stories/<slug>/story.json` and
+   the `bg/*.svg` drawings, following this file and the CrowdStrike reference.
+4. `python tools/story.py voice <slug>`, then stills of 6-8 moments (`still`), open them and fix anything
+   cut off, overlapping, empty or unreadable. Then `python tools/story.py render <slug>` (in the foreground).
+5. `python tools/story.py package <slug>`, open the thumbnail.
+6. Write `output/last_story.json` as `{"slug": "<slug>", "title": "<title>"}`. Do not commit, push or send
+   anything: the job does that, and the owner approves it in Telegram before it is posted.

@@ -1,0 +1,18 @@
+<rect width="1920" height="1080" fill="#cfe0d6"/>
+<rect y="560" width="1920" height="40" fill="#a9c2b4" stroke="#2a2622" stroke-width="5"/>
+<rect y="880" width="1920" height="200" fill="#b5bbb8" stroke="#2a2622" stroke-width="6"/>
+<!-- whiteboard -->
+<rect x="140" y="140" width="520" height="320" fill="#fbfbf8" stroke="#2a2622" stroke-width="7"/>
+<text x="400" y="230" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="56" fill="#c8372d">SYSTEMS DOWN</text>
+<text x="400" y="320" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="50" fill="#2a2622">use PAPER charts</text>
+<path d="M230 380 h340" stroke="#2a6fb0" stroke-width="6"/>
+<!-- computer on a cart with a blue screen -->
+<g stroke="#2a2622" stroke-width="7"><rect x="1480" y="430" width="300" height="210" rx="10" fill="#2b2e35"/><rect x="1500" y="450" width="260" height="170" fill="#1867c0"/>
+<rect x="1590" y="640" width="80" height="150" fill="#9ea6ab"/><rect x="1500" y="790" width="260" height="30" fill="#9ea6ab"/><circle cx="1530" cy="850" r="22" fill="#2a2622"/><circle cx="1730" cy="850" r="22" fill="#2a2622"/></g>
+<text x="1630" y="545" text-anchor="middle" font-family="Arial" font-size="80" fill="#fff">:(</text>
+<!-- heart monitor still beeping -->
+<g transform="translate(1100 180)"><rect width="260" height="170" rx="10" fill="#1f2228" stroke="#2a2622" stroke-width="7"/>
+<path d="M20 100 h60 l15 -50 l20 90 l15 -40 h110" fill="none" stroke="#7fd8a0" stroke-width="5"><animate attributeName="stroke-dasharray" values="0 400;400 0" dur="1.2s" repeatCount="indefinite"/></path></g>
+<!-- bed -->
+<g stroke="#2a2622" stroke-width="7"><rect x="760" y="700" width="560" height="60" rx="14" fill="#f4f1ea"/><rect x="760" y="620" width="40" height="230" fill="#9ea6ab"/><rect x="1280" y="660" width="40" height="190" fill="#9ea6ab"/><rect x="800" y="660" width="150" height="50" rx="20" fill="#fbfbf8"/><path d="M950 700 q180 -40 330 0" fill="#9fc4d8"/></g>
+<g stroke="#2a2622" stroke-width="6"><line x1="700" y1="300" x2="700" y2="880"/><rect x="660" y="300" width="60" height="90" rx="14" fill="#dff1f8"/></g>

@@ -1,0 +1,34 @@
+<defs><linearGradient id="brWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34405c"/><stop offset="1" stop-color="#28314a"/></linearGradient>
+<linearGradient id="brSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1630"/><stop offset="1" stop-color="#26355e"/></linearGradient>
+<radialGradient id="brLamp" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffe7a8" stop-opacity="0.55"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient></defs>
+<rect width="1920" height="1080" fill="url(#brWall)"/>
+<!-- floor -->
+<rect y="900" width="1920" height="180" fill="#3a3330"/>
+<line x1="0" y1="900" x2="1920" y2="900" stroke="#2a2622" stroke-width="8"/>
+<g stroke="#2f2926" stroke-width="4"><line x1="0" y1="960" x2="1920" y2="960"/><line x1="0" y1="1030" x2="1920" y2="1030"/></g>
+<!-- window with moon and city -->
+<rect x="1240" y="130" width="520" height="400" rx="8" fill="url(#brSky)" stroke="#2a2622" stroke-width="8"/>
+<circle cx="1660" cy="210" r="42" fill="#f3ecd0"/><circle cx="1678" cy="198" r="38" fill="#16203f"/>
+<g fill="#1d2645"><rect x="1260" y="380" width="110" height="150"/><rect x="1380" y="320" width="90" height="210"/><rect x="1480" y="400" width="140" height="130"/><rect x="1630" y="350" width="110" height="180"/></g>
+<g fill="#f6d77a"><rect x="1290" y="410" width="12" height="16"/><rect x="1400" y="350" width="12" height="16"><animate attributeName="opacity" values="1;0.2;1;1" dur="5s" repeatCount="indefinite"/></rect><rect x="1660" y="380" width="12" height="16"/></g>
+<line x1="1500" y1="130" x2="1500" y2="530" stroke="#2a2622" stroke-width="8"/>
+<path d="M1220 120 Q1250 330 1225 560 L1190 560 L1190 120 Z" fill="#5c6f9a" stroke="#2a2622" stroke-width="6"/>
+<path d="M1780 120 Q1750 330 1775 560 L1810 560 L1810 120 Z" fill="#5c6f9a" stroke="#2a2622" stroke-width="6"/>
+<!-- poster -->
+<rect x="760" y="170" width="200" height="260" rx="6" fill="#c9b27a" stroke="#2a2622" stroke-width="7"/>
+<path d="M800 380 L860 230 L920 380 Z" fill="#7a8fb8" stroke="#2a2622" stroke-width="5"/>
+<!-- bed -->
+<rect x="60" y="560" width="70" height="380" rx="10" fill="#6b4b36" stroke="#2a2622" stroke-width="8"/>
+<rect x="100" y="730" width="560" height="150" rx="16" fill="#e8e3d8" stroke="#2a2622" stroke-width="8"/>
+<path d="M240 720 Q420 680 660 720 L660 860 Q420 880 240 860 Z" fill="#5e7fae" stroke="#2a2622" stroke-width="8"/>
+<rect x="130" y="680" width="150" height="70" rx="30" fill="#f5f2ea" stroke="#2a2622" stroke-width="7"/>
+<rect x="640" y="760" width="40" height="180" rx="8" fill="#6b4b36" stroke="#2a2622" stroke-width="8"/>
+<!-- nightstand, lamp, alarm clock 1:00 -->
+<rect x="1000" y="720" width="190" height="180" rx="8" fill="#7a5640" stroke="#2a2622" stroke-width="8"/>
+<line x1="1010" y1="800" x2="1180" y2="800" stroke="#2a2622" stroke-width="6"/>
+<circle cx="1095" cy="760" r="8" fill="#2a2622"/><circle cx="1095" cy="850" r="8" fill="#2a2622"/>
+<circle cx="1050" cy="600" r="170" fill="url(#brLamp)"><animate attributeName="opacity" values="0.85;1;0.9;1;0.85" dur="4s" repeatCount="indefinite"/></circle>
+<path d="M1010 560 L1090 560 L1110 640 L990 640 Z" fill="#f0d68a" stroke="#2a2622" stroke-width="7"/>
+<rect x="1044" y="640" width="12" height="70" fill="#2a2622"/><rect x="1015" y="706" width="70" height="16" rx="6" fill="#2a2622"/>
+<rect x="1110" y="660" width="70" height="56" rx="8" fill="#2a2622"/>
+<text x="1145" y="698" text-anchor="middle" font-family="monospace" font-size="26" font-weight="700" fill="#ff5a4a">1:00<animate attributeName="opacity" values="1;1;0.3;1" dur="2s" repeatCount="indefinite"/></text>

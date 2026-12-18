@@ -1,0 +1,14 @@
+<rect width="1920" height="1080" fill="#1867c0"/>
+<g fill="#fff" font-family="Segoe UI, Arial, sans-serif">
+<text x="260" y="380" font-size="230">:(</text>
+<text x="260" y="540" font-size="54">Your PC ran into a problem and needs to restart.</text>
+<text x="260" y="610" font-size="54">We're just collecting some error info, and then</text>
+<text x="260" y="680" font-size="54">we'll restart for you.</text>
+<g font-size="54"><text x="260" y="790">0% complete<animate attributeName="opacity" values="1;0;0;0;0" keyTimes="0;0.2;0.4;0.6;1" calcMode="discrete" dur="5s" repeatCount="indefinite"/></text>
+<text x="260" y="790" opacity="0">20% complete<animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;0.2;0.4;0.6;1" calcMode="discrete" dur="5s" repeatCount="indefinite"/></text>
+<text x="260" y="790" opacity="0">60% complete<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.2;0.4;0.6;1" calcMode="discrete" dur="5s" repeatCount="indefinite"/></text>
+<text x="260" y="790" opacity="0">100% complete<animate attributeName="opacity" values="0;0;0;1;1" keyTimes="0;0.2;0.4;0.6;1" calcMode="discrete" dur="5s" repeatCount="indefinite"/></text></g>
+<text x="420" y="900" font-size="30">Stop code: PAGE_FAULT_IN_NONPAGED_AREA</text>
+<text x="420" y="950" font-size="30">What failed: csagent.sys</text>
+</g>
+<rect x="260" y="850" width="120" height="120" fill="#fff"/><g fill="#1867c0"><rect x="272" y="862" width="34" height="34"/><rect x="334" y="862" width="34" height="34"/><rect x="272" y="924" width="34" height="34"/><rect x="320" y="912" width="14" height="14"/><rect x="346" y="936" width="14" height="14"/></g>

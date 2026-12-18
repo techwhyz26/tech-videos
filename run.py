@@ -245,6 +245,9 @@ def cmd_review(_: argparse.Namespace) -> None:
     for tap in taps:
         slug = tap["slug"]
         print(f"{tap['action']}: {slug}")
+        if tap["action"].endswith("_story"):
+            _review_story(tap)
+            continue
         try:
             spec = common.load_spec(slug)
             if spec.get("status") == "published":
@@ -269,6 +272,58 @@ def cmd_review(_: argparse.Namespace) -> None:
             notify.send_message(f"Could not post {slug}: {err}\nTap ✅ again to retry.",
                                 reply_to=tap["message_id"])
     _post_due()
+
+
+STORIES = common.ROOT / "public" / "stories"
+
+
+def _story_release(slug: str, pattern: str) -> Path:
+    """Long videos live on a GitHub release called story-<slug> (made by tools/pc_story.ps1)."""
+    out = common.OUTPUT / "stories"
+    out.mkdir(parents=True, exist_ok=True)
+    f = out / pattern
+    if not f.exists():
+        subprocess.run(["gh", "release", "download", f"story-{slug}", "--pattern", pattern,
+                        "--dir", str(out), "--clobber"], check=True)
+    return f
+
+
+def _review_story(tap: dict) -> None:
+    """A tap on a long video: ✅ uploads it to YouTube as a normal video, ❌ sets it aside."""
+    from pipeline import youtube
+    slug = tap["slug"]
+    path = STORIES / slug / "story.json"
+    try:
+        story = json.loads(path.read_text(encoding="utf-8"))
+        if story.get("status") == "published":
+            notify.acknowledge(tap, "Already posted.")
+            return
+        if tap["action"] == "reject_story":
+            story["status"] = "rejected"
+            path.write_text(json.dumps(story, indent=2, ensure_ascii=False), encoding="utf-8")
+            notify.acknowledge(tap, "Rejected. It won't be posted.")
+            return
+        video = _story_release(slug, f"{slug}.mp4")
+        thumb = _story_release(slug, f"{slug}.jpg")
+        caption = story.get("caption", "")
+        tags = [t.lstrip("#") for t in caption.split() if t.startswith("#")]
+        link = youtube.upload_short(video, youtube.short_title(story["title"]), story.get("description", caption),
+                                    tags, thumbnail=thumb, short=False)
+        story.update(status="published", youtube=link)
+        path.write_text(json.dumps(story, indent=2, ensure_ascii=False), encoding="utf-8")
+        notify.acknowledge(tap, f"✅ Live on YouTube: {link}")
+    except (Exception, SystemExit) as err:  # keep the buttons so you can tap again
+        print(f"  failed: {err}")
+        notify.send_message(f"Could not post {slug}: {err}\nTap ✅ again to retry.", reply_to=tap["message_id"])
+
+
+def cmd_send_story_review(args: argparse.Namespace) -> None:
+    story = json.loads((STORIES / args.slug / "story.json").read_text(encoding="utf-8"))
+    repo = os.environ.get("GITHUB_REPOSITORY") or common.config().get("automation", {}).get("repo", "techwhyz26/tech-videos")
+    link = f"https://github.com/{repo}/releases/download/story-{args.slug}/{args.slug}.mp4"
+    notify.send_story_review(story, args.slug, link, _story_release(args.slug, f"{args.slug}.jpg"),
+                             story.get("minutes", 0))
+    print("Sent to Telegram for review.")
 
 
 def _post_due() -> None:
@@ -386,6 +441,9 @@ def main() -> None:
     send = sub.add_parser("send-review", help="send a rendered video to Telegram for review")
     send.add_argument("slug")
     send.set_defaults(fn=cmd_send_review)
+    ssend = sub.add_parser("send-story-review", help="send a long video (public/stories) to Telegram for review")
+    ssend.add_argument("slug")
+    ssend.set_defaults(fn=cmd_send_story_review)
     kit = sub.add_parser("youtube-kit", help="send the YouTube upload kit of a video to Telegram")
     kit.add_argument("slug")
     kit.set_defaults(fn=cmd_youtube_kit)

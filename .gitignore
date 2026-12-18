@@ -7,3 +7,6 @@ data/topics.json
 .env
 public/videos/*/media/
 models/
+
+public/stories/*/audio/
+public/stories/*/render.json

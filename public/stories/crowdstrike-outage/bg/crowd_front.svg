@@ -1,0 +1,6 @@
+<g stroke="#2a2622" stroke-width="6">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="1.4s" repeatCount="indefinite"/>
+<circle cx="140" cy="1070" r="72" fill="#3b2e26"/><circle cx="560" cy="1078" r="74" fill="#c9b18a"/><circle cx="1380" cy="1072" r="72" fill="#2b2420"/></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="1.1s" begin="0.4s" repeatCount="indefinite"/>
+<circle cx="340" cy="1085" r="66" fill="#6b5644"/><circle cx="1180" cy="1088" r="68" fill="#8a7564"/><circle cx="1790" cy="1075" r="70" fill="#3b2e26"/></g>
+</g>

@@ -1,0 +1,16 @@
+<g stroke="#2a2622" stroke-width="7" stroke-linejoin="round">
+  <rect x="1040" y="590" width="400" height="250" rx="12" fill="#2b2e35"/>
+  <rect x="1062" y="612" width="356" height="196" fill="#16213a"/>
+  <rect x="1215" y="838" width="50" height="22" fill="#4a4e57"/>
+  <rect x="420" y="855" width="1160" height="40" fill="#a57a52"/>
+  <rect x="440" y="895" width="1120" height="200" fill="#8c6340"/>
+  <rect x="1140" y="828" width="220" height="24" rx="6" fill="#3a3d45"/>
+</g>
+<g font-family="monospace" font-size="20" fill="#7fd8a0">
+  <text x="1080" y="650">$ build channel_291</text>
+  <text x="1080" y="680">tests ........ OK</text>
+  <text x="1080" y="710">validator .... OK</text>
+  <text x="1080" y="760" fill="#ffd36b" font-size="30" font-weight="700">DEPLOYED<animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/></text>
+</g>
+<g stroke="#2a2622" stroke-width="5"><rect x="560" y="800" width="60" height="60" rx="8" fill="#f4f1ea"/><path d="M620 815 q22 0 22 18 q0 18 -22 18" fill="none"/></g>
+<g stroke="#fff" stroke-width="5" fill="none" opacity="0.5" stroke-linecap="round"><path d="M590 790 q-10 -18 0 -36 q10 -18 0 -36"><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="2.6s" repeatCount="indefinite"/></path></g>

@@ -1,0 +1,18 @@
+<rect width="1920" height="1080" fill="#5a4a3e"/>
+<g fill="#4c3e33"><rect y="0" width="1920" height="40"/><rect y="200" width="1920" height="10"/><rect y="520" width="1920" height="10"/><rect y="840" width="1920" height="10"/></g>
+<g transform="rotate(-4 960 540)">
+<rect x="700" y="60" width="520" height="960" rx="60" fill="#1f2228" stroke="#2a2622" stroke-width="10"/>
+<rect x="730" y="130" width="460" height="820" rx="20" fill="#f7f7f5"/>
+<rect x="730" y="130" width="460" height="90" fill="#2f3440"/>
+<text x="960" y="190" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#fff">Inbox</text>
+<text x="770" y="290" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#2a2622">Thank you!</text>
+<text x="770" y="340" font-family="Kalam, cursive" font-size="30" fill="#555">For the extra work, here's</text>
+<text x="770" y="380" font-family="Kalam, cursive" font-size="30" fill="#555">a treat on us.</text>
+<rect x="780" y="430" width="360" height="220" rx="20" fill="#2f8f5a" stroke="#2a2622" stroke-width="6"/>
+<text x="960" y="530" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="90" fill="#fff">$10</text>
+<text x="960" y="600" text-anchor="middle" font-family="Kalam, cursive" font-size="36" fill="#e3f2e6">FOOD GIFT CARD</text>
+<rect x="800" y="700" width="320" height="80" rx="40" fill="#2a6fb0"/><text x="960" y="752" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="38" fill="#fff">REDEEM</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1" begin="3.5s" dur="0.15s" fill="freeze"/>
+<g transform="rotate(-14 960 560)"><rect x="740" y="480" width="440" height="140" rx="12" fill="none" stroke="#c8372d" stroke-width="12"/>
+<text x="960" y="545" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="54" fill="#c8372d">CANCELED</text><text x="960" y="595" text-anchor="middle" font-family="Kalam, cursive" font-size="32" fill="#c8372d">flagged as fraud</text></g></g>
+</g>

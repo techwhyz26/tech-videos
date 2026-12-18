@@ -1,0 +1,10 @@
+<rect width="1920" height="1080" fill="#26304a"/>
+<g opacity="0.25" fill="#4a6aa0"><circle cx="300" cy="300" r="220"/><circle cx="1650" cy="250" r="260"/></g>
+<!-- the big studio screen: off air -->
+<rect x="460" y="90" width="1000" height="520" rx="10" fill="#111" stroke="#2a2622" stroke-width="10"/>
+<g><rect x="480" y="110" width="137" height="340" fill="#c0c0c0"/><rect x="617" y="110" width="137" height="340" fill="#c0c000"/><rect x="754" y="110" width="137" height="340" fill="#00c0c0"/><rect x="891" y="110" width="137" height="340" fill="#00c000"/><rect x="1028" y="110" width="137" height="340" fill="#c000c0"/><rect x="1165" y="110" width="137" height="340" fill="#c00000"/><rect x="1302" y="110" width="138" height="340" fill="#0000c0"/></g>
+<rect x="480" y="450" width="960" height="140" fill="#1b1b1b"/>
+<text x="1420" y="560" text-anchor="end" font-family="Kalam, cursive" font-weight="700" font-size="64" fill="#fff">OFF AIR<animate attributeName="opacity" values="1;0.4;1" dur="1.6s" repeatCount="indefinite"/></text>
+<rect y="880" width="1920" height="200" fill="#1c2233"/>
+<g stroke="#2a2622" stroke-width="6"><path d="M1640 880 l60 -300 l60 300" fill="none" stroke="#555"/><rect x="1640" y="520" width="140" height="90" rx="10" fill="#3a3d45"/><circle cx="1640" cy="565" r="30" fill="#1f2228"/></g>
+<circle cx="1760" cy="540" r="10" fill="#ff5a4e"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></circle>

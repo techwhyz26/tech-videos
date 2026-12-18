@@ -1,0 +1,40 @@
+# Called by the PC (tools/pc_story.ps1) after it makes a long video: sends its thumbnail, description and a
+# link to Telegram with ✅ / ❌ buttons. The hourly "Post approved videos" job acts on the tap.
+name: Send long video for review
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Long video name (the folder name under public/stories)"
+        type: string
+        required: true
+      message:
+        description: "Optional: send this text instead (used by the PC to report a failed run)"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ github.token }}
+      SLUG: ${{ inputs.slug }}
+      MESSAGE: ${{ inputs.message }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - if: inputs.message == ''
+        run: python run.py send-story-review "$SLUG"
+      - if: inputs.message != ''
+        run: python run.py notify "$MESSAGE"

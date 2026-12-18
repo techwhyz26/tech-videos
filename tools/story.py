@@ -27,6 +27,15 @@ Commands (from the project root):
   python tools/story.py voice  <slug>      voice every line and write render.json
   python tools/story.py render <slug>      voice (if needed) and render output/stories/<slug>.mp4
   python tools/story.py still  <slug> <s>  render one frame at second s to output/stories/<slug>-<s>.png
+  python tools/story.py package <slug>     after render: YouTube description with chapters and sources
+                                           (story.json "description", output/stories/<slug>.txt) and the
+                                           1280x720 thumbnail output/stories/<slug>.jpg
+
+Packaging fields in story.json:
+  "caption": "hook line\n\n1-2 sentences with the key facts and names\n\nA question for the comments\n\n#tags"
+  "thumbnail": {"at": 30, "top": "ONE FILE", "bottom": "BROKE THE WORLD"}   frame second + two text lines
+  a card becomes a YouTube chapter when its text starts with "Chapter" (its "sub" is the name) or it has
+  "chapter": "<name>"
 """
 from __future__ import annotations
 
@@ -177,7 +186,58 @@ def still(slug: str, sec: float) -> Path:
     return out
 
 
+def _clock(sec: float) -> str:
+    sec = int(sec)
+    return f"{sec // 3600}:{sec // 60 % 60:02d}:{sec % 60:02d}" if sec >= 3600 else f"{sec // 60}:{sec % 60:02d}"
+
+
+def package(slug: str) -> Path:
+    """YouTube description (caption + chapters + sources) and the thumbnail, from the rendered timing."""
+    base = folder(slug)
+    story = json.loads((base / "story.json").read_text(encoding="utf-8"))
+    props = json.loads((base / "render.json").read_text(encoding="utf-8"))
+    chapters = [(0.0, "Intro")]
+    for raw, shot in zip(story["shots"], props["shots"]):
+        if raw.get("kind") != "card":
+            continue
+        name = raw.get("chapter") or (raw.get("sub") if str(raw.get("text", "")).startswith("Chapter") else None)
+        if name:
+            chapters.append((shot["start"] / FPS, name))
+    chapters = [c for i, c in enumerate(chapters) if i == 0 or c[0] - chapters[i - 1][0] >= 10]
+    text = story.get("caption", story["title"]).strip()
+    tags = [l for l in text.splitlines() if l.strip().startswith("#")]
+    body = "\n".join(l for l in text.splitlines() if l not in tags).strip()
+    if len(chapters) >= 3:   # YouTube shows chapters only with three or more
+        body += "\n\nChapters\n" + "\n".join(f"{_clock(t)} {n}" for t, n in chapters)
+    if story.get("sources"):
+        body += "\n\nSources\n" + "\n".join(f"- {x}" for x in story["sources"])
+    body += "\n\nCharacters are cartoons. Real people's lines are dramatised from their public statements."
+    if tags:
+        body += "\n\n" + " ".join(tags)
+    story["description"] = body
+    story["minutes"] = round(props["frames"] / FPS / 60, 1)
+    (base / "story.json").write_text(json.dumps(story, indent=2, ensure_ascii=False), encoding="utf-8")
+    out = ROOT / "output" / "stories" / f"{slug}.txt"
+    out.write_text(f"{story['title']}\n\n{body}", encoding="utf-8")
+
+    th = story.get("thumbnail", {})
+    frame = still(slug, int(th.get("at", 10)))
+    import tempfile
+    tmp = Path(tempfile.gettempdir())
+    vf = ["scale=1280:720"]
+    for i, (key, color) in enumerate((("top", "white"), ("bottom", "#ffd23f"))):
+        if th.get(key):
+            f = tmp / f"{slug}-thumb-{key}.txt"
+            f.write_text(th[key].upper(), encoding="utf-8")
+            vf.append(f"drawtext=fontfile='C\\:/Windows/Fonts/impact.ttf':textfile='{f.as_posix().replace(':', chr(92) + ':')}'"
+                      f":fontsize=112:fontcolor={color}:borderw=10:bordercolor=black:x=48:y={40 + i * 124}")
+    jpg = out.with_suffix(".jpg")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(frame), "-vf", ",".join(vf), "-q:v", "3", str(jpg)], check=True)
+    print(f"Description: {out}\nThumbnail: {jpg}")
+    return out
+
+
 if __name__ == "__main__":
     cmd, slug = sys.argv[1], sys.argv[2]
     {"voice": lambda: voice(slug), "render": lambda: render(slug),
-     "still": lambda: still(slug, float(sys.argv[3]))}[cmd]()
+     "still": lambda: still(slug, float(sys.argv[3])), "package": lambda: package(slug)}[cmd]()

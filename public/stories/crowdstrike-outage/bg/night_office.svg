@@ -1,0 +1,21 @@
+<defs><linearGradient id="noWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b4660"/><stop offset="1" stop-color="#2c3448"/></linearGradient>
+<linearGradient id="noSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121a33"/><stop offset="1" stop-color="#2b3b66"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#noWall)"/>
+<rect x="1180" y="110" width="620" height="440" rx="8" fill="url(#noSky)" stroke="#2a2622" stroke-width="8"/>
+<circle cx="1700" cy="190" r="40" fill="#f3ecd0"/><circle cx="1716" cy="180" r="36" fill="#1a2443"/>
+<g fill="#202a47"><rect x="1200" y="360" width="120" height="190"/><rect x="1330" y="300" width="90" height="250"/><rect x="1430" y="390" width="150" height="160"/><rect x="1600" y="330" width="110" height="220"/><rect x="1720" y="410" width="70" height="140"/></g>
+<g fill="#f6d77a"><rect x="1230" y="390" width="12" height="16"/><rect x="1350" y="330" width="12" height="16"><animate attributeName="opacity" values="1;0.2;1;1" dur="6s" repeatCount="indefinite"/></rect><rect x="1620" y="360" width="12" height="16"/><rect x="1460" y="420" width="12" height="16"/></g>
+<line x1="1490" y1="110" x2="1490" y2="550" stroke="#2a2622" stroke-width="8"/>
+<!-- clock at 12:09 -->
+<g transform="translate(820 200)"><circle r="78" fill="#f4f1ea" stroke="#2a2622" stroke-width="8"/>
+<line x1="0" y1="0" x2="0" y2="-46" stroke="#2a2622" stroke-width="8" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="28" y2="-56" stroke="#2a2622" stroke-width="5" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0;6" dur="60s" fill="freeze"/></line>
+<circle r="8" fill="#2a2622"/></g>
+<!-- poster and shelf -->
+<g transform="rotate(-3 300 260)"><rect x="180" y="150" width="240" height="300" fill="#e9e2d0" stroke="#2a2622" stroke-width="6"/><text x="300" y="270" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="58" fill="#c8372d">SHIP</text><text x="300" y="340" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="58" fill="#c8372d">IT!</text></g>
+<rect x="150" y="560" width="400" height="20" fill="#6b4a33" stroke="#2a2622" stroke-width="5"/>
+<g stroke="#2a2622" stroke-width="4"><rect x="180" y="490" width="26" height="70" fill="#7c94b8"/><rect x="210" y="480" width="26" height="80" fill="#b86d5c"/><rect x="240" y="500" width="22" height="60" fill="#d6c27a"/><rect x="300" y="520" width="80" height="40" fill="#9aa5ad"/></g>
+<rect y="870" width="1920" height="210" fill="#232a3b" stroke="#2a2622" stroke-width="6"/>
+<!-- ceiling lamp glow -->
+<path d="M560 0 L560 60" stroke="#2a2622" stroke-width="6"/><path d="M500 60 h120 l-20 40 h-80 Z" fill="#c9cfd2" stroke="#2a2622" stroke-width="6"/>
+<path d="M520 100 L300 870 L820 870 L600 100 Z" fill="#ffe9a8" opacity="0.07"><animate attributeName="opacity" values="0.06;0.09;0.06" dur="3s" repeatCount="indefinite"/></path>

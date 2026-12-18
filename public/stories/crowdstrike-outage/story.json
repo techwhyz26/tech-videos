@@ -1,0 +1,1631 @@
+{
+  "title": "The CrowdStrike Outage Explained Like You're 5",
+  "narrator": "en-US-BrianNeural",
+  "cast": {
+    "dev": {
+      "name": "CrowdStrike engineer",
+      "voice": "en-US-EricNeural|-6Hz",
+      "look": {
+        "hair": "curly",
+        "hairColor": "#3b2e26",
+        "glasses": true,
+        "outfit": "hoodie",
+        "color": "#5f7d6e"
+      }
+    },
+    "george": {
+      "name": "George Kurtz",
+      "voice": "en-US-GuyNeural|-5Hz",
+      "look": {
+        "hair": "short",
+        "hairColor": "#4a4440",
+        "outfit": "suit",
+        "tie": "#2c4c70"
+      }
+    },
+    "guard": {
+      "name": "Falcon (the guard)",
+      "voice": "en-US-RogerNeural|-5Hz",
+      "look": {
+        "hair": "buzz",
+        "hairColor": "#2b2420",
+        "hat": "cap",
+        "hatColor": "#2a2f3a",
+        "outfit": "shirt",
+        "color": "#2f3440",
+        "width": 1.3
+      }
+    },
+    "traveler": {
+      "name": "Maya",
+      "voice": "en-US-JennyNeural",
+      "look": {
+        "hair": "long",
+        "hairColor": "#6b4a33",
+        "outfit": "dress",
+        "color": "#b86d5c"
+      }
+    },
+    "pilot": {
+      "name": "Pilot",
+      "voice": "en-IE-ConnorNeural|-6Hz",
+      "look": {
+        "hair": "short",
+        "hairColor": "#2b2420",
+        "hat": "cap",
+        "hatColor": "#2f3440",
+        "outfit": "suit",
+        "tie": "#c9a640"
+      }
+    },
+    "doctor": {
+      "name": "Doctor",
+      "voice": "en-US-AriaNeural",
+      "look": {
+        "hair": "bun",
+        "hairColor": "#5c4033",
+        "outfit": "lab",
+        "color": "#9fc4d8"
+      }
+    },
+    "anchor": {
+      "name": "News anchor",
+      "voice": "en-GB-SoniaNeural",
+      "look": {
+        "hair": "long",
+        "hairColor": "#c9a640",
+        "outfit": "suit",
+        "tie": "#c8372d"
+      }
+    },
+    "itguy": {
+      "name": "Sam",
+      "voice": "en-US-AndrewNeural|-8Hz",
+      "look": {
+        "hair": "spiky",
+        "hairColor": "#2b2420",
+        "glasses": true,
+        "outfit": "shirt",
+        "color": "#8796a5"
+      }
+    },
+    "manager": {
+      "name": "Lisa",
+      "voice": "en-US-AriaNeural|-4Hz",
+      "look": {
+        "hair": "bun",
+        "hairColor": "#3a2c22",
+        "outfit": "suit",
+        "tie": "#2c4c70",
+        "glasses": true
+      }
+    },
+    "ed": {
+      "name": "Ed Bastian",
+      "voice": "en-US-SteffanNeural|-5Hz",
+      "look": {
+        "hair": "short",
+        "hairColor": "#d2cfc9",
+        "outfit": "suit",
+        "tie": "#8c1515"
+      }
+    },
+    "sentonas": {
+      "name": "Michael Sentonas",
+      "voice": "en-AU-WilliamMultilingualNeural|-6Hz",
+      "look": {
+        "hair": "short",
+        "hairColor": "#3b2e26",
+        "beard": "stubble",
+        "beardColor": "#3b2e26",
+        "outfit": "shirt",
+        "color": "#2f3440"
+      }
+    }
+  },
+  "shots": [
+    {
+      "kind": "card",
+      "text": "July 19, 2024",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Just after midnight in New York, an IT guy named Sam gets a phone call."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "bedroom",
+      "chars": [
+        {
+          "id": "itguy",
+          "x": 1450,
+          "y": 960,
+          "action": "phone",
+          "prop": "phone",
+          "face": "worried"
+        }
+      ],
+      "lines": [
+        {
+          "who": "itguy",
+          "text": "Lisa, it's one in the morning. Unless the whole building is on fire...",
+          "set": {
+            "itguy": {
+              "face": "neutral"
+            }
+          }
+        },
+        {
+          "who": "manager",
+          "text": "Every computer we own is showing a blue screen."
+        },
+        {
+          "who": "itguy",
+          "text": "...I'd honestly prefer the fire.",
+          "set": {
+            "itguy": {
+              "face": "shock",
+              "stress": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "bsod",
+      "chars": [],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Sam wasn't alone. All over the world, at the same moment, Windows computers were crashing, and refusing to come back."
+        }
+      ],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.12,
+          800,
+          560
+        ]
+      },
+      "sfx": [
+        {
+          "name": "glitch",
+          "line": 0,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "value": 8500000,
+      "label": "WINDOWS COMPUTERS CRASHED",
+      "prefix": "",
+      "suffix": "",
+      "sub": "Microsoft's estimate",
+      "sfx": [
+        {
+          "name": "impact",
+          "line": 0,
+          "volume": 0.28
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "About eight and a half million of them."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "airport",
+      "chars": [
+        {
+          "id": "traveler",
+          "x": 760,
+          "y": 960,
+          "face": "happy"
+        },
+        {
+          "id": "pilot",
+          "x": 1240,
+          "y": 960,
+          "face": "neutral",
+          "flip": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "A few hours later in Atlanta, Maya is trying to fly home."
+        },
+        {
+          "who": "traveler",
+          "text": "Hi! I'm just checking in for flight—",
+          "set": {
+            "traveler": {
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "pilot",
+          "text": "Cancelled.",
+          "set": {
+            "pilot": {
+              "pose": "shrug",
+              "face": "sad"
+            }
+          }
+        },
+        {
+          "who": "traveler",
+          "text": "I haven't even told you which flight.",
+          "set": {
+            "traveler": {
+              "pose": "hips",
+              "face": "angry"
+            }
+          }
+        },
+        {
+          "who": "pilot",
+          "text": "Doesn't matter.",
+          "set": {
+            "pilot": {
+              "pose": "shrug"
+            }
+          }
+        }
+      ],
+      "amb": "crowd"
+    },
+    {
+      "kind": "scene",
+      "bg": "hospital",
+      "chars": [
+        {
+          "id": "doctor",
+          "x": 520,
+          "y": 960,
+          "action": "write",
+          "prop": "pen",
+          "face": "worried"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Hospitals went back to pen and paper. Some emergency call centers went down."
+        },
+        {
+          "who": "doctor",
+          "text": "Twelve years of training, and today my most advanced tool is this pen.",
+          "set": {
+            "doctor": {
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "newsroom",
+      "chars": [
+        {
+          "id": "anchor",
+          "x": 960,
+          "y": 960,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "A British news channel went off the air."
+        },
+        {
+          "who": "anchor",
+          "text": "Good morning, and... are we live?",
+          "set": {
+            "anchor": {
+              "pose": "shrug",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "anchor",
+          "text": "Breaking news. We are the breaking news.",
+          "set": {
+            "anchor": {
+              "pose": "present",
+              "face": "shock"
+            }
+          }
+        }
+      ],
+      "overlay": "news_desk"
+    },
+    {
+      "kind": "scene",
+      "bg": "server_room",
+      "chars": [
+        {
+          "id": "itguy",
+          "x": 760,
+          "y": 960,
+          "face": "worried"
+        },
+        {
+          "id": "manager",
+          "x": 1200,
+          "y": 960,
+          "face": "worried",
+          "flip": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "By two a.m., Sam is in the office."
+        },
+        {
+          "who": "itguy",
+          "text": "Okay. What changed last night?",
+          "set": {
+            "itguy": {
+              "pose": "think"
+            }
+          }
+        },
+        {
+          "who": "manager",
+          "text": "Nothing! We didn't touch a thing.",
+          "set": {
+            "manager": {
+              "pose": "up",
+              "face": "shock"
+            }
+          }
+        },
+        {
+          "who": "itguy",
+          "text": "Then somebody else did.",
+          "set": {
+            "itguy": {
+              "pose": "point",
+              "face": "determined"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "How Does One File Break the World?",
+      "lines": []
+    },
+    {
+      "kind": "card",
+      "text": "Chapter One",
+      "sub": "The Guard in the Basement",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "exec_office",
+      "chars": [
+        {
+          "id": "george",
+          "x": 960,
+          "y": 960,
+          "face": "happy",
+          "pose": "present"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "That somebody was a company called CrowdStrike, run by its co-founder, George Kurtz."
+        },
+        {
+          "who": "george",
+          "text": "Hackers get smarter every day. So our guard has to get smarter every day too.",
+          "set": {
+            "george": {
+              "pose": "point"
+            }
+          }
+        }
+      ],
+      "overlay": "exec_desk"
+    },
+    {
+      "kind": "scene",
+      "bg": "house",
+      "chars": [],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "CrowdStrike's guard is called Falcon. Picture a computer as a building. Your apps live upstairs. Down in the basement is the kernel, which runs everything."
+        }
+      ],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.1,
+          960,
+          450
+        ]
+      }
+    },
+    {
+      "kind": "scene",
+      "bg": "house",
+      "chars": [],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "If an app upstairs crashes, it just closes. If the basement crashes, the whole building comes down."
+        }
+      ],
+      "camera": {
+        "from": [
+          1.3,
+          960,
+          760
+        ],
+        "to": [
+          1.4,
+          960,
+          800
+        ]
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "house",
+      "chars": [
+        {
+          "id": "guard",
+          "x": 1280,
+          "y": 985,
+          "scale": 0.5,
+          "pose": "cross",
+          "face": "determined"
+        }
+      ],
+      "lines": [
+        {
+          "who": "guard",
+          "text": "Hackers love hiding in the basement. So that's exactly where I stand."
+        },
+        {
+          "who": "guard",
+          "text": "Nobody breaks this building. Not on my watch.",
+          "set": {
+            "guard": {
+              "face": "smug"
+            }
+          }
+        }
+      ],
+      "camera": {
+        "from": [
+          1.4,
+          1150,
+          800
+        ],
+        "to": [
+          1.5,
+          1220,
+          800
+        ]
+      }
+    },
+    {
+      "kind": "scene",
+      "bg": "night_office",
+      "chars": [
+        {
+          "id": "dev",
+          "x": 820,
+          "y": 960,
+          "action": "type",
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "To keep the guard sharp, CrowdStrike sends it small instruction files, many times a day."
+        },
+        {
+          "who": "dev",
+          "text": "Small file. Quick check. Ship it.",
+          "set": {
+            "dev": {
+              "action": "none",
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "dev",
+          "text": "What's the worst that could happen?",
+          "set": {
+            "dev": {
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        }
+      ],
+      "overlay": "desk",
+      "sfx": [
+        {
+          "name": "typing",
+          "line": 0,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Two",
+      "sub": "Twenty-One Boxes",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "form21",
+      "chars": [
+        {
+          "id": "guard",
+          "x": 1790,
+          "y": 960,
+          "scale": 0.75,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "That night's file was called Channel File two ninety one. Explained like you're five: the guard was told to expect a form with twenty one boxes."
+        },
+        {
+          "who": "narrator",
+          "text": "But only twenty were filled in."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "form21",
+      "chars": [
+        {
+          "id": "guard",
+          "x": 1790,
+          "y": 960,
+          "scale": 0.75,
+          "face": "worried"
+        }
+      ],
+      "lines": [
+        {
+          "who": "guard",
+          "text": "Eighteen... nineteen... twenty...",
+          "set": {
+            "guard": {
+              "pose": "think"
+            }
+          }
+        },
+        {
+          "who": "guard",
+          "text": "Where's box twenty one?! I can't work like this!",
+          "set": {
+            "guard": {
+              "pose": "up",
+              "face": "shock",
+              "stress": true
+            }
+          }
+        }
+      ],
+      "camera": {
+        "from": [
+          1.5,
+          1560,
+          700
+        ],
+        "to": [
+          1.55,
+          1580,
+          700
+        ]
+      },
+      "sfx": [
+        {
+          "name": "glitch",
+          "line": 1,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "house",
+      "chars": [
+        {
+          "id": "guard",
+          "x": 1280,
+          "y": 985,
+          "scale": 0.5,
+          "pose": "facepalm",
+          "face": "sad",
+          "stress": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Reaching for memory that isn't there is forbidden in the basement. So Windows shut the whole building down."
+        },
+        {
+          "who": "guard",
+          "text": "So, technically, the guy protecting the building just knocked it down."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "line": 0,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "server_room",
+      "chars": [
+        {
+          "id": "itguy",
+          "x": 760,
+          "y": 960,
+          "action": "type",
+          "face": "worried"
+        },
+        {
+          "id": "manager",
+          "x": 1200,
+          "y": 960,
+          "face": "worried",
+          "flip": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "manager",
+          "text": "Just restart it!",
+          "set": {
+            "manager": {
+              "pose": "point",
+              "face": "angry"
+            }
+          }
+        },
+        {
+          "who": "itguy",
+          "text": "I did. The guard wakes up early, reads the same file, and trips over the same missing box.",
+          "set": {
+            "itguy": {
+              "action": "none",
+              "pose": "shrug"
+            }
+          }
+        },
+        {
+          "who": "manager",
+          "text": "So restarting it...",
+          "set": {
+            "manager": {
+              "pose": "think"
+            }
+          }
+        },
+        {
+          "who": "itguy",
+          "text": "...just crashes it again. Faster.",
+          "set": {
+            "itguy": {
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "night_office",
+      "chars": [
+        {
+          "id": "dev",
+          "x": 820,
+          "y": 960,
+          "face": "shock",
+          "pose": "up",
+          "stress": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "CrowdStrike had a checker for bad files. It had a bug too, and waved this one through."
+        },
+        {
+          "who": "dev",
+          "text": "So the thing that checks the thing... also needed checking.",
+          "set": {
+            "dev": {
+              "pose": "facepalm",
+              "face": "worried"
+            }
+          }
+        }
+      ],
+      "overlay": "desk"
+    },
+    {
+      "kind": "number",
+      "value": 78,
+      "label": "MINUTES THE BAD FILE WAS LIVE",
+      "prefix": "",
+      "suffix": " min",
+      "sub": "04:09 to 05:27 UTC",
+      "sfx": [
+        {
+          "name": "pop",
+          "line": 0,
+          "volume": 0.28
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "They pulled the file after seventy eight minutes. Too late for every machine that already had it."
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Three",
+      "sub": "Turn It Off And On Again",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "server_room",
+      "chars": [
+        {
+          "id": "itguy",
+          "x": 760,
+          "y": 960,
+          "face": "determined"
+        },
+        {
+          "id": "manager",
+          "x": 1200,
+          "y": 960,
+          "face": "worried",
+          "flip": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "itguy",
+          "text": "Good news. The fix is easy. Safe mode, delete one file, restart.",
+          "set": {
+            "itguy": {
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "manager",
+          "text": "Great! Do it over the network.",
+          "set": {
+            "manager": {
+              "pose": "point",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "itguy",
+          "text": "Can't. They never stay awake long enough. Someone has to touch every single machine.",
+          "set": {
+            "itguy": {
+              "pose": "shrug",
+              "face": "sad"
+            }
+          }
+        },
+        {
+          "who": "manager",
+          "text": "How many machines do we have?",
+          "set": {
+            "manager": {
+              "pose": "think"
+            }
+          }
+        },
+        {
+          "who": "itguy",
+          "text": "Don't ask questions you don't want answered.",
+          "set": {
+            "itguy": {
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "server_room",
+      "chars": [
+        {
+          "id": "itguy",
+          "x": 760,
+          "y": 960,
+          "face": "neutral"
+        },
+        {
+          "id": "manager",
+          "x": 1200,
+          "y": 960,
+          "face": "neutral",
+          "flip": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Many laptops were also locked with BitLocker. Each one needed a forty eight digit recovery key."
+        },
+        {
+          "who": "manager",
+          "text": "Where do we keep the recovery keys?",
+          "set": {
+            "manager": {
+              "pose": "think"
+            }
+          }
+        },
+        {
+          "who": "itguy",
+          "text": "On the server.",
+          "set": {
+            "itguy": {
+              "pose": "point"
+            }
+          }
+        },
+        {
+          "who": "manager",
+          "text": "And the server?"
+        },
+        {
+          "who": "itguy",
+          "text": "Blue.",
+          "set": {
+            "itguy": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        },
+        {
+          "who": "manager",
+          "text": "So we locked ourselves out with our own lock.",
+          "set": {
+            "manager": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "server_room",
+      "chars": [
+        {
+          "id": "itguy",
+          "x": 760,
+          "y": 960,
+          "face": "determined",
+          "action": "count"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Microsoft even said some cloud machines might come back if you restarted them up to fifteen times."
+        },
+        {
+          "who": "itguy",
+          "text": "Thirteen. Fourteen. Fifteen... it's alive!",
+          "set": {
+            "itguy": {
+              "action": "cheer",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "itguy",
+          "text": "Four years of computer science, and my big skill is turning it off and on again.",
+          "set": {
+            "itguy": {
+              "action": "none",
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        }
+      ],
+      "camera": {
+        "from": [
+          1.4,
+          760,
+          560
+        ],
+        "to": [
+          1.45,
+          760,
+          560
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Four",
+      "sub": "Seven Thousand Flights",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "airport",
+      "chars": [
+        {
+          "id": "traveler",
+          "x": 760,
+          "y": 960,
+          "face": "sad",
+          "pose": "hips"
+        },
+        {
+          "id": "pilot",
+          "x": 1240,
+          "y": 960,
+          "face": "worried",
+          "flip": true,
+          "action": "phone",
+          "prop": "phone"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Most airlines were flying again within a day or two. Maya was flying Delta. Delta was not."
+        },
+        {
+          "who": "narrator",
+          "text": "Its crew scheduling system was scrambled. It couldn't tell which pilots were where."
+        },
+        {
+          "who": "pilot",
+          "text": "I'm in Atlanta. My plane is in Seattle.",
+          "set": {
+            "pilot": {
+              "action": "none",
+              "prop": "none",
+              "pose": "shrug"
+            }
+          }
+        },
+        {
+          "who": "traveler",
+          "text": "And I live on this floor now. I have a corner. I have neighbours.",
+          "set": {
+            "traveler": {
+              "pose": "present",
+              "face": "angry"
+            }
+          }
+        }
+      ],
+      "amb": "crowd"
+    },
+    {
+      "kind": "number",
+      "value": 7000,
+      "label": "DELTA FLIGHTS CANCELLED",
+      "prefix": "",
+      "suffix": "+",
+      "sub": "July 19 to 24, 2024",
+      "sfx": [
+        {
+          "name": "pop",
+          "line": 0,
+          "volume": 0.28
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Over five days, Delta cancelled about seven thousand flights, hitting more than one point three million customers."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "airport",
+      "chars": [
+        {
+          "id": "traveler",
+          "x": 960,
+          "y": 960,
+          "face": "sad",
+          "action": "drink",
+          "prop": "mug"
+        }
+      ],
+      "lines": [
+        {
+          "who": "traveler",
+          "text": "Day four. The cleaner knows my name. I know her kids' names.",
+          "set": {
+            "traveler": {
+              "face": "sad"
+            }
+          }
+        },
+        {
+          "who": "traveler",
+          "text": "I think I'm invited to a birthday.",
+          "set": {
+            "traveler": {
+              "action": "none",
+              "prop": "none",
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        }
+      ],
+      "amb": "crowd"
+    },
+    {
+      "kind": "scene",
+      "bg": "exec_office",
+      "chars": [
+        {
+          "id": "ed",
+          "x": 960,
+          "y": 960,
+          "face": "angry",
+          "pose": "cross"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Delta's chief executive, Ed Bastian, put the damage at half a billion dollars, and later about five hundred fifty million."
+        },
+        {
+          "who": "ed",
+          "text": "Somebody is going to pay for this. And it isn't us.",
+          "set": {
+            "ed": {
+              "pose": "point"
+            }
+          }
+        }
+      ],
+      "overlay": "exec_desk"
+    },
+    {
+      "kind": "headline",
+      "paper": "Business Daily",
+      "date": "October 2024",
+      "text": "Delta sues CrowdStrike over outage",
+      "sfx": [
+        {
+          "name": "paper",
+          "line": 0,
+          "volume": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Delta sued CrowdStrike. CrowdStrike sued right back, saying Delta's own old technology made it worse."
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "value": 5400000000,
+      "label": "FORTUNE 500 LOSSES",
+      "prefix": "$",
+      "suffix": "",
+      "sub": "estimate by insurer Parametrix",
+      "sfx": [
+        {
+          "name": "pop",
+          "line": 0,
+          "volume": 0.28
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "One insurer estimated America's five hundred biggest companies lost around five point four billion dollars."
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Five",
+      "sub": "The Ten Dollar Sorry",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "exec_office",
+      "chars": [
+        {
+          "id": "george",
+          "x": 960,
+          "y": 960,
+          "face": "sad"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "George Kurtz went on morning TV to apologize."
+        },
+        {
+          "who": "george",
+          "text": "We're deeply sorry for the impact that we've caused.",
+          "set": {
+            "george": {
+              "pose": "present"
+            }
+          }
+        }
+      ],
+      "overlay": "exec_desk"
+    },
+    {
+      "kind": "scene",
+      "bg": "server_room",
+      "chars": [
+        {
+          "id": "itguy",
+          "x": 960,
+          "y": 960,
+          "face": "happy",
+          "action": "phone",
+          "prop": "phone"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Then partners who helped clean up got a thank you email, with a ten dollar food delivery gift card."
+        },
+        {
+          "who": "itguy",
+          "text": "Three days without sleep... and ten whole dollars. I'm getting noodles.",
+          "set": {
+            "itguy": {
+              "face": "happy"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "giftcard",
+      "chars": [],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "But when some tried to use it, the card was flagged as fraud and cancelled. It was later fixed."
+        }
+      ],
+      "camera": {
+        "from": [
+          1.2,
+          960,
+          560
+        ],
+        "to": [
+          1.3,
+          960,
+          560
+        ]
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "line": 0,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "server_room",
+      "chars": [
+        {
+          "id": "itguy",
+          "x": 960,
+          "y": 960,
+          "face": "shock",
+          "action": "phone",
+          "prop": "phone"
+        }
+      ],
+      "lines": [
+        {
+          "who": "itguy",
+          "text": "Cancelled. By fraud protection.",
+          "set": {
+            "itguy": {
+              "face": "shock"
+            }
+          }
+        },
+        {
+          "who": "itguy",
+          "text": "Honestly? The only security system that worked perfectly all week.",
+          "set": {
+            "itguy": {
+              "action": "none",
+              "prop": "none",
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Plot Twist",
+      "lines": [],
+      "chapter": "Plot Twist"
+    },
+    {
+      "kind": "scene",
+      "bg": "flashback",
+      "chars": [
+        {
+          "id": "george",
+          "x": 640,
+          "y": 960,
+          "face": "shock",
+          "pose": "up",
+          "stress": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Here's the part almost nobody remembers. April twenty ten. A McAfee antivirus update mistakes a core Windows file for a virus, and crashes computers around the world."
+        },
+        {
+          "who": "narrator",
+          "text": "McAfee's chief technology officer at the time? George Kurtz."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "riser",
+          "line": 1,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "flashback",
+      "chars": [
+        {
+          "id": "george",
+          "x": 640,
+          "y": 960,
+          "face": "sad",
+          "pose": "facepalm"
+        }
+      ],
+      "lines": [
+        {
+          "who": "george",
+          "text": "In my defence... no. Okay. That's twice."
+        }
+      ],
+      "camera": {
+        "from": [
+          1.4,
+          640,
+          560
+        ],
+        "to": [
+          1.45,
+          640,
+          560
+        ]
+      }
+    },
+    {
+      "kind": "scene",
+      "bg": "pwnie_stage",
+      "chars": [
+        {
+          "id": "sentonas",
+          "x": 960,
+          "y": 960,
+          "face": "determined",
+          "pose": "hold",
+          "prop": "trophy"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Weeks later, at the DEF CON hacker conference, CrowdStrike won the Pwnie Award for Most Epic Fail. Winners almost never show up. CrowdStrike's president, Michael Sentonas, did."
+        },
+        {
+          "who": "sentonas",
+          "text": "Definitely not the award to be proud of. It's going back to our headquarters, so we never forget."
+        }
+      ],
+      "overlay": "crowd_front",
+      "amb": "crowd"
+    },
+    {
+      "kind": "card",
+      "text": "What Changed",
+      "lines": [],
+      "chapter": "What Changed"
+    },
+    {
+      "kind": "scene",
+      "bg": "night_office",
+      "chars": [
+        {
+          "id": "dev",
+          "x": 820,
+          "y": 960,
+          "action": "type",
+          "face": "determined"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Now CrowdStrike checks these files harder, and sends them out in waves: a few computers first, then more."
+        },
+        {
+          "who": "dev",
+          "text": "New rule. Small file. Big check. Ship it slowly.",
+          "set": {
+            "dev": {
+              "action": "none",
+              "pose": "present",
+              "face": "determined"
+            }
+          }
+        }
+      ],
+      "overlay": "desk",
+      "sfx": [
+        {
+          "name": "typing",
+          "line": 0,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "house",
+      "chars": [
+        {
+          "id": "guard",
+          "x": 1280,
+          "y": 985,
+          "scale": 0.5,
+          "face": "neutral",
+          "pose": "hold",
+          "prop": "paper"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "And Microsoft started working on letting security tools do more of their job outside the basement."
+        },
+        {
+          "who": "guard",
+          "text": "I'm being moved upstairs. It's not a demotion. It's... okay, it's a demotion.",
+          "set": {
+            "guard": {
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "airport",
+      "chars": [
+        {
+          "id": "traveler",
+          "x": 760,
+          "y": 960,
+          "face": "neutral",
+          "pose": "think"
+        },
+        {
+          "id": "guard",
+          "x": 1240,
+          "y": 960,
+          "face": "smug",
+          "flip": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Because the real lesson isn't that one company made a mistake. It's that most of the world runs on a handful of basements."
+        },
+        {
+          "who": "traveler",
+          "text": "So a missing box twenty one cancelled my flight?",
+          "set": {
+            "traveler": {
+              "pose": "hips",
+              "face": "angry"
+            }
+          }
+        },
+        {
+          "who": "guard",
+          "text": "Technically, it cancelled everybody's flight.",
+          "set": {
+            "guard": {
+              "pose": "shrug"
+            }
+          }
+        },
+        {
+          "who": "traveler",
+          "text": "Thanks for protecting me.",
+          "set": {
+            "traveler": {
+              "pose": "cross",
+              "face": "angry"
+            }
+          }
+        },
+        {
+          "who": "guard",
+          "text": "You're welcome.",
+          "set": {
+            "guard": {
+              "pose": "hips",
+              "face": "smug"
+            }
+          }
+        }
+      ],
+      "amb": "crowd"
+    },
+    {
+      "kind": "scene",
+      "bg": "bedroom",
+      "chars": [
+        {
+          "id": "itguy",
+          "x": 1450,
+          "y": 960,
+          "face": "happy"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "And Sam? Sam finally went home to sleep."
+        },
+        {
+          "who": "itguy",
+          "text": "...Hello? Lisa? It's one in the morning...",
+          "set": {
+            "itguy": {
+              "action": "phone",
+              "prop": "phone",
+              "face": "shock",
+              "stress": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "One file. Twenty-one boxes.",
+      "lines": []
+    },
+    {
+      "kind": "card",
+      "text": "TechWhyz",
+      "sub": "Subscribe for the next story",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Thanks for watching TechWhyz."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf",
+    "https://www.npr.org/2024/07/31/nx-s1-5058652/delta-crowdstrike-outage-500-million-dollars",
+    "https://www.nbcnews.com/business/business-news/delta-says-chaos-crowdstrike-outage-cost-550-million-rcna165864",
+    "https://techcrunch.com/2024/07/24/crowdstrike-offers-a-10-apology-gift-card-to-say-sorry-for-outage/",
+    "https://www.tomshardware.com/software/security-software/crowdstrike-president-graciously-accepts-pwnie-epic-fail-award-at-def-con-hacking-conference"
+  ],
+  "caption": "One missing box in one tiny file crashed 8.5 million computers in a single night.\n\nOn July 19, 2024, a CrowdStrike Falcon update (Channel File 291) crashed Windows PCs worldwide: airports, hospitals and TV channels went dark, Delta cancelled about 7,000 flights, and the fix meant rebooting every machine by hand.\n\nWhere were you when the blue screens hit?\n\n#crowdstrike #windows #cybersecurity #technews #explained",
+  "thumbnail": {
+    "at": 30,
+    "top": "One file",
+    "bottom": "broke the world"
+  },
+  "description": "One missing box in one tiny file crashed 8.5 million computers in a single night.\n\nOn July 19, 2024, a CrowdStrike Falcon update (Channel File 291) crashed Windows PCs worldwide: airports, hospitals and TV channels went dark, Delta cancelled about 7,000 flights, and the fix meant rebooting every machine by hand.\n\nWhere were you when the blue screens hit?\n\nChapters\n0:00 Intro\n0:57 The Guard in the Basement\n1:43 Twenty-One Boxes\n2:34 Turn It Off And On Again\n3:17 Seven Thousand Flights\n4:14 The Ten Dollar Sorry\n4:42 Plot Twist\n5:20 What Changed\n\nSources\n- https://crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf\n- https://www.npr.org/2024/07/31/nx-s1-5058652/delta-crowdstrike-outage-500-million-dollars\n- https://www.nbcnews.com/business/business-news/delta-says-chaos-crowdstrike-outage-cost-550-million-rcna165864\n- https://techcrunch.com/2024/07/24/crowdstrike-offers-a-10-apology-gift-card-to-say-sorry-for-outage/\n- https://www.tomshardware.com/software/security-software/crowdstrike-president-graciously-accepts-pwnie-epic-fail-award-at-def-con-hacking-conference\n\nCharacters are cartoons. Real people's lines are dramatised from their public statements.\n\n#crowdstrike #windows #cybersecurity #technews #explained",
+  "minutes": 6.2
+}

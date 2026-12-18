@@ -1,0 +1,8 @@
+<rect width="1920" height="1080" fill="#1d1a26"/>
+<g opacity="0.3"><path d="M300 0 L100 900 L700 900 L500 0 Z" fill="#ff7ad9"><animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite"/></path><path d="M1420 0 L1220 900 L1820 900 L1620 0 Z" fill="#7ad0ff"><animate attributeName="opacity" values="1;0.6;1" dur="2.9s" repeatCount="indefinite"/></path></g>
+<g transform="translate(960 220)"><rect x="-440" y="-90" width="880" height="180" rx="30" fill="#2a2433" stroke="#2a2622" stroke-width="8"/>
+<text y="30" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="96" fill="#ff8ae0">PWNIE AWARDS<animate attributeName="opacity" values="1;1;0.5;1" dur="3.3s" repeatCount="indefinite"/></text></g>
+<g transform="translate(960 400)"><rect x="-300" y="-40" width="600" height="80" rx="14" fill="#f2c230" stroke="#2a2622" stroke-width="6"/><text y="20" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="52" fill="#2a2622">MOST EPIC FAIL</text></g>
+<rect y="840" width="1920" height="240" fill="#3a2f2a" stroke="#2a2622" stroke-width="7"/>
+<rect y="840" width="1920" height="22" fill="#5a4a3e"/>
+<ellipse cx="960" cy="880" rx="360" ry="70" fill="#fff6d8" opacity="0.18"/>

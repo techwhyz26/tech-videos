@@ -82,6 +82,21 @@ def send_for_review(spec: dict, video: Path) -> int:
     return msg["message_id"]
 
 
+def send_story_review(story: dict, slug: str, link: str, thumb: Path, minutes: float) -> int:
+    """Long videos are too big for a bot to upload (50 MB), so the review is the thumbnail, the title and
+    description, a link to watch the video, and the two buttons."""
+    buttons = {"inline_keyboard": [[
+        {"text": "✅ Post on YouTube", "callback_data": f"sa:{slug}"},
+        {"text": "❌ Reject", "callback_data": f"sr:{slug}"},
+    ]]}
+    caption = f"🎬 Long video ({minutes:.1f} min): {story['title']}\n\nWatch: {link}"
+    with thumb.open("rb") as f:
+        msg = _call("sendPhoto", timeout=120, files={"photo": (thumb.name, f, "image/jpeg")},
+                    chat_id=_chat(), caption=caption[:1024], reply_markup=buttons)
+    send_message(story.get("description", "")[:4000], reply_to=msg["message_id"])
+    return msg["message_id"]
+
+
 def send_youtube_kit(spec: dict, video: Path, title: str, description: str, tags: list[str],
                      when_text: str, reply_to: int | None = None) -> None:
     """Everything needed to upload a video to YouTube by hand, one message per field so each can be
@@ -117,7 +132,7 @@ def poll() -> list[dict]:
             print(f"  ignored a tap from another chat: {q.get('data')!r}")
             continue
         code, _, slug = str(q.get("data", "")).partition(":")
-        action = {"a": "approve", "r": "reject"}.get(code)
+        action = {"a": "approve", "r": "reject", "sa": "approve_story", "sr": "reject_story"}.get(code)
         if action and slug:
             taps.append({"action": action, "slug": slug, "message_id": q["message"]["message_id"],
                          "callback_id": q["id"]})

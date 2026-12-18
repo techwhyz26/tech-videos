@@ -67,7 +67,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add public/videos
+          git add public/videos public/stories
           if ! git diff --cached --quiet; then
             git commit -m "Review results"
             git pull --rebase
