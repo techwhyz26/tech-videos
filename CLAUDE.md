@@ -113,6 +113,11 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
    week. Never make a video about something most people already know (how Wi-Fi, touchscreens or QR
    codes work). The angle is the surprising technology inside the trending thing, e.g. for a new game,
    how the console draws its world.
+   - **The test: would a normal person stop scrolling for it today?** Pick what huge numbers of people are
+     already following this week (a viral launch, a famous app or product everyone uses, a celebrity
+     tech moment, a big leak or outage, a gadget all over social media) over dry regulatory news. A fine,
+     lawsuit or policy story qualifies only when it is already a big talking point; otherwise choose
+     the trend. Check what is trending on X, YouTube, TikTok and Google Trends with WebSearch first.
    - News: `python run.py topics`, then read `data/topics.json`. Also use WebSearch for what is trending
      in tech and gaming this week. Pick the story the most people will be curious about **that has real
      footage online** (keynotes, interviews, launches, news reports). If it came from topics.json, run
