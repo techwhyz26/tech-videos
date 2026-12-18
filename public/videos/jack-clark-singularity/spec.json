@@ -1,0 +1,1286 @@
+{
+  "slug": "jack-clark-singularity",
+  "title": "Jack Clark says the AI singularity started this summer",
+  "theme": "violet",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+    "link": "https://www.bbc.com/news/articles/cq1436k00yvlo"
+  },
+  "caption": "Anthropic co-founder Jack Clark says the AI singularity basically started this summer.\n\nAt an Anthropic event in London on December 15 he said mathematics is now running far ahead of humans' ability to understand the advances, and Anthropic says Claude writes over 80% of its merged code. Skeptics Gina Neff and Stephanie Hare say we are far from a singularity.\n\nReal turning point or very good marketing? Tell us in the comments.\n\n#jackclark #anthropic #singularity #ai #technews #shorts\n\nFootage: Sky News, BBC News, DRM News (IMF), CBS 60 Minutes, Anthropic, Amazon News, TEDx Talks, Oxford Generative AI Summit, Drone Motion, Papa Flammy.",
+  "thumbnail": {
+    "text": "THE SINGULARITY ALREADY STARTED?",
+    "highlight": [
+      "SINGULARITY"
+    ],
+    "src": "videos/jack-clark-singularity/media/sky-clark-close-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Anthropic co-founder Jack Clark says the singularity basically started this summer.",
+      "emphasis": [
+        "singularity",
+        "summer"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/sky-clark-close.mp4",
+            "text": "JACK CLARK",
+            "sub": "Anthropic co-founder"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/imf-podium.mp4",
+            "on": "singularity",
+            "text": "THE SINGULARITY"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/rainier-aisle.mp4",
+            "on": "started",
+            "text": "THIS SUMMER?",
+            "color": "#ff4d6d"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Anthropic co-founder Jack Clark says the singularity basically started this summer.",
+      "audio": "videos/jack-clark-singularity/scene-01.mp3",
+      "words": [
+        {
+          "text": "Anthropic",
+          "startMs": 45,
+          "endMs": 553
+        },
+        {
+          "text": "co-founder",
+          "startMs": 553,
+          "endMs": 1106
+        },
+        {
+          "text": "Jack",
+          "startMs": 1106,
+          "endMs": 1383
+        },
+        {
+          "text": "Clark",
+          "startMs": 1383,
+          "endMs": 1706
+        },
+        {
+          "text": "says",
+          "startMs": 1706,
+          "endMs": 1983
+        },
+        {
+          "text": "the",
+          "startMs": 1983,
+          "endMs": 2214
+        },
+        {
+          "text": "singularity",
+          "startMs": 2214,
+          "endMs": 2814
+        },
+        {
+          "text": "basically",
+          "startMs": 2814,
+          "endMs": 3321
+        },
+        {
+          "text": "started",
+          "startMs": 3321,
+          "endMs": 3737
+        },
+        {
+          "text": "this",
+          "startMs": 3737,
+          "endMs": 4014
+        },
+        {
+          "text": "summer.",
+          "startMs": 4014,
+          "endMs": 4383
+        }
+      ],
+      "durationMs": 4643
+    },
+    {
+      "type": "doc",
+      "narration": "He said it on Tuesday, in London.",
+      "emphasis": [
+        "London"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/london-bridge.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/sky-arrive.mp4",
+            "on": "in",
+            "text": "LONDON",
+            "sub": "December 15"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|He said it on Tuesday, in London.",
+      "audio": "videos/jack-clark-singularity/scene-02.mp3",
+      "words": [
+        {
+          "text": "He",
+          "startMs": 71,
+          "endMs": 212
+        },
+        {
+          "text": "said",
+          "startMs": 212,
+          "endMs": 423
+        },
+        {
+          "text": "it",
+          "startMs": 423,
+          "endMs": 564
+        },
+        {
+          "text": "on",
+          "startMs": 564,
+          "endMs": 705
+        },
+        {
+          "text": "Tuesday,",
+          "startMs": 705,
+          "endMs": 1022
+        },
+        {
+          "text": "in",
+          "startMs": 1128,
+          "endMs": 1269
+        },
+        {
+          "text": "London.",
+          "startMs": 1269,
+          "endMs": 1551
+        }
+      ],
+      "durationMs": 1811
+    },
+    {
+      "type": "doc",
+      "narration": "That's the point where AI moves faster than humans can keep up.",
+      "emphasis": [
+        "faster",
+        "humans"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/rainier-racks.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/imf-audience.mp4",
+            "on": "humans"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/rainier-cables.mp4",
+            "on": "keep",
+            "text": "CAN'T KEEP UP"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|That's the point where AI moves faster than humans can keep up.",
+      "audio": "videos/jack-clark-singularity/scene-03.mp3",
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 35,
+          "endMs": 361
+        },
+        {
+          "text": "the",
+          "startMs": 361,
+          "endMs": 565
+        },
+        {
+          "text": "point",
+          "startMs": 565,
+          "endMs": 851
+        },
+        {
+          "text": "where",
+          "startMs": 851,
+          "endMs": 1137
+        },
+        {
+          "text": "AI",
+          "startMs": 1137,
+          "endMs": 1300
+        },
+        {
+          "text": "moves",
+          "startMs": 1300,
+          "endMs": 1586
+        },
+        {
+          "text": "faster",
+          "startMs": 1586,
+          "endMs": 1912
+        },
+        {
+          "text": "than",
+          "startMs": 1912,
+          "endMs": 2157
+        },
+        {
+          "text": "humans",
+          "startMs": 2157,
+          "endMs": 2483
+        },
+        {
+          "text": "can",
+          "startMs": 2483,
+          "endMs": 2688
+        },
+        {
+          "text": "keep",
+          "startMs": 2688,
+          "endMs": 2932
+        },
+        {
+          "text": "up.",
+          "startMs": 2932,
+          "endMs": 3096
+        }
+      ],
+      "durationMs": 3356
+    },
+    {
+      "type": "doc",
+      "narration": "His proof? Maths is now running far ahead of humans' ability to understand it.",
+      "emphasis": [
+        "Maths",
+        "far"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "BBC News",
+            "date": "Dec 15, 2026",
+            "text": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+            "highlight": "can no longer keep pace",
+            "weight": 1.6
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/chalk-board.mp4",
+            "on": "running",
+            "text": "FAR AHEAD"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|His proof? Maths is now running far ahead of humans' ability to understand it.",
+      "audio": "videos/jack-clark-singularity/scene-04.mp3",
+      "words": [
+        {
+          "text": "His",
+          "startMs": 73,
+          "endMs": 271
+        },
+        {
+          "text": "proof?",
+          "startMs": 271,
+          "endMs": 548
+        },
+        {
+          "text": "Maths",
+          "startMs": 745,
+          "endMs": 1022
+        },
+        {
+          "text": "is",
+          "startMs": 1022,
+          "endMs": 1180
+        },
+        {
+          "text": "now",
+          "startMs": 1180,
+          "endMs": 1378
+        },
+        {
+          "text": "running",
+          "startMs": 1378,
+          "endMs": 1733
+        },
+        {
+          "text": "far",
+          "startMs": 1733,
+          "endMs": 1931
+        },
+        {
+          "text": "ahead",
+          "startMs": 1931,
+          "endMs": 2208
+        },
+        {
+          "text": "of",
+          "startMs": 2208,
+          "endMs": 2366
+        },
+        {
+          "text": "humans'",
+          "startMs": 2366,
+          "endMs": 2721
+        },
+        {
+          "text": "ability",
+          "startMs": 2721,
+          "endMs": 3077
+        },
+        {
+          "text": "to",
+          "startMs": 3077,
+          "endMs": 3235
+        },
+        {
+          "text": "understand",
+          "startMs": 3235,
+          "endMs": 3710
+        },
+        {
+          "text": "it.",
+          "startMs": 3710,
+          "endMs": 3868
+        }
+      ],
+      "durationMs": 4128
+    },
+    {
+      "type": "doc",
+      "narration": "Last month, a mathematician claimed Claude cracked a hundred and seventy year old problem: the Riemann hypothesis.",
+      "emphasis": [
+        "Claude",
+        "Riemann"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/sixty-whiteboard.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/sixty-laptop.mp4",
+            "on": "Claude"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/sixty-whiteboard.mp4",
+            "start": 2,
+            "on": "hundred",
+            "text": "170 YEARS",
+            "sub": "unsolved"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Last month, a mathematician claimed Claude cracked a hundred and seventy year old problem: the Riemann hypothesis.",
+      "audio": "videos/jack-clark-singularity/scene-05.mp3",
+      "words": [
+        {
+          "text": "Last",
+          "startMs": 53,
+          "endMs": 331
+        },
+        {
+          "text": "month,",
+          "startMs": 331,
+          "endMs": 656
+        },
+        {
+          "text": "a",
+          "startMs": 795,
+          "endMs": 934
+        },
+        {
+          "text": "mathematician",
+          "startMs": 934,
+          "endMs": 1630
+        },
+        {
+          "text": "claimed",
+          "startMs": 1630,
+          "endMs": 2048
+        },
+        {
+          "text": "Claude",
+          "startMs": 2048,
+          "endMs": 2419
+        },
+        {
+          "text": "cracked",
+          "startMs": 2419,
+          "endMs": 2836
+        },
+        {
+          "text": "a",
+          "startMs": 2836,
+          "endMs": 2976
+        },
+        {
+          "text": "hundred",
+          "startMs": 2976,
+          "endMs": 3393
+        },
+        {
+          "text": "and",
+          "startMs": 3393,
+          "endMs": 3625
+        },
+        {
+          "text": "seventy",
+          "startMs": 3625,
+          "endMs": 4043
+        },
+        {
+          "text": "year",
+          "startMs": 4043,
+          "endMs": 4321
+        },
+        {
+          "text": "old",
+          "startMs": 4321,
+          "endMs": 4553
+        },
+        {
+          "text": "problem:",
+          "startMs": 4553,
+          "endMs": 4971
+        },
+        {
+          "text": "the",
+          "startMs": 5110,
+          "endMs": 5342
+        },
+        {
+          "text": "Riemann",
+          "startMs": 5342,
+          "endMs": 5759
+        },
+        {
+          "text": "hypothesis.",
+          "startMs": 5759,
+          "endMs": 6316
+        }
+      ],
+      "durationMs": 6576
+    },
+    {
+      "type": "doc",
+      "narration": "And Claude already writes over eighty percent of Anthropic's merged code.",
+      "emphasis": [
+        "eighty"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/cc-stage.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/cc-terminal.mp4",
+            "on": "writes"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/cc-code.mp4",
+            "on": "eighty",
+            "text": "80%+",
+            "sub": "of Anthropic's code"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And Claude already writes over eighty percent of Anthropic's merged code.",
+      "audio": "videos/jack-clark-singularity/scene-06.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 48,
+          "endMs": 250
+        },
+        {
+          "text": "Claude",
+          "startMs": 250,
+          "endMs": 575
+        },
+        {
+          "text": "already",
+          "startMs": 575,
+          "endMs": 939
+        },
+        {
+          "text": "writes",
+          "startMs": 939,
+          "endMs": 1264
+        },
+        {
+          "text": "over",
+          "startMs": 1264,
+          "endMs": 1507
+        },
+        {
+          "text": "eighty",
+          "startMs": 1507,
+          "endMs": 1831
+        },
+        {
+          "text": "percent",
+          "startMs": 1831,
+          "endMs": 2196
+        },
+        {
+          "text": "of",
+          "startMs": 2196,
+          "endMs": 2358
+        },
+        {
+          "text": "Anthropic's",
+          "startMs": 2358,
+          "endMs": 2885
+        },
+        {
+          "text": "merged",
+          "startMs": 2885,
+          "endMs": 3209
+        },
+        {
+          "text": "code.",
+          "startMs": 3209,
+          "endMs": 3453
+        }
+      ],
+      "durationMs": 3713
+    },
+    {
+      "type": "doc",
+      "bite": "videos/jack-clark-singularity/media/bite-clark-faster.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/bite-clark-faster.mp4",
+            "who": "Jack Clark",
+            "role": "Anthropic co-founder"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/rainier-chip.mp4",
+            "on": "normal"
+          }
+        ]
+      },
+      "audio": "videos/jack-clark-singularity/media/bite-clark-faster.mp4",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 0,
+          "endMs": 420
+        },
+        {
+          "text": "thing",
+          "startMs": 420,
+          "endMs": 880
+        },
+        {
+          "text": "about",
+          "startMs": 880,
+          "endMs": 1160
+        },
+        {
+          "text": "AI",
+          "startMs": 1160,
+          "endMs": 1500
+        },
+        {
+          "text": "is",
+          "startMs": 1500,
+          "endMs": 1820
+        },
+        {
+          "text": "that",
+          "startMs": 1820,
+          "endMs": 1960
+        },
+        {
+          "text": "it",
+          "startMs": 1960,
+          "endMs": 2080
+        },
+        {
+          "text": "moves",
+          "startMs": 2080,
+          "endMs": 2480
+        },
+        {
+          "text": "much,",
+          "startMs": 2480,
+          "endMs": 2940
+        },
+        {
+          "text": "much",
+          "startMs": 2940,
+          "endMs": 3220
+        },
+        {
+          "text": "faster",
+          "startMs": 3220,
+          "endMs": 3740
+        },
+        {
+          "text": "than",
+          "startMs": 3740,
+          "endMs": 4100
+        },
+        {
+          "text": "any",
+          "startMs": 4100,
+          "endMs": 4380
+        },
+        {
+          "text": "normal",
+          "startMs": 4380,
+          "endMs": 4740
+        },
+        {
+          "text": "technology.",
+          "startMs": 4740,
+          "endMs": 5160
+        }
+      ],
+      "durationMs": 5600,
+      "narration": "The thing about AI is that it moves much, much faster than any normal technology."
+    },
+    {
+      "type": "doc",
+      "narration": "But skeptics aren't buying it. Professor Gina Neff called it science fiction.",
+      "emphasis": [
+        "skeptics",
+        "fiction"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/neff-wide.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/neff-podium.mp4",
+            "on": "Professor",
+            "text": "GINA NEFF",
+            "sub": "Queen Mary University"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/neff-gesture.mp4",
+            "on": "science",
+            "text": "SCIENCE FICTION",
+            "color": "#ff4d6d"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But skeptics aren't buying it. Professor Gina Neff called it science fiction.",
+      "audio": "videos/jack-clark-singularity/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 34,
+          "endMs": 235
+        },
+        {
+          "text": "skeptics",
+          "startMs": 235,
+          "endMs": 635
+        },
+        {
+          "text": "aren't",
+          "startMs": 635,
+          "endMs": 956
+        },
+        {
+          "text": "buying",
+          "startMs": 956,
+          "endMs": 1276
+        },
+        {
+          "text": "it.",
+          "startMs": 1276,
+          "endMs": 1437
+        },
+        {
+          "text": "Professor",
+          "startMs": 1637,
+          "endMs": 2078
+        },
+        {
+          "text": "Gina",
+          "startMs": 2078,
+          "endMs": 2318
+        },
+        {
+          "text": "Neff",
+          "startMs": 2318,
+          "endMs": 2558
+        },
+        {
+          "text": "called",
+          "startMs": 2558,
+          "endMs": 2879
+        },
+        {
+          "text": "it",
+          "startMs": 2879,
+          "endMs": 3039
+        },
+        {
+          "text": "science",
+          "startMs": 3039,
+          "endMs": 3400
+        },
+        {
+          "text": "fiction.",
+          "startMs": 3400,
+          "endMs": 3760
+        }
+      ],
+      "durationMs": 4020
+    },
+    {
+      "type": "doc",
+      "narration": "Author Stephanie Hare says we are far from that.",
+      "emphasis": [
+        "far"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/hare-wide.mp4",
+            "text": "STEPHANIE HARE",
+            "sub": "author"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/hare-close.mp4",
+            "on": "says"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/hare-gesture.mp4",
+            "on": "far",
+            "text": "FAR FROM THAT",
+            "color": "#ff4d6d"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Author Stephanie Hare says we are far from that.",
+      "audio": "videos/jack-clark-singularity/scene-09.mp3",
+      "words": [
+        {
+          "text": "Author",
+          "startMs": 47,
+          "endMs": 345
+        },
+        {
+          "text": "Stephanie",
+          "startMs": 345,
+          "endMs": 754
+        },
+        {
+          "text": "Hare",
+          "startMs": 754,
+          "endMs": 977
+        },
+        {
+          "text": "says",
+          "startMs": 977,
+          "endMs": 1200
+        },
+        {
+          "text": "we",
+          "startMs": 1200,
+          "endMs": 1349
+        },
+        {
+          "text": "are",
+          "startMs": 1349,
+          "endMs": 1535
+        },
+        {
+          "text": "far",
+          "startMs": 1535,
+          "endMs": 1721
+        },
+        {
+          "text": "from",
+          "startMs": 1721,
+          "endMs": 1944
+        },
+        {
+          "text": "that.",
+          "startMs": 1944,
+          "endMs": 2167
+        }
+      ],
+      "durationMs": 2427
+    },
+    {
+      "type": "doc",
+      "narration": "Even Anthropic admits AI fully building its own successor hasn't happened yet.",
+      "emphasis": [
+        "successor",
+        "yet"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/sixty-tower.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/sixty-datacenter.mp4",
+            "on": "building"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/rainier-aerial.mp4",
+            "on": "hasn't",
+            "text": "NOT YET"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Even Anthropic admits AI fully building its own successor hasn't happened yet.",
+      "audio": "videos/jack-clark-singularity/scene-10.mp3",
+      "words": [
+        {
+          "text": "Even",
+          "startMs": 25,
+          "endMs": 325
+        },
+        {
+          "text": "Anthropic",
+          "startMs": 325,
+          "endMs": 875
+        },
+        {
+          "text": "admits",
+          "startMs": 875,
+          "endMs": 1276
+        },
+        {
+          "text": "AI",
+          "startMs": 1276,
+          "endMs": 1476
+        },
+        {
+          "text": "fully",
+          "startMs": 1476,
+          "endMs": 1826
+        },
+        {
+          "text": "building",
+          "startMs": 1826,
+          "endMs": 2326
+        },
+        {
+          "text": "its",
+          "startMs": 2326,
+          "endMs": 2576
+        },
+        {
+          "text": "own",
+          "startMs": 2576,
+          "endMs": 2826
+        },
+        {
+          "text": "successor",
+          "startMs": 2826,
+          "endMs": 3376
+        },
+        {
+          "text": "hasn't",
+          "startMs": 3376,
+          "endMs": 3777
+        },
+        {
+          "text": "happened",
+          "startMs": 3777,
+          "endMs": 4277
+        },
+        {
+          "text": "yet.",
+          "startMs": 4277,
+          "endMs": 4527
+        }
+      ],
+      "durationMs": 4787
+    },
+    {
+      "type": "doc",
+      "narration": "But Clark thinks it could become possible next year.",
+      "emphasis": [
+        "next"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/bbc-clark.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/sky-wide.mp4",
+            "on": "possible"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/sky-clark-3.mp4",
+            "on": "next",
+            "text": "2027?",
+            "sub": "AI building AI"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But Clark thinks it could become possible next year.",
+      "audio": "videos/jack-clark-singularity/scene-11.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 38,
+          "endMs": 216
+        },
+        {
+          "text": "Clark",
+          "startMs": 216,
+          "endMs": 464
+        },
+        {
+          "text": "thinks",
+          "startMs": 464,
+          "endMs": 749
+        },
+        {
+          "text": "it",
+          "startMs": 749,
+          "endMs": 891
+        },
+        {
+          "text": "could",
+          "startMs": 891,
+          "endMs": 1139
+        },
+        {
+          "text": "become",
+          "startMs": 1139,
+          "endMs": 1423
+        },
+        {
+          "text": "possible",
+          "startMs": 1423,
+          "endMs": 1778
+        },
+        {
+          "text": "next",
+          "startMs": 1778,
+          "endMs": 1992
+        },
+        {
+          "text": "year.",
+          "startMs": 1992,
+          "endMs": 2205
+        }
+      ],
+      "durationMs": 2465
+    },
+    {
+      "type": "doc",
+      "bite": "videos/jack-clark-singularity/media/bite-clark-tentimes.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/bite-clark-tentimes.mp4",
+            "who": "Jack Clark",
+            "role": "Anthropic co-founder"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/sky-wide-2.mp4",
+            "on": "sleep"
+          }
+        ]
+      },
+      "audio": "videos/jack-clark-singularity/media/bite-clark-tentimes.mp4",
+      "words": [
+        {
+          "text": "Next",
+          "startMs": 0,
+          "endMs": 240
+        },
+        {
+          "text": "year,",
+          "startMs": 240,
+          "endMs": 600
+        },
+        {
+          "text": "it's",
+          "startMs": 920,
+          "endMs": 1360
+        },
+        {
+          "text": "going",
+          "startMs": 1360,
+          "endMs": 1540
+        },
+        {
+          "text": "to",
+          "startMs": 1540,
+          "endMs": 1740
+        },
+        {
+          "text": "feel",
+          "startMs": 1740,
+          "endMs": 2260
+        },
+        {
+          "text": "like",
+          "startMs": 2260,
+          "endMs": 2940
+        },
+        {
+          "text": "10",
+          "startMs": 2940,
+          "endMs": 3240
+        },
+        {
+          "text": "times",
+          "startMs": 3240,
+          "endMs": 3620
+        },
+        {
+          "text": "this",
+          "startMs": 3620,
+          "endMs": 3840
+        },
+        {
+          "text": "year,",
+          "startMs": 3840,
+          "endMs": 4140
+        },
+        {
+          "text": "so",
+          "startMs": 4560,
+          "endMs": 4700
+        },
+        {
+          "text": "get",
+          "startMs": 4700,
+          "endMs": 5280
+        },
+        {
+          "text": "some",
+          "startMs": 5280,
+          "endMs": 5440
+        },
+        {
+          "text": "sleep",
+          "startMs": 5440,
+          "endMs": 5660
+        },
+        {
+          "text": "over",
+          "startMs": 5660,
+          "endMs": 5860
+        },
+        {
+          "text": "Christmas.",
+          "startMs": 5860,
+          "endMs": 6140
+        }
+      ],
+      "durationMs": 6520,
+      "narration": "Next year, it's going to feel like 10 times this year, so get some sleep over Christmas."
+    },
+    {
+      "type": "doc",
+      "narration": "So is this history in the making, or very good marketing?",
+      "emphasis": [
+        "history",
+        "marketing"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/imf-podium-2.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/bbc-screen.mp4",
+            "on": "or",
+            "text": "HISTORY OR MARKETING?"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So is this history in the making, or very good marketing?",
+      "audio": "videos/jack-clark-singularity/scene-13.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 34,
+          "endMs": 192
+        },
+        {
+          "text": "is",
+          "startMs": 192,
+          "endMs": 350
+        },
+        {
+          "text": "this",
+          "startMs": 350,
+          "endMs": 586
+        },
+        {
+          "text": "history",
+          "startMs": 586,
+          "endMs": 941
+        },
+        {
+          "text": "in",
+          "startMs": 941,
+          "endMs": 1099
+        },
+        {
+          "text": "the",
+          "startMs": 1099,
+          "endMs": 1296
+        },
+        {
+          "text": "making,",
+          "startMs": 1296,
+          "endMs": 1612
+        },
+        {
+          "text": "or",
+          "startMs": 1730,
+          "endMs": 1888
+        },
+        {
+          "text": "very",
+          "startMs": 1888,
+          "endMs": 2125
+        },
+        {
+          "text": "good",
+          "startMs": 2125,
+          "endMs": 2361
+        },
+        {
+          "text": "marketing?",
+          "startMs": 2361,
+          "endMs": 2795
+        }
+      ],
+      "durationMs": 3055
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: do you believe it when",
+      "emphasis": [
+        "yes",
+        "no"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/bbc-clark-2.mp4",
+            "text": "BELIEVE IT?",
+            "sub": "comment yes or no"
+          },
+          {
+            "kind": "video",
+            "src": "videos/jack-clark-singularity/media/sky-clark-close.mp4",
+            "on": "believe"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: do you believe it when",
+      "audio": "videos/jack-clark-singularity/scene-14.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 25,
+          "endMs": 408
+        },
+        {
+          "text": "yes",
+          "startMs": 408,
+          "endMs": 621
+        },
+        {
+          "text": "or",
+          "startMs": 621,
+          "endMs": 791
+        },
+        {
+          "text": "no:",
+          "startMs": 791,
+          "endMs": 961
+        },
+        {
+          "text": "do",
+          "startMs": 1089,
+          "endMs": 1259
+        },
+        {
+          "text": "you",
+          "startMs": 1259,
+          "endMs": 1472
+        },
+        {
+          "text": "believe",
+          "startMs": 1472,
+          "endMs": 1855
+        },
+        {
+          "text": "it",
+          "startMs": 1855,
+          "endMs": 2025
+        },
+        {
+          "text": "when",
+          "startMs": 2025,
+          "endMs": 2281
+        }
+      ],
+      "durationMs": 2321
+    }
+  ]
+}
