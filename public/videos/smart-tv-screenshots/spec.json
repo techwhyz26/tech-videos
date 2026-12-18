@@ -1,0 +1,1055 @@
+{
+  "slug": "smart-tv-screenshots",
+  "title": "Smart TVs screenshot what you watch twice a second",
+  "theme": "gold",
+  "kind": "explainer",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "Your smart TV can take a screenshot of what you watch twice every second.\nSamsung says its TVs capture a frame every 500 milliseconds and LG makes a new code every 10 milliseconds. Automatic content recognition (ACR) matches them against films, shows and games, even from consoles and DVDs on HDMI, and Texas sued Samsung, Sony, LG, Hisense and TCL over it.\nAre you turning it off tonight, or do you not mind?\n\n#smarttv #samsung #lg #privacy #technews #shorts",
+  "source": {
+    "title": "Samsung and LG smart TVs are watching you: here's how to stop it",
+    "link": "https://www.pcworld.com/article/2918574/samsung-and-lg-smart-tvs-are-watching-you-heres-how-to-stop-it.html"
+  },
+  "thumbnail": {
+    "text": "YOUR TV IS WATCHING",
+    "highlight": [
+      "WATCHING"
+    ],
+    "art": "hook"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "Your smart TV can take a screenshot twice every second.",
+      "emphasis": [
+        "screenshot"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Your smart TV can take a screenshot twice every second.",
+      "audio": "videos/smart-tv-screenshots/scene-01.mp3",
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 54,
+          "endMs": 327
+        },
+        {
+          "text": "smart",
+          "startMs": 327,
+          "endMs": 644
+        },
+        {
+          "text": "TV",
+          "startMs": 644,
+          "endMs": 826
+        },
+        {
+          "text": "can",
+          "startMs": 826,
+          "endMs": 1052
+        },
+        {
+          "text": "take",
+          "startMs": 1052,
+          "endMs": 1325
+        },
+        {
+          "text": "a",
+          "startMs": 1325,
+          "endMs": 1461
+        },
+        {
+          "text": "screenshot",
+          "startMs": 1461,
+          "endMs": 2005
+        },
+        {
+          "text": "twice",
+          "startMs": 2005,
+          "endMs": 2323
+        },
+        {
+          "text": "every",
+          "startMs": 2323,
+          "endMs": 2640
+        },
+        {
+          "text": "second.",
+          "startMs": 2640,
+          "endMs": 3003
+        }
+      ],
+      "durationMs": 3263
+    },
+    {
+      "type": "art",
+      "narration": "Samsung says one frame every half second. LG makes a new code every ten milliseconds.",
+      "emphasis": [
+        "ten",
+        "milliseconds"
+      ],
+      "props": {
+        "art": "rates"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Samsung says one frame every half second. LG makes a new code every ten milliseconds.",
+      "audio": "videos/smart-tv-screenshots/scene-02.mp3",
+      "words": [
+        {
+          "text": "Samsung",
+          "startMs": 46,
+          "endMs": 480
+        },
+        {
+          "text": "says",
+          "startMs": 480,
+          "endMs": 769
+        },
+        {
+          "text": "one",
+          "startMs": 769,
+          "endMs": 1010
+        },
+        {
+          "text": "frame",
+          "startMs": 1010,
+          "endMs": 1348
+        },
+        {
+          "text": "every",
+          "startMs": 1348,
+          "endMs": 1685
+        },
+        {
+          "text": "half",
+          "startMs": 1685,
+          "endMs": 1974
+        },
+        {
+          "text": "second.",
+          "startMs": 1974,
+          "endMs": 2360
+        },
+        {
+          "text": "LG",
+          "startMs": 2601,
+          "endMs": 2794
+        },
+        {
+          "text": "makes",
+          "startMs": 2794,
+          "endMs": 3131
+        },
+        {
+          "text": "a",
+          "startMs": 3131,
+          "endMs": 3276
+        },
+        {
+          "text": "new",
+          "startMs": 3276,
+          "endMs": 3517
+        },
+        {
+          "text": "code",
+          "startMs": 3517,
+          "endMs": 3806
+        },
+        {
+          "text": "every",
+          "startMs": 3806,
+          "endMs": 4143
+        },
+        {
+          "text": "ten",
+          "startMs": 4143,
+          "endMs": 4384
+        },
+        {
+          "text": "milliseconds.",
+          "startMs": 4384,
+          "endMs": 5059
+        }
+      ],
+      "durationMs": 5319
+    },
+    {
+      "type": "art",
+      "narration": "So who is looking at your screen?",
+      "emphasis": [
+        "who"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So who is looking at your screen?",
+      "audio": "videos/smart-tv-screenshots/scene-03.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 39,
+          "endMs": 170
+        },
+        {
+          "text": "who",
+          "startMs": 170,
+          "endMs": 332
+        },
+        {
+          "text": "is",
+          "startMs": 332,
+          "endMs": 463
+        },
+        {
+          "text": "looking",
+          "startMs": 463,
+          "endMs": 756
+        },
+        {
+          "text": "at",
+          "startMs": 756,
+          "endMs": 886
+        },
+        {
+          "text": "your",
+          "startMs": 886,
+          "endMs": 1081
+        },
+        {
+          "text": "screen?",
+          "startMs": 1081,
+          "endMs": 1342
+        }
+      ],
+      "durationMs": 1602
+    },
+    {
+      "type": "art",
+      "narration": "Nobody. It's automatic content recognition, or ACR.",
+      "emphasis": [
+        "automatic",
+        "content",
+        "recognition"
+      ],
+      "props": {
+        "art": "acr"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Nobody. It's automatic content recognition, or ACR.",
+      "audio": "videos/smart-tv-screenshots/scene-04.mp3",
+      "words": [
+        {
+          "text": "Nobody.",
+          "startMs": 41,
+          "endMs": 428
+        },
+        {
+          "text": "It's",
+          "startMs": 669,
+          "endMs": 959
+        },
+        {
+          "text": "automatic",
+          "startMs": 959,
+          "endMs": 1490
+        },
+        {
+          "text": "content",
+          "startMs": 1490,
+          "endMs": 1924
+        },
+        {
+          "text": "recognition,",
+          "startMs": 1924,
+          "endMs": 2552
+        },
+        {
+          "text": "or",
+          "startMs": 2697,
+          "endMs": 2890
+        },
+        {
+          "text": "ACR.",
+          "startMs": 2890,
+          "endMs": 3131
+        }
+      ],
+      "durationMs": 3391
+    },
+    {
+      "type": "art",
+      "narration": "It turns each frame and a slice of sound into a tiny code, a fingerprint.",
+      "emphasis": [
+        "fingerprint"
+      ],
+      "props": {
+        "art": "fingerprint"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It turns each frame and a slice of sound into a tiny code, a fingerprint.",
+      "audio": "videos/smart-tv-screenshots/scene-05.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 36,
+          "endMs": 209
+        },
+        {
+          "text": "turns",
+          "startMs": 209,
+          "endMs": 512
+        },
+        {
+          "text": "each",
+          "startMs": 512,
+          "endMs": 772
+        },
+        {
+          "text": "frame",
+          "startMs": 772,
+          "endMs": 1075
+        },
+        {
+          "text": "and",
+          "startMs": 1075,
+          "endMs": 1291
+        },
+        {
+          "text": "a",
+          "startMs": 1291,
+          "endMs": 1421
+        },
+        {
+          "text": "slice",
+          "startMs": 1421,
+          "endMs": 1724
+        },
+        {
+          "text": "of",
+          "startMs": 1724,
+          "endMs": 1898
+        },
+        {
+          "text": "sound",
+          "startMs": 1898,
+          "endMs": 2201
+        },
+        {
+          "text": "into",
+          "startMs": 2201,
+          "endMs": 2461
+        },
+        {
+          "text": "a",
+          "startMs": 2461,
+          "endMs": 2591
+        },
+        {
+          "text": "tiny",
+          "startMs": 2591,
+          "endMs": 2850
+        },
+        {
+          "text": "code,",
+          "startMs": 2850,
+          "endMs": 3110
+        },
+        {
+          "text": "a",
+          "startMs": 3240,
+          "endMs": 3370
+        },
+        {
+          "text": "fingerprint.",
+          "startMs": 3370,
+          "endMs": 3933
+        }
+      ],
+      "durationMs": 4193
+    },
+    {
+      "type": "art",
+      "narration": "LG sends those codes out every fifteen seconds. Samsung, once a minute.",
+      "emphasis": [
+        "fifteen"
+      ],
+      "props": {
+        "art": "upload"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|LG sends those codes out every fifteen seconds. Samsung, once a minute.",
+      "audio": "videos/smart-tv-screenshots/scene-06.mp3",
+      "words": [
+        {
+          "text": "LG",
+          "startMs": 38,
+          "endMs": 222
+        },
+        {
+          "text": "sends",
+          "startMs": 222,
+          "endMs": 543
+        },
+        {
+          "text": "those",
+          "startMs": 543,
+          "endMs": 863
+        },
+        {
+          "text": "codes",
+          "startMs": 863,
+          "endMs": 1184
+        },
+        {
+          "text": "out",
+          "startMs": 1184,
+          "endMs": 1413
+        },
+        {
+          "text": "every",
+          "startMs": 1413,
+          "endMs": 1734
+        },
+        {
+          "text": "fifteen",
+          "startMs": 1734,
+          "endMs": 2147
+        },
+        {
+          "text": "seconds.",
+          "startMs": 2147,
+          "endMs": 2559
+        },
+        {
+          "text": "Samsung,",
+          "startMs": 2788,
+          "endMs": 3201
+        },
+        {
+          "text": "once",
+          "startMs": 3338,
+          "endMs": 3613
+        },
+        {
+          "text": "a",
+          "startMs": 3613,
+          "endMs": 3751
+        },
+        {
+          "text": "minute.",
+          "startMs": 3751,
+          "endMs": 4118
+        }
+      ],
+      "durationMs": 4378
+    },
+    {
+      "type": "art",
+      "narration": "Servers match them against a library of films, shows and games.",
+      "emphasis": [
+        "library"
+      ],
+      "props": {
+        "art": "match"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Servers match them against a library of films, shows and games.",
+      "audio": "videos/smart-tv-screenshots/scene-07.mp3",
+      "words": [
+        {
+          "text": "Servers",
+          "startMs": 34,
+          "endMs": 419
+        },
+        {
+          "text": "match",
+          "startMs": 419,
+          "endMs": 719
+        },
+        {
+          "text": "them",
+          "startMs": 719,
+          "endMs": 977
+        },
+        {
+          "text": "against",
+          "startMs": 977,
+          "endMs": 1362
+        },
+        {
+          "text": "a",
+          "startMs": 1362,
+          "endMs": 1491
+        },
+        {
+          "text": "library",
+          "startMs": 1491,
+          "endMs": 1877
+        },
+        {
+          "text": "of",
+          "startMs": 1877,
+          "endMs": 2048
+        },
+        {
+          "text": "films,",
+          "startMs": 2048,
+          "endMs": 2348
+        },
+        {
+          "text": "shows",
+          "startMs": 2477,
+          "endMs": 2777
+        },
+        {
+          "text": "and",
+          "startMs": 2777,
+          "endMs": 2991
+        },
+        {
+          "text": "games.",
+          "startMs": 2991,
+          "endMs": 3291
+        }
+      ],
+      "durationMs": 3551
+    },
+    {
+      "type": "art",
+      "narration": "And it's not just apps. Researchers found it fingerprints HDMI too: console games, even DVDs.",
+      "emphasis": [
+        "HDMI"
+      ],
+      "props": {
+        "art": "hdmi"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And it's not just apps. Researchers found it fingerprints HDMI too: console games, even DVDs.",
+      "audio": "videos/smart-tv-screenshots/scene-08.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 37,
+          "endMs": 297
+        },
+        {
+          "text": "it's",
+          "startMs": 297,
+          "endMs": 609
+        },
+        {
+          "text": "not",
+          "startMs": 609,
+          "endMs": 869
+        },
+        {
+          "text": "just",
+          "startMs": 869,
+          "endMs": 1181
+        },
+        {
+          "text": "apps.",
+          "startMs": 1181,
+          "endMs": 1493
+        },
+        {
+          "text": "Researchers",
+          "startMs": 1753,
+          "endMs": 2429
+        },
+        {
+          "text": "found",
+          "startMs": 2429,
+          "endMs": 2793
+        },
+        {
+          "text": "it",
+          "startMs": 2793,
+          "endMs": 3001
+        },
+        {
+          "text": "fingerprints",
+          "startMs": 3001,
+          "endMs": 3729
+        },
+        {
+          "text": "HDMI",
+          "startMs": 3729,
+          "endMs": 4041
+        },
+        {
+          "text": "too:",
+          "startMs": 4041,
+          "endMs": 4301
+        },
+        {
+          "text": "console",
+          "startMs": 4457,
+          "endMs": 4925
+        },
+        {
+          "text": "games,",
+          "startMs": 4925,
+          "endMs": 5289
+        },
+        {
+          "text": "even",
+          "startMs": 5445,
+          "endMs": 5757
+        },
+        {
+          "text": "DVDs.",
+          "startMs": 5757,
+          "endMs": 6069
+        }
+      ],
+      "durationMs": 6329
+    },
+    {
+      "type": "art",
+      "narration": "The payoff is ads, or selling what you watched to advertisers.",
+      "emphasis": [
+        "ads"
+      ],
+      "props": {
+        "art": "ads"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The payoff is ads, or selling what you watched to advertisers.",
+      "audio": "videos/smart-tv-screenshots/scene-09.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 46,
+          "endMs": 252
+        },
+        {
+          "text": "payoff",
+          "startMs": 252,
+          "endMs": 583
+        },
+        {
+          "text": "is",
+          "startMs": 583,
+          "endMs": 748
+        },
+        {
+          "text": "ads,",
+          "startMs": 748,
+          "endMs": 954
+        },
+        {
+          "text": "or",
+          "startMs": 1078,
+          "endMs": 1243
+        },
+        {
+          "text": "selling",
+          "startMs": 1243,
+          "endMs": 1614
+        },
+        {
+          "text": "what",
+          "startMs": 1614,
+          "endMs": 1862
+        },
+        {
+          "text": "you",
+          "startMs": 1862,
+          "endMs": 2068
+        },
+        {
+          "text": "watched",
+          "startMs": 2068,
+          "endMs": 2440
+        },
+        {
+          "text": "to",
+          "startMs": 2440,
+          "endMs": 2605
+        },
+        {
+          "text": "advertisers.",
+          "startMs": 2605,
+          "endMs": 3142
+        }
+      ],
+      "durationMs": 3402
+    },
+    {
+      "type": "art",
+      "narration": "In twenty seventeen, Vizio paid two point two million dollars for tracking eleven million TVs.",
+      "emphasis": [
+        "eleven",
+        "million"
+      ],
+      "props": {
+        "art": "vizio"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|In twenty seventeen, Vizio paid two point two million dollars for tracking eleven million TVs.",
+      "audio": "videos/smart-tv-screenshots/scene-10.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 28,
+          "endMs": 227
+        },
+        {
+          "text": "twenty",
+          "startMs": 227,
+          "endMs": 625
+        },
+        {
+          "text": "seventeen,",
+          "startMs": 625,
+          "endMs": 1173
+        },
+        {
+          "text": "Vizio",
+          "startMs": 1322,
+          "endMs": 1670
+        },
+        {
+          "text": "paid",
+          "startMs": 1670,
+          "endMs": 1969
+        },
+        {
+          "text": "two",
+          "startMs": 1969,
+          "endMs": 2218
+        },
+        {
+          "text": "point",
+          "startMs": 2218,
+          "endMs": 2567
+        },
+        {
+          "text": "two",
+          "startMs": 2567,
+          "endMs": 2816
+        },
+        {
+          "text": "million",
+          "startMs": 2816,
+          "endMs": 3264
+        },
+        {
+          "text": "dollars",
+          "startMs": 3264,
+          "endMs": 3712
+        },
+        {
+          "text": "for",
+          "startMs": 3712,
+          "endMs": 3961
+        },
+        {
+          "text": "tracking",
+          "startMs": 3961,
+          "endMs": 4459
+        },
+        {
+          "text": "eleven",
+          "startMs": 4459,
+          "endMs": 4857
+        },
+        {
+          "text": "million",
+          "startMs": 4857,
+          "endMs": 5305
+        },
+        {
+          "text": "TVs.",
+          "startMs": 5305,
+          "endMs": 5554
+        }
+      ],
+      "durationMs": 5814
+    },
+    {
+      "type": "art",
+      "narration": "Last December, Texas sued Samsung, Sony, LG, Hisense and TCL.",
+      "emphasis": [
+        "sued"
+      ],
+      "props": {
+        "art": "texas"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Last December, Texas sued Samsung, Sony, LG, Hisense and TCL.",
+      "audio": "videos/smart-tv-screenshots/scene-11.mp3",
+      "words": [
+        {
+          "text": "Last",
+          "startMs": 47,
+          "endMs": 378
+        },
+        {
+          "text": "December,",
+          "startMs": 378,
+          "endMs": 930
+        },
+        {
+          "text": "Texas",
+          "startMs": 1096,
+          "endMs": 1482
+        },
+        {
+          "text": "sued",
+          "startMs": 1482,
+          "endMs": 1814
+        },
+        {
+          "text": "Samsung,",
+          "startMs": 1814,
+          "endMs": 2311
+        },
+        {
+          "text": "Sony,",
+          "startMs": 2476,
+          "endMs": 2808
+        },
+        {
+          "text": "LG,",
+          "startMs": 2973,
+          "endMs": 3194
+        },
+        {
+          "text": "Hisense",
+          "startMs": 3360,
+          "endMs": 3857
+        },
+        {
+          "text": "and",
+          "startMs": 3857,
+          "endMs": 4133
+        },
+        {
+          "text": "TCL.",
+          "startMs": 4133,
+          "endMs": 4409
+        }
+      ],
+      "durationMs": 4669
+    },
+    {
+      "type": "art",
+      "narration": "Samsung and LG have since agreed to ask Texans first.",
+      "emphasis": [
+        "ask"
+      ],
+      "props": {
+        "art": "consent"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Samsung and LG have since agreed to ask Texans first.",
+      "audio": "videos/smart-tv-screenshots/scene-12.mp3",
+      "words": [
+        {
+          "text": "Samsung",
+          "startMs": 36,
+          "endMs": 466
+        },
+        {
+          "text": "and",
+          "startMs": 466,
+          "endMs": 706
+        },
+        {
+          "text": "LG",
+          "startMs": 706,
+          "endMs": 897
+        },
+        {
+          "text": "have",
+          "startMs": 897,
+          "endMs": 1184
+        },
+        {
+          "text": "since",
+          "startMs": 1184,
+          "endMs": 1519
+        },
+        {
+          "text": "agreed",
+          "startMs": 1519,
+          "endMs": 1902
+        },
+        {
+          "text": "to",
+          "startMs": 1902,
+          "endMs": 2093
+        },
+        {
+          "text": "ask",
+          "startMs": 2093,
+          "endMs": 2333
+        },
+        {
+          "text": "Texans",
+          "startMs": 2333,
+          "endMs": 2716
+        },
+        {
+          "text": "first.",
+          "startMs": 2716,
+          "endMs": 3051
+        }
+      ],
+      "durationMs": 3311
+    },
+    {
+      "type": "art",
+      "narration": "So the off switch is already in your settings: Viewing Information Services on Samsung, Live Plus on LG.",
+      "emphasis": [
+        "off",
+        "switch"
+      ],
+      "props": {
+        "art": "switch"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So the off switch is already in your settings: Viewing Information Services on Samsung, Live Plus on LG.",
+      "audio": "videos/smart-tv-screenshots/scene-13.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 42,
+          "endMs": 238
+        },
+        {
+          "text": "the",
+          "startMs": 238,
+          "endMs": 484
+        },
+        {
+          "text": "off",
+          "startMs": 484,
+          "endMs": 729
+        },
+        {
+          "text": "switch",
+          "startMs": 729,
+          "endMs": 1121
+        },
+        {
+          "text": "is",
+          "startMs": 1121,
+          "endMs": 1317
+        },
+        {
+          "text": "already",
+          "startMs": 1317,
+          "endMs": 1758
+        },
+        {
+          "text": "in",
+          "startMs": 1758,
+          "endMs": 1954
+        },
+        {
+          "text": "your",
+          "startMs": 1954,
+          "endMs": 2248
+        },
+        {
+          "text": "settings:",
+          "startMs": 2248,
+          "endMs": 2738
+        },
+        {
+          "text": "Viewing",
+          "startMs": 2885,
+          "endMs": 3326
+        },
+        {
+          "text": "Information",
+          "startMs": 3326,
+          "endMs": 3963
+        },
+        {
+          "text": "Services",
+          "startMs": 3963,
+          "endMs": 4453
+        },
+        {
+          "text": "on",
+          "startMs": 4453,
+          "endMs": 4649
+        },
+        {
+          "text": "Samsung,",
+          "startMs": 4649,
+          "endMs": 5090
+        },
+        {
+          "text": "Live",
+          "startMs": 5237,
+          "endMs": 5531
+        },
+        {
+          "text": "Plus",
+          "startMs": 5531,
+          "endMs": 5825
+        },
+        {
+          "text": "on",
+          "startMs": 5825,
+          "endMs": 6021
+        },
+        {
+          "text": "LG.",
+          "startMs": 6021,
+          "endMs": 6217
+        }
+      ],
+      "durationMs": 6477
+    },
+    {
+      "type": "art",
+      "narration": "Follow, because while you were watching this,",
+      "emphasis": [
+        "Follow"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Follow, because while you were watching this,",
+      "audio": "videos/smart-tv-screenshots/scene-14.mp3",
+      "words": [
+        {
+          "text": "Follow,",
+          "startMs": 126,
+          "endMs": 381
+        },
+        {
+          "text": "because",
+          "startMs": 477,
+          "endMs": 763
+        },
+        {
+          "text": "while",
+          "startMs": 763,
+          "endMs": 986
+        },
+        {
+          "text": "you",
+          "startMs": 986,
+          "endMs": 1145
+        },
+        {
+          "text": "were",
+          "startMs": 1145,
+          "endMs": 1336
+        },
+        {
+          "text": "watching",
+          "startMs": 1336,
+          "endMs": 1655
+        },
+        {
+          "text": "this,",
+          "startMs": 1655,
+          "endMs": 1846
+        }
+      ],
+      "durationMs": 1886
+    }
+  ]
+}

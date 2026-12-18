@@ -1,0 +1,37 @@
+<defs>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a56"/><stop offset="1" stop-color="#1e1e25"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f8"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#050507"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e5da"/></linearGradient>
+</defs><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1a5e"/><stop offset="0.55" stop-color="#e0604a"/><stop offset="1" stop-color="#ffc05a"/></linearGradient>
+<linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1430"/><stop offset="1" stop-color="#1e2c5c"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a36"/><stop offset="1" stop-color="#4a2c18"/></linearGradient>
+<linearGradient id="fabric" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6b8c"/><stop offset="1" stop-color="#2c3650"/></linearGradient>
+<linearGradient id="bezel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a44"/><stop offset="1" stop-color="#101014"/></linearGradient>
+<radialGradient id="tvglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffb86b" stop-opacity="0.45"/><stop offset="1" stop-color="#ffb86b" stop-opacity="0"/></radialGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b48c"/><stop offset="1" stop-color="#b97d58"/></linearGradient>
+</defs><rect x="0" y="780" width="1000" height="220" fill="#000" opacity="0.25"/>
+<g transform="translate(500 400) scale(1.15)"><ellipse cx="0" cy="0" rx="560" ry="380" fill="url(#tvglow)"/><ellipse cx="0" cy="262" rx="260" ry="18" fill="#000" opacity="0.55" filter="url(#soft)"/><path d="M-200 196 L-240 256 h40 L-170 196 z M200 196 L240 256 h-40 L170 196 z" fill="url(#bezel)"/>
+<rect x="-330" y="-200" width="660" height="400" rx="18" fill="url(#bezel)" stroke="#fff" stroke-opacity="0.25" stroke-width="4"/>
+<clipPath id="tvconsent"><rect x="-310" y="-180" width="620" height="360" rx="6"/></clipPath>
+<g clip-path="url(#tvconsent)"><g transform="translate(-310 -180)"><rect width="620" height="360" fill="url(#night)"/>
+<rect x="60" y="50" width="500" height="260" rx="22" fill="#f4f4f8"/>
+<text x="310" y="130" font-size="40" font-weight="700" text-anchor="middle" style="fill:#16161c">Share viewing data?</text>
+<rect x="110" y="200" width="170" height="74" rx="16" fill="#cfcfda"/><text x="195" y="250" font-size="36" font-weight="700" text-anchor="middle" style="fill:#16161c">Yes</text>
+<rect x="340" y="200" width="170" height="74" rx="16" fill="#cfcfda"><animate attributeName="fill" from="#cfcfda" to="#f5c451" begin="1.6s" dur="0.2s" fill="freeze"/></rect>
+<text x="425" y="250" font-size="36" font-weight="700" text-anchor="middle" style="fill:#16161c">No</text></g></g>
+<path d="M-300 -170 L-120 -170 L-300 30 z" fill="#fff" opacity="0.06"/>
+<circle cx="300" cy="190" r="4" fill="#ff4d4d"><animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/></circle></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" begin="0s" dur="2.6s" repeatCount="indefinite"/><g transform="translate(860 800) scale(0.55)"><rect x="-75" y="-230" width="150" height="460" rx="60" fill="url(#metal)" stroke="#fff" stroke-opacity="0.3" stroke-width="4"/>
+<circle cx="-40" cy="-190" r="14" fill="#ff4d4d"/>
+<circle cx="0" cy="-90" r="52" fill="#2e2e36"/><circle cx="0" cy="-90" r="24" fill="#4a4a56">
+<animate attributeName="fill" values="#4a4a56;#f5c451;#4a4a56" begin="1.4s" dur="0.5s" fill="freeze"/></circle>
+<path d="M0 -132 l-9 12 h18 z M0 -48 l-9 -12 h18 z M-42 -90 l12 -9 v18 z M42 -90 l-12 -9 v18 z" fill="#ddd"/>
+<rect x="-50" y="0" width="40" height="40" rx="10" fill="#2e2e36"/>
+<path d="M-38 12 a10 10 0 1 0 16 0" fill="none" stroke="#ddd" stroke-width="4"/><line x1="-30" y1="6" x2="-30" y2="20" stroke="#ddd" stroke-width="4"/>
+<rect x="10" y="0" width="40" height="40" rx="10" fill="#2e2e36"/>
+<circle cx="-36" cy="80" r="13" fill="#2e2e36"/><circle cx="0" cy="80" r="13" fill="#2e2e36"/><circle cx="36" cy="80" r="13" fill="#2e2e36"/><circle cx="-36" cy="120" r="13" fill="#2e2e36"/><circle cx="0" cy="120" r="13" fill="#2e2e36"/><circle cx="36" cy="120" r="13" fill="#2e2e36"/><circle cx="-36" cy="160" r="13" fill="#2e2e36"/><circle cx="0" cy="160" r="13" fill="#2e2e36"/><circle cx="36" cy="160" r="13" fill="#2e2e36"/></g></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="0.35s" fill="freeze"/><text x="400" y="820" font-size="60" text-anchor="middle" class="fa">Asked first</text></g>

@@ -1,0 +1,183 @@
+"""Long-form cartoon story videos (16:9, 10-20 minutes). See docs/longform-style.md.
+
+A story lives in public/stories/<slug>/:
+  story.json      the script, cast and shots (written by agy or Claude)
+  bg/<name>.svg   background drawings: inner SVG markup of a 1920x1080 picture (SMIL animation allowed)
+  audio/          made here: one voice file per line (cached, so rebuilding only voices changed lines)
+  render.json     made here: every shot timed in frames and every drawing inlined, for Remotion
+
+story.json:
+{
+  "title": "...", "narrator": "am_michael",
+  "cast": {"jensen": {"name": "Jensen Huang", "voice": "am_fenrir", "look": {"hair": "side", "glasses": true, "outfit": "leather"}}},
+  "shots": [
+    {"kind": "scene", "bg": "diner", "camera": {"from": [1, 960, 540], "to": [1.15, 900, 500]},
+     "chars": [{"id": "jensen", "x": 760, "y": 960, "pose": "idle", "face": "neutral"}],
+     "overlay": "optional inline svg drawn over the characters",
+     "lines": [{"who": "narrator", "text": "..."},
+               {"who": "jensen", "text": "...", "set": {"jensen": {"pose": "point", "face": "determined"}}}],
+     "sfx": [{"name": "whoosh", "line": 0}]},
+    {"kind": "card", "text": "Two Years Building the Wrong Chip"},
+    {"kind": "number", "label": "REVENUE PER HOUR", "value": 20000000, "prefix": "$", "lines": [...]},
+    {"kind": "headline", "paper": "The Wall Street Journal", "date": "October 2025", "text": "...", "lines": [...]}
+  ]
+}
+
+Commands (from the project root):
+  python tools/story.py voice  <slug>      voice every line and write render.json
+  python tools/story.py render <slug>      voice (if needed) and render output/stories/<slug>.mp4
+  python tools/story.py still  <slug> <s>  render one frame at second s to output/stories/<slug>-<s>.png
+"""
+from __future__ import annotations
+
+import asyncio
+import hashlib
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+FPS = 30
+GAP = {"narrator": 0.10, "dialogue": 0.14}   # pause after a line (seconds): tight, like the examples
+TAIL = 0.25                                   # extra hold at the end of each shot
+MIN_DUR = {"card": 2.2, "number": 2.6, "headline": 2.8, "scene": 1.6}
+MUSIC = {"src": "sfx/story_music.mp3", "volume": 0.06}   # quiet bed: the voice must always be clear
+AMB_VOLUME = 0.10   # room sound under a scene ("amb": "restaurant" -> public/sfx/amb_restaurant.mp3)
+# voices are simple, soft and clear: natural pitch and pace, no muffling, gentle compression.
+# Every line goes through the same chain so all voices sit in one room.
+RATE = "+0%"
+WARM = "highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3200:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2:attack=10:release=150:makeup=2dB"
+TRIM = "silenceremove=start_periods=1:start_threshold=-48dB,areverse,silenceremove=start_periods=1:start_threshold=-48dB,areverse"
+
+
+def folder(slug: str) -> Path:
+    return ROOT / "public" / "stories" / slug
+
+
+def _speak(text: str, voice: str, out: Path) -> None:
+    """Kokoro voices (am_*, bm_*, af_*, bf_*) run locally; anything with a dash is a Microsoft Edge voice."""
+    import tempfile
+    raw = Path(tempfile.gettempdir()) / (out.stem + ".tmp.mp3")   # outside public/, so a render never sees it
+    if "-" in voice:
+        import edge_tts
+        name, _, pitch = voice.partition("|")          # "en-US-GuyNeural|-6Hz" shifts the pitch
+        for attempt in range(4):   # the free service sometimes drops a request: try again
+            try:
+                asyncio.run(edge_tts.Communicate(text, name, rate=RATE, pitch=pitch or "+0Hz").save(str(raw)))
+                break
+            except edge_tts.exceptions.NoAudioReceived:
+                if attempt == 3:
+                    raise
+                import time; time.sleep(3 + attempt * 5)
+    else:
+        from pipeline.voice import _kokoro_speak
+        _kokoro_speak(text, raw, voice, 1.05)
+    # no dead air at either end of a line
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", TRIM + "," + WARM, "-b:a", "160k", str(out)], check=True)
+    raw.unlink()
+
+
+def _seconds(path: Path) -> float:
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                       capture_output=True, text=True, check=True)
+    return float(r.stdout.strip())
+
+
+def voice(slug: str) -> dict:
+    base = folder(slug)
+    story = json.loads((base / "story.json").read_text(encoding="utf-8"))
+    cast = story.get("cast", {})
+    narrator = story.get("narrator", "am_michael")
+    (base / "audio").mkdir(exist_ok=True)
+    shots, t, made, amb = [], 0, 0, []
+    for si, s in enumerate(story["shots"]):
+        kind = s.get("kind", "scene")
+        lines, at = [], 0.0
+        for li, l in enumerate(s.get("lines", [])):
+            who = l["who"]
+            v = narrator if who == "narrator" else cast.get(who, {}).get("voice", narrator)
+            key = hashlib.sha1(f"v5|{v}|{l['text']}".encode()).hexdigest()[:12]
+            out = base / "audio" / f"{key}.mp3"
+            if not out.exists():
+                _speak(l["text"], v, out)
+                made += 1
+            sec = _seconds(out)
+            line = {"who": who, "text": l["text"], "start": round(at * FPS), "dur": round(sec * FPS),
+                    "audio": f"stories/{slug}/audio/{key}.mp3"}
+            if l.get("set"):
+                line["set"] = l["set"]
+            lines.append(line)
+            at += sec + GAP["narrator" if who == "narrator" else "dialogue"]
+        dur = max(at + TAIL, MIN_DUR.get(kind, 1.6), s.get("min", 0))
+        shot = {k: v for k, v in s.items() if k not in ("lines", "bg", "overlay", "chars", "sfx", "min", "amb")}
+        shot.update({"kind": kind, "start": t, "dur": round(dur * FPS), "lines": lines})
+        if s.get("bg"):
+            svg = base / "bg" / f"{s['bg']}.svg"
+            shot["bg"] = svg.read_text(encoding="utf-8") if svg.exists() else s["bg"]
+        if s.get("overlay"):
+            ov = base / "bg" / f"{s['overlay']}.svg"
+            shot["overlay"] = ov.read_text(encoding="utf-8") if ov.exists() else s["overlay"]
+        if s.get("chars"):
+            shot["chars"] = [{**c, "look": {**cast.get(c["id"], {}).get("look", {}), **c.get("look", {})}}
+                             for c in s["chars"]]
+        sfx = []
+        for x in s.get("sfx", []):
+            at_f = lines[x["line"]]["start"] if "line" in x and x["line"] < len(lines) else round(x.get("at", 0) * FPS)
+            sfx.append({"name": x["name"], "at": at_f, "volume": x.get("volume", 0.25)})
+        if kind == "card" and not any(x["name"] == "whoosh" for x in sfx):
+            sfx.append({"name": "whoosh", "at": 0, "volume": 0.18})
+        if sfx:
+            shot["sfx"] = sfx
+        shots.append(shot)
+        if s.get("amb"):   # neighbouring shots in the same place share one continuous room sound
+            if amb and amb[-1]["name"] == s["amb"] and amb[-1]["start"] + amb[-1]["dur"] == t:
+                amb[-1]["dur"] += shot["dur"]
+            else:
+                amb.append({"name": s["amb"], "start": t, "dur": shot["dur"]})
+        t += shot["dur"]
+    props = {"title": story.get("title", slug), "fps": FPS, "frames": t, "shots": shots,
+             "ambience": [{"src": f"sfx/amb_{a['name']}.mp3", "start": a["start"], "dur": a["dur"],
+                           "volume": AMB_VOLUME, "frames": 30 * FPS} for a in amb]}
+    music = ROOT / "public" / MUSIC["src"]
+    if music.exists():
+        props["music"] = {**MUSIC, "frames": int(_seconds(music) * FPS)}
+    (base / "render.json").write_text(json.dumps(props), encoding="utf-8")
+    words = sum(len(l["text"].split()) for s in story["shots"] for l in s.get("lines", []))
+    print(f"{len(shots)} shots, {words} words, {t / FPS / 60:.1f} min ({made} lines newly voiced)")
+    return props
+
+
+def render(slug: str) -> Path:
+    voice(slug)
+    out = ROOT / "output" / "stories" / f"{slug}.mp4"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    raw = out.with_suffix(".raw.mp4")
+    subprocess.run(["npx", "remotion", "render", "src/index.ts", "Story", str(raw),
+                    f"--props={folder(slug) / 'render.json'}", "--concurrency=4", "--log=error"],
+                   cwd=ROOT, check=True, shell=sys.platform == "win32")
+    # YouTube plays long videos at about -14 LUFS; bring the mix there without touching the picture
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-c:v", "copy", "-af",
+                    "loudnorm=I=-15:TP=-1.5:LRA=9,alimiter=limit=0.9:level=false", "-c:a", "aac", "-b:a", "192k", str(out)], check=True)
+    raw.unlink()
+    print(f"Rendered {out}")
+    return out
+
+
+def still(slug: str, sec: float) -> Path:
+    if not (folder(slug) / "render.json").exists():
+        voice(slug)
+    out = ROOT / "output" / "stories" / f"{slug}-{sec:g}.png"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["npx", "remotion", "still", "src/index.ts", "Story", str(out), f"--frame={int(sec * FPS)}",
+                    f"--props={folder(slug) / 'render.json'}", "--log=error"], cwd=ROOT, check=True,
+                   shell=sys.platform == "win32")
+    print(out)
+    return out
+
+
+if __name__ == "__main__":
+    cmd, slug = sys.argv[1], sys.argv[2]
+    {"voice": lambda: voice(slug), "render": lambda: render(slug),
+     "still": lambda: still(slug, float(sys.argv[3]))}[cmd]()

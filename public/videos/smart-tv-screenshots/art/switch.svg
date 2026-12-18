@@ -1,0 +1,31 @@
+<defs>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a56"/><stop offset="1" stop-color="#1e1e25"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f8"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#050507"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e5da"/></linearGradient>
+</defs><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1a5e"/><stop offset="0.55" stop-color="#e0604a"/><stop offset="1" stop-color="#ffc05a"/></linearGradient>
+<linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1430"/><stop offset="1" stop-color="#1e2c5c"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a36"/><stop offset="1" stop-color="#4a2c18"/></linearGradient>
+<linearGradient id="fabric" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6b8c"/><stop offset="1" stop-color="#2c3650"/></linearGradient>
+<linearGradient id="bezel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a44"/><stop offset="1" stop-color="#101014"/></linearGradient>
+<radialGradient id="tvglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffb86b" stop-opacity="0.45"/><stop offset="1" stop-color="#ffb86b" stop-opacity="0"/></radialGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b48c"/><stop offset="1" stop-color="#b97d58"/></linearGradient>
+</defs>
+<g transform="translate(110 250) scale(1.0)"><rect x="-20" y="-20" width="600" height="470" rx="28" fill="#16140f" stroke="#fff" stroke-opacity="0.25" stroke-width="4"/>
+<text x="20" y="40" font-size="40" font-weight="700" class="fa">Settings &gt; Privacy</text>
+<rect x="0" y="94" width="560" height="92" rx="16" fill="#fff" fill-opacity="0.06"/><text x="28" y="128" font-size="28" font-weight="700" class="fa2">SAMSUNG</text><text x="28" y="170" font-size="34" class="fw">Viewing Info Services</text><rect x="440" y="110" width="100" height="60" rx="30" fill="#3ddc84"><animate attributeName="fill" from="#3ddc84" to="#55555f" begin="1.0s" dur="0.3s" fill="freeze"/></rect><g transform="translate(510 140)"><animateTransform attributeName="transform" type="translate" from="510 140" to="470 140" begin="1.0s" dur="0.3s" fill="freeze"/><circle cx="0" cy="0" r="22" fill="#fff"/></g>
+<rect x="0" y="214" width="560" height="92" rx="16" fill="#fff" fill-opacity="0.06"/><text x="28" y="248" font-size="28" font-weight="700" class="fa2">LG</text><text x="28" y="290" font-size="34" class="fw">Live Plus</text><rect x="440" y="230" width="100" height="60" rx="30" fill="#3ddc84"><animate attributeName="fill" from="#3ddc84" to="#55555f" begin="2.6s" dur="0.3s" fill="freeze"/></rect><g transform="translate(510 260)"><animateTransform attributeName="transform" type="translate" from="510 260" to="470 260" begin="2.6s" dur="0.3s" fill="freeze"/><circle cx="0" cy="0" r="22" fill="#fff"/></g>
+<rect x="0" y="334" width="560" height="92" rx="16" fill="#fff" fill-opacity="0.06"/><text x="28" y="394" font-size="36" class="fw">Interest-based ads</text><rect x="440" y="350" width="100" height="60" rx="30" fill="#55555f"/><g transform="translate(470 380)"><circle cx="0" cy="0" r="22" fill="#fff"/></g></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" begin="0s" dur="2.6s" repeatCount="indefinite"/><g transform="translate(840 810) scale(0.55)"><rect x="-75" y="-230" width="150" height="460" rx="60" fill="url(#metal)" stroke="#fff" stroke-opacity="0.3" stroke-width="4"/>
+<circle cx="-40" cy="-190" r="14" fill="#ff4d4d"/>
+<circle cx="0" cy="-90" r="52" fill="#2e2e36"/><circle cx="0" cy="-90" r="24" fill="#4a4a56">
+<animate attributeName="fill" values="#4a4a56;#f5c451;#4a4a56" begin="0.9s" dur="0.5s" fill="freeze"/></circle>
+<path d="M0 -132 l-9 12 h18 z M0 -48 l-9 -12 h18 z M-42 -90 l12 -9 v18 z M42 -90 l-12 -9 v18 z" fill="#ddd"/>
+<rect x="-50" y="0" width="40" height="40" rx="10" fill="#2e2e36"/>
+<path d="M-38 12 a10 10 0 1 0 16 0" fill="none" stroke="#ddd" stroke-width="4"/><line x1="-30" y1="6" x2="-30" y2="20" stroke="#ddd" stroke-width="4"/>
+<rect x="10" y="0" width="40" height="40" rx="10" fill="#2e2e36"/>
+<circle cx="-36" cy="80" r="13" fill="#2e2e36"/><circle cx="0" cy="80" r="13" fill="#2e2e36"/><circle cx="36" cy="80" r="13" fill="#2e2e36"/><circle cx="-36" cy="120" r="13" fill="#2e2e36"/><circle cx="0" cy="120" r="13" fill="#2e2e36"/><circle cx="36" cy="120" r="13" fill="#2e2e36"/><circle cx="-36" cy="160" r="13" fill="#2e2e36"/><circle cx="0" cy="160" r="13" fill="#2e2e36"/><circle cx="36" cy="160" r="13" fill="#2e2e36"/></g></g>
+<text x="500" y="150" font-size="84" text-anchor="middle" class="display fw">THE OFF SWITCH</text>

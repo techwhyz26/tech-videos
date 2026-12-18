@@ -1,0 +1,41 @@
+<defs>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a56"/><stop offset="1" stop-color="#1e1e25"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f8"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#050507"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e5da"/></linearGradient>
+</defs><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1a5e"/><stop offset="0.55" stop-color="#e0604a"/><stop offset="1" stop-color="#ffc05a"/></linearGradient>
+<linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1430"/><stop offset="1" stop-color="#1e2c5c"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a36"/><stop offset="1" stop-color="#4a2c18"/></linearGradient>
+<linearGradient id="fabric" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6b8c"/><stop offset="1" stop-color="#2c3650"/></linearGradient>
+<linearGradient id="bezel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a44"/><stop offset="1" stop-color="#101014"/></linearGradient>
+<radialGradient id="tvglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffb86b" stop-opacity="0.45"/><stop offset="1" stop-color="#ffb86b" stop-opacity="0"/></radialGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b48c"/><stop offset="1" stop-color="#b97d58"/></linearGradient>
+</defs>
+<g transform="translate(260 330) scale(0.62)"><ellipse cx="0" cy="0" rx="560" ry="380" fill="url(#tvglow)"/><ellipse cx="0" cy="262" rx="260" ry="18" fill="#000" opacity="0.55" filter="url(#soft)"/><path d="M-200 196 L-240 256 h40 L-170 196 z M200 196 L240 256 h-40 L170 196 z" fill="url(#bezel)"/>
+<rect x="-330" y="-200" width="660" height="400" rx="18" fill="url(#bezel)" stroke="#fff" stroke-opacity="0.25" stroke-width="4"/>
+<clipPath id="tvads"><rect x="-310" y="-180" width="620" height="360" rx="6"/></clipPath>
+<g clip-path="url(#tvads)"><g transform="translate(-310 -180)"><rect width="620" height="360" fill="url(#sky)"/>
+<circle cx="430" cy="190" r="58" fill="#fff1b8"><animate attributeName="cy" values="180;200;180" dur="6s" repeatCount="indefinite"/></circle>
+<polygon points="0,260 110,150 200,230 300,120 420,250 520,170 620,240 620,360 0,360" fill="#3a2350"/>
+<polygon points="0,290 140,210 260,280 380,200 500,270 620,230 620,360 0,360" fill="#24163a"/>
+<rect x="0" y="312" width="620" height="48" fill="#141020"/>
+<path d="M0 336 H620" stroke="#ffd36b" stroke-width="4" stroke-dasharray="30 26"><animate attributeName="stroke-dashoffset" from="0" to="-56" dur="0.5s" repeatCount="indefinite"/></path>
+<g><animateTransform attributeName="transform" type="translate" values="-140 0;700 0" dur="4s" repeatCount="indefinite"/><rect x="0" y="282" width="120" height="34" rx="12" fill="#e94b3c"/><path d="M22 284 q16 -30 40 -30 h22 q16 0 26 30 z" fill="#c73a2c"/><path d="M34 282 q10 -20 26 -20 h8 v20 z M76 282 v-20 h6 q12 0 18 20 z" fill="#9fd4ff"/><circle cx="28" cy="318" r="13" fill="#141418"/><circle cx="94" cy="318" r="13" fill="#141418"/><circle cx="28" cy="318" r="5" fill="#888"/><circle cx="94" cy="318" r="5" fill="#888"/><rect x="114" y="290" width="8" height="8" rx="3" fill="#fff4b0"/></g></g></g>
+<path d="M-300 -170 L-120 -170 L-300 30 z" fill="#fff" opacity="0.06"/>
+<circle cx="300" cy="190" r="4" fill="#ff4d4d"><animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/></circle></g>
+<path d="M450 400 C 520 460, 520 540, 560 560" class="nf sa" stroke-width="8" stroke-dasharray="12 14">
+<animate attributeName="stroke-dashoffset" from="0" to="-52" dur="0.6s" repeatCount="indefinite"/></path>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" begin="0s" dur="3s" repeatCount="indefinite"/><rect x="560" y="380" width="220" height="420" rx="30.800000000000004" fill="url(#metal)" stroke="#fff" stroke-opacity="0.3" stroke-width="4"/><rect x="572" y="392" width="196" height="396" rx="22.800000000000004" fill="url(#screen)"/><rect x="639.2" y="404" width="61.60000000000001" height="15.400000000000002" rx="7.700000000000001" fill="#000"/><g transform="translate(572 392)"><rect x="16" y="70" width="164" height="40" rx="8" fill="#2a2a32"/>
+<rect x="16" y="130" width="164" height="170" rx="14" fill="#fff"/>
+<rect x="24" y="138" width="148" height="100" rx="8" fill="url(#sky)"/>
+<g transform="translate(48.0 170) scale(0.85)"><rect x="0" y="20" width="120" height="34" rx="12" fill="#e94b3c"/>
+<path d="M22 22 q16 -30 40 -30 h22 q16 0 26 30 z" fill="#c73a2c"/><circle cx="28" cy="56" r="13" fill="#141418"/><circle cx="94" cy="56" r="13" fill="#141418"/></g>
+<rect x="24" y="146" width="40" height="22" rx="5" fill="#f5c451"/><text x="44" y="163" font-size="16" font-weight="700" text-anchor="middle" style="fill:#0a0a0a">AD</text>
+<rect x="36" y="252" width="124" height="34" rx="17" class="fa2"/><text x="98.0" y="275" font-size="20" font-weight="700" text-anchor="middle" style="fill:#0a0a0a">BUY NOW</text>
+<rect x="16" y="320" width="126" height="14" rx="7" fill="#2a2a32"/><rect x="16" y="344" width="96" height="14" rx="7" fill="#2a2a32"/></g></g>
+<g transform="translate(820 220)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.2s" fill="freeze"/><animateTransform attributeName="transform" type="scale" values="0.3;1.15;1" keyTimes="0;0.7;1" begin="1.2s" dur="0.45s" fill="freeze"/><circle r="44" class="fa"/><circle r="34" fill="none" stroke="#a87a1a" stroke-width="4"/><text y="20" font-size="56" font-weight="700" text-anchor="middle" style="fill:#5a3d08">$</text></g></g><g transform="translate(900 330)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.45s" dur="0.2s" fill="freeze"/><animateTransform attributeName="transform" type="scale" values="0.3;1.15;1" keyTimes="0;0.7;1" begin="1.45s" dur="0.45s" fill="freeze"/><circle r="44" class="fa"/><circle r="34" fill="none" stroke="#a87a1a" stroke-width="4"/><text y="20" font-size="56" font-weight="700" text-anchor="middle" style="fill:#5a3d08">$</text></g></g><g transform="translate(790 400)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.7s" dur="0.2s" fill="freeze"/><animateTransform attributeName="transform" type="scale" values="0.3;1.15;1" keyTimes="0;0.7;1" begin="1.7s" dur="0.45s" fill="freeze"/><circle r="44" class="fa"/><circle r="34" fill="none" stroke="#a87a1a" stroke-width="4"/><text y="20" font-size="56" font-weight="700" text-anchor="middle" style="fill:#5a3d08">$</text></g></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.35s" fill="freeze"/><text x="260" y="610" font-size="46" text-anchor="middle" class="fw">You watched</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.9s" dur="0.35s" fill="freeze"/><text x="670" y="860" font-size="46" text-anchor="middle" class="fa">You get the ad</text></g>
