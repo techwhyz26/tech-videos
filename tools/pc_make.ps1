@@ -1,8 +1,8 @@
 # Makes one video on the channel owner's PC (where YouTube clips can be downloaded), then hands it to the
 # cloud for Telegram review. Windows Task Scheduler runs it half an hour before each cloud slot; the cloud
 # job skips a slot the PC has claimed (data/pc_run.json). If this fails, it asks the cloud to make the video.
-#   powershell -ExecutionPolicy Bypass -File tools\pc_make.ps1 [-Force] [-Kind story|news|explainer]
-param([switch]$Force, [string]$Kind = "alternate")
+#   powershell -ExecutionPolicy Bypass -File tools\pc_make.ps1 [-Force] [-Kind story|news|explainer] [-Topic "<subject>"]
+param([switch]$Force, [string]$Kind = "alternate", [string]$Topic = "")
 $ErrorActionPreference = "Stop"
 $Root = Split-Path -Parent $PSScriptRoot
 Set-Location $Root
@@ -41,6 +41,7 @@ try {
         "news" { "Make a DOC STYLE tech-update video about the biggest tech or gaming story people are talking about right now, with real footage and the real people's own voices." }
         default { "Make a DRAWN STYLE video (animated SVG drawings, see 'The drawn style' in CLAUDE.md) about the surprising technology behind something trending this week: how it works or what is inside it." }
     }
+    if ($Topic) { $task += " The owner chose the subject: $Topic. Make the video about exactly this (skip choosing a subject from topics.json), using only facts from the sources." }
     Remove-Item output\last.json -ErrorAction SilentlyContinue
     claude -p "$task This runs on the channel owner's PC, where YouTube clips can be downloaded: use real YouTube footage for doc style videos. Follow the section 'Making one video' in CLAUDE.md exactly, including checking the frames. The standard in CLAUDE.md is non-negotiable. Run every build in the foreground (never in the background) and wait for it to finish. Finish by writing output/last.json." `
         --model opus --max-turns 200 --permission-mode default `
