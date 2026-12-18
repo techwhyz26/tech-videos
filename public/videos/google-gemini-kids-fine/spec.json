@@ -3,7 +3,7 @@
   "title": "Google will pay $1B for switching Gemini on for kids",
   "theme": "ocean",
   "style": "doc",
-  "status": "rendered",
+  "status": "published",
   "kind": "story",
   "brand": {
     "name": "TechWhyz"
@@ -1277,5 +1277,10 @@
       ],
       "durationMs": 3380
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/i6Kx0FG0MLA"
+  },
+  "scheduled_for": "2026-12-18T17:00:00-05:00"
 }
