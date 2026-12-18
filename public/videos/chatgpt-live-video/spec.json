@@ -1,0 +1,1091 @@
+{
+  "slug": "chatgpt-live-video",
+  "title": "ChatGPT now sees through your camera while it talks",
+  "theme": "matrix",
+  "kind": "news",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "ChatGPT's new live video chat watches through your phone camera while it talks and listens.\nOpenAI's GPT-Live-1.2 is full duplex: it takes in your voice and camera frames as one nonstop stream, decides many times a second whether to talk or keep listening, and hands hard questions to a bigger model in the background. Live video and screen sharing are rolling out to paid ChatGPT users on iPhone and Android.\nWould you let ChatGPT watch through your camera?\n\n#chatgpt #openai #ai #technews #shorts",
+  "source": {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video (OpenAI)",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2/"
+  },
+  "thumbnail": {
+    "text": "CHATGPT IS WATCHING",
+    "highlight": [
+      "WATCHING"
+    ],
+    "art": "hook"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "ChatGPT now watches through your phone camera while you both talk.",
+      "emphasis": [
+        "camera"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|ChatGPT now watches through your phone camera while you both talk.",
+      "audio": "videos/chatgpt-live-video/scene-01.mp3",
+      "words": [
+        {
+          "text": "ChatGPT",
+          "startMs": 31,
+          "endMs": 450
+        },
+        {
+          "text": "now",
+          "startMs": 450,
+          "endMs": 682
+        },
+        {
+          "text": "watches",
+          "startMs": 682,
+          "endMs": 1101
+        },
+        {
+          "text": "through",
+          "startMs": 1101,
+          "endMs": 1519
+        },
+        {
+          "text": "your",
+          "startMs": 1519,
+          "endMs": 1799
+        },
+        {
+          "text": "phone",
+          "startMs": 1799,
+          "endMs": 2124
+        },
+        {
+          "text": "camera",
+          "startMs": 2124,
+          "endMs": 2496
+        },
+        {
+          "text": "while",
+          "startMs": 2496,
+          "endMs": 2822
+        },
+        {
+          "text": "you",
+          "startMs": 2822,
+          "endMs": 3054
+        },
+        {
+          "text": "both",
+          "startMs": 3054,
+          "endMs": 3333
+        },
+        {
+          "text": "talk.",
+          "startMs": 3333,
+          "endMs": 3613
+        }
+      ],
+      "durationMs": 3873
+    },
+    {
+      "type": "art",
+      "narration": "Point it at a menu, a broken part or flat-pack furniture, and it talks you through it.",
+      "emphasis": [
+        "menu"
+      ],
+      "props": {
+        "art": "uses"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Point it at a menu, a broken part or flat-pack furniture, and it talks you through it.",
+      "audio": "videos/chatgpt-live-video/scene-02.mp3",
+      "words": [
+        {
+          "text": "Point",
+          "startMs": 24,
+          "endMs": 312
+        },
+        {
+          "text": "it",
+          "startMs": 312,
+          "endMs": 477
+        },
+        {
+          "text": "at",
+          "startMs": 477,
+          "endMs": 642
+        },
+        {
+          "text": "a",
+          "startMs": 642,
+          "endMs": 765
+        },
+        {
+          "text": "menu,",
+          "startMs": 765,
+          "endMs": 1012
+        },
+        {
+          "text": "a",
+          "startMs": 1136,
+          "endMs": 1259
+        },
+        {
+          "text": "broken",
+          "startMs": 1259,
+          "endMs": 1589
+        },
+        {
+          "text": "part",
+          "startMs": 1589,
+          "endMs": 1836
+        },
+        {
+          "text": "or",
+          "startMs": 1836,
+          "endMs": 2000
+        },
+        {
+          "text": "flat-pack",
+          "startMs": 2000,
+          "endMs": 2453
+        },
+        {
+          "text": "furniture,",
+          "startMs": 2453,
+          "endMs": 2906
+        },
+        {
+          "text": "and",
+          "startMs": 3030,
+          "endMs": 3235
+        },
+        {
+          "text": "it",
+          "startMs": 3235,
+          "endMs": 3400
+        },
+        {
+          "text": "talks",
+          "startMs": 3400,
+          "endMs": 3688
+        },
+        {
+          "text": "you",
+          "startMs": 3688,
+          "endMs": 3894
+        },
+        {
+          "text": "through",
+          "startMs": 3894,
+          "endMs": 4265
+        },
+        {
+          "text": "it.",
+          "startMs": 4265,
+          "endMs": 4429
+        }
+      ],
+      "durationMs": 4689
+    },
+    {
+      "type": "art",
+      "narration": "So how does it listen, watch and talk at the same time?",
+      "emphasis": [
+        "same",
+        "time"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So how does it listen, watch and talk at the same time?",
+      "audio": "videos/chatgpt-live-video/scene-03.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 54,
+          "endMs": 206
+        },
+        {
+          "text": "how",
+          "startMs": 206,
+          "endMs": 396
+        },
+        {
+          "text": "does",
+          "startMs": 396,
+          "endMs": 624
+        },
+        {
+          "text": "it",
+          "startMs": 624,
+          "endMs": 776
+        },
+        {
+          "text": "listen,",
+          "startMs": 776,
+          "endMs": 1080
+        },
+        {
+          "text": "watch",
+          "startMs": 1194,
+          "endMs": 1460
+        },
+        {
+          "text": "and",
+          "startMs": 1460,
+          "endMs": 1650
+        },
+        {
+          "text": "talk",
+          "startMs": 1650,
+          "endMs": 1879
+        },
+        {
+          "text": "at",
+          "startMs": 1879,
+          "endMs": 2031
+        },
+        {
+          "text": "the",
+          "startMs": 2031,
+          "endMs": 2221
+        },
+        {
+          "text": "same",
+          "startMs": 2221,
+          "endMs": 2449
+        },
+        {
+          "text": "time?",
+          "startMs": 2449,
+          "endMs": 2677
+        }
+      ],
+      "durationMs": 2937
+    },
+    {
+      "type": "art",
+      "narration": "It's full duplex. Think phone call, not walkie-talkie.",
+      "emphasis": [
+        "duplex"
+      ],
+      "props": {
+        "art": "duplex"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It's full duplex. Think phone call, not walkie-talkie.",
+      "audio": "videos/chatgpt-live-video/scene-04.mp3",
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 35,
+          "endMs": 292
+        },
+        {
+          "text": "full",
+          "startMs": 292,
+          "endMs": 549
+        },
+        {
+          "text": "duplex.",
+          "startMs": 549,
+          "endMs": 891
+        },
+        {
+          "text": "Think",
+          "startMs": 1105,
+          "endMs": 1404
+        },
+        {
+          "text": "phone",
+          "startMs": 1404,
+          "endMs": 1704
+        },
+        {
+          "text": "call,",
+          "startMs": 1704,
+          "endMs": 1961
+        },
+        {
+          "text": "not",
+          "startMs": 2089,
+          "endMs": 2303
+        },
+        {
+          "text": "walkie-talkie.",
+          "startMs": 2303,
+          "endMs": 2945
+        }
+      ],
+      "durationMs": 3205
+    },
+    {
+      "type": "art",
+      "narration": "The old voice mode waited for silence before it answered.",
+      "emphasis": [
+        "silence"
+      ],
+      "props": {
+        "art": "oldmode"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The old voice mode waited for silence before it answered.",
+      "audio": "videos/chatgpt-live-video/scene-05.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 35,
+          "endMs": 240
+        },
+        {
+          "text": "old",
+          "startMs": 240,
+          "endMs": 445
+        },
+        {
+          "text": "voice",
+          "startMs": 445,
+          "endMs": 731
+        },
+        {
+          "text": "mode",
+          "startMs": 731,
+          "endMs": 977
+        },
+        {
+          "text": "waited",
+          "startMs": 977,
+          "endMs": 1305
+        },
+        {
+          "text": "for",
+          "startMs": 1305,
+          "endMs": 1510
+        },
+        {
+          "text": "silence",
+          "startMs": 1510,
+          "endMs": 1879
+        },
+        {
+          "text": "before",
+          "startMs": 1879,
+          "endMs": 2207
+        },
+        {
+          "text": "it",
+          "startMs": 2207,
+          "endMs": 2371
+        },
+        {
+          "text": "answered.",
+          "startMs": 2371,
+          "endMs": 2781
+        }
+      ],
+      "durationMs": 3041
+    },
+    {
+      "type": "art",
+      "narration": "A short pause, or a noisy room, could cut you off.",
+      "emphasis": [
+        "cut"
+      ],
+      "props": {
+        "art": "cutoff"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|A short pause, or a noisy room, could cut you off.",
+      "audio": "videos/chatgpt-live-video/scene-06.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 42,
+          "endMs": 147
+        },
+        {
+          "text": "short",
+          "startMs": 147,
+          "endMs": 393
+        },
+        {
+          "text": "pause,",
+          "startMs": 393,
+          "endMs": 639
+        },
+        {
+          "text": "or",
+          "startMs": 744,
+          "endMs": 884
+        },
+        {
+          "text": "a",
+          "startMs": 884,
+          "endMs": 990
+        },
+        {
+          "text": "noisy",
+          "startMs": 990,
+          "endMs": 1236
+        },
+        {
+          "text": "room,",
+          "startMs": 1236,
+          "endMs": 1446
+        },
+        {
+          "text": "could",
+          "startMs": 1552,
+          "endMs": 1797
+        },
+        {
+          "text": "cut",
+          "startMs": 1797,
+          "endMs": 1973
+        },
+        {
+          "text": "you",
+          "startMs": 1973,
+          "endMs": 2149
+        },
+        {
+          "text": "off.",
+          "startMs": 2149,
+          "endMs": 2324
+        }
+      ],
+      "durationMs": 2584
+    },
+    {
+      "type": "art",
+      "narration": "The new model, GPT Live one point two, takes in your voice and camera as one nonstop stream.",
+      "emphasis": [
+        "nonstop"
+      ],
+      "props": {
+        "art": "stream"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The new model, GPT Live one point two, takes in your voice and camera as one nonstop stream.",
+      "audio": "videos/chatgpt-live-video/scene-07.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 261
+        },
+        {
+          "text": "new",
+          "startMs": 261,
+          "endMs": 496
+        },
+        {
+          "text": "model,",
+          "startMs": 496,
+          "endMs": 826
+        },
+        {
+          "text": "GPT",
+          "startMs": 967,
+          "endMs": 1202
+        },
+        {
+          "text": "Live",
+          "startMs": 1202,
+          "endMs": 1484
+        },
+        {
+          "text": "one",
+          "startMs": 1484,
+          "endMs": 1719
+        },
+        {
+          "text": "point",
+          "startMs": 1719,
+          "endMs": 2048
+        },
+        {
+          "text": "two,",
+          "startMs": 2048,
+          "endMs": 2283
+        },
+        {
+          "text": "takes",
+          "startMs": 2424,
+          "endMs": 2753
+        },
+        {
+          "text": "in",
+          "startMs": 2753,
+          "endMs": 2941
+        },
+        {
+          "text": "your",
+          "startMs": 2941,
+          "endMs": 3223
+        },
+        {
+          "text": "voice",
+          "startMs": 3223,
+          "endMs": 3553
+        },
+        {
+          "text": "and",
+          "startMs": 3553,
+          "endMs": 3788
+        },
+        {
+          "text": "camera",
+          "startMs": 3788,
+          "endMs": 4164
+        },
+        {
+          "text": "as",
+          "startMs": 4164,
+          "endMs": 4352
+        },
+        {
+          "text": "one",
+          "startMs": 4352,
+          "endMs": 4587
+        },
+        {
+          "text": "nonstop",
+          "startMs": 4587,
+          "endMs": 5010
+        },
+        {
+          "text": "stream.",
+          "startMs": 5010,
+          "endMs": 5386
+        }
+      ],
+      "durationMs": 5646
+    },
+    {
+      "type": "art",
+      "narration": "Many times a second, it decides: talk, keep listening, or stop.",
+      "emphasis": [
+        "second"
+      ],
+      "props": {
+        "art": "decide"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Many times a second, it decides: talk, keep listening, or stop.",
+      "audio": "videos/chatgpt-live-video/scene-08.mp3",
+      "words": [
+        {
+          "text": "Many",
+          "startMs": 50,
+          "endMs": 311
+        },
+        {
+          "text": "times",
+          "startMs": 311,
+          "endMs": 617
+        },
+        {
+          "text": "a",
+          "startMs": 617,
+          "endMs": 748
+        },
+        {
+          "text": "second,",
+          "startMs": 748,
+          "endMs": 1097
+        },
+        {
+          "text": "it",
+          "startMs": 1228,
+          "endMs": 1403
+        },
+        {
+          "text": "decides:",
+          "startMs": 1403,
+          "endMs": 1796
+        },
+        {
+          "text": "talk,",
+          "startMs": 1927,
+          "endMs": 2188
+        },
+        {
+          "text": "keep",
+          "startMs": 2319,
+          "endMs": 2581
+        },
+        {
+          "text": "listening,",
+          "startMs": 2581,
+          "endMs": 3061
+        },
+        {
+          "text": "or",
+          "startMs": 3192,
+          "endMs": 3367
+        },
+        {
+          "text": "stop.",
+          "startMs": 3367,
+          "endMs": 3629
+        }
+      ],
+      "durationMs": 3889
+    },
+    {
+      "type": "art",
+      "narration": "But the voice you hear isn't the one doing the hard thinking.",
+      "emphasis": [
+        "isn't"
+      ],
+      "props": {
+        "art": "behind"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But the voice you hear isn't the one doing the hard thinking.",
+      "audio": "videos/chatgpt-live-video/scene-09.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 38,
+          "endMs": 215
+        },
+        {
+          "text": "the",
+          "startMs": 215,
+          "endMs": 393
+        },
+        {
+          "text": "voice",
+          "startMs": 393,
+          "endMs": 641
+        },
+        {
+          "text": "you",
+          "startMs": 641,
+          "endMs": 818
+        },
+        {
+          "text": "hear",
+          "startMs": 818,
+          "endMs": 1031
+        },
+        {
+          "text": "isn't",
+          "startMs": 1031,
+          "endMs": 1279
+        },
+        {
+          "text": "the",
+          "startMs": 1279,
+          "endMs": 1456
+        },
+        {
+          "text": "one",
+          "startMs": 1456,
+          "endMs": 1633
+        },
+        {
+          "text": "doing",
+          "startMs": 1633,
+          "endMs": 1881
+        },
+        {
+          "text": "the",
+          "startMs": 1881,
+          "endMs": 2058
+        },
+        {
+          "text": "hard",
+          "startMs": 2058,
+          "endMs": 2271
+        },
+        {
+          "text": "thinking.",
+          "startMs": 2271,
+          "endMs": 2625
+        }
+      ],
+      "durationMs": 2885
+    },
+    {
+      "type": "art",
+      "narration": "Tough questions go to a bigger model in the background, while it keeps chatting.",
+      "emphasis": [
+        "bigger"
+      ],
+      "props": {
+        "art": "delegate"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Tough questions go to a bigger model in the background, while it keeps chatting.",
+      "audio": "videos/chatgpt-live-video/scene-10.mp3",
+      "words": [
+        {
+          "text": "Tough",
+          "startMs": 30,
+          "endMs": 293
+        },
+        {
+          "text": "questions",
+          "startMs": 293,
+          "endMs": 706
+        },
+        {
+          "text": "go",
+          "startMs": 706,
+          "endMs": 856
+        },
+        {
+          "text": "to",
+          "startMs": 856,
+          "endMs": 1006
+        },
+        {
+          "text": "a",
+          "startMs": 1006,
+          "endMs": 1119
+        },
+        {
+          "text": "bigger",
+          "startMs": 1119,
+          "endMs": 1419
+        },
+        {
+          "text": "model",
+          "startMs": 1419,
+          "endMs": 1682
+        },
+        {
+          "text": "in",
+          "startMs": 1682,
+          "endMs": 1832
+        },
+        {
+          "text": "the",
+          "startMs": 1832,
+          "endMs": 2020
+        },
+        {
+          "text": "background,",
+          "startMs": 2020,
+          "endMs": 2470
+        },
+        {
+          "text": "while",
+          "startMs": 2583,
+          "endMs": 2845
+        },
+        {
+          "text": "it",
+          "startMs": 2845,
+          "endMs": 2995
+        },
+        {
+          "text": "keeps",
+          "startMs": 2995,
+          "endMs": 3258
+        },
+        {
+          "text": "chatting.",
+          "startMs": 3258,
+          "endMs": 3633
+        }
+      ],
+      "durationMs": 3893
+    },
+    {
+      "type": "art",
+      "narration": "OpenAI admits it can misread small text, or think you did a step you skipped.",
+      "emphasis": [
+        "skipped"
+      ],
+      "props": {
+        "art": "limits"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|OpenAI admits it can misread small text, or think you did a step you skipped.",
+      "audio": "videos/chatgpt-live-video/scene-11.mp3",
+      "words": [
+        {
+          "text": "OpenAI",
+          "startMs": 32,
+          "endMs": 393
+        },
+        {
+          "text": "admits",
+          "startMs": 393,
+          "endMs": 753
+        },
+        {
+          "text": "it",
+          "startMs": 753,
+          "endMs": 934
+        },
+        {
+          "text": "can",
+          "startMs": 934,
+          "endMs": 1159
+        },
+        {
+          "text": "misread",
+          "startMs": 1159,
+          "endMs": 1565
+        },
+        {
+          "text": "small",
+          "startMs": 1565,
+          "endMs": 1881
+        },
+        {
+          "text": "text,",
+          "startMs": 1881,
+          "endMs": 2151
+        },
+        {
+          "text": "or",
+          "startMs": 2287,
+          "endMs": 2467
+        },
+        {
+          "text": "think",
+          "startMs": 2467,
+          "endMs": 2783
+        },
+        {
+          "text": "you",
+          "startMs": 2783,
+          "endMs": 3008
+        },
+        {
+          "text": "did",
+          "startMs": 3008,
+          "endMs": 3234
+        },
+        {
+          "text": "a",
+          "startMs": 3234,
+          "endMs": 3369
+        },
+        {
+          "text": "step",
+          "startMs": 3369,
+          "endMs": 3639
+        },
+        {
+          "text": "you",
+          "startMs": 3639,
+          "endMs": 3865
+        },
+        {
+          "text": "skipped.",
+          "startMs": 3865,
+          "endMs": 4271
+        }
+      ],
+      "durationMs": 4531
+    },
+    {
+      "type": "art",
+      "narration": "Live video is out today for paid users on iPhone and Android.",
+      "emphasis": [
+        "today"
+      ],
+      "props": {
+        "art": "today"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Live video is out today for paid users on iPhone and Android.",
+      "audio": "videos/chatgpt-live-video/scene-12.mp3",
+      "words": [
+        {
+          "text": "Live",
+          "startMs": 44,
+          "endMs": 334
+        },
+        {
+          "text": "video",
+          "startMs": 334,
+          "endMs": 672
+        },
+        {
+          "text": "is",
+          "startMs": 672,
+          "endMs": 865
+        },
+        {
+          "text": "out",
+          "startMs": 865,
+          "endMs": 1107
+        },
+        {
+          "text": "today",
+          "startMs": 1107,
+          "endMs": 1445
+        },
+        {
+          "text": "for",
+          "startMs": 1445,
+          "endMs": 1687
+        },
+        {
+          "text": "paid",
+          "startMs": 1687,
+          "endMs": 1977
+        },
+        {
+          "text": "users",
+          "startMs": 1977,
+          "endMs": 2315
+        },
+        {
+          "text": "on",
+          "startMs": 2315,
+          "endMs": 2508
+        },
+        {
+          "text": "iPhone",
+          "startMs": 2508,
+          "endMs": 2895
+        },
+        {
+          "text": "and",
+          "startMs": 2895,
+          "endMs": 3136
+        },
+        {
+          "text": "Android.",
+          "startMs": 3136,
+          "endMs": 3571
+        }
+      ],
+      "durationMs": 3831
+    },
+    {
+      "type": "art",
+      "narration": "So it never waits its turn. It listens, watches and talks at once.",
+      "emphasis": [
+        "once"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So it never waits its turn. It listens, watches and talks at once.",
+      "audio": "videos/chatgpt-live-video/scene-13.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 34,
+          "endMs": 210
+        },
+        {
+          "text": "it",
+          "startMs": 210,
+          "endMs": 387
+        },
+        {
+          "text": "never",
+          "startMs": 387,
+          "endMs": 696
+        },
+        {
+          "text": "waits",
+          "startMs": 696,
+          "endMs": 1005
+        },
+        {
+          "text": "its",
+          "startMs": 1005,
+          "endMs": 1225
+        },
+        {
+          "text": "turn.",
+          "startMs": 1225,
+          "endMs": 1490
+        },
+        {
+          "text": "It",
+          "startMs": 1711,
+          "endMs": 1887
+        },
+        {
+          "text": "listens,",
+          "startMs": 1887,
+          "endMs": 2285
+        },
+        {
+          "text": "watches",
+          "startMs": 2417,
+          "endMs": 2814
+        },
+        {
+          "text": "and",
+          "startMs": 2814,
+          "endMs": 3035
+        },
+        {
+          "text": "talks",
+          "startMs": 3035,
+          "endMs": 3344
+        },
+        {
+          "text": "at",
+          "startMs": 3344,
+          "endMs": 3520
+        },
+        {
+          "text": "once.",
+          "startMs": 3520,
+          "endMs": 3785
+        }
+      ],
+      "durationMs": 4045
+    },
+    {
+      "type": "art",
+      "narration": "Follow, because whether you're ready or not,",
+      "emphasis": [
+        "Follow"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Follow, because whether you're ready or not,",
+      "audio": "videos/chatgpt-live-video/scene-14.mp3",
+      "words": [
+        {
+          "text": "Follow,",
+          "startMs": 79,
+          "endMs": 341
+        },
+        {
+          "text": "because",
+          "startMs": 440,
+          "endMs": 734
+        },
+        {
+          "text": "whether",
+          "startMs": 734,
+          "endMs": 1029
+        },
+        {
+          "text": "you're",
+          "startMs": 1029,
+          "endMs": 1291
+        },
+        {
+          "text": "ready",
+          "startMs": 1291,
+          "endMs": 1520
+        },
+        {
+          "text": "or",
+          "startMs": 1520,
+          "endMs": 1651
+        },
+        {
+          "text": "not,",
+          "startMs": 1651,
+          "endMs": 1815
+        }
+      ],
+      "durationMs": 1855
+    }
+  ]
+}
