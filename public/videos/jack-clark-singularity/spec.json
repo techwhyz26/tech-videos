@@ -3,7 +3,7 @@
   "title": "Jack Clark says the AI singularity started this summer",
   "theme": "violet",
   "style": "doc",
-  "status": "rendered",
+  "status": "published",
   "kind": "story",
   "brand": {
     "name": "TechWhyz"
@@ -1282,5 +1282,10 @@
       ],
       "durationMs": 2321
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/WN6ZxuovwRA"
+  },
+  "scheduled_for": "2026-12-19T12:00:00-05:00"
 }
