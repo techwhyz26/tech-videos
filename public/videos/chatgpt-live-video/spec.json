@@ -3,7 +3,7 @@
   "title": "ChatGPT now sees through your camera while it talks",
   "theme": "matrix",
   "kind": "news",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1087,5 +1087,10 @@
       ],
       "durationMs": 1855
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/rF03_ldl7kU"
+  },
+  "scheduled_for": "2026-12-19T16:00:00-05:00"
 }
