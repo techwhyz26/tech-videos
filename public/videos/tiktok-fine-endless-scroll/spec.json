@@ -3,7 +3,7 @@
   "title": "TikTok was fined $2 billion for a feed with no bottom",
   "theme": "violet",
   "kind": "news",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1141,5 +1141,10 @@
       ],
       "durationMs": 3254
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/KMFJGPy_K50"
+  },
+  "scheduled_for": "2026-12-18T20:00:00-05:00"
 }
