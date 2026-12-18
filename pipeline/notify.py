@@ -33,7 +33,7 @@ def _chat() -> str:
     return chat
 
 
-def _call(method: str, timeout: float = 60, files: dict | None = None, **params) -> dict:
+def _call(method: str, timeout: float = 60, files: dict | None = None, _tries: int = 0, **params) -> dict:
     data = {k: (json.dumps(v) if isinstance(v, (dict, list)) else v) for k, v in params.items() if v is not None}
     for attempt in range(4):  # cloud runners sometimes get a connection reset; try again
         try:
@@ -47,6 +47,11 @@ def _call(method: str, timeout: float = 60, files: dict | None = None, **params)
                 raise
             time.sleep(5 * (attempt + 1))
     body = r.json()
+    # Another job reading taps at the same moment (e.g. the "Check Telegram taps" watcher): wait for it.
+    if not body.get("ok") and "Conflict" in str(body.get("description")) and _tries < 6:
+        print("Another job is reading Telegram right now; waiting 30 s and trying again.")
+        time.sleep(30)
+        return _call(method, timeout, files, _tries + 1, **params)
     if not body.get("ok"):
         raise RuntimeError(f"Telegram {method} failed: {body.get('description', r.text)}")
     return body["result"]
