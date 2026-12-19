@@ -124,10 +124,21 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
      `python run.py mark-used <number>`.
    - Explainer: the technology behind something trending this week, found with WebSearch.
    - Check `public/videos/*/spec.json` titles so a subject is never repeated.
-   - What the channel's numbers show (`data/stats.json`, refreshed daily): videos about the viewer's own
-     phone, money, privacy or security hold people longest; distant science (planets, materials) loses
-     them in seconds. Prefer subjects that touch the viewer directly, and read `data/stats.json` before
-     choosing.
+   - **What the channel's numbers show** (`data/stats.json`, refreshed daily; read it before choosing, and
+     when newer numbers change the picture, follow the numbers). As of 2026-12-19:
+     - **The winners have a twist you can say in one line that sounds impossible or funny**: "NASA's Mars
+       Odyssey died with no fuel gauge" (312 views, 88% watched) and "NASA fixed Voyager 1 by turning it
+       off and on again" (133 views, 179% watched: people watched it twice). A famous name plus an
+       everyday thing it should have nothing to do with wins. Space and science are fine when the twist
+       is that simple.
+     - **Next best: something in the viewer's own life with a hidden side**: a translator talking in your
+       ear (81), why a ripped QR code still scans (76), prisons jamming phones (73), Signal hiding chats
+       from your phone's AI (60 views, 66% watched).
+     - **The losers had no twist, only a fact or a product feature**: cement made in a microwave (13 s
+       watched on average), earbuds whose case takes notes (6 s), RAM prices (13 s), a dwarf planet found
+       by maths (11 s). People left in the first seconds.
+     - **Before picking a subject, write its title as the one-line twist.** If it would not surprise
+       someone who has never heard of the subject, pick another subject.
    - Facts: read the articles with WebFetch and use only facts stated by at least one source, keeping
      estimates as estimates ("an estimated ..."). Put the main article in `source`.
    - The `title` follows the packaging rules above.
