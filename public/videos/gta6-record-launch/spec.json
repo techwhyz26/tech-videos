@@ -1,0 +1,1379 @@
+{
+  "slug": "gta6-record-launch",
+  "title": "GTA 6 made $3.79B in one day and hid a bigger problem",
+  "theme": "ember",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Take-Two Estimates GTA VI Hit $3.79 Billion in Day-One Retail Sales",
+    "link": "https://www.escapistmagazine.com/take-two-estimates-gta-vi-hit-3-79-billion-in-day-one-retail-sales/"
+  },
+  "caption": "GTA 6 made $3.79 billion on day one, and Circana now calls it the biggest US game launch ever.\n\nTake-Two says Grand Theft Auto VI sold 32.5 million copies before release, and Americans spent a record $7.14 billion on games in November. But GTA 6 and the Zelda: Ocarina of Time remake took over 93% of the top ten's sales, and the year is still flat.\n\nDid one game save gaming, or just hide its problems? Tell us in the comments.\n\n#gta6 #rockstargames #gaming #technews #shorts\n\nFootage: Rockstar Games, AP, CBS News, Bloomberg, Nintendo.",
+  "thumbnail": {
+    "text": "$3.79 BILLION IN ONE DAY",
+    "highlight": [
+      "$3.79"
+    ],
+    "src": "videos/gta6-record-launch/media/nz-billboard-date-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "GTA Six made three point seven nine billion dollars in one day.",
+      "emphasis": [
+        "billion",
+        "one"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/nz-billboard-date.mp4",
+            "text": "$3.79 BILLION",
+            "sub": "GTA VI, day one"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/nz-building.mp4",
+            "focus": "68% 50%",
+            "on": "billion"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/mia-rush.mp4",
+            "on": "one"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|GTA Six made three point seven nine billion dollars in one day.",
+      "audio": "videos/gta6-record-launch/scene-01.mp3",
+      "words": [
+        {
+          "text": "GTA",
+          "startMs": 36,
+          "endMs": 285
+        },
+        {
+          "text": "Six",
+          "startMs": 285,
+          "endMs": 533
+        },
+        {
+          "text": "made",
+          "startMs": 533,
+          "endMs": 831
+        },
+        {
+          "text": "three",
+          "startMs": 831,
+          "endMs": 1179
+        },
+        {
+          "text": "point",
+          "startMs": 1179,
+          "endMs": 1527
+        },
+        {
+          "text": "seven",
+          "startMs": 1527,
+          "endMs": 1875
+        },
+        {
+          "text": "nine",
+          "startMs": 1875,
+          "endMs": 2173
+        },
+        {
+          "text": "billion",
+          "startMs": 2173,
+          "endMs": 2620
+        },
+        {
+          "text": "dollars",
+          "startMs": 2620,
+          "endMs": 3067
+        },
+        {
+          "text": "in",
+          "startMs": 3067,
+          "endMs": 3266
+        },
+        {
+          "text": "one",
+          "startMs": 3266,
+          "endMs": 3514
+        },
+        {
+          "text": "day.",
+          "startMs": 3514,
+          "endMs": 3763
+        }
+      ],
+      "durationMs": 4023
+    },
+    {
+      "type": "doc",
+      "narration": "In twenty thirteen, GTA Five made about eight hundred million on its first day.",
+      "emphasis": [
+        "eight"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/cbs-line.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/cbs-gtav-play.mp4",
+            "on": "GTA"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/rub-store-2013.mp4",
+            "on": "eight",
+            "text": "$800M",
+            "sub": "GTA V, 2013"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|In twenty thirteen, GTA Five made about eight hundred million on its first day.",
+      "audio": "videos/gta6-record-launch/scene-02.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 39,
+          "endMs": 220
+        },
+        {
+          "text": "twenty",
+          "startMs": 220,
+          "endMs": 582
+        },
+        {
+          "text": "thirteen,",
+          "startMs": 582,
+          "endMs": 1034
+        },
+        {
+          "text": "GTA",
+          "startMs": 1170,
+          "endMs": 1396
+        },
+        {
+          "text": "Five",
+          "startMs": 1396,
+          "endMs": 1668
+        },
+        {
+          "text": "made",
+          "startMs": 1668,
+          "endMs": 1939
+        },
+        {
+          "text": "about",
+          "startMs": 1939,
+          "endMs": 2256
+        },
+        {
+          "text": "eight",
+          "startMs": 2256,
+          "endMs": 2573
+        },
+        {
+          "text": "hundred",
+          "startMs": 2573,
+          "endMs": 2980
+        },
+        {
+          "text": "million",
+          "startMs": 2980,
+          "endMs": 3387
+        },
+        {
+          "text": "on",
+          "startMs": 3387,
+          "endMs": 3568
+        },
+        {
+          "text": "its",
+          "startMs": 3568,
+          "endMs": 3794
+        },
+        {
+          "text": "first",
+          "startMs": 3794,
+          "endMs": 4111
+        },
+        {
+          "text": "day.",
+          "startMs": 4111,
+          "endMs": 4337
+        }
+      ],
+      "durationMs": 4597
+    },
+    {
+      "type": "doc",
+      "bite": "videos/gta6-record-launch/media/bite-zelnick-gtav.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/bite-zelnick-gtav.mp4",
+            "who": "Strauss Zelnick",
+            "role": "Take-Two CEO"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/cbs-store.mp4",
+            "on": "230"
+          }
+        ]
+      },
+      "audio": "videos/gta6-record-launch/media/bite-zelnick-gtav.mp4",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 0,
+          "endMs": 100
+        },
+        {
+          "text": "was",
+          "startMs": 100,
+          "endMs": 200
+        },
+        {
+          "text": "a",
+          "startMs": 200,
+          "endMs": 300
+        },
+        {
+          "text": "massive",
+          "startMs": 300,
+          "endMs": 600
+        },
+        {
+          "text": "hit,",
+          "startMs": 600,
+          "endMs": 900
+        },
+        {
+          "text": "it",
+          "startMs": 980,
+          "endMs": 1040
+        },
+        {
+          "text": "sold",
+          "startMs": 1040,
+          "endMs": 1320
+        },
+        {
+          "text": "in",
+          "startMs": 1320,
+          "endMs": 1520
+        },
+        {
+          "text": "over",
+          "startMs": 1520,
+          "endMs": 1740
+        },
+        {
+          "text": "230",
+          "startMs": 1740,
+          "endMs": 2600
+        },
+        {
+          "text": "million",
+          "startMs": 2600,
+          "endMs": 3200
+        },
+        {
+          "text": "units.",
+          "startMs": 3200,
+          "endMs": 3800
+        }
+      ],
+      "durationMs": 4438,
+      "narration": "It was a massive hit, it sold in over 230 million units."
+    },
+    {
+      "type": "doc",
+      "narration": "This time, thirty-two and a half million copies sold before launch day.",
+      "emphasis": [
+        "thirty-two",
+        "before"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/nz-case.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/t1-sunset.mp4",
+            "on": "thirty-two",
+            "text": "32.5M",
+            "sub": "sold before launch"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/nz-tower.mp4",
+            "on": "launch"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This time, thirty-two and a half million copies sold before launch day.",
+      "audio": "videos/gta6-record-launch/scene-04.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 29,
+          "endMs": 295
+        },
+        {
+          "text": "time,",
+          "startMs": 295,
+          "endMs": 561
+        },
+        {
+          "text": "thirty-two",
+          "startMs": 693,
+          "endMs": 1225
+        },
+        {
+          "text": "and",
+          "startMs": 1225,
+          "endMs": 1446
+        },
+        {
+          "text": "a",
+          "startMs": 1446,
+          "endMs": 1579
+        },
+        {
+          "text": "half",
+          "startMs": 1579,
+          "endMs": 1844
+        },
+        {
+          "text": "million",
+          "startMs": 1844,
+          "endMs": 2243
+        },
+        {
+          "text": "copies",
+          "startMs": 2243,
+          "endMs": 2597
+        },
+        {
+          "text": "sold",
+          "startMs": 2597,
+          "endMs": 2863
+        },
+        {
+          "text": "before",
+          "startMs": 2863,
+          "endMs": 3217
+        },
+        {
+          "text": "launch",
+          "startMs": 3217,
+          "endMs": 3571
+        },
+        {
+          "text": "day.",
+          "startMs": 3571,
+          "endMs": 3792
+        }
+      ],
+      "durationMs": 4052
+    },
+    {
+      "type": "doc",
+      "narration": "Still, a month before launch, Take-Two's boss wouldn't call it a hit.",
+      "emphasis": [
+        "wouldn't"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/rub-wide.mp4",
+            "focus": "30% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/rub-zelnick.mp4",
+            "start": 2,
+            "on": "Take-Two's"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Still, a month before launch, Take-Two's boss wouldn't call it a hit.",
+      "audio": "videos/gta6-record-launch/scene-05.mp3",
+      "words": [
+        {
+          "text": "Still,",
+          "startMs": 41,
+          "endMs": 303
+        },
+        {
+          "text": "a",
+          "startMs": 415,
+          "endMs": 527
+        },
+        {
+          "text": "month",
+          "startMs": 527,
+          "endMs": 789
+        },
+        {
+          "text": "before",
+          "startMs": 789,
+          "endMs": 1088
+        },
+        {
+          "text": "launch,",
+          "startMs": 1088,
+          "endMs": 1387
+        },
+        {
+          "text": "Take-Two's",
+          "startMs": 1499,
+          "endMs": 1947
+        },
+        {
+          "text": "boss",
+          "startMs": 1947,
+          "endMs": 2172
+        },
+        {
+          "text": "wouldn't",
+          "startMs": 2172,
+          "endMs": 2545
+        },
+        {
+          "text": "call",
+          "startMs": 2545,
+          "endMs": 2770
+        },
+        {
+          "text": "it",
+          "startMs": 2770,
+          "endMs": 2919
+        },
+        {
+          "text": "a",
+          "startMs": 2919,
+          "endMs": 3031
+        },
+        {
+          "text": "hit.",
+          "startMs": 3031,
+          "endMs": 3218
+        }
+      ],
+      "durationMs": 3478
+    },
+    {
+      "type": "doc",
+      "bite": "videos/gta6-record-launch/media/bite-zelnick-claim.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/bite-zelnick-claim.mp4",
+            "who": "Strauss Zelnick",
+            "role": "Take-Two CEO"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/t1-e.mp4",
+            "on": "success"
+          }
+        ]
+      },
+      "audio": "videos/gta6-record-launch/media/bite-zelnick-claim.mp4",
+      "words": [
+        {
+          "text": "Well,",
+          "startMs": 0,
+          "endMs": 900
+        },
+        {
+          "text": "look,",
+          "startMs": 900,
+          "endMs": 1100
+        },
+        {
+          "text": "we",
+          "startMs": 1280,
+          "endMs": 1320
+        },
+        {
+          "text": "never",
+          "startMs": 1320,
+          "endMs": 1720
+        },
+        {
+          "text": "claimed",
+          "startMs": 1720,
+          "endMs": 2240
+        },
+        {
+          "text": "success",
+          "startMs": 2240,
+          "endMs": 2780
+        },
+        {
+          "text": "before",
+          "startMs": 2780,
+          "endMs": 3320
+        },
+        {
+          "text": "it",
+          "startMs": 3320,
+          "endMs": 3460
+        },
+        {
+          "text": "occurred.",
+          "startMs": 3460,
+          "endMs": 3680
+        }
+      ],
+      "durationMs": 3737,
+      "narration": "Well, look, we never claimed success before it occurred."
+    },
+    {
+      "type": "doc",
+      "narration": "Then launch day came. So who was actually playing?",
+      "emphasis": [
+        "playing"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/ap-bar-outside.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/ap-bar-gold.mp4",
+            "on": "who"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then launch day came. So who was actually playing?",
+      "audio": "videos/gta6-record-launch/scene-07.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 51,
+          "endMs": 281
+        },
+        {
+          "text": "launch",
+          "startMs": 281,
+          "endMs": 587
+        },
+        {
+          "text": "day",
+          "startMs": 587,
+          "endMs": 779
+        },
+        {
+          "text": "came.",
+          "startMs": 779,
+          "endMs": 1008
+        },
+        {
+          "text": "So",
+          "startMs": 1200,
+          "endMs": 1353
+        },
+        {
+          "text": "who",
+          "startMs": 1353,
+          "endMs": 1545
+        },
+        {
+          "text": "was",
+          "startMs": 1545,
+          "endMs": 1736
+        },
+        {
+          "text": "actually",
+          "startMs": 1736,
+          "endMs": 2119
+        },
+        {
+          "text": "playing?",
+          "startMs": 2119,
+          "endMs": 2464
+        }
+      ],
+      "durationMs": 2724
+    },
+    {
+      "type": "doc",
+      "narration": "Sixty-one percent of American PS5 players that day were in GTA Six.",
+      "emphasis": [
+        "Sixty-one"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/ap-bar-room.mp4",
+            "text": "61%",
+            "sub": "of US PS5 players"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/ap-controller.mp4",
+            "on": "PS5"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/t1-a.mp4",
+            "on": "GTA"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Sixty-one percent of American PS5 players that day were in GTA Six.",
+      "audio": "videos/gta6-record-launch/scene-08.mp3",
+      "words": [
+        {
+          "text": "Sixty-one",
+          "startMs": 53,
+          "endMs": 716
+        },
+        {
+          "text": "percent",
+          "startMs": 716,
+          "endMs": 1259
+        },
+        {
+          "text": "of",
+          "startMs": 1259,
+          "endMs": 1500
+        },
+        {
+          "text": "American",
+          "startMs": 1500,
+          "endMs": 2102
+        },
+        {
+          "text": "PS5",
+          "startMs": 2102,
+          "endMs": 2404
+        },
+        {
+          "text": "players",
+          "startMs": 2404,
+          "endMs": 2946
+        },
+        {
+          "text": "that",
+          "startMs": 2946,
+          "endMs": 3308
+        },
+        {
+          "text": "day",
+          "startMs": 3308,
+          "endMs": 3609
+        },
+        {
+          "text": "were",
+          "startMs": 3609,
+          "endMs": 3971
+        },
+        {
+          "text": "in",
+          "startMs": 3971,
+          "endMs": 4212
+        },
+        {
+          "text": "GTA",
+          "startMs": 4212,
+          "endMs": 4513
+        },
+        {
+          "text": "Six.",
+          "startMs": 4513,
+          "endMs": 4815
+        }
+      ],
+      "durationMs": 5075
+    },
+    {
+      "type": "doc",
+      "narration": "For an average of eight and a half hours.",
+      "emphasis": [
+        "eight"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/ap-london-2.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/t1-neon.mp4",
+            "on": "eight",
+            "text": "8.5 HOURS",
+            "sub": "average, day one"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|For an average of eight and a half hours.",
+      "audio": "videos/gta6-record-launch/scene-09.mp3",
+      "words": [
+        {
+          "text": "For",
+          "startMs": 67,
+          "endMs": 236
+        },
+        {
+          "text": "an",
+          "startMs": 236,
+          "endMs": 371
+        },
+        {
+          "text": "average",
+          "startMs": 371,
+          "endMs": 675
+        },
+        {
+          "text": "of",
+          "startMs": 675,
+          "endMs": 810
+        },
+        {
+          "text": "eight",
+          "startMs": 810,
+          "endMs": 1047
+        },
+        {
+          "text": "and",
+          "startMs": 1047,
+          "endMs": 1216
+        },
+        {
+          "text": "a",
+          "startMs": 1216,
+          "endMs": 1317
+        },
+        {
+          "text": "half",
+          "startMs": 1317,
+          "endMs": 1520
+        },
+        {
+          "text": "hours.",
+          "startMs": 1520,
+          "endMs": 1756
+        }
+      ],
+      "durationMs": 2016
+    },
+    {
+      "type": "doc",
+      "narration": "This week, Circana made it official: the biggest US game launch ever, in dollars.",
+      "emphasis": [
+        "biggest"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "GTA BOOM",
+            "date": "Dec 17, 2026",
+            "text": "GTA 6 'Saved' the Industry for One Record-Breaking Month",
+            "highlight": "Record-Breaking Month",
+            "weight": 1.6
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/mia-packed.mp4",
+            "on": "biggest",
+            "text": "#1 US LAUNCH",
+            "sub": "ever, in dollars"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This week, Circana made it official: the biggest US game launch ever, in dollars.",
+      "audio": "videos/gta6-record-launch/scene-10.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 29,
+          "endMs": 293
+        },
+        {
+          "text": "week,",
+          "startMs": 293,
+          "endMs": 556
+        },
+        {
+          "text": "Circana",
+          "startMs": 687,
+          "endMs": 1082
+        },
+        {
+          "text": "made",
+          "startMs": 1082,
+          "endMs": 1345
+        },
+        {
+          "text": "it",
+          "startMs": 1345,
+          "endMs": 1521
+        },
+        {
+          "text": "official:",
+          "startMs": 1521,
+          "endMs": 1959
+        },
+        {
+          "text": "the",
+          "startMs": 2091,
+          "endMs": 2310
+        },
+        {
+          "text": "biggest",
+          "startMs": 2310,
+          "endMs": 2705
+        },
+        {
+          "text": "US",
+          "startMs": 2705,
+          "endMs": 2881
+        },
+        {
+          "text": "game",
+          "startMs": 2881,
+          "endMs": 3144
+        },
+        {
+          "text": "launch",
+          "startMs": 3144,
+          "endMs": 3495
+        },
+        {
+          "text": "ever,",
+          "startMs": 3495,
+          "endMs": 3758
+        },
+        {
+          "text": "in",
+          "startMs": 3889,
+          "endMs": 4065
+        },
+        {
+          "text": "dollars.",
+          "startMs": 4065,
+          "endMs": 4460
+        }
+      ],
+      "durationMs": 4720
+    },
+    {
+      "type": "doc",
+      "narration": "Americans spent seven point one four billion dollars on games in November. A record.",
+      "emphasis": [
+        "seven",
+        "record"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/mia-grab.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/t1-boat.mp4",
+            "on": "seven",
+            "text": "$7.14B",
+            "sub": "US games, November"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/mia-burgershot.mp4",
+            "on": "record."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Americans spent seven point one four billion dollars on games in November. A record.",
+      "audio": "videos/gta6-record-launch/scene-11.mp3",
+      "words": [
+        {
+          "text": "Americans",
+          "startMs": 40,
+          "endMs": 544
+        },
+        {
+          "text": "spent",
+          "startMs": 544,
+          "endMs": 865
+        },
+        {
+          "text": "seven",
+          "startMs": 865,
+          "endMs": 1186
+        },
+        {
+          "text": "point",
+          "startMs": 1186,
+          "endMs": 1507
+        },
+        {
+          "text": "one",
+          "startMs": 1507,
+          "endMs": 1736
+        },
+        {
+          "text": "four",
+          "startMs": 1736,
+          "endMs": 2011
+        },
+        {
+          "text": "billion",
+          "startMs": 2011,
+          "endMs": 2423
+        },
+        {
+          "text": "dollars",
+          "startMs": 2423,
+          "endMs": 2836
+        },
+        {
+          "text": "on",
+          "startMs": 2836,
+          "endMs": 3019
+        },
+        {
+          "text": "games",
+          "startMs": 3019,
+          "endMs": 3340
+        },
+        {
+          "text": "in",
+          "startMs": 3340,
+          "endMs": 3523
+        },
+        {
+          "text": "November.",
+          "startMs": 3523,
+          "endMs": 3981
+        },
+        {
+          "text": "A",
+          "startMs": 4211,
+          "endMs": 4348
+        },
+        {
+          "text": "record.",
+          "startMs": 4348,
+          "endMs": 4715
+        }
+      ],
+      "durationMs": 4975
+    },
+    {
+      "type": "doc",
+      "narration": "The catch? GTA Six and one Zelda remake made over ninety-three percent of the top ten's sales.",
+      "emphasis": [
+        "catch",
+        "ninety-three"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/ap-sofa-hands.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/t1-beach.mp4",
+            "on": "GTA"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/zelda-logo.mp4",
+            "focus": "74% 50%",
+            "on": "Zelda"
+          },
+          {
+            "kind": "word",
+            "text": "93%",
+            "sub": "of the top 10's sales",
+            "color": "#ffb020",
+            "on": "ninety-three"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The catch? GTA Six and one Zelda remake made over ninety-three percent of the top ten's sales.",
+      "audio": "videos/gta6-record-launch/scene-12.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 271
+        },
+        {
+          "text": "catch?",
+          "startMs": 271,
+          "endMs": 615
+        },
+        {
+          "text": "GTA",
+          "startMs": 860,
+          "endMs": 1105
+        },
+        {
+          "text": "Six",
+          "startMs": 1105,
+          "endMs": 1350
+        },
+        {
+          "text": "and",
+          "startMs": 1350,
+          "endMs": 1595
+        },
+        {
+          "text": "one",
+          "startMs": 1595,
+          "endMs": 1840
+        },
+        {
+          "text": "Zelda",
+          "startMs": 1840,
+          "endMs": 2183
+        },
+        {
+          "text": "remake",
+          "startMs": 2183,
+          "endMs": 2575
+        },
+        {
+          "text": "made",
+          "startMs": 2575,
+          "endMs": 2870
+        },
+        {
+          "text": "over",
+          "startMs": 2870,
+          "endMs": 3164
+        },
+        {
+          "text": "ninety-three",
+          "startMs": 3164,
+          "endMs": 3850
+        },
+        {
+          "text": "percent",
+          "startMs": 3850,
+          "endMs": 4291
+        },
+        {
+          "text": "of",
+          "startMs": 4291,
+          "endMs": 4487
+        },
+        {
+          "text": "the",
+          "startMs": 4487,
+          "endMs": 4732
+        },
+        {
+          "text": "top",
+          "startMs": 4732,
+          "endMs": 4978
+        },
+        {
+          "text": "ten's",
+          "startMs": 4978,
+          "endMs": 5321
+        },
+        {
+          "text": "sales.",
+          "startMs": 5321,
+          "endMs": 5664
+        }
+      ],
+      "durationMs": 5924
+    },
+    {
+      "type": "doc",
+      "narration": "And for the whole year, US game spending is still flat.",
+      "emphasis": [
+        "flat"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/zelda-link.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/nz-case.mp4",
+            "start": 2,
+            "on": "spending"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/mia-packed.mp4",
+            "start": 2,
+            "on": "flat.",
+            "text": "FLAT",
+            "sub": "2026 so far"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And for the whole year, US game spending is still flat.",
+      "audio": "videos/gta6-record-launch/scene-13.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 43,
+          "endMs": 242
+        },
+        {
+          "text": "for",
+          "startMs": 242,
+          "endMs": 441
+        },
+        {
+          "text": "the",
+          "startMs": 441,
+          "endMs": 641
+        },
+        {
+          "text": "whole",
+          "startMs": 641,
+          "endMs": 920
+        },
+        {
+          "text": "year,",
+          "startMs": 920,
+          "endMs": 1159
+        },
+        {
+          "text": "US",
+          "startMs": 1279,
+          "endMs": 1438
+        },
+        {
+          "text": "game",
+          "startMs": 1438,
+          "endMs": 1678
+        },
+        {
+          "text": "spending",
+          "startMs": 1678,
+          "endMs": 2076
+        },
+        {
+          "text": "is",
+          "startMs": 2076,
+          "endMs": 2236
+        },
+        {
+          "text": "still",
+          "startMs": 2236,
+          "endMs": 2515
+        },
+        {
+          "text": "flat.",
+          "startMs": 2515,
+          "endMs": 2754
+        }
+      ],
+      "durationMs": 3014
+    },
+    {
+      "type": "doc",
+      "narration": "So did one game save gaming, or just hide its problems?",
+      "emphasis": [
+        "save",
+        "hide"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/t1-sunset.mp4",
+            "start": 1.5
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/t1-flamingos.mp4",
+            "on": "or",
+            "text": "SAVED OR HIDDEN?"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So did one game save gaming, or just hide its problems?",
+      "audio": "videos/gta6-record-launch/scene-14.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 54,
+          "endMs": 221
+        },
+        {
+          "text": "did",
+          "startMs": 221,
+          "endMs": 429
+        },
+        {
+          "text": "one",
+          "startMs": 429,
+          "endMs": 638
+        },
+        {
+          "text": "game",
+          "startMs": 638,
+          "endMs": 888
+        },
+        {
+          "text": "save",
+          "startMs": 888,
+          "endMs": 1138
+        },
+        {
+          "text": "gaming,",
+          "startMs": 1138,
+          "endMs": 1471
+        },
+        {
+          "text": "or",
+          "startMs": 1596,
+          "endMs": 1763
+        },
+        {
+          "text": "just",
+          "startMs": 1763,
+          "endMs": 2013
+        },
+        {
+          "text": "hide",
+          "startMs": 2013,
+          "endMs": 2263
+        },
+        {
+          "text": "its",
+          "startMs": 2263,
+          "endMs": 2471
+        },
+        {
+          "text": "problems?",
+          "startMs": 2471,
+          "endMs": 2888
+        }
+      ],
+      "durationMs": 3148
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: did you buy it on day one, when",
+      "emphasis": [
+        "yes",
+        "no"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/t1-h.mp4",
+            "text": "DAY ONE?",
+            "sub": "comment yes or no"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gta6-record-launch/media/nz-billboard-date.mp4",
+            "on": "when"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: did you buy it on day one, when",
+      "audio": "videos/gta6-record-launch/scene-15.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 26,
+          "endMs": 380
+        },
+        {
+          "text": "yes",
+          "startMs": 380,
+          "endMs": 577
+        },
+        {
+          "text": "or",
+          "startMs": 577,
+          "endMs": 734
+        },
+        {
+          "text": "no:",
+          "startMs": 734,
+          "endMs": 892
+        },
+        {
+          "text": "did",
+          "startMs": 1010,
+          "endMs": 1207
+        },
+        {
+          "text": "you",
+          "startMs": 1207,
+          "endMs": 1404
+        },
+        {
+          "text": "buy",
+          "startMs": 1404,
+          "endMs": 1600
+        },
+        {
+          "text": "it",
+          "startMs": 1600,
+          "endMs": 1758
+        },
+        {
+          "text": "on",
+          "startMs": 1758,
+          "endMs": 1915
+        },
+        {
+          "text": "day",
+          "startMs": 1915,
+          "endMs": 2112
+        },
+        {
+          "text": "one,",
+          "startMs": 2112,
+          "endMs": 2309
+        },
+        {
+          "text": "when",
+          "startMs": 2427,
+          "endMs": 2663
+        }
+      ],
+      "durationMs": 2703
+    }
+  ]
+}
