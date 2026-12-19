@@ -60,19 +60,19 @@
           "20:00"
         ],
         "Fri": [
-          "17:00",
+          "16:00",
           "20:00"
         ],
         "Sat": [
           "12:00",
-          "16:00"
+          "15:00"
         ],
         "Sun": [
           "12:00",
           "16:00"
         ]
       },
-      "times_updated": "2026-12-18"
+      "times_updated": "2026-12-19"
     }
   },
   "niche": "how everyday technology works, new technology updates, and technology news, explained simply for a general audience",

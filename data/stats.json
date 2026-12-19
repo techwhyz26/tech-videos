@@ -1,7 +1,21 @@
 {
- "at": "2026-12-18T17:52+00:00",
+ "at": "2026-12-19T17:16+00:00",
  "instagram": {
   "videos": [
+   {
+    "when": "2026-12-19T05:00:31+0000",
+    "likes": 2,
+    "comments": 0,
+    "caption": "TikTok was just fined €1.91 billion (about $2 billion) by the EU over its endles",
+    "link": "https://www.instagram.com/reel/DhHhqXpRtLI/"
+   },
+   {
+    "when": "2026-12-18T23:39:44+0000",
+    "likes": 2,
+    "comments": 0,
+    "caption": "Google will pay a record $1 billion to the FTC over Gemini and kids under 13.",
+    "link": "https://www.instagram.com/reel/DhG88zsBdPU/"
+   },
    {
     "when": "2026-12-15T16:43:46+0000",
     "likes": 0,
@@ -139,33 +153,51 @@
   "account": {
    "id": "17841454266463531",
    "followers_count": 1,
-   "media_count": 19,
+   "media_count": 21,
    "username": "tech.whyz"
   },
   "insights_missing": "Instagram 17968778402986057/insights: (#10) Application does not have permission for this action"
  },
  "youtube": {
   "channel": {
-   "viewCount": "929",
+   "viewCount": "1015",
    "subscriberCount": "3",
    "hiddenSubscriberCount": false,
-   "videoCount": "19"
+   "videoCount": "22"
   },
   "videos": [
    {
-    "id": "KMFJGPy_K50",
-    "status": "private",
-    "when": "2026-12-18T06:35:43Z",
-    "title": "TikTok was fined $2 billion for a feed with no bottom",
+    "id": "WN6ZxuovwRA",
+    "status": "public",
+    "when": "2026-12-19T17:00:09Z",
+    "title": "Jack Clark says the AI singularity started this summer",
     "views": 0,
     "likes": 0,
     "comments": 0
    },
    {
+    "id": "KMFJGPy_K50",
+    "status": "public",
+    "when": "2026-12-19T01:00:26Z",
+    "title": "TikTok was fined $2 billion for a feed with no bottom",
+    "views": 43,
+    "likes": 1,
+    "comments": 0
+   },
+   {
     "id": "i6Kx0FG0MLA",
-    "status": "private",
-    "when": "2026-12-18T06:34:53Z",
+    "status": "public",
+    "when": "2026-12-18T22:00:06Z",
     "title": "Google will pay $1B for switching Gemini on for kids",
+    "views": 38,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "rF03_ldl7kU",
+    "status": "private",
+    "when": "2026-12-18T19:29:23Z",
+    "title": "ChatGPT now sees through your camera while it talks",
     "views": 0,
     "likes": 0,
     "comments": 0
@@ -202,7 +234,7 @@
     "status": "public",
     "when": "2026-12-14T15:00:18Z",
     "title": "Hackers used Microsoft's own fix as a map",
-    "views": 24,
+    "views": 25,
     "likes": 1,
     "comments": 0
    },
@@ -301,7 +333,7 @@
     "status": "public",
     "when": "2026-11-29T09:51:35Z",
     "title": "Signal is hiding your chats from your phone's AI",
-    "views": 60,
+    "views": 61,
     "likes": 0,
     "comments": 0
    },
@@ -310,7 +342,7 @@
     "status": "public",
     "when": "2026-11-29T09:10:21Z",
     "title": "The 209 GB 'GTA 6 for PC' isn't a PC port",
-    "views": 45,
+    "views": 46,
     "likes": 1,
     "comments": 0
    },
@@ -319,7 +351,7 @@
     "status": "public",
     "when": "2026-11-28T23:00:20Z",
     "title": "Prisons can now jam phones. Your phone might notice",
-    "views": 73,
+    "views": 74,
     "likes": 4,
     "comments": 2
    },
@@ -362,7 +394,7 @@
   ],
   "retention": {
    "qnRPwrMqlac": {
-    "views": 314,
+    "views": 312,
     "avg_view_pct": 88.1,
     "avg_view_sec": 61
    },
@@ -392,14 +424,14 @@
     "avg_view_sec": 43
    },
    "ZWZOFjOQgXU": {
-    "views": 46,
+    "views": 47,
     "avg_view_pct": 59.599999999999994,
     "avg_view_sec": 41
    },
    "k9RdPuzwVzw": {
-    "views": 44,
-    "avg_view_pct": 52.7,
-    "avg_view_sec": 38
+    "views": 45,
+    "avg_view_pct": 54.81,
+    "avg_view_sec": 40
    },
    "1B2hZ7_ZvzY": {
     "views": 24,
@@ -431,6 +463,11 @@
     "avg_view_pct": 18.64,
     "avg_view_sec": 13
    },
+   "Yx-kcwYbMtI": {
+    "views": 4,
+    "avg_view_pct": 9.94,
+    "avg_view_sec": 6
+   },
    "rhay1reE6yU": {
     "views": 4,
     "avg_view_pct": 60.53000000000001,
@@ -448,11 +485,6 @@
    },
    "ieupLpL6XhY": {
     "views": 2,
-    "avg_view_pct": 0,
-    "avg_view_sec": 0
-   },
-   "Yx-kcwYbMtI": {
-    "views": 1,
     "avg_view_pct": 0,
     "avg_view_sec": 0
    }
