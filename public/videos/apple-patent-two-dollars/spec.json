@@ -1,0 +1,1169 @@
+{
+  "slug": "apple-patent-two-dollars",
+  "title": "Apple broke a patent. A judge says it owes $2",
+  "theme": "gold",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Apple Gets $110.7M Patent Verdict Slashed To $2 (Law360; also reported by Reuters)",
+    "link": "https://www.law360.com/technology/articles/2568844"
+  },
+  "caption": "Apple broke a 3G patent, and a judge just cut what it owes from $110.7 million to $2.\n\nA Delaware jury charged Apple 25 cents for each of about 443 million iPhones, iPads and Apple Watches. Judge Maryellen Noreika found the rate came from a 2012 Huawei license for a whole package, so the award was speculation: $1, plus $1. TOT Power Control can still appeal.\n\nFair ruling or a gift to Apple? Tell us in the comments.\n\n#apple #iphone #patent #3g #technews #shorts\n\nFootage: Apple (Macworld 2007 and WWDC 2008 keynotes via Archive.org, Apple Newsroom).\n\nPhotos & footage: RG72 (CC BY-SA 4.0); Raimond Spekking (CC BY-SA 4.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "APPLE OWES $2",
+    "highlight": [
+      "$2"
+    ],
+    "src": "videos/apple-patent-two-dollars/media/mw07-apple-logo-still.jpg",
+    "focus": "62% 40%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Apple broke a patent, and owes just two dollars.",
+      "emphasis": [
+        "Apple",
+        "two"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/mw07-apple-logo.mp4",
+            "focus": "66% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/mw07-iphone-front.mp4",
+            "on": "owes",
+            "text": "APPLE OWES $2",
+            "color": "#ffd166"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Apple broke a patent, and owes just two dollars.",
+      "audio": "videos/apple-patent-two-dollars/scene-01.mp3",
+      "words": [
+        {
+          "text": "Apple",
+          "startMs": 31,
+          "endMs": 304
+        },
+        {
+          "text": "broke",
+          "startMs": 304,
+          "endMs": 576
+        },
+        {
+          "text": "a",
+          "startMs": 576,
+          "endMs": 692
+        },
+        {
+          "text": "patent,",
+          "startMs": 692,
+          "endMs": 1003
+        },
+        {
+          "text": "and",
+          "startMs": 1120,
+          "endMs": 1314
+        },
+        {
+          "text": "owes",
+          "startMs": 1314,
+          "endMs": 1548
+        },
+        {
+          "text": "just",
+          "startMs": 1548,
+          "endMs": 1781
+        },
+        {
+          "text": "two",
+          "startMs": 1781,
+          "endMs": 1975
+        },
+        {
+          "text": "dollars.",
+          "startMs": 1975,
+          "endMs": 2325
+        }
+      ],
+      "durationMs": 2585
+    },
+    {
+      "type": "doc",
+      "narration": "Last year, a Delaware jury said Apple owed a hundred ten million.",
+      "emphasis": [
+        "jury",
+        "million"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/apple-patent-two-dollars/media/2022-u-s-district-court-for-the-district.png",
+            "move": "in",
+            "focus": "50% 40%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/w08-crowd.mp4",
+            "on": "Apple"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/mw07-iphone-render.mp4",
+            "on": "hundred",
+            "text": "$110.7M",
+            "sub": "jury verdict"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Last year, a Delaware jury said Apple owed a hundred ten million.",
+      "audio": "videos/apple-patent-two-dollars/scene-02.mp3",
+      "words": [
+        {
+          "text": "Last",
+          "startMs": 71,
+          "endMs": 314
+        },
+        {
+          "text": "year,",
+          "startMs": 314,
+          "endMs": 556
+        },
+        {
+          "text": "a",
+          "startMs": 677,
+          "endMs": 798
+        },
+        {
+          "text": "Delaware",
+          "startMs": 798,
+          "endMs": 1202
+        },
+        {
+          "text": "jury",
+          "startMs": 1202,
+          "endMs": 1444
+        },
+        {
+          "text": "said",
+          "startMs": 1444,
+          "endMs": 1687
+        },
+        {
+          "text": "Apple",
+          "startMs": 1687,
+          "endMs": 1969
+        },
+        {
+          "text": "owed",
+          "startMs": 1969,
+          "endMs": 2212
+        },
+        {
+          "text": "a",
+          "startMs": 2212,
+          "endMs": 2333
+        },
+        {
+          "text": "hundred",
+          "startMs": 2333,
+          "endMs": 2696
+        },
+        {
+          "text": "ten",
+          "startMs": 2696,
+          "endMs": 2898
+        },
+        {
+          "text": "million.",
+          "startMs": 2898,
+          "endMs": 3262
+        }
+      ],
+      "durationMs": 3522
+    },
+    {
+      "type": "doc",
+      "narration": "The patent: a Spanish company's trick for three G phones.",
+      "emphasis": [
+        "Spanish",
+        "three"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/w08-why-3g.mp4",
+            "focus": "22% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/w08-edge-3g.mp4",
+            "on": "three"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The patent: a Spanish company's trick for three G phones.",
+      "audio": "videos/apple-patent-two-dollars/scene-03.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 46,
+          "endMs": 257
+        },
+        {
+          "text": "patent:",
+          "startMs": 257,
+          "endMs": 593
+        },
+        {
+          "text": "a",
+          "startMs": 720,
+          "endMs": 846
+        },
+        {
+          "text": "Spanish",
+          "startMs": 846,
+          "endMs": 1225
+        },
+        {
+          "text": "company's",
+          "startMs": 1225,
+          "endMs": 1688
+        },
+        {
+          "text": "trick",
+          "startMs": 1688,
+          "endMs": 1983
+        },
+        {
+          "text": "for",
+          "startMs": 1983,
+          "endMs": 2194
+        },
+        {
+          "text": "three",
+          "startMs": 2194,
+          "endMs": 2488
+        },
+        {
+          "text": "G",
+          "startMs": 2488,
+          "endMs": 2615
+        },
+        {
+          "text": "phones.",
+          "startMs": 2615,
+          "endMs": 2952
+        }
+      ],
+      "durationMs": 3212
+    },
+    {
+      "type": "doc",
+      "bite": "videos/apple-patent-two-dollars/media/bite-jobs-3g.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/bite-jobs-3g.mp4",
+            "who": "Steve Jobs",
+            "role": "Apple CEO, 2008",
+            "focus": "0% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/w08-iphone3g-reveal.mp4",
+            "on": "iPhone",
+            "focus": "19% 50%"
+          }
+        ]
+      },
+      "audio": "videos/apple-patent-two-dollars/media/bite-jobs-3g.mp4",
+      "words": [
+        {
+          "text": "and",
+          "startMs": 0,
+          "endMs": 320
+        },
+        {
+          "text": "today",
+          "startMs": 320,
+          "endMs": 780
+        },
+        {
+          "text": "we're",
+          "startMs": 780,
+          "endMs": 1160
+        },
+        {
+          "text": "introducing",
+          "startMs": 1160,
+          "endMs": 1740
+        },
+        {
+          "text": "the",
+          "startMs": 1740,
+          "endMs": 2560
+        },
+        {
+          "text": "iPhone",
+          "startMs": 2560,
+          "endMs": 3180
+        },
+        {
+          "text": "3G.",
+          "startMs": 3180,
+          "endMs": 4060
+        }
+      ],
+      "durationMs": 4600,
+      "narration": "and today we're introducing the iPhone 3G."
+    },
+    {
+      "type": "doc",
+      "narration": "It decides how strong your phone's signal must be to get through interference.",
+      "emphasis": [
+        "strong",
+        "interference"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/nr-iphone-air-v.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/w08-speed-race.mp4",
+            "on": "signal"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/nr-iphone17-esim-v.mp4",
+            "on": "interference."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It decides how strong your phone's signal must be to get through interference.",
+      "audio": "videos/apple-patent-two-dollars/scene-05.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 42,
+          "endMs": 200
+        },
+        {
+          "text": "decides",
+          "startMs": 200,
+          "endMs": 555
+        },
+        {
+          "text": "how",
+          "startMs": 555,
+          "endMs": 752
+        },
+        {
+          "text": "strong",
+          "startMs": 752,
+          "endMs": 1068
+        },
+        {
+          "text": "your",
+          "startMs": 1068,
+          "endMs": 1305
+        },
+        {
+          "text": "phone's",
+          "startMs": 1305,
+          "endMs": 1660
+        },
+        {
+          "text": "signal",
+          "startMs": 1660,
+          "endMs": 1976
+        },
+        {
+          "text": "must",
+          "startMs": 1976,
+          "endMs": 2213
+        },
+        {
+          "text": "be",
+          "startMs": 2213,
+          "endMs": 2370
+        },
+        {
+          "text": "to",
+          "startMs": 2370,
+          "endMs": 2528
+        },
+        {
+          "text": "get",
+          "startMs": 2528,
+          "endMs": 2726
+        },
+        {
+          "text": "through",
+          "startMs": 2726,
+          "endMs": 3081
+        },
+        {
+          "text": "interference.",
+          "startMs": 3081,
+          "endMs": 3633
+        }
+      ],
+      "durationMs": 3893
+    },
+    {
+      "type": "doc",
+      "narration": "The jury counted about four hundred forty-three million iPhones, iPads and Watches.",
+      "emphasis": [
+        "four",
+        "million"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/nr-iphone17-plateau-v.mp4",
+            "text": "443 MILLION",
+            "sub": "devices"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/nr-iphone-duo-v.mp4",
+            "on": "iPhones,"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/nr-ipad-air-v.mp4",
+            "on": "iPads"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/nr-watch-ultra-v.mp4",
+            "on": "Watches."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The jury counted about four hundred forty-three million iPhones, iPads and Watches.",
+      "audio": "videos/apple-patent-two-dollars/scene-06.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 43,
+          "endMs": 293
+        },
+        {
+          "text": "jury",
+          "startMs": 293,
+          "endMs": 592
+        },
+        {
+          "text": "counted",
+          "startMs": 592,
+          "endMs": 1041
+        },
+        {
+          "text": "about",
+          "startMs": 1041,
+          "endMs": 1390
+        },
+        {
+          "text": "four",
+          "startMs": 1390,
+          "endMs": 1690
+        },
+        {
+          "text": "hundred",
+          "startMs": 1690,
+          "endMs": 2139
+        },
+        {
+          "text": "forty-three",
+          "startMs": 2139,
+          "endMs": 2787
+        },
+        {
+          "text": "million",
+          "startMs": 2787,
+          "endMs": 3236
+        },
+        {
+          "text": "iPhones,",
+          "startMs": 3236,
+          "endMs": 3685
+        },
+        {
+          "text": "iPads",
+          "startMs": 3835,
+          "endMs": 4184
+        },
+        {
+          "text": "and",
+          "startMs": 4184,
+          "endMs": 4433
+        },
+        {
+          "text": "Watches.",
+          "startMs": 4433,
+          "endMs": 4882
+        }
+      ],
+      "durationMs": 5142
+    },
+    {
+      "type": "doc",
+      "narration": "Twenty-five cents each. That's the hundred ten million.",
+      "emphasis": [
+        "Twenty-five",
+        "million"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/nr-iphone17-shield-v.mp4",
+            "text": "25¢",
+            "sub": "per device"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/nr-watch-s11-v.mp4",
+            "on": "That's",
+            "text": "$110.7M"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Twenty-five cents each. That's the hundred ten million.",
+      "audio": "videos/apple-patent-two-dollars/scene-07.mp3",
+      "words": [
+        {
+          "text": "Twenty-five",
+          "startMs": 40,
+          "endMs": 553
+        },
+        {
+          "text": "cents",
+          "startMs": 553,
+          "endMs": 830
+        },
+        {
+          "text": "each.",
+          "startMs": 830,
+          "endMs": 1066
+        },
+        {
+          "text": "That's",
+          "startMs": 1264,
+          "endMs": 1580
+        },
+        {
+          "text": "the",
+          "startMs": 1580,
+          "endMs": 1777
+        },
+        {
+          "text": "hundred",
+          "startMs": 1777,
+          "endMs": 2132
+        },
+        {
+          "text": "ten",
+          "startMs": 2132,
+          "endMs": 2329
+        },
+        {
+          "text": "million.",
+          "startMs": 2329,
+          "endMs": 2685
+        }
+      ],
+      "durationMs": 2945
+    },
+    {
+      "type": "doc",
+      "narration": "So how did that become two dollars?",
+      "emphasis": [
+        "two"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/mw07-jobs-gesture.mp4",
+            "focus": "24% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/mw07-stage-wide.mp4",
+            "on": "two",
+            "text": "$2?",
+            "color": "#ffd166"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So how did that become two dollars?",
+      "audio": "videos/apple-patent-two-dollars/scene-08.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 52,
+          "endMs": 194
+        },
+        {
+          "text": "how",
+          "startMs": 194,
+          "endMs": 372
+        },
+        {
+          "text": "did",
+          "startMs": 372,
+          "endMs": 551
+        },
+        {
+          "text": "that",
+          "startMs": 551,
+          "endMs": 765
+        },
+        {
+          "text": "become",
+          "startMs": 765,
+          "endMs": 1050
+        },
+        {
+          "text": "two",
+          "startMs": 1050,
+          "endMs": 1228
+        },
+        {
+          "text": "dollars?",
+          "startMs": 1228,
+          "endMs": 1549
+        }
+      ],
+      "durationMs": 1809
+    },
+    {
+      "type": "doc",
+      "narration": "Judge Maryellen Noreika traced the price to a twenty twelve Huawei license.",
+      "emphasis": [
+        "Noreika",
+        "Huawei"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/apple-patent-two-dollars/media/2022-u-s-district-court-for-the-district.png",
+            "move": "left",
+            "focus": "50% 30%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/apple-patent-two-dollars/media/sidejo-de-huawei-en-en-eno-09-jpg.jpg",
+            "move": "in",
+            "on": "twenty",
+            "text": "2012",
+            "sub": "Huawei license"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Judge Maryellen Noreika traced the price to a twenty twelve Huawei license.",
+      "audio": "videos/apple-patent-two-dollars/scene-09.mp3",
+      "words": [
+        {
+          "text": "Judge",
+          "startMs": 23,
+          "endMs": 358
+        },
+        {
+          "text": "Maryellen",
+          "startMs": 358,
+          "endMs": 886
+        },
+        {
+          "text": "Noreika",
+          "startMs": 886,
+          "endMs": 1317
+        },
+        {
+          "text": "traced",
+          "startMs": 1317,
+          "endMs": 1700
+        },
+        {
+          "text": "the",
+          "startMs": 1700,
+          "endMs": 1940
+        },
+        {
+          "text": "price",
+          "startMs": 1940,
+          "endMs": 2276
+        },
+        {
+          "text": "to",
+          "startMs": 2276,
+          "endMs": 2467
+        },
+        {
+          "text": "a",
+          "startMs": 2467,
+          "endMs": 2611
+        },
+        {
+          "text": "twenty",
+          "startMs": 2611,
+          "endMs": 2995
+        },
+        {
+          "text": "twelve",
+          "startMs": 2995,
+          "endMs": 3378
+        },
+        {
+          "text": "Huawei",
+          "startMs": 3378,
+          "endMs": 3762
+        },
+        {
+          "text": "license.",
+          "startMs": 3762,
+          "endMs": 4193
+        }
+      ],
+      "durationMs": 4453
+    },
+    {
+      "type": "doc",
+      "narration": "It covered a whole package, not the one patent Apple broke.",
+      "emphasis": [
+        "whole",
+        "one"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/apple-patent-two-dollars/media/samsung-galaxy-s4-model-gt-i9505-board-1.jpg",
+            "move": "right"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/nr-iphone-air-inside-v.mp4",
+            "on": "not",
+            "text": "ONE PATENT",
+            "color": "#ffd166"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It covered a whole package, not the one patent Apple broke.",
+      "audio": "videos/apple-patent-two-dollars/scene-10.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 36,
+          "endMs": 188
+        },
+        {
+          "text": "covered",
+          "startMs": 188,
+          "endMs": 532
+        },
+        {
+          "text": "a",
+          "startMs": 532,
+          "endMs": 647
+        },
+        {
+          "text": "whole",
+          "startMs": 647,
+          "endMs": 914
+        },
+        {
+          "text": "package,",
+          "startMs": 914,
+          "endMs": 1257
+        },
+        {
+          "text": "not",
+          "startMs": 1372,
+          "endMs": 1563
+        },
+        {
+          "text": "the",
+          "startMs": 1563,
+          "endMs": 1754
+        },
+        {
+          "text": "one",
+          "startMs": 1754,
+          "endMs": 1945
+        },
+        {
+          "text": "patent",
+          "startMs": 1945,
+          "endMs": 2250
+        },
+        {
+          "text": "Apple",
+          "startMs": 2250,
+          "endMs": 2517
+        },
+        {
+          "text": "broke.",
+          "startMs": 2517,
+          "endMs": 2785
+        }
+      ],
+      "durationMs": 3045
+    },
+    {
+      "type": "doc",
+      "narration": "So she called the number speculation: one dollar, plus one more.",
+      "emphasis": [
+        "speculation",
+        "one"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "Law360",
+            "date": "December 2026",
+            "text": "Apple Gets $110.7M Patent Verdict Slashed To $2",
+            "highlight": "Slashed To $2",
+            "weight": 1.5
+          },
+          {
+            "kind": "word",
+            "text": "$1 + $1",
+            "color": "#ffd166",
+            "on": "one"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So she called the number speculation: one dollar, plus one more.",
+      "audio": "videos/apple-patent-two-dollars/scene-11.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 36,
+          "endMs": 197
+        },
+        {
+          "text": "she",
+          "startMs": 197,
+          "endMs": 397
+        },
+        {
+          "text": "called",
+          "startMs": 397,
+          "endMs": 718
+        },
+        {
+          "text": "the",
+          "startMs": 718,
+          "endMs": 919
+        },
+        {
+          "text": "number",
+          "startMs": 919,
+          "endMs": 1240
+        },
+        {
+          "text": "speculation:",
+          "startMs": 1240,
+          "endMs": 1761
+        },
+        {
+          "text": "one",
+          "startMs": 1882,
+          "endMs": 2082
+        },
+        {
+          "text": "dollar,",
+          "startMs": 2082,
+          "endMs": 2403
+        },
+        {
+          "text": "plus",
+          "startMs": 2524,
+          "endMs": 2764
+        },
+        {
+          "text": "one",
+          "startMs": 2764,
+          "endMs": 2965
+        },
+        {
+          "text": "more.",
+          "startMs": 2965,
+          "endMs": 3206
+        }
+      ],
+      "durationMs": 3466
+    },
+    {
+      "type": "doc",
+      "narration": "The infringement still stands. Apple once bragged about its own patents.",
+      "emphasis": [
+        "stands",
+        "bragged"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/nr-watch-s12-v.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/mw07-crowd.mp4",
+            "on": "Apple"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/mw07-patented-slide.mp4",
+            "focus": "73% 50%",
+            "on": "own"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The infringement still stands. Apple once bragged about its own patents.",
+      "audio": "videos/apple-patent-two-dollars/scene-12.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 39,
+          "endMs": 250
+        },
+        {
+          "text": "infringement",
+          "startMs": 250,
+          "endMs": 842
+        },
+        {
+          "text": "still",
+          "startMs": 842,
+          "endMs": 1138
+        },
+        {
+          "text": "stands.",
+          "startMs": 1138,
+          "endMs": 1477
+        },
+        {
+          "text": "Apple",
+          "startMs": 1688,
+          "endMs": 1984
+        },
+        {
+          "text": "once",
+          "startMs": 1984,
+          "endMs": 2238
+        },
+        {
+          "text": "bragged",
+          "startMs": 2238,
+          "endMs": 2618
+        },
+        {
+          "text": "about",
+          "startMs": 2618,
+          "endMs": 2914
+        },
+        {
+          "text": "its",
+          "startMs": 2914,
+          "endMs": 3126
+        },
+        {
+          "text": "own",
+          "startMs": 3126,
+          "endMs": 3337
+        },
+        {
+          "text": "patents.",
+          "startMs": 3337,
+          "endMs": 3718
+        }
+      ],
+      "durationMs": 3978
+    },
+    {
+      "type": "doc",
+      "bite": "videos/apple-patent-two-dollars/media/bite-jobs-patented.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/bite-jobs-patented.mp4",
+            "who": "Steve Jobs",
+            "role": "Apple CEO, 2007",
+            "focus": "0% 50%"
+          }
+        ]
+      },
+      "audio": "videos/apple-patent-two-dollars/media/bite-jobs-patented.mp4",
+      "words": [
+        {
+          "text": "you",
+          "startMs": 0,
+          "endMs": 300
+        },
+        {
+          "text": "can",
+          "startMs": 300,
+          "endMs": 420
+        },
+        {
+          "text": "do",
+          "startMs": 420,
+          "endMs": 600
+        },
+        {
+          "text": "multi",
+          "startMs": 600,
+          "endMs": 980
+        },
+        {
+          "text": "-finger",
+          "startMs": 980,
+          "endMs": 1300
+        },
+        {
+          "text": "gestures",
+          "startMs": 1300,
+          "endMs": 1720
+        },
+        {
+          "text": "on",
+          "startMs": 1720,
+          "endMs": 2120
+        },
+        {
+          "text": "it",
+          "startMs": 2120,
+          "endMs": 2660
+        },
+        {
+          "text": "and",
+          "startMs": 3270,
+          "endMs": 3580
+        },
+        {
+          "text": "boy",
+          "startMs": 3580,
+          "endMs": 3860
+        },
+        {
+          "text": "have",
+          "startMs": 3860,
+          "endMs": 4080
+        },
+        {
+          "text": "we",
+          "startMs": 4080,
+          "endMs": 4280
+        },
+        {
+          "text": "patented",
+          "startMs": 4280,
+          "endMs": 4700
+        },
+        {
+          "text": "it",
+          "startMs": 4700,
+          "endMs": 4960
+        }
+      ],
+      "durationMs": 5400,
+      "narration": "you can do multi -finger gestures on it and boy have we patented it"
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: is it fair that",
+      "emphasis": [
+        "yes",
+        "no"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/nr-watch-se-v.mp4",
+            "text": "FAIR?",
+            "sub": "comment yes or no"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apple-patent-two-dollars/media/mw07-apple-logo.mp4",
+            "focus": "66% 50%",
+            "on": "fair"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: is it fair that",
+      "audio": "videos/apple-patent-two-dollars/scene-14.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 28,
+          "endMs": 414
+        },
+        {
+          "text": "yes",
+          "startMs": 414,
+          "endMs": 629
+        },
+        {
+          "text": "or",
+          "startMs": 629,
+          "endMs": 800
+        },
+        {
+          "text": "no:",
+          "startMs": 800,
+          "endMs": 972
+        },
+        {
+          "text": "is",
+          "startMs": 1101,
+          "endMs": 1272
+        },
+        {
+          "text": "it",
+          "startMs": 1272,
+          "endMs": 1444
+        },
+        {
+          "text": "fair",
+          "startMs": 1444,
+          "endMs": 1701
+        },
+        {
+          "text": "that",
+          "startMs": 1701,
+          "endMs": 1959
+        }
+      ],
+      "durationMs": 1999
+    }
+  ]
+}
