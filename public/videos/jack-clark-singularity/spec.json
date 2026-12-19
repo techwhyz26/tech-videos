@@ -1284,8 +1284,9 @@
     }
   ],
   "posts": {
-    "instagram": "queued",
+    "instagram": "https://www.instagram.com/reel/DhJHYyzJFkW/",
     "youtube": "scheduled https://www.youtube.com/shorts/WN6ZxuovwRA"
   },
-  "scheduled_for": "2026-12-19T12:00:00-05:00"
+  "scheduled_for": "2026-12-19T12:00:00-05:00",
+  "instagram_at": "2026-12-19T19:47:19.755357+00:00"
 }
