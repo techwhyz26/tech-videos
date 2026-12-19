@@ -1,0 +1,35 @@
+<defs>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a56"/><stop offset="1" stop-color="#1e1e25"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f8"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#050507"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e5da"/></linearGradient>
+</defs><defs>
+<linearGradient id="case" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f2f6"/><stop offset="0.45" stop-color="#b8b8c4"/><stop offset="1" stop-color="#6e6e7a"/></linearGradient>
+<linearGradient id="band" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b3b46"/><stop offset="0.5" stop-color="#55555f"/><stop offset="1" stop-color="#2a2a33"/></linearGradient>
+<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a46"/><stop offset="1" stop-color="#14141a"/></linearGradient>
+<linearGradient id="vault" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="0.5" stop-color="#d9a332"/><stop offset="1" stop-color="#7a5418"/></linearGradient>
+<radialGradient id="cloudg" cx="0.4" cy="0.3" r="0.8"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b9c6d8"/></radialGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a0703f"/><stop offset="1" stop-color="#5e3d1e"/></linearGradient>
+</defs>
+<g transform="translate(330 500) scale(1.05)"><ellipse cx="0" cy="345" rx="190" ry="22" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<rect x="-112" y="-335" width="224" height="180" rx="30" fill="url(#band)"/>
+<rect x="-112" y="155" width="224" height="180" rx="30" fill="url(#band)"/>
+<rect x="-30" y="230" width="60" height="22" rx="11" fill="#20202a"/><circle cx="0" cy="285" r="9" fill="#20202a"/>
+<rect x="-165" y="-198" width="330" height="396" rx="96" fill="url(#case)"/>
+<rect x="-150" y="-184" width="300" height="368" rx="84" fill="#050507"/>
+<clipPath id="pzsc"><rect x="-140" y="-175" width="280" height="350" rx="72"/></clipPath>
+<g clip-path="url(#pzsc)"><rect x="-140" y="-175" width="280" height="350" fill="url(#screen)"/><g transform="translate(0 0)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="0.2s" fill="freeze"/><animateTransform attributeName="transform" type="scale" values="0.3;1.15;1" keyTimes="0;0.7;1" begin="0.5s" dur="0.45s" fill="freeze"/><rect x="-60" y="-80" width="40" height="160" rx="12" class="fa"/><rect x="20" y="-80" width="40" height="160" rx="12" class="fa"/></g></g></g>
+<path d="M-120 -120 q10 -40 50 -48" class="nf" stroke="#fff" stroke-opacity="0.18" stroke-width="10" stroke-linecap="round"/>
+<g><rect x="160" y="-112" width="34" height="74" rx="12" fill="url(#steel)"/><line x1="168" y1="-108" x2="168" y2="-42" stroke="#7a7a86" stroke-width="2"/><line x1="173" y1="-108" x2="173" y2="-42" stroke="#7a7a86" stroke-width="2"/><line x1="178" y1="-108" x2="178" y2="-42" stroke="#7a7a86" stroke-width="2"/><line x1="183" y1="-108" x2="183" y2="-42" stroke="#7a7a86" stroke-width="2"/><line x1="188" y1="-108" x2="188" y2="-42" stroke="#7a7a86" stroke-width="2"/>
+<rect x="186" y="-100" width="6" height="50" rx="3" class="fa"/></g>
+<rect x="163" y="10" width="16" height="96" rx="8" fill="#9c9cab"/></g>
+<g transform="translate(790 410)"><ellipse cx="0" cy="190" rx="140" ry="16" fill="#000" opacity="0.55" filter="url(#soft)"/>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.25s" fill="freeze"/>
+  <rect x="-130" y="-150" width="260" height="300" rx="24" fill="url(#paper)"/>
+  <rect x="-130" y="-150" width="260" height="84" rx="24" class="fa2"/><rect x="-130" y="-96" width="260" height="30" class="fa2"/>
+  <circle cx="-70" cy="-150" r="12" fill="#55555f"/><circle cx="70" cy="-150" r="12" fill="#55555f"/>
+  <text x="0" y="-92" font-size="44" font-weight="700" text-anchor="middle" style="fill:#0a0a0a">DEC</text>
+  <text x="0" y="100" font-size="150" font-weight="700" text-anchor="middle" style="fill:#16161c">14</text></g></g>
+<g transform="translate(500 900)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.2s" fill="freeze"/><animateTransform attributeName="transform" type="scale" values="0.3;1.15;1" keyTimes="0;0.7;1" begin="1.4s" dur="0.45s" fill="freeze"/><rect x="-166.5" y="-48" width="333" height="96" rx="20" class="fa"/><text x="0" y="16" font-size="46" font-weight="700" text-anchor="middle" style="fill:#0a0a0a">BETA ONLY</text></g></g>

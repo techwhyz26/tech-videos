@@ -1,0 +1,1134 @@
+{
+  "slug": "apple-watch-live-rewind",
+  "title": "Apple Watch can rewind the last 15 seconds of talk",
+  "theme": "gold",
+  "kind": "explainer",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "The new Apple Watch can rewind the last 15 seconds of talk with Live Rewind.\nOn Apple Watch Series 12 and Ultra 4, sound flows into the Secure Exclave, a sealed vault in the S11 chip, and Siri Recap turns a day of conversations into notes using your iPhone and Apple's Private Cloud Compute. On December 14, Apple held both features back from watchOS 27.3 after reports that they picked up people nearby.\nWould you switch Live Rewind on?\n\n#applewatch #apple #liverewind #privacy #technews #shorts",
+  "source": {
+    "title": "Apple delaying the Siri Recap and Live Rewind for Apple Watch",
+    "link": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/"
+  },
+  "thumbnail": {
+    "text": "YOUR WATCH HEARD THAT",
+    "highlight": [
+      "HEARD"
+    ],
+    "art": "hook"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "The new Apple Watch can rewind the last fifteen seconds of talk.",
+      "emphasis": [
+        "fifteen",
+        "seconds"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The new Apple Watch can rewind the last fifteen seconds of talk.",
+      "audio": "videos/apple-watch-live-rewind/scene-01.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 29,
+          "endMs": 235
+        },
+        {
+          "text": "new",
+          "startMs": 235,
+          "endMs": 441
+        },
+        {
+          "text": "Apple",
+          "startMs": 441,
+          "endMs": 730
+        },
+        {
+          "text": "Watch",
+          "startMs": 730,
+          "endMs": 1018
+        },
+        {
+          "text": "can",
+          "startMs": 1018,
+          "endMs": 1224
+        },
+        {
+          "text": "rewind",
+          "startMs": 1224,
+          "endMs": 1553
+        },
+        {
+          "text": "the",
+          "startMs": 1553,
+          "endMs": 1759
+        },
+        {
+          "text": "last",
+          "startMs": 1759,
+          "endMs": 2006
+        },
+        {
+          "text": "fifteen",
+          "startMs": 2006,
+          "endMs": 2377
+        },
+        {
+          "text": "seconds",
+          "startMs": 2377,
+          "endMs": 2748
+        },
+        {
+          "text": "of",
+          "startMs": 2748,
+          "endMs": 2912
+        },
+        {
+          "text": "talk.",
+          "startMs": 2912,
+          "endMs": 3159
+        }
+      ],
+      "durationMs": 3419
+    },
+    {
+      "type": "art",
+      "narration": "So how can it show you words said before you even pressed?",
+      "emphasis": [
+        "before"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So how can it show you words said before you even pressed?",
+      "audio": "videos/apple-watch-live-rewind/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 35,
+          "endMs": 174
+        },
+        {
+          "text": "how",
+          "startMs": 174,
+          "endMs": 347
+        },
+        {
+          "text": "can",
+          "startMs": 347,
+          "endMs": 520
+        },
+        {
+          "text": "it",
+          "startMs": 520,
+          "endMs": 658
+        },
+        {
+          "text": "show",
+          "startMs": 658,
+          "endMs": 866
+        },
+        {
+          "text": "you",
+          "startMs": 866,
+          "endMs": 1039
+        },
+        {
+          "text": "words",
+          "startMs": 1039,
+          "endMs": 1282
+        },
+        {
+          "text": "said",
+          "startMs": 1282,
+          "endMs": 1490
+        },
+        {
+          "text": "before",
+          "startMs": 1490,
+          "endMs": 1767
+        },
+        {
+          "text": "you",
+          "startMs": 1767,
+          "endMs": 1940
+        },
+        {
+          "text": "even",
+          "startMs": 1940,
+          "endMs": 2148
+        },
+        {
+          "text": "pressed?",
+          "startMs": 2148,
+          "endMs": 2459
+        }
+      ],
+      "durationMs": 2719
+    },
+    {
+      "type": "art",
+      "narration": "Its microphones keep feeding the sound into a sealed vault inside the chip.",
+      "emphasis": [
+        "vault"
+      ],
+      "props": {
+        "art": "vault"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Its microphones keep feeding the sound into a sealed vault inside the chip.",
+      "audio": "videos/apple-watch-live-rewind/scene-03.mp3",
+      "words": [
+        {
+          "text": "Its",
+          "startMs": 41,
+          "endMs": 263
+        },
+        {
+          "text": "microphones",
+          "startMs": 263,
+          "endMs": 841
+        },
+        {
+          "text": "keep",
+          "startMs": 841,
+          "endMs": 1107
+        },
+        {
+          "text": "feeding",
+          "startMs": 1107,
+          "endMs": 1507
+        },
+        {
+          "text": "the",
+          "startMs": 1507,
+          "endMs": 1730
+        },
+        {
+          "text": "sound",
+          "startMs": 1730,
+          "endMs": 2041
+        },
+        {
+          "text": "into",
+          "startMs": 2041,
+          "endMs": 2307
+        },
+        {
+          "text": "a",
+          "startMs": 2307,
+          "endMs": 2441
+        },
+        {
+          "text": "sealed",
+          "startMs": 2441,
+          "endMs": 2796
+        },
+        {
+          "text": "vault",
+          "startMs": 2796,
+          "endMs": 3107
+        },
+        {
+          "text": "inside",
+          "startMs": 3107,
+          "endMs": 3463
+        },
+        {
+          "text": "the",
+          "startMs": 3463,
+          "endMs": 3685
+        },
+        {
+          "text": "chip.",
+          "startMs": 3685,
+          "endMs": 3951
+        }
+      ],
+      "durationMs": 4211
+    },
+    {
+      "type": "art",
+      "narration": "Apple calls it the Secure Exclave, and says not even Apple can look inside.",
+      "emphasis": [
+        "Secure",
+        "Exclave"
+      ],
+      "props": {
+        "art": "exclave"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Apple calls it the Secure Exclave, and says not even Apple can look inside.",
+      "audio": "videos/apple-watch-live-rewind/scene-04.mp3",
+      "words": [
+        {
+          "text": "Apple",
+          "startMs": 33,
+          "endMs": 321
+        },
+        {
+          "text": "calls",
+          "startMs": 321,
+          "endMs": 609
+        },
+        {
+          "text": "it",
+          "startMs": 609,
+          "endMs": 774
+        },
+        {
+          "text": "the",
+          "startMs": 774,
+          "endMs": 979
+        },
+        {
+          "text": "Secure",
+          "startMs": 979,
+          "endMs": 1309
+        },
+        {
+          "text": "Exclave,",
+          "startMs": 1309,
+          "endMs": 1679
+        },
+        {
+          "text": "and",
+          "startMs": 1803,
+          "endMs": 2008
+        },
+        {
+          "text": "says",
+          "startMs": 2008,
+          "endMs": 2255
+        },
+        {
+          "text": "not",
+          "startMs": 2255,
+          "endMs": 2461
+        },
+        {
+          "text": "even",
+          "startMs": 2461,
+          "endMs": 2708
+        },
+        {
+          "text": "Apple",
+          "startMs": 2708,
+          "endMs": 2996
+        },
+        {
+          "text": "can",
+          "startMs": 2996,
+          "endMs": 3202
+        },
+        {
+          "text": "look",
+          "startMs": 3202,
+          "endMs": 3449
+        },
+        {
+          "text": "inside.",
+          "startMs": 3449,
+          "endMs": 3778
+        }
+      ],
+      "durationMs": 4038
+    },
+    {
+      "type": "art",
+      "narration": "Double-press the crown, and the watch turns that sound into text, right on your wrist.",
+      "emphasis": [
+        "text"
+      ],
+      "props": {
+        "art": "crown"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Double-press the crown, and the watch turns that sound into text, right on your wrist.",
+      "audio": "videos/apple-watch-live-rewind/scene-05.mp3",
+      "words": [
+        {
+          "text": "Double-press",
+          "startMs": 46,
+          "endMs": 631
+        },
+        {
+          "text": "the",
+          "startMs": 631,
+          "endMs": 840
+        },
+        {
+          "text": "crown,",
+          "startMs": 840,
+          "endMs": 1132
+        },
+        {
+          "text": "and",
+          "startMs": 1257,
+          "endMs": 1466
+        },
+        {
+          "text": "the",
+          "startMs": 1466,
+          "endMs": 1675
+        },
+        {
+          "text": "watch",
+          "startMs": 1675,
+          "endMs": 1968
+        },
+        {
+          "text": "turns",
+          "startMs": 1968,
+          "endMs": 2260
+        },
+        {
+          "text": "that",
+          "startMs": 2260,
+          "endMs": 2511
+        },
+        {
+          "text": "sound",
+          "startMs": 2511,
+          "endMs": 2803
+        },
+        {
+          "text": "into",
+          "startMs": 2803,
+          "endMs": 3054
+        },
+        {
+          "text": "text,",
+          "startMs": 3054,
+          "endMs": 3305
+        },
+        {
+          "text": "right",
+          "startMs": 3430,
+          "endMs": 3722
+        },
+        {
+          "text": "on",
+          "startMs": 3722,
+          "endMs": 3890
+        },
+        {
+          "text": "your",
+          "startMs": 3890,
+          "endMs": 4140
+        },
+        {
+          "text": "wrist.",
+          "startMs": 4140,
+          "endMs": 4433
+        }
+      ],
+      "durationMs": 4693
+    },
+    {
+      "type": "art",
+      "narration": "A chime plays, even on silent, to warn everyone nearby.",
+      "emphasis": [
+        "chime"
+      ],
+      "props": {
+        "art": "chime"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|A chime plays, even on silent, to warn everyone nearby.",
+      "audio": "videos/apple-watch-live-rewind/scene-06.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 40,
+          "endMs": 176
+        },
+        {
+          "text": "chime",
+          "startMs": 176,
+          "endMs": 492
+        },
+        {
+          "text": "plays,",
+          "startMs": 492,
+          "endMs": 808
+        },
+        {
+          "text": "even",
+          "startMs": 943,
+          "endMs": 1214
+        },
+        {
+          "text": "on",
+          "startMs": 1214,
+          "endMs": 1395
+        },
+        {
+          "text": "silent,",
+          "startMs": 1395,
+          "endMs": 1756
+        },
+        {
+          "text": "to",
+          "startMs": 1891,
+          "endMs": 2072
+        },
+        {
+          "text": "warn",
+          "startMs": 2072,
+          "endMs": 2343
+        },
+        {
+          "text": "everyone",
+          "startMs": 2343,
+          "endMs": 2794
+        },
+        {
+          "text": "nearby.",
+          "startMs": 2794,
+          "endMs": 3155
+        }
+      ],
+      "durationMs": 3415
+    },
+    {
+      "type": "art",
+      "narration": "When the screen dims, the text vanishes. Apple says no recording is kept.",
+      "emphasis": [
+        "vanishes"
+      ],
+      "props": {
+        "art": "vanish"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|When the screen dims, the text vanishes. Apple says no recording is kept.",
+      "audio": "videos/apple-watch-live-rewind/scene-07.mp3",
+      "words": [
+        {
+          "text": "When",
+          "startMs": 36,
+          "endMs": 303
+        },
+        {
+          "text": "the",
+          "startMs": 303,
+          "endMs": 525
+        },
+        {
+          "text": "screen",
+          "startMs": 525,
+          "endMs": 881
+        },
+        {
+          "text": "dims,",
+          "startMs": 881,
+          "endMs": 1148
+        },
+        {
+          "text": "the",
+          "startMs": 1282,
+          "endMs": 1504
+        },
+        {
+          "text": "text",
+          "startMs": 1504,
+          "endMs": 1771
+        },
+        {
+          "text": "vanishes.",
+          "startMs": 1771,
+          "endMs": 2216
+        },
+        {
+          "text": "Apple",
+          "startMs": 2439,
+          "endMs": 2750
+        },
+        {
+          "text": "says",
+          "startMs": 2750,
+          "endMs": 3017
+        },
+        {
+          "text": "no",
+          "startMs": 3017,
+          "endMs": 3195
+        },
+        {
+          "text": "recording",
+          "startMs": 3195,
+          "endMs": 3685
+        },
+        {
+          "text": "is",
+          "startMs": 3685,
+          "endMs": 3863
+        },
+        {
+          "text": "kept.",
+          "startMs": 3863,
+          "endMs": 4130
+        }
+      ],
+      "durationMs": 4390
+    },
+    {
+      "type": "art",
+      "narration": "And Siri Recap goes further: a whole day of your conversations, turned into notes.",
+      "emphasis": [
+        "whole",
+        "day"
+      ],
+      "props": {
+        "art": "recap"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And Siri Recap goes further: a whole day of your conversations, turned into notes.",
+      "audio": "videos/apple-watch-live-rewind/scene-08.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 40,
+          "endMs": 263
+        },
+        {
+          "text": "Siri",
+          "startMs": 263,
+          "endMs": 531
+        },
+        {
+          "text": "Recap",
+          "startMs": 531,
+          "endMs": 844
+        },
+        {
+          "text": "goes",
+          "startMs": 844,
+          "endMs": 1112
+        },
+        {
+          "text": "further:",
+          "startMs": 1112,
+          "endMs": 1514
+        },
+        {
+          "text": "a",
+          "startMs": 1648,
+          "endMs": 1782
+        },
+        {
+          "text": "whole",
+          "startMs": 1782,
+          "endMs": 2094
+        },
+        {
+          "text": "day",
+          "startMs": 2094,
+          "endMs": 2318
+        },
+        {
+          "text": "of",
+          "startMs": 2318,
+          "endMs": 2496
+        },
+        {
+          "text": "your",
+          "startMs": 2496,
+          "endMs": 2764
+        },
+        {
+          "text": "conversations,",
+          "startMs": 2764,
+          "endMs": 3434
+        },
+        {
+          "text": "turned",
+          "startMs": 3568,
+          "endMs": 3925
+        },
+        {
+          "text": "into",
+          "startMs": 3925,
+          "endMs": 4193
+        },
+        {
+          "text": "notes.",
+          "startMs": 4193,
+          "endMs": 4506
+        }
+      ],
+      "durationMs": 4766
+    },
+    {
+      "type": "art",
+      "narration": "The watch encrypts the sound and sends it to a matching vault in your iPhone.",
+      "emphasis": [
+        "encrypts"
+      ],
+      "props": {
+        "art": "encrypt"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The watch encrypts the sound and sends it to a matching vault in your iPhone.",
+      "audio": "videos/apple-watch-live-rewind/scene-09.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 29,
+          "endMs": 235
+        },
+        {
+          "text": "watch",
+          "startMs": 235,
+          "endMs": 523
+        },
+        {
+          "text": "encrypts",
+          "startMs": 523,
+          "endMs": 935
+        },
+        {
+          "text": "the",
+          "startMs": 935,
+          "endMs": 1141
+        },
+        {
+          "text": "sound",
+          "startMs": 1141,
+          "endMs": 1429
+        },
+        {
+          "text": "and",
+          "startMs": 1429,
+          "endMs": 1635
+        },
+        {
+          "text": "sends",
+          "startMs": 1635,
+          "endMs": 1923
+        },
+        {
+          "text": "it",
+          "startMs": 1923,
+          "endMs": 2088
+        },
+        {
+          "text": "to",
+          "startMs": 2088,
+          "endMs": 2252
+        },
+        {
+          "text": "a",
+          "startMs": 2252,
+          "endMs": 2376
+        },
+        {
+          "text": "matching",
+          "startMs": 2376,
+          "endMs": 2787
+        },
+        {
+          "text": "vault",
+          "startMs": 2787,
+          "endMs": 3076
+        },
+        {
+          "text": "in",
+          "startMs": 3076,
+          "endMs": 3240
+        },
+        {
+          "text": "your",
+          "startMs": 3240,
+          "endMs": 3487
+        },
+        {
+          "text": "iPhone.",
+          "startMs": 3487,
+          "endMs": 3817
+        }
+      ],
+      "durationMs": 4077
+    },
+    {
+      "type": "art",
+      "narration": "Your iPhone transcribes it, and Apple's cloud writes the summary.",
+      "emphasis": [
+        "summary"
+      ],
+      "props": {
+        "art": "cloud"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Your iPhone transcribes it, and Apple's cloud writes the summary.",
+      "audio": "videos/apple-watch-live-rewind/scene-10.mp3",
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 50,
+          "endMs": 297
+        },
+        {
+          "text": "iPhone",
+          "startMs": 297,
+          "endMs": 627
+        },
+        {
+          "text": "transcribes",
+          "startMs": 627,
+          "endMs": 1164
+        },
+        {
+          "text": "it,",
+          "startMs": 1164,
+          "endMs": 1329
+        },
+        {
+          "text": "and",
+          "startMs": 1452,
+          "endMs": 1659
+        },
+        {
+          "text": "Apple's",
+          "startMs": 1659,
+          "endMs": 2030
+        },
+        {
+          "text": "cloud",
+          "startMs": 2030,
+          "endMs": 2319
+        },
+        {
+          "text": "writes",
+          "startMs": 2319,
+          "endMs": 2649
+        },
+        {
+          "text": "the",
+          "startMs": 2649,
+          "endMs": 2855
+        },
+        {
+          "text": "summary.",
+          "startMs": 2855,
+          "endMs": 3226
+        }
+      ],
+      "durationMs": 3486
+    },
+    {
+      "type": "art",
+      "narration": "But reports say it also caught people nearby, in conversations you weren't part of.",
+      "emphasis": [
+        "nearby"
+      ],
+      "props": {
+        "art": "overheard"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But reports say it also caught people nearby, in conversations you weren't part of.",
+      "audio": "videos/apple-watch-live-rewind/scene-11.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 40,
+          "endMs": 260
+        },
+        {
+          "text": "reports",
+          "startMs": 260,
+          "endMs": 655
+        },
+        {
+          "text": "say",
+          "startMs": 655,
+          "endMs": 875
+        },
+        {
+          "text": "it",
+          "startMs": 875,
+          "endMs": 1051
+        },
+        {
+          "text": "also",
+          "startMs": 1051,
+          "endMs": 1314
+        },
+        {
+          "text": "caught",
+          "startMs": 1314,
+          "endMs": 1666
+        },
+        {
+          "text": "people",
+          "startMs": 1666,
+          "endMs": 2017
+        },
+        {
+          "text": "nearby,",
+          "startMs": 2017,
+          "endMs": 2369
+        },
+        {
+          "text": "in",
+          "startMs": 2501,
+          "endMs": 2676
+        },
+        {
+          "text": "conversations",
+          "startMs": 2676,
+          "endMs": 3335
+        },
+        {
+          "text": "you",
+          "startMs": 3335,
+          "endMs": 3555
+        },
+        {
+          "text": "weren't",
+          "startMs": 3555,
+          "endMs": 3950
+        },
+        {
+          "text": "part",
+          "startMs": 3950,
+          "endMs": 4214
+        },
+        {
+          "text": "of.",
+          "startMs": 4214,
+          "endMs": 4390
+        }
+      ],
+      "durationMs": 4650
+    },
+    {
+      "type": "art",
+      "narration": "So on December fourteenth, Apple held both features back. They stay in beta.",
+      "emphasis": [
+        "beta"
+      ],
+      "props": {
+        "art": "paused"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So on December fourteenth, Apple held both features back. They stay in beta.",
+      "audio": "videos/apple-watch-live-rewind/scene-12.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 33,
+          "endMs": 205
+        },
+        {
+          "text": "on",
+          "startMs": 205,
+          "endMs": 377
+        },
+        {
+          "text": "December",
+          "startMs": 377,
+          "endMs": 807
+        },
+        {
+          "text": "fourteenth,",
+          "startMs": 807,
+          "endMs": 1323
+        },
+        {
+          "text": "Apple",
+          "startMs": 1453,
+          "endMs": 1754
+        },
+        {
+          "text": "held",
+          "startMs": 1754,
+          "endMs": 2012
+        },
+        {
+          "text": "both",
+          "startMs": 2012,
+          "endMs": 2270
+        },
+        {
+          "text": "features",
+          "startMs": 2270,
+          "endMs": 2700
+        },
+        {
+          "text": "back.",
+          "startMs": 2700,
+          "endMs": 2958
+        },
+        {
+          "text": "They",
+          "startMs": 3173,
+          "endMs": 3432
+        },
+        {
+          "text": "stay",
+          "startMs": 3432,
+          "endMs": 3690
+        },
+        {
+          "text": "in",
+          "startMs": 3690,
+          "endMs": 3862
+        },
+        {
+          "text": "beta.",
+          "startMs": 3862,
+          "endMs": 4120
+        }
+      ],
+      "durationMs": 4380
+    },
+    {
+      "type": "art",
+      "narration": "So the vault keeps the sound safe. It just can't choose whose voice goes in.",
+      "emphasis": [
+        "whose",
+        "voice"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So the vault keeps the sound safe. It just can't choose whose voice goes in.",
+      "audio": "videos/apple-watch-live-rewind/scene-13.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 41,
+          "endMs": 192
+        },
+        {
+          "text": "the",
+          "startMs": 192,
+          "endMs": 380
+        },
+        {
+          "text": "vault",
+          "startMs": 380,
+          "endMs": 643
+        },
+        {
+          "text": "keeps",
+          "startMs": 643,
+          "endMs": 907
+        },
+        {
+          "text": "the",
+          "startMs": 907,
+          "endMs": 1095
+        },
+        {
+          "text": "sound",
+          "startMs": 1095,
+          "endMs": 1358
+        },
+        {
+          "text": "safe.",
+          "startMs": 1358,
+          "endMs": 1584
+        },
+        {
+          "text": "It",
+          "startMs": 1772,
+          "endMs": 1922
+        },
+        {
+          "text": "just",
+          "startMs": 1922,
+          "endMs": 2148
+        },
+        {
+          "text": "can't",
+          "startMs": 2148,
+          "endMs": 2411
+        },
+        {
+          "text": "choose",
+          "startMs": 2411,
+          "endMs": 2712
+        },
+        {
+          "text": "whose",
+          "startMs": 2712,
+          "endMs": 2976
+        },
+        {
+          "text": "voice",
+          "startMs": 2976,
+          "endMs": 3239
+        },
+        {
+          "text": "goes",
+          "startMs": 3239,
+          "endMs": 3465
+        },
+        {
+          "text": "in.",
+          "startMs": 3465,
+          "endMs": 3615
+        }
+      ],
+      "durationMs": 3875
+    },
+    {
+      "type": "art",
+      "narration": "Follow, because Apple says nothing is recorded, and yet",
+      "emphasis": [
+        "Follow"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "art": "loop"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Follow, because Apple says nothing is recorded, and yet",
+      "audio": "videos/apple-watch-live-rewind/scene-14.mp3",
+      "words": [
+        {
+          "text": "Follow,",
+          "startMs": 81,
+          "endMs": 420
+        },
+        {
+          "text": "because",
+          "startMs": 547,
+          "endMs": 929
+        },
+        {
+          "text": "Apple",
+          "startMs": 929,
+          "endMs": 1225
+        },
+        {
+          "text": "says",
+          "startMs": 1225,
+          "endMs": 1479
+        },
+        {
+          "text": "nothing",
+          "startMs": 1479,
+          "endMs": 1861
+        },
+        {
+          "text": "is",
+          "startMs": 1861,
+          "endMs": 2030
+        },
+        {
+          "text": "recorded,",
+          "startMs": 2030,
+          "endMs": 2454
+        },
+        {
+          "text": "and",
+          "startMs": 2581,
+          "endMs": 2793
+        },
+        {
+          "text": "yet",
+          "startMs": 2793,
+          "endMs": 3005
+        }
+      ],
+      "durationMs": 3045
+    }
+  ]
+}
