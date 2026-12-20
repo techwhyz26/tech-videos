@@ -28,9 +28,26 @@ Both styles share: the Heart voice, music and cut sounds (automatic), the **loop
 - **Key terms**: the name people search for (product, company, person, game) is spoken in the first
   sentence, shown on screen in scene one (text on the footage, or a label in the drawing), and used again in
   the title, the first caption line and a hashtag.
-- **First second**: the first sentence is at most twelve words with a number, name or concrete thing, and
-  the first frame already shows it big and moving. No greeting.
-- **Short**: 35-60 seconds. Every line earns its place.
+- **First two seconds (the swipe test)**: both apps show each video to a small test group and only push
+  it further if people do not swipe away (YouTube Studio: "Viewed vs. swiped away"; aim for 70%+). So:
+  - the first sentence IS the twist, at most ten words, with a number, name or concrete thing; never
+    setup or background first ("NASA fixed Voyager 1 by turning it off and on.", not "Voyager 1 is a
+    space probe launched in 1977.");
+  - the first frame already shows the strangest picture of the story, big and moving, with the key term
+    and 2-4 words of the twist as big text on screen from frame one (doc: `text` on the first shot;
+    drawn: a big label in scene one);
+  - when the most surprising moment is in the middle of the story, open on it and tell the rest after.
+  No greeting, no "did you know", no "in this video".
+- **Short**: 25-40 seconds (explainers and news: 9-12 scenes, 75-110 spoken words; tech stories: 8-11
+  scenes, 70-100 words including sound bites). Shorter videos get finished and replayed, and that is
+  what both apps reward. Cut every line that is not the twist, the proof or the payoff.
+- **Made to be sent**: on Instagram, DM shares ("sends") are the main signal for reaching people who do
+  not follow us. Pick the angle a viewer would send to a friend ("this is your phone", "this is your
+  money", a famous company's funny fail), and make the loop line invite a reply or a send ("Send this to
+  the friend who still...", "Comment yes or no: would you..."), not only "Follow".
+- **Never a template**: YouTube's "inauthentic content" rule targets channels whose videos are the same
+  narrated template with superficial differences. Vary from the last few videos: the opening shape
+  (number, person, question, before/after), the scene layouts, the theme and the loop line's wording.
 
 ## Packaging (titles, captions, hashtags, cover)
 
@@ -57,13 +74,13 @@ Both styles share: the Heart voice, music and cut sounds (automatic), the **loop
   one `headline` card from the source article per video; `word` punch cards are rare (at most one).
 - **Fast cuts**: 2-4 shots per scene, so the picture changes about every 1-1.5 seconds. Cuts land on the
   spoken word (`"on": "<word>"`).
-- **Variety**: at least 25 different clips per video, from at least 6 different source videos (the
+- **Variety**: at least 16 different clips per video, from at least 5 different source videos (the
   event itself, interviews, offices, factories or data centers, the product, the documents). A clip
   carries at most 2 shots (the build refuses more) and never in neighbouring scenes. News clips often
   cut to a presenter or a YouTuber halfway: check each clip's first and last second, and set `start`
   past any cut.
 - **The real people speak in their own voice**: whenever the story names a person (a CEO, founder,
-  engineer), find them saying something relevant (`hear` shows what is said, with times) and add 1-3
+  engineer), find them saying something relevant (`hear` shows what is said, with times) and add 1-2
   sound bites of 2-6 seconds as their own scenes (see step 3). A bite is a complete sentence, starts
   exactly on its first word, and follows the narrator's line it answers or proves.
 - **The video loops**: the last line is an unfinished sentence that the first line completes (the
@@ -82,11 +99,12 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
 - explainers and news: hook -> "So..." question -> one-line answer -> story with one mid-video re-hook -> "So..." payoff -> the unfinished loop line with the call to action ("Follow, because ..."), which the first line completes
 - tech stories (people, money and moves behind a headline, like the samples in `Sample videos/`):
   shocking number or person -> fast context -> twist -> why it matters -> a question that splits people
-  as the unfinished loop line ("Comment yes or no: would you ..."); 10-14 scenes, 110-160 words
+  as the unfinished loop line ("Comment yes or no: would you ..."); 8-11 scenes, 70-100 words
 - never use stock phrases like "here's the part most people miss", "did you know" or "let's dive in"; every
   line is written fresh for this story
-- the first sentence is at most twelve words with a number, name or concrete thing, and scene one shows it
-- 12-18 scenes, 150-210 spoken words (explainers and news)
+- the first sentence is the twist itself, at most ten words, with a number, name or concrete thing, and
+  scene one shows it with big text
+- 9-12 scenes, 75-110 spoken words (explainers and news): 25-40 seconds
 - numbers spelled out for the voice
 - for news, only facts from the source
 
@@ -161,7 +179,7 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
      and big news outlets (the company, Nasdaq, CNBC, Bloomberg, Reuters, AP, NASA, the event's own stream).
    - `python tools/media.py peek <slug> <id>` writes a contact sheet; open it with Read. Frame k is at
      k*step seconds (the step is printed).
-   - `python tools/media.py clip <slug> <id> <start> <end> <name>` cuts 3-5 seconds, muted. Take 25-35
+   - `python tools/media.py clip <slug> <id> <start> <end> <name>` cuts 3-5 seconds, muted. Take 16-25
      clips per video, each from a moment where the picture is clean.
    - `python tools/media.py archive <slug> "<search>"` lists Archive.org videos as direct links.
    - Also: `wiki` (Wikimedia Commons photos/video, `--video`), `nasa`, `pexels` (when PEXELS_API_KEY is

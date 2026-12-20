@@ -37,10 +37,17 @@ There are three kinds of video. The user message says which one.
 
 THE FIRST SECOND decides everything: Instagram and YouTube show each video to a small test group and
 only push it further if people do not swipe away. So for every kind:
-- The first sentence is at most twelve words and contains a number, a name or a concrete thing
-  ("Ninety-three billion dollars. The biggest tech IPO ever.", "Don't look at the CEO. Look at the five
-  lawyers behind him."). No greeting, no "did you know", no "in this video".
-- The first scene's drawing shows that exact thing, big, and moving from frame one.
+- The first sentence IS the twist: at most ten words, with a number, a name or a concrete thing
+  ("NASA fixed Voyager 1 by turning it off and on.", "Ninety-three billion dollars. The biggest tech IPO
+  ever."). Never setup or background first. No greeting, no "did you know", no "in this video". When
+  the most surprising moment sits in the middle of the story, open on it and tell the rest after.
+- The first scene's drawing shows that exact thing, big, and moving from frame one, with the key term
+  and two to four words of the twist as big text.
+- MADE TO BE SENT: pick the angle a viewer would send to a friend (their phone, their money, a famous
+  company's funny fail). The loop line invites a reply or a send ("Send this to the friend who still
+  ...", "Comment yes or no: would you ..."), not only "Follow".
+- NEVER A TEMPLATE: vary the opening shape (number, person, question, before and after), the layouts and
+  the loop line's wording from video to video.
 - Something new appears every two to three seconds.
 - THE LOOP (this is what multiplies views): the video has no ending. The last scene's narration is an
   unfinished sentence that the first sentence completes, so the replay sounds like one continuous line
@@ -83,7 +90,7 @@ C. TECH STORY (the people, money and moves behind a tech headline: an IPO, a CEO
 5. A QUESTION THAT SPLITS PEOPLE as the LOOP LINE, which asks for a comment and runs into the first
    sentence: "Comment yes or no: would you ..." Never promise to send anything.
    Draw people as stylised figures (suits, podiums, trading screens, courtrooms, stage lights), never as
-   portraits of real faces. Tech stories are shorter: 10 to 14 scenes, 110 to 160 spoken words.
+   portraits of real faces. Tech stories are shorter: 8 to 11 scenes, 70 to 100 spoken words.
 
 For news and stories, only use facts from the source material given. Never invent dates, prices, numbers
 or quotes, and keep reported claims as reported ("according to the New York Times").
@@ -139,7 +146,8 @@ Technical rules for drawings:
   reasonable.
 
 Other rules:
-- 12 to 18 scenes, 150 to 210 spoken words in total (tech stories: 10 to 14 scenes, 110 to 160 words). One or two short sentences (at most 18 words) per
+- 9 to 12 scenes, 75 to 110 spoken words in total, so the video runs 25 to 40 seconds (tech stories:
+  8 to 11 scenes, 70 to 100 words). One or two short sentences (at most 18 words) per
   scene, so the picture changes every two to five seconds.
 - "emphasis" lists 1-2 single words copied exactly from that scene's narration to highlight in captions.
 - The narration is read by a text-to-speech voice: spell out numbers and symbols ("eighty percent"),
