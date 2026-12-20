@@ -97,15 +97,46 @@ a character from that line on (`x` makes them walk there).
 2. **`card`**: `"text"` in white handwriting on black. Use it for chapter titles and 1-3 punchline fragments
    per chapter. Lines are optional (the narrator can read it).
 3. **`number`**: `"label"`, `"value"` (a number), `"prefix"` ("$") and `"suffix"`, plus an optional `"sub"`.
-   The number counts up on dark green. Use it for every big money moment.
+   Pick the `"style"` that fits the number, and never the same style twice in a row (without a style,
+   story.py rotates odometer, gauge, coins, bars, stamp). `"color"`: amber blue coral violet teal green red.
+   - `odometer` rolling digits (a record, a count); `stamp` slammed in (a shocking total);
+     `coins` stacks of gold (money); `bars` rising bars;
+   - `gauge` a dial with `"max"` (a share of a limit, a fear index, qubits needed);
+   - `clock` a sweeping clock with `"max"` (default 60): minutes, hours, years;
+   - `line` a chart from `"points": [...]` with `"pointLabels"` (a price over time; it turns red when falling);
+   - `compare` bars from `"compare": [{"label", "value"}, ...]` (two or more things side by side);
+   - `dots` `"value"` lit out of `"of"` dots ("one in three").
 4. **`headline`**: `"paper"`, `"date"`, `"text"`, `"sub"`. A newspaper front page.
+5. **`logos`**: the real companies, as logos on white cards: `"logos": ["anthropic", "openai"]`, optional
+   `"join"` ("+", "vs", "->"), `"text"` above and `"sub"` below. Up to 8 logos wrap into two rows.
+   **Whenever the story names a company or agency, show its logo** (a `logos` shot, or inside a scene with
+   `"logos": [{"name": "nsa", "x": 1500, "y": 300, "w": 300}]`, e.g. on a wall, a screen or a badge).
+   Get each logo once with `python tools/story.py logo <name> "<company>"` (Wikimedia Commons; pass an exact
+   `"File:... .svg"` title if the search picks the wrong file) and look at it in a still.
+6. **`quote`**: a quote card: `"logo"`, `"who"`, `"text"` (the exact words from the source), `"source"`.
+   Use it for what a company, agency or person actually said.
+7. **`diagram`**: an animated explanation of the real mechanism, `"type"`:
+   `multiply` (`"a"`, `"b"`: multiplying primes is instant, factoring back is guessing; RSA),
+   `curve` (the elliptic curve y² = x³ + 7 with real point-addition hops; Bitcoin keys),
+   `lattice` (a grid of dots, a secret dot nudged off it), `lattice3d` (the same in many dimensions),
+   `keys` (private key -> one-way math -> public key, and no way back). `"labels"` replaces any caption.
+   Give a diagram `"min"` seconds and let the narrator walk through it step by step.
+
+**Explain the actual thing (the owner's rule, 2026-12-20).** When the story is about a technology, the
+viewer must come away understanding how it works: show the real mechanism, step by step, while the
+narrator explains it in plain words. A video about encryption shows the primes being multiplied and the
+curve being hopped along; it says which lock is used where (RSA and primes: much of the web's padlock;
+elliptic curves: Bitcoin and Ethereum wallets and many websites and apps; lattices: the new post-quantum
+locks). When no `diagram` type fits, draw the mechanism as an animated `bg` SVG (SMIL) of its own: the
+parts, the flow, the before and after. Characters react and joke around the explanation, but never
+replace it.
 - **Room sounds only where the place's sound is part of the moment:** `"amb": "kitchen | crowd | street | lab"`.
   Examples: the dish-washing kitchen, a cheering crowd, a busy street the character walks down. Never put one
   under people talking at a table or in an office (the owner heard it as road noise in a restaurant). Quiet
   scenes rely on music plus sound effects on actions (clink, typing, paper).
 - Any shot can add `"sfx": [{"name": "whoosh|impact|pop|paper|typing|riser|glitch|sub|swish1|clink|plate|clang", "line": 0}]`.
-- Aim for **90-140 shots** in 9 minutes. Scenes should be about 60% of them, then cards, numbers and
-  headlines.
+- Aim for **90-140 shots** in 9-13 minutes. Scenes should be about 55% of them, then diagrams, logos,
+  quotes, numbers, headlines and cards.
 
 ## The quality bar (the owner checks every video against the examples)
 
@@ -190,7 +221,7 @@ story is told **through characters, not by the narrator**:
 - **The technical explanation is acted out** (the guard counting boxes, finding box twenty one missing).
 - **Every exchange has a joke or irony from the real facts** (see "Humour and irony" above).
 - **Come back to the opening at the end**: the last scene mirrors the first (Sam's phone rings at 1 a.m. again).
-- 45-60 shots, 900-1,300 words, 6-9 minutes. Background drawings are new for each story, plus at least
+- 60-90 shots, 1,300-2,100 words, 8-13 minutes. Background drawings are new for each story, plus at least
   one home or everyday place for the main character.
 
 ## Packaging (every long video)

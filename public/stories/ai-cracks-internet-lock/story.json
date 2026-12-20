@@ -1,5 +1,5 @@
 {
-  "title": "AI Just Found Cracks in the Internet's Lock (Explained Like You're 5)",
+  "title": "AI Found Cracks in the Internet's Math. Is Bitcoin Next?",
   "narrator": "en-US-BrianNeural",
   "cast": {
     "nia": {
@@ -82,36 +82,169 @@
         "beard": "stubble",
         "beardColor": "#1e1a18"
       }
+    },
+    "max": {
+      "name": "Max",
+      "voice": "en-US-AndrewNeural",
+      "look": {
+        "hair": "short",
+        "hairColor": "#3a2a1a",
+        "outfit": "hoodie",
+        "color": "#3f6e8c",
+        "skin": "#e0b48f",
+        "beard": "stubble",
+        "beardColor": "#3a2a1a"
+      }
     }
   },
   "shots": [
     {
       "kind": "scene",
-      "bg": "cracked_lock",
-      "chars": [],
+      "bg": "flat_night",
+      "chars": [
+        {
+          "id": "max",
+          "x": 960,
+          "y": 960,
+          "action": "phone",
+          "prop": "phone",
+          "face": "worried"
+        }
+      ],
       "camera": {
         "from": [
-          1.0,
+          1.25,
           960,
-          540
+          560
         ],
         "to": [
-          1.15,
-          1250,
-          560
+          1.35,
+          960,
+          540
         ]
       },
-      "sfx": [
+      "amb": "night",
+      "lines": [
         {
-          "name": "impact",
-          "line": 0,
-          "volume": 0.3
+          "who": "narrator",
+          "text": "December the fourth. Max is watching his phone."
+        },
+        {
+          "who": "max",
+          "text": "No. No no no no.",
+          "set": {
+            "max": {
+              "action": "none",
+              "prop": "none",
+              "pose": "up",
+              "face": "shock",
+              "stress": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "line",
+      "label": "BITCOIN",
+      "points": [
+        126000,
+        41666
+      ],
+      "pointLabels": [
+        "record, Oct 2025",
+        "4 Dec 2026"
+      ],
+      "prefix": "$",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Bitcoin, which hit a record of about a hundred and twenty six thousand dollars last year, sank to about forty one thousand seven hundred."
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "coins",
+      "label": "BORROWED BETS SOLD BY FORCE",
+      "value": 3600000000,
+      "prefix": "$",
+      "sub": "in one day",
+      "color": "amber",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "In one day, more than three and a half billion dollars of borrowed bets were sold off automatically."
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "gauge",
+      "label": "CRYPTO FEAR AND GREED INDEX",
+      "value": 6,
+      "max": 100,
+      "sub": "0 = extreme fear, 100 = extreme greed",
+      "color": "red",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "And the market's fear meter fell to six. Out of a hundred."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "flat_night",
+      "chars": [
+        {
+          "id": "max",
+          "x": 760,
+          "y": 960,
+          "pose": "up",
+          "face": "shock"
+        },
+        {
+          "id": "nia",
+          "x": 1240,
+          "y": 960,
+          "flip": true,
+          "face": "neutral"
         }
       ],
       "lines": [
         {
-          "who": "narrator",
-          "text": "The padlock on your bank app is made of math. And this month, OpenAI and Anthropic admitted their unreleased AI found weaknesses in some of that math."
+          "who": "max",
+          "text": "It's the AI! The AI broke the internet's lock! Sell everything!",
+          "set": {
+            "max": {
+              "pose": "point",
+              "face": "angry",
+              "stress": true
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "Max. You sold everything an hour ago.",
+          "set": {
+            "nia": {
+              "pose": "cross",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "max",
+          "text": "Then I'll sell it again.",
+          "set": {
+            "max": {
+              "pose": "facepalm",
+              "face": "sad",
+              "stress": false
+            }
+          }
         }
       ]
     },
@@ -128,6 +261,22 @@
           "volume": 0.3
         }
       ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The next day, OpenAI and Anthropic confirmed it. Their unreleased AI had found weaknesses in some of the math that protects the internet."
+        }
+      ]
+    },
+    {
+      "kind": "logos",
+      "logos": [
+        "anthropic",
+        "openai"
+      ],
+      "join": "+",
+      "text": "Two rivals. One statement.",
+      "sub": "5 December 2026",
       "lines": [
         {
           "who": "narrator",
@@ -179,6 +328,33 @@
     },
     {
       "kind": "scene",
+      "bg": "cracked_lock",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.15,
+          1250,
+          560
+        ],
+        "to": [
+          1.0,
+          960,
+          540
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "So did AI just break Bitcoin? Your bank? To answer that, you need the thing almost nobody explains. The internet doesn't have one lock. It has two."
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "The internet has two locks."
+    },
+    {
+      "kind": "scene",
       "bg": "flat_night",
       "chars": [
         {
@@ -200,7 +376,7 @@
       "lines": [
         {
           "who": "narrator",
-          "text": "Which is awkward news for Nia."
+          "text": "Which is awkward news for Max's flatmate, Nia."
         },
         {
           "who": "nia",
@@ -284,7 +460,7 @@
       "lines": [
         {
           "who": "narrator",
-          "text": "So how does a lock made of math work? Where are the cracks? And should Nia be worried?"
+          "text": "So how does a lock made of math work? Which lock cracked? And should Nia, and Max, be worried?"
         }
       ]
     },
@@ -554,6 +730,22 @@
       ]
     },
     {
+      "kind": "diagram",
+      "type": "keys",
+      "text": "Every lock follows one rule",
+      "min": 9,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Every one of these locks follows one rule. Turning the secret key into the public key is easy. A computer does it in a blink."
+        },
+        {
+          "who": "narrator",
+          "text": "Going backwards, from the public key to the secret one, must be practically impossible. Different locks use different math to make that true."
+        }
+      ]
+    },
+    {
       "kind": "scene",
       "bg": "world_locks",
       "chars": [],
@@ -579,8 +771,7 @@
     {
       "kind": "card",
       "text": "Chapter Two",
-      "sub": "Easy One Way, Hard the Other",
-      "lines": []
+      "sub": "Lock One: Prime Numbers"
     },
     {
       "kind": "scene",
@@ -623,32 +814,24 @@
       ]
     },
     {
-      "kind": "scene",
-      "bg": "primes_board",
-      "chars": [
-        {
-          "id": "walt",
-          "x": 1730,
-          "y": 960,
-          "scale": 0.75,
-          "flip": true,
-          "face": "neutral"
-        }
-      ],
+      "kind": "diagram",
+      "type": "multiply",
+      "a": 61,
+      "b": 53,
+      "text": "Lock one: multiply two primes",
+      "min": 14,
       "lines": [
         {
           "who": "narrator",
-          "text": "Here's the math, explained like you're five. Take two prime numbers. Sixty one times fifty three. Easy. Three thousand two hundred thirty three."
+          "text": "Here's lock number one. Take two prime numbers. Sixty one times fifty three. Easy. Three thousand two hundred and thirty three."
         },
         {
-          "who": "walt",
-          "text": "Now I give you only the answer. Which two primes made it?",
-          "set": {
-            "walt": {
-              "pose": "point",
-              "face": "smug"
-            }
-          }
+          "who": "narrator",
+          "text": "Now go backwards. Which two primes make three thousand two hundred and thirty three? There's no shortcut. You guess, and check, and guess again."
+        },
+        {
+          "who": "narrator",
+          "text": "With a number this small, a computer finds it instantly. Real locks use numbers more than six hundred digits long."
         }
       ]
     },
@@ -720,7 +903,7 @@
       "lines": [
         {
           "who": "narrator",
-          "text": "Easy one way. Hard the other. Mathematicians call this a trapdoor. Some locks use multiplication like this. Others use a stranger kind of math, called elliptic curves. Same idea: easy forwards, brutal backwards."
+          "text": "This lock is called RSA. Its secret is the two primes. Its public key is the giant number they make. It guards a lot of the web's padlocks."
         }
       ]
     },
@@ -772,6 +955,111 @@
       ]
     },
     {
+      "kind": "card",
+      "text": "Chapter Three",
+      "sub": "Lock Two: The Curve"
+    },
+    {
+      "kind": "scene",
+      "bg": "flat_night",
+      "chars": [
+        {
+          "id": "max",
+          "x": 760,
+          "y": 960,
+          "action": "phone",
+          "prop": "phone",
+          "face": "worried"
+        },
+        {
+          "id": "nia",
+          "x": 1240,
+          "y": 960,
+          "flip": true,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Okay, but Bitcoin doesn't use prime numbers. I checked. During the crash.",
+          "set": {
+            "max": {
+              "action": "none",
+              "prop": "none",
+              "pose": "shrug",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "Right. Bitcoin uses the other lock. A curve.",
+          "set": {
+            "nia": {
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "max",
+          "text": "A curve. My savings are protected by a curve.",
+          "set": {
+            "max": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "diagram",
+      "type": "curve",
+      "text": "Lock two: Bitcoin's curve, secp256k1",
+      "min": 32,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Lock number two is an elliptic curve. Bitcoin's has a name, s e c p two five six k one, and a formula. Y squared equals x cubed, plus seven."
+        },
+        {
+          "who": "narrator",
+          "text": "Start at a point that everyone knows. To make one hop, draw a line that touches the curve there."
+        },
+        {
+          "who": "narrator",
+          "text": "Where the line hits the curve again, flip that point over. That's your new spot. Hop again, the same way, and again."
+        },
+        {
+          "who": "narrator",
+          "text": "Your secret key is simply how many hops you made. A number about seventy eight digits long."
+        },
+        {
+          "who": "narrator",
+          "text": "Where you land is your public key. Anyone can see it. But given only the landing spot, nobody knows a fast way to count the hops back."
+        }
+      ]
+    },
+    {
+      "kind": "logos",
+      "logos": [
+        "bitcoin",
+        "google",
+        "apple",
+        "cloudflare"
+      ],
+      "text": "Curves are everywhere",
+      "sub": "crypto wallets, and many websites and messaging apps",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Bitcoin and Ethereum wallets sign payments with curves like this. And many websites and messaging apps use curves to agree on secret keys."
+        }
+      ]
+    },
+    {
       "kind": "scene",
       "bg": "walt_study",
       "overlay": "walt_desk",
@@ -788,11 +1076,11 @@
       "lines": [
         {
           "who": "narrator",
-          "text": "In America, Diffie and Hellman published the idea in nineteen seventy six. A year later, Rivest, Shamir and Adleman built the famous lock called RSA."
+          "text": "Primes and curves. Two locks, guarding most of what's private online. And for decades, they held."
         },
         {
           "who": "walt",
-          "text": "Fifty years of the smartest people alive attacking it. That's why we trust it.",
+          "text": "Fifty years of the smartest people alive attacking them. That's why we trust them.",
           "set": {
             "walt": {
               "action": "none",
@@ -828,9 +1116,8 @@
     },
     {
       "kind": "card",
-      "text": "Chapter Three",
-      "sub": "The Model Notices",
-      "lines": []
+      "text": "Chapter Four",
+      "sub": "One Week in December"
     },
     {
       "kind": "scene",
@@ -1001,69 +1288,18 @@
       ]
     },
     {
-      "kind": "card",
-      "text": "The cracks were always there.",
-      "lines": []
-    },
-    {
-      "kind": "scene",
-      "bg": "whiteboard",
-      "chars": [
-        {
-          "id": "model",
-          "x": 380,
-          "y": 960,
-          "pose": "cross",
-          "face": "smug"
-        }
+      "kind": "logos",
+      "logos": [
+        "claude"
       ],
+      "text": "At the start of December",
+      "sub": "Anthropic: four papers on lattice cryptography",
       "lines": [
         {
           "who": "narrator",
-          "text": "Which locks? How badly? What would an attack cost? The companies won't say."
-        },
-        {
-          "who": "model",
-          "text": "And no, I'm not pointing at it for you.",
-          "set": {
-            "model": {
-              "pose": "cross",
-              "face": "smug"
-            }
-          }
+          "text": "Then came one strange week. At the start of December, Anthropic published four maths papers. Its Claude models helped find a new attack on the newest locks, called lattices. Hold that thought."
         }
       ]
-    },
-    {
-      "kind": "scene",
-      "bg": "lab",
-      "chars": [
-        {
-          "id": "model",
-          "x": 960,
-          "y": 960,
-          "pose": "wave",
-          "face": "happy"
-        }
-      ],
-      "lines": [
-        {
-          "who": "model",
-          "text": "I can't share the crack. But the subscribe button is right there, and it's perfectly safe to press.",
-          "set": {
-            "model": {
-              "pose": "point",
-              "face": "happy"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "kind": "card",
-      "text": "Chapter Four",
-      "sub": "Who Do You Tell?",
-      "lines": []
     },
     {
       "kind": "scene",
@@ -1132,6 +1368,16 @@
       ]
     },
     {
+      "kind": "logos",
+      "logos": [
+        "nsa",
+        "cisa"
+      ],
+      "text": "2 December",
+      "sub": "White House cyber office, NSA and CISA",
+      "lines": []
+    },
+    {
       "kind": "scene",
       "bg": "gov_room",
       "chars": [
@@ -1172,43 +1418,91 @@
       ]
     },
     {
-      "kind": "number",
-      "value": 9,
-      "label": "TECH GIANTS BACKING THE SWITCH",
-      "prefix": "",
-      "suffix": "",
-      "sub": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle",
-      "sfx": [
-        {
-          "name": "pop",
-          "line": 0,
-          "volume": 0.28
-        }
+      "kind": "logos",
+      "logos": [
+        "apple",
+        "google",
+        "microsoft",
+        "amazon",
+        "anthropic",
+        "openai",
+        "cloudflare",
+        "oracle"
       ],
+      "text": "\"Strongly support\"",
+      "sub": "moving to the new locks as soon as possible",
       "lines": [
         {
           "who": "narrator",
-          "text": "The same day, nine of the biggest tech companies, from Apple to Google to Microsoft, publicly backed the switch."
+          "text": "The same day, Apple, Google, Microsoft, Amazon and other tech giants said they strongly support moving to the new locks as soon as possible."
         }
       ]
     },
     {
-      "kind": "headline",
-      "paper": "Anthropic and OpenAI",
-      "date": "December 5, 2026",
-      "text": "Joint statement on recent advances in cryptography",
-      "sub": "\"The weaknesses are in the underlying mathematics and have always existed.\"",
-      "sfx": [
+      "kind": "scene",
+      "bg": "flat_night",
+      "chars": [
         {
-          "name": "paper",
-          "line": 0,
-          "volume": 0.3
+          "id": "max",
+          "x": 760,
+          "y": 960,
+          "face": "worried"
+        },
+        {
+          "id": "nia",
+          "x": 1240,
+          "y": 960,
+          "flip": true,
+          "face": "neutral"
         }
       ],
       "lines": [
         {
           "who": "narrator",
-          "text": "Three days later, OpenAI and Anthropic said what had started it. Their own AI had found the cracks."
+          "text": "Two days later, Bitcoin fell. Many traders pointed at the warning. But Bitcoin had been sliding for weeks, and most of the crash was borrowed bets being sold automatically. Each sale pushed the price lower, and forced the next."
+        },
+        {
+          "who": "max",
+          "text": "So it wasn't the AI?",
+          "set": {
+            "max": {
+              "pose": "think",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "It was mostly people like you, Max.",
+          "set": {
+            "nia": {
+              "pose": "point",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "max",
+          "text": "I feel attacked.",
+          "set": {
+            "max": {
+              "pose": "cross",
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "quote",
+      "logo": "anthropic",
+      "who": "Anthropic and OpenAI, joint statement, 5 December 2026",
+      "text": "The weaknesses are in the underlying mathematics and have always existed.",
+      "color": "violet",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Then, on December the fifth, OpenAI and Anthropic explained what started it all. Their own AI had found the cracks, and they had reported them to the US government."
         }
       ]
     },
@@ -1268,6 +1562,150 @@
     },
     {
       "kind": "scene",
+      "bg": "lab",
+      "chars": [
+        {
+          "id": "model",
+          "x": 960,
+          "y": 960,
+          "pose": "wave",
+          "face": "happy"
+        }
+      ],
+      "lines": [
+        {
+          "who": "model",
+          "text": "I can't share the crack. But the subscribe button is right there, and it's perfectly safe to press.",
+          "set": {
+            "model": {
+              "pose": "point",
+              "face": "happy"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Five",
+      "sub": "Which Lock Cracked?"
+    },
+    {
+      "kind": "headline",
+      "paper": "What was reported",
+      "date": "December 7, 2026",
+      "text": "The weakness: elliptic curves",
+      "sub": "The New York Times, citing people familiar with the findings, 7 December 2026",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The companies wouldn't say which lock. But two days later, the New York Times reported, citing unnamed sources, that the weakness is in elliptic curve cryptography. The curve lock."
+        },
+        {
+          "who": "narrator",
+          "text": "According to the Times, it was not the prime number lock."
+        }
+      ]
+    },
+    {
+      "kind": "logos",
+      "logos": [
+        "anthropic",
+        "openai"
+      ],
+      "join": "->",
+      "text": "October, then November",
+      "sub": "Anthropic found it first; OpenAI largely repeated it",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Anthropic's model reportedly found it in October. In November, OpenAI largely repeated the finding."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "flat_night",
+      "chars": [
+        {
+          "id": "max",
+          "x": 760,
+          "y": 960,
+          "face": "shock"
+        },
+        {
+          "id": "nia",
+          "x": 1240,
+          "y": 960,
+          "flip": true,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "THE CURVE? Bitcoin uses the curve!",
+          "set": {
+            "max": {
+              "pose": "up",
+              "face": "shock",
+              "stress": true
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "A curve. Nobody has said it's Bitcoin's curve.",
+          "set": {
+            "nia": {
+              "pose": "present",
+              "face": "neutral"
+            }
+          }
+        },
+        {
+          "who": "max",
+          "text": "Nobody has said it isn't!",
+          "set": {
+            "max": {
+              "pose": "point",
+              "face": "angry"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "whiteboard",
+      "chars": [
+        {
+          "id": "model",
+          "x": 380,
+          "y": 960,
+          "pose": "cross",
+          "face": "smug"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Max has a point. The report doesn't say which curves are affected. One source said it may only hit a weaker version of the standard. The Times couldn't tell how serious it is, and the companies say it's no immediate threat to the public."
+        },
+        {
+          "who": "model",
+          "text": "No comment. I've been very well trained.",
+          "set": {
+            "model": {
+              "pose": "hips",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
       "bg": "whiteboard",
       "chars": [
         {
@@ -1283,6 +1721,10 @@
           "text": "The companies have restricted access to the findings. They aren't publishing their methods, or exactly when they found them. And they're adding safeguards so their AI won't help anyone build attacks on widely used cryptography."
         },
         {
+          "who": "narrator",
+          "text": "The NSA reportedly asked both labs to keep this work inside small teams. One official admitted the agency can't actually force them."
+        },
+        {
           "who": "model",
           "text": "I've been asked not to help anyone break the internet. Honestly? Fair.",
           "set": {
@@ -1296,7 +1738,7 @@
     },
     {
       "kind": "card",
-      "text": "Chapter Five",
+      "text": "Chapter Six",
       "sub": "Steal Now, Open Later",
       "lines": []
     },
@@ -1387,6 +1829,50 @@
       "lines": []
     },
     {
+      "kind": "logos",
+      "logos": [
+        "google"
+      ],
+      "text": "Google Quantum AI, March 2026",
+      "sub": "how big a quantum computer would need to be",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "And there's a second threat to the curve lock, one nobody is hiding: quantum computers."
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "gauge",
+      "label": "QUBITS NEEDED TO BREAK BITCOIN'S CURVE",
+      "value": 500000,
+      "max": 1000000,
+      "sub": "fewer than half a million (estimate). Nobody has built one yet.",
+      "color": "violet",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "In March, Google's quantum team estimated that a quantum computer with fewer than half a million qubits could break the curve Bitcoin uses. Nobody has built one yet."
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "clock",
+      "label": "TO CRACK ONE BITCOIN KEY",
+      "value": 9,
+      "suffix": " min",
+      "sub": "in one scenario, after a payment reveals the public key",
+      "color": "blue",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "In one scenario, such a machine could work out a Bitcoin secret key in about nine minutes, once a payment reveals the public key."
+        }
+      ]
+    },
+    {
       "kind": "scene",
       "bg": "walt_study",
       "overlay": "walt_desk",
@@ -1450,7 +1936,7 @@
     },
     {
       "kind": "card",
-      "text": "Chapter Six",
+      "text": "Chapter Seven",
       "sub": "A Brand New Lock",
       "lines": []
     },
@@ -1481,6 +1967,54 @@
         {
           "who": "narrator",
           "text": "Now the good news. A new kind of lock already exists. It's called post-quantum cryptography, standardised by the US agency NIST, for a future where quantum computers could pick the old locks."
+        }
+      ]
+    },
+    {
+      "kind": "diagram",
+      "type": "lattice",
+      "text": "The new lock: a lattice",
+      "min": 15,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The new locks are built from lattices. A lattice is just a grid of dots, stretched and tilted."
+        },
+        {
+          "who": "narrator",
+          "text": "Your secret is one of the dots. The lock nudges it a little, off the grid."
+        },
+        {
+          "who": "narrator",
+          "text": "The puzzle is: which dot was it? With two dimensions, like this, you can see the answer."
+        }
+      ]
+    },
+    {
+      "kind": "diagram",
+      "type": "lattice3d",
+      "min": 9,
+      "labels": {
+        "title": "Real locks: hundreds of dimensions"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Real lattice locks use hundreds of dimensions. The nearest dot gets lost in a cloud that no computer, quantum or not, is known to search quickly."
+        }
+      ]
+    },
+    {
+      "kind": "logos",
+      "logos": [
+        "claude"
+      ],
+      "text": "Remember Claude's papers?",
+      "sub": "a new attack, but slower than old ones at real key sizes",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Remember Anthropic's papers? Claude found a new quantum attack on some lattice locks. But at the key sizes actually in use, it's slower than the old methods. Security firm Trail of Bits said no immediate action is needed."
         }
       ]
     },
@@ -1560,19 +2094,8 @@
       ]
     },
     {
-      "kind": "number",
-      "value": 2027,
-      "label": "OPENAI & ANTHROPIC'S OWN SWITCH",
-      "prefix": "",
-      "suffix": "",
-      "sub": "first half of 2027, critical systems earlier (was several years out)",
-      "sfx": [
-        {
-          "name": "pop",
-          "line": 0,
-          "volume": 0.28
-        }
-      ],
+      "kind": "card",
+      "text": "OpenAI & Anthropic: new locks by mid-2027",
       "lines": [
         {
           "who": "narrator",
@@ -1610,35 +2133,6 @@
         {
           "who": "narrator",
           "text": "And American and British cyber authorities have set a goal of quantum resistant encryption by the start of twenty thirty one."
-        }
-      ]
-    },
-    {
-      "kind": "scene",
-      "bg": "whiteboard",
-      "chars": [
-        {
-          "id": "model",
-          "x": 380,
-          "y": 960,
-          "pose": "cross",
-          "face": "smug"
-        }
-      ],
-      "lines": [
-        {
-          "who": "narrator",
-          "text": "One cryptographer, Filippo Valsorda, suspects the attack doesn't even need a quantum computer. The companies haven't said."
-        },
-        {
-          "who": "model",
-          "text": "No comment. I've been very well trained.",
-          "set": {
-            "model": {
-              "pose": "hips",
-              "face": "smug"
-            }
-          }
         }
       ]
     },
@@ -1742,6 +2236,57 @@
     },
     {
       "kind": "scene",
+      "bg": "flat_night",
+      "chars": [
+        {
+          "id": "max",
+          "x": 760,
+          "y": 960,
+          "face": "worried"
+        },
+        {
+          "id": "nia",
+          "x": 1240,
+          "y": 960,
+          "flip": true,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "And my Bitcoin?",
+          "set": {
+            "max": {
+              "pose": "think",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "Your Bitcoin is fine. Your timing is the problem.",
+          "set": {
+            "nia": {
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "max",
+          "text": "...Fair.",
+          "set": {
+            "max": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
       "bg": "cracked_lock",
       "chars": [
         {
@@ -1796,8 +2341,11 @@
       ]
     },
     {
-      "kind": "card",
-      "text": "\"Systems earn trust by surviving repeated attempts to break them.\"",
+      "kind": "quote",
+      "logo": "openai",
+      "who": "OpenAI and Anthropic",
+      "text": "Systems earn trust by surviving repeated attempts to break them.",
+      "color": "teal",
       "lines": [
         {
           "who": "narrator",
@@ -1835,14 +2383,21 @@
     "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
     "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
     "https://en.wikipedia.org/wiki/Public-key_cryptography",
-    "https://en.wikipedia.org/wiki/Trapdoor_function"
+    "https://en.wikipedia.org/wiki/Trapdoor_function",
+    "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+    "https://www.gncrypto.news/news/bitcoin-falls-41666-crypto-liquidations-3-62-billion/",
+    "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+    "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+    "https://qz.com/anthropic-claude-post-quantum-encryption-theoretical-crack-120126",
+    "https://postquantum.com/security-pqc/google-quantum-bitcoin-ecdlp/",
+    "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/"
   ],
-  "caption": "AI just found cracks in the math that locks the internet, and they were there all along.\n\nOpenAI and Anthropic say their unreleased AI models found weaknesses in some of the cryptography behind online banking and private messages. They reported them to the US government, say there is no immediate threat to the public, and are moving their own systems to post-quantum encryption by the first half of 2027.\n\nShould AI labs share cracks like this, or keep them secret?\n\n#openai #anthropic #encryption #cybersecurity #technews #explained",
+  "caption": "AI found cracks in the math that locks the internet. Then Bitcoin fell. Here's what really happened.\n\nOpenAI and Anthropic say their unreleased AI models found weaknesses in some of the cryptography that protects the internet; the New York Times reports it's in elliptic-curve cryptography, the family of locks Bitcoin also uses (which curves is not confirmed). We explain both locks (prime numbers and elliptic curves), the Bitcoin crash, the quantum threat and the new lattice locks, like you're five.\n\nShould AI labs share cracks like this, or keep them secret?\n\n#bitcoin #openai #anthropic #encryption #cybersecurity #explained",
   "thumbnail": {
-    "at": 455,
-    "top": "AI found cracks",
-    "bottom": "in your padlock"
+    "at": 336.85,
+    "top": "AI found the crack",
+    "bottom": "is Bitcoin next?"
   },
-  "description": "AI just found cracks in the math that locks the internet, and they were there all along.\n\nOpenAI and Anthropic say their unreleased AI models found weaknesses in some of the cryptography behind online banking and private messages. They reported them to the US government, say there is no immediate threat to the public, and are moving their own systems to post-quantum encryption by the first half of 2027.\n\nShould AI labs share cracks like this, or keep them secret?\n\nChapters\n0:00 Intro\n0:38 A Padlock Anyone Can Close\n1:46 Easy One Way, Hard the Other\n3:17 The Model Notices\n4:16 Who Do You Tell?\n5:31 Steal Now, Open Later\n6:08 A Brand New Lock\n7:20 Is My Money Safe?\n\nSources\n- https://www.itv.com/news/2026-12-05/openai-and-anthropics-ai-models-found-weaknesses-in-some-of-the-ways-data-is-protected-online\n- https://www.wsmv.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades/\n- https://www.anthropic.com/news/joint-statement-cryptography\n- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n- https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\n- https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/\n- https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/\n- https://en.wikipedia.org/wiki/Public-key_cryptography\n- https://en.wikipedia.org/wiki/Trapdoor_function\n\nCharacters are cartoons. Real people's lines are dramatised from their public statements.\n\n#openai #anthropic #encryption #cybersecurity #technews #explained",
-  "minutes": 8.1
+  "description": "AI found cracks in the math that locks the internet. Then Bitcoin fell. Here's what really happened.\n\nOpenAI and Anthropic say their unreleased AI models found weaknesses in some of the cryptography that protects the internet; the New York Times reports it's in elliptic-curve cryptography, the family of locks Bitcoin also uses (which curves is not confirmed). We explain both locks (prime numbers and elliptic curves), the Bitcoin crash, the quantum threat and the new lattice locks, like you're five.\n\nShould AI labs share cracks like this, or keep them secret?\n\nChapters\n0:00 Intro\n1:19 A Padlock Anyone Can Close\n2:42 Lock One: Prime Numbers\n3:58 Lock Two: The Curve\n5:09 One Week in December\n7:30 Which Lock Cracked?\n8:39 Steal Now, Open Later\n9:36 A Brand New Lock\n11:15 Is My Money Safe?\n\nSources\n- https://www.itv.com/news/2026-12-05/openai-and-anthropics-ai-models-found-weaknesses-in-some-of-the-ways-data-is-protected-online\n- https://www.wsmv.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades/\n- https://www.anthropic.com/news/joint-statement-cryptography\n- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n- https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\n- https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/\n- https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/\n- https://en.wikipedia.org/wiki/Public-key_cryptography\n- https://en.wikipedia.org/wiki/Trapdoor_function\n- https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report\n- https://www.gncrypto.news/news/bitcoin-falls-41666-crypto-liquidations-3-62-billion/\n- https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance\n- https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/\n- https://qz.com/anthropic-claude-post-quantum-encryption-theoretical-crack-120126\n- https://postquantum.com/security-pqc/google-quantum-bitcoin-ecdlp/\n- https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/\n\nCharacters are cartoons. Real people's lines are dramatised from their public statements.\n\n#bitcoin #openai #anthropic #encryption #cybersecurity #explained",
+  "minutes": 12.1
 }

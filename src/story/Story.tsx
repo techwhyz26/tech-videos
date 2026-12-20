@@ -1,5 +1,6 @@
 import React, {useLayoutEffect, useRef} from 'react';
 import {AbsoluteFill, Audio, Easing, interpolate, Loop, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {DiagramShot, LogosShot, NumberShot2, QuoteShot} from './Explainers';
 import {loadFont} from '@remotion/google-fonts/Kalam';
 import {Character} from './Character';
 import type {CharState, Shot, StoryChar, StoryLine, StoryProps} from './types';
@@ -128,6 +129,17 @@ const SceneShot: React.FC<{shot: Shot}> = ({shot}) => {
             </g>
           ))}
           {shot.overlay && <g filter="url(#muted)"><Svg markup={shot.overlay} t={t} /></g>}
+          {(shot.logos ?? []).map((l, i) => {
+            // a company's logo in the room: on a sign, a screen or a badge ("logos": [{"name", "x", "y", "w"}])
+            const w = l.w ?? 260, h = w * 0.55, x = l.x ?? 960, y = l.y ?? 300;
+            const k = interpolate(f, [4 + i * 5, 14 + i * 5], [0, 1], {...clamp, easing: Easing.out(Easing.back(1.5))});
+            return (
+              <g key={`logo${i}`} transform={`translate(${x} ${y}) scale(${k})`}>
+                {l.plate !== false && <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={18} fill="#fbfaf7" stroke="#1b1b1b" strokeWidth={5} />}
+                <image href={staticFile(l.src)} x={-w * 0.4} y={-h * 0.36} width={w * 0.8} height={h * 0.72} preserveAspectRatio="xMidYMid meet" />
+              </g>
+            );
+          })}
         </g>
         {speaking && speaker && (
           <Dialogue line={speaking} f={f} x={(speaker.x - cx) * z + W / 2}
@@ -219,7 +231,10 @@ const HeadlineShot: React.FC<{shot: Shot}> = ({shot}) => {
 
 const ShotView: React.FC<{shot: Shot}> = ({shot}) => {
   if (shot.kind === 'card') return <CardShot shot={shot} />;
-  if (shot.kind === 'number') return <NumberShot shot={shot} />;
+  if (shot.kind === 'number') return <NumberShot2 shot={shot} />;
+  if (shot.kind === 'logos') return <LogosShot shot={shot} />;
+  if (shot.kind === 'quote') return <QuoteShot shot={shot} />;
+  if (shot.kind === 'diagram') return <DiagramShot shot={shot} />;
   if (shot.kind === 'headline') return <HeadlineShot shot={shot} />;
   return <SceneShot shot={shot} />;
 };

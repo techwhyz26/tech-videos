@@ -21,7 +21,7 @@ try {
     $json = @{started = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")} | ConvertTo-Json
     [IO.File]::WriteAllText((Join-Path $Root "data\pc_story.json"), $json, (New-Object Text.UTF8Encoding $false))
 
-    $task = "Make one LONG cartoon story video for YouTube (16:9, 6-9 minutes). Follow docs/longform-howto.md exactly, especially 'Character-driven storytelling', 'Humour and irony', 'Packaging' and 'Making one long video', and read docs/longform-style.md. The approved quality reference is public/stories/crowdstrike-outage: read its story.json and bg drawings first and match that standard."
+    $task = "Make one LONG cartoon story video for YouTube (16:9, 8-13 minutes). Follow docs/longform-howto.md exactly, especially 'Explain the actual thing' (show the real mechanism with diagrams, company logos for every company named, a different number style each time), 'Character-driven storytelling', 'Humour and irony', 'Packaging' and 'Making one long video', and read docs/longform-style.md. The approved quality reference is public/stories/crowdstrike-outage: read its story.json and bg drawings first and match that standard."
     if ($Topic) { $task += " The owner chose the subject: $Topic." }
     Remove-Item output\last_story.json -ErrorAction SilentlyContinue
     claude -p "$task Check every fact in the sources. Run every command in the foreground and wait for it to finish. Finish by writing output/last_story.json." `

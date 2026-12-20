@@ -27,6 +27,8 @@ Commands (from the project root):
   python tools/story.py voice  <slug>      voice every line and write render.json
   python tools/story.py render <slug>      voice (if needed) and render output/stories/<slug>.mp4
   python tools/story.py still  <slug> <s>  render one frame at second s to output/stories/<slug>-<s>.png
+  python tools/story.py logo <name> "<search>"   fetch a company logo from Wikimedia Commons into
+                                           public/logos/<name>.svg|png (use it as "logos": ["<name>"])
   python tools/story.py package <slug>     after render: YouTube description with chapters and sources
                                            (story.json "description", output/stories/<slug>.txt) and the
                                            1280x720 thumbnail output/stories/<slug>.jpg
@@ -51,7 +53,9 @@ sys.path.insert(0, str(ROOT))
 FPS = 30
 GAP = {"narrator": 0.10, "dialogue": 0.14}   # pause after a line (seconds): tight, like the examples
 TAIL = 0.25                                   # extra hold at the end of each shot
-MIN_DUR = {"card": 2.2, "number": 2.6, "headline": 2.8, "scene": 1.6}
+MIN_DUR = {"card": 2.2, "number": 2.6, "headline": 2.8, "scene": 1.6, "logos": 2.4, "quote": 3.2, "diagram": 3.0}
+# number shots without a "style" take the next one in this order, so two in a row never look the same
+NUMBER_STYLES = ["odometer", "gauge", "coins", "bars", "stamp"]
 MUSIC = {"src": "sfx/story_music.mp3", "volume": 0.06}   # quiet bed: the voice must always be clear
 AMB_VOLUME = 0.10   # room sound under a scene ("amb": "restaurant" -> public/sfx/amb_restaurant.mp3)
 # voices are simple, soft and clear: natural pitch and pace, no muffling, gentle compression.
@@ -120,7 +124,9 @@ def voice(slug: str) -> dict:
             lines.append(line)
             at += sec + GAP["narrator" if who == "narrator" else "dialogue"]
         dur = max(at + TAIL, MIN_DUR.get(kind, 1.6), s.get("min", 0))
-        shot = {k: v for k, v in s.items() if k not in ("lines", "bg", "overlay", "chars", "sfx", "min", "amb")}
+        shot = {k: v for k, v in s.items() if k not in ("lines", "bg", "overlay", "chars", "sfx", "min", "amb", "logos", "logo")}
+        if kind == "number" and not s.get("style"):
+            shot["style"] = NUMBER_STYLES[sum(1 for x in shots if x["kind"] == "number") % len(NUMBER_STYLES)]
         shot.update({"kind": kind, "start": t, "dur": round(dur * FPS), "lines": lines})
         if s.get("bg"):
             svg = base / "bg" / f"{s['bg']}.svg"
@@ -128,6 +134,11 @@ def voice(slug: str) -> dict:
         if s.get("overlay"):
             ov = base / "bg" / f"{s['overlay']}.svg"
             shot["overlay"] = ov.read_text(encoding="utf-8") if ov.exists() else s["overlay"]
+        if s.get("logos"):     # names -> file paths, in scenes ({"name", "x", "y", "w"}) and logo/quote shots
+            shot["logos"] = [{**l, "src": _logo_path(l["name"])} if isinstance(l, dict) else {"name": l, "src": _logo_path(l)}
+                             for l in s["logos"]]
+        if s.get("logo"):
+            shot["logo"] = _logo_path(s["logo"])
         if s.get("chars"):
             shot["chars"] = [{**c, "look": {**cast.get(c["id"], {}).get("look", {}), **c.get("look", {})}}
                              for c in s["chars"]]
@@ -237,7 +248,59 @@ def package(slug: str) -> Path:
     return out
 
 
+def logo(name: str, search: str) -> Path:
+    """Download the best-matching logo file (SVG first) from Wikimedia Commons."""
+    import httpx
+    api = "https://commons.wikimedia.org/w/api.php"
+    head = {"User-Agent": "DocShortsMediaFetcher/1.0 (https://www.mediawiki.org/wiki/API:Etiquette) python-httpx/0.28"}
+    dest = ROOT / "public" / "logos"
+    dest.mkdir(parents=True, exist_ok=True)
+    queries = () if search.startswith("File:") else (f"{search} logo filetype:svg", f"intitle:{search} logo", search)
+    titles = [search] if search.startswith("File:") else []
+    for q in queries:
+        for wait in (0, 3, 8, 15):   # Commons search is sometimes "too busy": wait and ask again
+            import time
+            time.sleep(wait)
+            r = httpx.get(api, params={"action": "query", "format": "json", "list": "search", "srnamespace": 6,
+                                       "srsearch": q, "srlimit": 8}, headers=head, timeout=30).json()
+            if "error" not in r:
+                break
+        titles = [h["title"] for h in r.get("query", {}).get("search", [])
+                  if h["title"].lower().endswith((".svg", ".png"))]
+        if titles:
+            break
+    if not titles:
+        raise SystemExit(f"No logo found for {search!r}: pass an exact Commons title, e.g. \"File:Example logo.svg\"")
+    for t in titles:
+        info = httpx.get(api, params={"action": "query", "format": "json", "titles": t, "prop": "imageinfo",
+                                      "iiprop": "url"}, headers=head, timeout=30).json()
+        page = next(iter(info["query"]["pages"].values()))
+        if "imageinfo" not in page:
+            continue
+        url = page["imageinfo"][0]["url"]
+        data = httpx.get(url, headers=head, timeout=60, follow_redirects=True)
+        if data.status_code == 200 and data.content:
+            from urllib.parse import urlparse
+            out = dest / f"{name}{Path(urlparse(url).path).suffix.lower()}"
+            for old in dest.glob(f"{name}.*"):
+                old.unlink()
+            out.write_bytes(data.content)
+            print(f"{out}  <-  {t}\n(other matches: {', '.join(x for x in titles if x != t)[:300]})")
+            return out
+    raise SystemExit(f"Could not download a logo for {search!r}")
+
+
+def _logo_path(name: str) -> str:
+    for ext in (".svg", ".png", ".jpg"):
+        if (ROOT / "public" / "logos" / f"{name}{ext}").exists():
+            return f"logos/{name}{ext}"
+    raise SystemExit(f"Logo {name!r} missing: run  python tools/story.py logo {name} \"<company>\"")
+
+
 if __name__ == "__main__":
     cmd, slug = sys.argv[1], sys.argv[2]
+    if cmd == "logo":
+        logo(slug, sys.argv[3] if len(sys.argv) > 3 else slug)
+        raise SystemExit
     {"voice": lambda: voice(slug), "render": lambda: render(slug),
      "still": lambda: still(slug, float(sys.argv[3])), "package": lambda: package(slug)}[cmd]()
