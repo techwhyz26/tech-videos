@@ -1,0 +1,35 @@
+<defs><linearGradient id="pbBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3e4556"/><stop offset="1" stop-color="#2b3140"/></linearGradient>
+<radialGradient id="pbGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#9fd8b0" stop-opacity="0.6"/><stop offset="1" stop-color="#9fd8b0" stop-opacity="0"/></radialGradient></defs>
+<rect width="1920" height="1080" fill="url(#pbBg)"/>
+<!-- the trip across the internet: dashed path with a locked envelope -->
+<path d="M200 820 Q420 560 640 700" fill="none" stroke="#8e9ab0" stroke-width="8" stroke-dasharray="20 16"><animate attributeName="stroke-dashoffset" values="0;-72" dur="1.2s" repeatCount="indefinite"/></path>
+<path d="M1280 700 Q1500 520 1720 780" fill="none" stroke="#8e9ab0" stroke-width="8" stroke-dasharray="20 16"><animate attributeName="stroke-dashoffset" values="0;-72" dur="1.2s" repeatCount="indefinite"/></path>
+<g stroke="#2a2622" stroke-width="6"><rect x="1640" y="780" width="200" height="150" rx="8" fill="#c9cfd6"/><path d="M1640 780 l100 -60 l100 60 Z" fill="#9aa5ad"/>
+<rect x="1670" y="820" width="30" height="110" fill="#e8e3d8"/><rect x="1725" y="820" width="30" height="110" fill="#e8e3d8"/><rect x="1780" y="820" width="30" height="110" fill="#e8e3d8"/></g>
+<text x="1740" y="980" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#e8e3d8">BANK</text>
+<g transform="translate(250 840)"><g stroke="#2a2622" stroke-width="6"><rect x="-90" y="-56" width="180" height="112" rx="10" fill="#f4f1ea"/><path d="M-90 -56 l90 60 l90 -60" fill="none"/></g>
+<g transform="translate(60 30)"><path d="M-16 -6 v-14 q0 -18 16 -18 q16 0 16 18 v14" fill="none" stroke="#2a2622" stroke-width="7"/><rect x="-24" y="-8" width="48" height="38" rx="6" fill="#e0b84a" stroke="#2a2622" stroke-width="5"/></g>
+<animateTransform attributeName="transform" type="translate" values="250 840;250 830;250 840" dur="2s" repeatCount="indefinite"/></g>
+<!-- the phone -->
+<rect x="660" y="70" width="600" height="980" rx="70" fill="#22252b" stroke="#2a2622" stroke-width="10"/>
+<rect x="690" y="120" width="540" height="880" rx="36" fill="#eef1ee"/>
+<rect x="890" y="88" width="140" height="18" rx="9" fill="#3a3d45"/>
+<rect x="690" y="120" width="540" height="170" rx="36" fill="#4f6f62"/><rect x="690" y="240" width="540" height="50" fill="#4f6f62"/>
+<text x="960" y="200" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="54" fill="#f4f1ea">MY BANK</text>
+<circle cx="960" cy="380" r="110" fill="url(#pbGlow)"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/></circle>
+<g transform="translate(960 380)"><path d="M-32 -8 v-28 q0 -36 32 -36 q32 0 32 36 v28" fill="none" stroke="#2a2622" stroke-width="13"/>
+<rect x="-50" y="-12" width="100" height="80" rx="12" fill="#e0b84a" stroke="#2a2622" stroke-width="7"/><circle cy="20" r="10" fill="#2a2622"/></g>
+<text x="960" y="510" text-anchor="middle" font-family="Kalam, cursive" font-size="38" fill="#4f6f62">Secure connection</text>
+<rect x="730" y="550" width="460" height="150" rx="20" fill="#fbfbf8" stroke="#2a2622" stroke-width="5"/>
+<text x="760" y="605" font-family="Kalam, cursive" font-size="34" fill="#6b6b6b">Savings</text>
+<text x="760" y="670" font-family="Kalam, cursive" font-weight="700" font-size="56" fill="#2a2622">2,340.18</text>
+<g stroke="#2a2622" stroke-width="5" font-family="Kalam, cursive" font-weight="700" font-size="36">
+<rect x="730" y="730" width="220" height="90" rx="20" fill="#d6c27a"/><rect x="970" y="730" width="220" height="90" rx="20" fill="#9fc4d8"/></g>
+<text x="840" y="788" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="36" fill="#2a2622">Pay</text>
+<text x="1080" y="788" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="36" fill="#2a2622">Send</text>
+<!-- message notification -->
+<g><rect x="720" y="860" width="480" height="100" rx="22" fill="#fff" stroke="#2a2622" stroke-width="5"/>
+<text x="750" y="902" font-family="Kalam, cursive" font-weight="700" font-size="30" fill="#2a2622">Mum</text>
+<text x="750" y="940" font-family="Kalam, cursive" font-size="28" fill="#555">Home safe? x</text>
+<animate attributeName="opacity" values="0;0;1" dur="1.5s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" values="0 40;0 40;0 0" dur="1.5s" fill="freeze"/></g>

@@ -1,0 +1,30 @@
+<defs><radialGradient id="clGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffd36b" stop-opacity="0.45"/><stop offset="1" stop-color="#ffd36b" stop-opacity="0"/></radialGradient>
+<linearGradient id="clBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2433"/><stop offset="1" stop-color="#2c3446"/></linearGradient>
+<linearGradient id="clBody" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9b25a"/><stop offset="1" stop-color="#a9843a"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#clBg)"/>
+<!-- faint math in the dark -->
+<g font-family="Kalam, cursive" font-size="40" fill="#6f7c92" opacity="0.35">
+<text x="90" y="560">p × q = n</text><text x="140" y="700">y² = x³ + ax + b</text><text x="60" y="830">mod p</text>
+<text x="1700" y="140">e·d ≡ 1</text><text x="420" y="620">61 × 53</text>
+<animate attributeName="opacity" values="0.2;0.4;0.2" dur="5s" repeatCount="indefinite"/></g>
+<!-- floor -->
+<rect y="900" width="1920" height="180" fill="#232a38" stroke="#2a2622" stroke-width="6"/>
+<ellipse cx="1360" cy="930" rx="380" ry="34" fill="#000" opacity="0.3"/>
+<!-- the giant padlock -->
+<circle cx="1360" cy="560" r="420" fill="url(#clGlow)"><animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite"/></circle>
+<path d="M1170 470 V330 Q1170 170 1360 170 Q1550 170 1550 330 V470" fill="none" stroke="#2a2622" stroke-width="98" stroke-linecap="round"/>
+<path d="M1170 470 V330 Q1170 170 1360 170 Q1550 170 1550 330 V470" fill="none" stroke="#b8bec4" stroke-width="72" stroke-linecap="round"/>
+<path d="M1190 460 V335 Q1190 195 1340 190" fill="none" stroke="#e6eaed" stroke-width="14" stroke-linecap="round" opacity="0.7"/>
+<rect x="1080" y="450" width="560" height="460" rx="46" fill="url(#clBody)" stroke="#2a2622" stroke-width="9"/>
+<rect x="1080" y="450" width="560" height="460" rx="46" fill="#000" opacity="0.08"/>
+<rect x="1400" y="455" width="232" height="450" rx="40" fill="#000" opacity="0.1"/>
+<g stroke="#2a2622" stroke-width="6"><circle cx="1360" cy="640" r="46" fill="#3a3128"/><path d="M1340 660 L1330 770 h60 L1380 660 Z" fill="#3a3128"/></g>
+<text x="1360" y="860" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="44" fill="#4a3a1e">THE INTERNET</text>
+<!-- the crack draws itself -->
+<path d="M1250 452 L1290 530 L1255 600 L1310 680 L1270 760 L1320 840 L1300 908" fill="none" stroke="#2a2622" stroke-width="10" stroke-linejoin="round" stroke-dasharray="560" stroke-dashoffset="560"><animate attributeName="stroke-dashoffset" values="560;0" dur="2.4s" begin="0.4s" fill="freeze"/></path>
+<path d="M1310 680 L1370 700 M1270 760 L1220 790" fill="none" stroke="#2a2622" stroke-width="7" stroke-dasharray="90" stroke-dashoffset="90"><animate attributeName="stroke-dashoffset" values="90;0" dur="0.8s" begin="2.4s" fill="freeze"/></path>
+<!-- glints of light from the crack -->
+<g fill="#fff3c4">
+<circle cx="1290" cy="530" r="7"><animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="1s" repeatCount="indefinite"/></circle>
+<circle cx="1310" cy="680" r="6"><animate attributeName="opacity" values="0;1;0" dur="1.3s" begin="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="1320" cy="840" r="6"><animate attributeName="opacity" values="0;1;0" dur="1.9s" begin="2.4s" repeatCount="indefinite"/></circle></g>

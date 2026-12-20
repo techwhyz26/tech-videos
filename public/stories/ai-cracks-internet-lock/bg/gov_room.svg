@@ -1,0 +1,27 @@
+<rect width="1920" height="1080" fill="#2f3e5c"/>
+<!-- curtains -->
+<g stroke="#2a2622" stroke-width="5"><path d="M0 0 H1920 V880 H0 Z" fill="#33456a"/></g>
+<g stroke="#2a3a58" stroke-width="10" opacity="0.8"><path d="M120 0 V880 M260 0 V880 M400 0 V880 M540 0 V880 M1380 0 V880 M1520 0 V880 M1660 0 V880 M1800 0 V880"/></g>
+<!-- banner -->
+<rect x="560" y="90" width="800" height="190" rx="12" fill="#e9e6dc" stroke="#2a2622" stroke-width="8"/>
+<text x="960" y="160" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="54" fill="#2a3a58">NSA · CISA · ONCD</text>
+<text x="960" y="230" text-anchor="middle" font-family="Kalam, cursive" font-size="40" fill="#8c1515">Joint statement · December 2</text>
+<!-- flags on poles, waving -->
+<g>
+<rect x="200" y="200" width="10" height="680" fill="#c9a640" stroke="#2a2622" stroke-width="3"/>
+<g><path d="M210 220 q80 -20 160 0 q80 20 160 0 v170 q-80 20 -160 0 q-80 -20 -160 0 Z" fill="#e9e6dc" stroke="#2a2622" stroke-width="5"/>
+<path d="M210 250 q80 -20 160 0 q80 20 160 0 M210 300 q80 -20 160 0 q80 20 160 0 M210 350 q80 -20 160 0 q80 20 160 0" fill="none" stroke="#b0302a" stroke-width="18"/>
+<rect x="212" y="222" width="120" height="90" fill="#2c4c70"/>
+<animateTransform attributeName="transform" type="skewY" values="0;1.5;0;-1.5;0" dur="4s" repeatCount="indefinite"/></g>
+<rect x="1710" y="200" width="10" height="680" fill="#c9a640" stroke="#2a2622" stroke-width="3"/>
+<g><path d="M1710 220 q-80 -20 -160 0 q-80 20 -160 0 v170 q80 20 160 0 q80 -20 160 0 Z" fill="#e9e6dc" stroke="#2a2622" stroke-width="5"/>
+<path d="M1710 250 q-80 -20 -160 0 q-80 20 -160 0 M1710 300 q-80 -20 -160 0 q-80 20 -160 0 M1710 350 q-80 -20 -160 0 q-80 20 -160 0" fill="none" stroke="#b0302a" stroke-width="18"/>
+<rect x="1588" y="222" width="120" height="90" fill="#2c4c70"/>
+<animateTransform attributeName="transform" type="skewY" values="0;-1.5;0;1.5;0" dur="4s" repeatCount="indefinite"/></g>
+</g>
+<!-- camera flashes -->
+<circle cx="80" cy="620" r="60" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;0;0.7;0;0;0" dur="3.3s" repeatCount="indefinite"/></circle>
+<circle cx="1840" cy="560" r="60" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;0;0;0;0.7;0" dur="2.7s" repeatCount="indefinite"/></circle>
+<!-- stage floor -->
+<rect y="880" width="1920" height="200" fill="#4a3c34" stroke="#2a2622" stroke-width="6"/>
+<rect y="880" width="1920" height="26" fill="#5c4c40"/>

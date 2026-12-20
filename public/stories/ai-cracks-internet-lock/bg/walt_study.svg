@@ -1,0 +1,36 @@
+<defs><radialGradient id="wsLamp" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffe3a0" stop-opacity="0.45"/><stop offset="1" stop-color="#ffe3a0" stop-opacity="0"/></radialGradient></defs>
+<rect width="1920" height="1080" fill="#6a5a4a"/>
+<rect width="1920" height="1080" fill="#000" opacity="0.12"/>
+<!-- bookshelves left -->
+<g stroke="#2a2622" stroke-width="7"><rect x="40" y="90" width="420" height="790" fill="#5a3f2c"/>
+<line x1="40" y1="280" x2="460" y2="280"/><line x1="40" y1="470" x2="460" y2="470"/><line x1="40" y1="660" x2="460" y2="660"/></g>
+<g stroke="#2a2622" stroke-width="4">
+<rect x="70" y="170" width="34" height="110" fill="#7c94b8"/><rect x="108" y="190" width="30" height="90" fill="#b86d5c"/><rect x="142" y="160" width="40" height="120" fill="#d6c27a"/><rect x="186" y="185" width="28" height="95" fill="#6e7d6a"/><rect x="250" y="200" width="150" height="80" fill="#e9e2d0" transform="rotate(-6 320 240)"/>
+<rect x="70" y="370" width="30" height="100" fill="#9aa5ad"/><rect x="104" y="360" width="38" height="110" fill="#8a7564"/><rect x="146" y="380" width="30" height="90" fill="#7c94b8"/><rect x="180" y="365" width="34" height="105" fill="#c9a640"/><rect x="300" y="380" width="34" height="90" fill="#b86d5c"/><rect x="338" y="370" width="40" height="100" fill="#6e7d6a"/>
+<rect x="70" y="560" width="36" height="100" fill="#d6c27a"/><rect x="110" y="575" width="30" height="85" fill="#7c94b8"/><rect x="230" y="570" width="34" height="90" fill="#9aa5ad"/><rect x="268" y="555" width="38" height="105" fill="#b86d5c"/>
+</g>
+<text x="250" y="760" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="30" fill="#e9e2d0" transform="rotate(-90 250 760)" opacity="0">.</text>
+<!-- corkboard with red string -->
+<g stroke="#2a2622" stroke-width="7"><rect x="560" y="110" width="640" height="380" fill="#b08a5e"/></g>
+<g stroke="#2a2622" stroke-width="4" font-family="Kalam, cursive">
+<rect x="600" y="140" width="150" height="110" fill="#fbfaf5" transform="rotate(-4 675 195)"/><rect x="820" y="150" width="160" height="100" fill="#f6eecc"/><rect x="1030" y="140" width="140" height="120" fill="#fbfaf5" transform="rotate(5 1100 200)"/>
+<rect x="640" y="320" width="170" height="120" fill="#f6eecc" transform="rotate(3 725 380)"/><rect x="880" y="310" width="140" height="130" fill="#fbfaf5"/><rect x="1060" y="330" width="120" height="110" fill="#f6eecc" transform="rotate(-6 1120 385)"/>
+</g>
+<g font-family="Kalam, cursive" font-size="30" fill="#2a2622"><text x="620" y="205">p × q ?</text><text x="840" y="210">1985</text><text x="1050" y="210">NOPE</text><text x="660" y="390">try 9,412</text><text x="895" y="385">mod n</text><text x="1075" y="395">!!??</text></g>
+<g stroke="#c8372d" stroke-width="4" fill="none"><path d="M675 195 L900 200 L1100 200 L940 375 L725 380 L1120 385"/></g>
+<g fill="#c8372d" stroke="#2a2622" stroke-width="2"><circle cx="675" cy="150" r="9"/><circle cx="900" cy="158" r="9"/><circle cx="1100" cy="150" r="9"/><circle cx="725" cy="330" r="9"/><circle cx="950" cy="318" r="9"/><circle cx="1120" cy="340" r="9"/></g>
+<!-- window with rain at night -->
+<rect x="1320" y="110" width="460" height="400" rx="8" fill="#1f2a40" stroke="#2a2622" stroke-width="8"/>
+<line x1="1550" y1="110" x2="1550" y2="510" stroke="#2a2622" stroke-width="8"/>
+<g stroke="#8ea4c4" stroke-width="3" opacity="0.6"><path d="M1360 140 l-10 40 M1420 220 l-10 40 M1480 160 l-10 40 M1600 200 l-10 40 M1680 140 l-10 40 M1740 260 l-10 40 M1390 340 l-10 40 M1650 360 l-10 40"/>
+<animateTransform attributeName="transform" type="translate" values="0 -60;0 60" dur="0.9s" repeatCount="indefinite"/></g>
+<!-- wall calendar crossed out -->
+<g stroke="#2a2622" stroke-width="5"><rect x="1340" y="560" width="170" height="200" fill="#fbfaf5"/><rect x="1340" y="560" width="170" height="44" fill="#c8372d"/></g>
+<text x="1425" y="594" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="30" fill="#fff">YEAR 40</text>
+<g stroke="#2a2622" stroke-width="4"><path d="M1360 630 l30 30 M1390 630 l-30 30 M1410 630 l30 30 M1440 630 l-30 30 M1460 630 l30 30 M1490 630 l-30 30 M1360 690 l30 30 M1390 690 l-30 30 M1410 690 l30 30 M1440 690 l-30 30"/></g>
+<!-- lamp glow -->
+<circle cx="1700" cy="700" r="260" fill="url(#wsLamp)"><animate attributeName="opacity" values="0.8;1;0.85;1;0.8" dur="4s" repeatCount="indefinite"/></circle>
+<path d="M1640 610 h120 l30 90 h-180 Z" fill="#d6c27a" stroke="#2a2622" stroke-width="7"/><rect x="1694" y="700" width="12" height="180" fill="#2a2622"/>
+<!-- floor -->
+<rect y="880" width="1920" height="200" fill="#4a3a2c" stroke="#2a2622" stroke-width="6"/>
+<g fill="#fbfaf5" stroke="#2a2622" stroke-width="3"><rect x="520" y="960" width="90" height="60" transform="rotate(12 565 990)"/><rect x="1500" y="990" width="80" height="56" transform="rotate(-8 1540 1018)"/></g>

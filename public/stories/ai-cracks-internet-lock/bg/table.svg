@@ -1,0 +1,11 @@
+<g stroke="#2a2622" stroke-width="7" stroke-linejoin="round">
+<rect x="380" y="905" width="1160" height="36" rx="8" fill="#a57a52"/>
+<rect x="400" y="941" width="1120" height="150" fill="#8c6340"/>
+<rect x="400" y="941" width="1120" height="20" fill="#000" opacity="0.12"/>
+<ellipse cx="560" cy="902" rx="60" ry="12" fill="#f4f1ea"/>
+<path d="M500 898 q60 50 120 0" fill="#f4f1ea"/>
+<ellipse cx="1420" cy="902" rx="60" ry="12" fill="#f4f1ea"/>
+<path d="M1360 898 q60 50 120 0" fill="#f4f1ea"/>
+<rect x="960" y="850" width="40" height="56" rx="6" fill="#e0b84a"/>
+</g>
+<g fill="#c9a640"><circle cx="548" cy="897" r="6"/><circle cx="570" cy="895" r="6"/></g>

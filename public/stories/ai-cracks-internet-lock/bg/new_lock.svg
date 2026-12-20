@@ -1,0 +1,32 @@
+<defs><radialGradient id="nlGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#9fe0d0" stop-opacity="0.45"/><stop offset="1" stop-color="#9fe0d0" stop-opacity="0"/></radialGradient>
+<clipPath id="nlBody"><rect x="1180" y="430" width="480" height="400" rx="40"/></clipPath></defs>
+<rect width="1920" height="1080" fill="#2e3a44"/>
+<rect y="880" width="1920" height="200" fill="#26313a" stroke="#2a2622" stroke-width="6"/>
+<!-- OLD lock, left, cracked and greyed -->
+<g opacity="0.85">
+<path d="M380 450 V340 Q380 200 540 200 Q700 200 700 340 V450" fill="none" stroke="#2a2622" stroke-width="84" stroke-linecap="round"/>
+<path d="M380 450 V340 Q380 200 540 200 Q700 200 700 340 V450" fill="none" stroke="#8e959b" stroke-width="60" stroke-linecap="round"/>
+<rect x="300" y="430" width="480" height="400" rx="40" fill="#a08c62" stroke="#2a2622" stroke-width="9"/>
+<path d="M440 432 L480 520 L440 600 L500 690 L460 760 L500 828" fill="none" stroke="#2a2622" stroke-width="9"/>
+<path d="M620 432 L600 500 L650 560" fill="none" stroke="#2a2622" stroke-width="7"/>
+<text x="540" y="790" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="44" fill="#4a3a1e">OLD MATH</text>
+</g>
+<ellipse cx="540" cy="900" rx="260" ry="24" fill="#000" opacity="0.3"/>
+<!-- arrow -->
+<g stroke="#f2c230" stroke-width="14" fill="none" stroke-linecap="round"><path d="M850 640 H1080"><animate attributeName="stroke-dasharray" values="0 300;230 300" dur="1s" fill="freeze"/></path><path d="M1040 600 L1085 640 L1040 680"/></g>
+<!-- NEW lock, right, lattice body -->
+<circle cx="1420" cy="560" r="400" fill="url(#nlGlow)"><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/></circle>
+<path d="M1260 450 V340 Q1260 200 1420 200 Q1580 200 1580 340 V450" fill="none" stroke="#2a2622" stroke-width="84" stroke-linecap="round"/>
+<path d="M1260 450 V340 Q1260 200 1420 200 Q1580 200 1580 340 V450" fill="none" stroke="#cdd6da" stroke-width="60" stroke-linecap="round"/>
+<rect x="1180" y="430" width="480" height="400" rx="40" fill="#5f9a8e" stroke="#2a2622" stroke-width="9"/>
+<g clip-path="url(#nlBody)" fill="#d8f0e8" opacity="0.8">
+<g><circle cx="1220" cy="470" r="9"/><circle cx="1300" cy="490" r="9"/><circle cx="1380" cy="470" r="9"/><circle cx="1460" cy="490" r="9"/><circle cx="1540" cy="470" r="9"/><circle cx="1620" cy="490" r="9"/>
+<circle cx="1240" cy="560" r="9"/><circle cx="1320" cy="580" r="9"/><circle cx="1400" cy="560" r="9"/><circle cx="1480" cy="580" r="9"/><circle cx="1560" cy="560" r="9"/><circle cx="1640" cy="580" r="9"/>
+<circle cx="1260" cy="650" r="9"/><circle cx="1340" cy="670" r="9"/><circle cx="1420" cy="650" r="9"/><circle cx="1500" cy="670" r="9"/><circle cx="1580" cy="650" r="9"/>
+<animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/></g></g>
+<g clip-path="url(#nlBody)" stroke="#d8f0e8" stroke-width="3" opacity="0.6"><path d="M1220 470 L1320 580 L1420 650 M1300 490 L1400 560 L1500 670 M1380 470 L1480 580 L1580 650 M1460 490 L1560 560 M1240 560 L1340 670"/></g>
+<text x="1420" y="790" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="44" fill="#14302a">POST-QUANTUM</text>
+<ellipse cx="1420" cy="900" rx="260" ry="24" fill="#000" opacity="0.3"/>
+<!-- sparkle -->
+<g fill="#fff"><path d="M1640 260 l8 -24 l8 24 l24 8 l-24 8 l-8 24 l-8 -24 l-24 -8 Z"><animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite"/></path></g>
+<text x="960" y="120" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="56" fill="#f4f1ea">different math, different lock</text>

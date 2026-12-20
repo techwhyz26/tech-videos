@@ -1,0 +1,1848 @@
+{
+  "title": "AI Just Found Cracks in the Internet's Lock (Explained Like You're 5)",
+  "narrator": "en-US-BrianNeural",
+  "cast": {
+    "nia": {
+      "name": "Nia",
+      "voice": "en-US-AvaNeural",
+      "look": {
+        "hair": "curly",
+        "hairColor": "#2b2018",
+        "outfit": "hoodie",
+        "color": "#b86d5c",
+        "skin": "#a8774f"
+      }
+    },
+    "leo": {
+      "name": "Leo",
+      "voice": "en-US-AnaNeural",
+      "look": {
+        "hair": "curly",
+        "hairColor": "#2b2018",
+        "outfit": "shirt",
+        "color": "#d6c27a",
+        "skin": "#a8774f",
+        "height": 0.7
+      }
+    },
+    "walt": {
+      "name": "Walt (the codebreaker)",
+      "voice": "en-US-ChristopherNeural|-8Hz",
+      "look": {
+        "hair": "bald",
+        "beard": "full",
+        "beardColor": "#cfcac2",
+        "glasses": true,
+        "outfit": "shirt",
+        "color": "#7a6a52",
+        "width": 1.15
+      }
+    },
+    "model": {
+      "name": "The Model (unreleased AI)",
+      "voice": "en-GB-RyanNeural|-4Hz",
+      "look": {
+        "hair": "none",
+        "outfit": "turtleneck",
+        "color": "#3a4150",
+        "skin": "#a9c4cf"
+      }
+    },
+    "cocks": {
+      "name": "Clifford Cocks",
+      "voice": "en-GB-ThomasNeural|-6Hz",
+      "look": {
+        "hair": "side",
+        "hairColor": "#5a4030",
+        "glasses": true,
+        "outfit": "suit",
+        "tie": "#6b4a33"
+      }
+    },
+    "official": {
+      "name": "Agency official",
+      "voice": "en-US-GuyNeural|-6Hz",
+      "look": {
+        "hair": "short",
+        "hairColor": "#4a4440",
+        "outfit": "suit",
+        "tie": "#8c1515"
+      }
+    },
+    "hoarder": {
+      "name": "The Hoarder",
+      "voice": "en-US-RogerNeural|-10Hz",
+      "look": {
+        "hair": "short",
+        "hairColor": "#1e1a18",
+        "hat": "cap",
+        "hatColor": "#1f2228",
+        "outfit": "hoodie",
+        "color": "#2f3440",
+        "beard": "stubble",
+        "beardColor": "#1e1a18"
+      }
+    }
+  },
+  "shots": [
+    {
+      "kind": "scene",
+      "bg": "cracked_lock",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.15,
+          1250,
+          560
+        ]
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "line": 0,
+          "volume": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The padlock on your bank app is made of math. And this month, OpenAI and Anthropic admitted their unreleased AI found weaknesses in some of that math."
+        }
+      ]
+    },
+    {
+      "kind": "headline",
+      "paper": "Associated Press",
+      "date": "December 5, 2026",
+      "text": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+      "sub": "Reported to the US government; no immediate threat to the public, the companies say",
+      "sfx": [
+        {
+          "name": "paper",
+          "line": 0,
+          "volume": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Not a hacker. Not a spy. A computer program, during a test."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "cracked_lock",
+      "chars": [
+        {
+          "id": "model",
+          "x": 640,
+          "y": 960,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "riser",
+          "line": 1,
+          "volume": 0.22
+        }
+      ],
+      "lines": [
+        {
+          "who": "model",
+          "text": "To be clear, I didn't break anything.",
+          "set": {
+            "model": {
+              "pose": "up",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "model",
+          "text": "The cracks were already there. I just noticed them.",
+          "set": {
+            "model": {
+              "pose": "point",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "flat_night",
+      "chars": [
+        {
+          "id": "leo",
+          "x": 820,
+          "y": 960,
+          "face": "neutral"
+        },
+        {
+          "id": "nia",
+          "x": 1240,
+          "y": 960,
+          "flip": true,
+          "action": "phone",
+          "prop": "phone",
+          "face": "happy"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Which is awkward news for Nia."
+        },
+        {
+          "who": "nia",
+          "text": "Rent, paid. Savings, safe. Mum knows I'm alive.",
+          "set": {
+            "nia": {
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "leo",
+          "text": "Nia, who keeps your money safe?",
+          "set": {
+            "leo": {
+              "pose": "think",
+              "face": "neutral"
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "A tiny padlock. Nobody on Earth can open it.",
+          "set": {
+            "nia": {
+              "action": "none",
+              "prop": "none",
+              "pose": "present",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "flat_night",
+      "chars": [
+        {
+          "id": "leo",
+          "x": 820,
+          "y": 960,
+          "face": "neutral"
+        },
+        {
+          "id": "nia",
+          "x": 1240,
+          "y": 960,
+          "flip": true,
+          "pose": "present",
+          "face": "smug"
+        }
+      ],
+      "lines": [
+        {
+          "who": "leo",
+          "text": "The robot on the news says it has cracks.",
+          "set": {
+            "leo": {
+              "pose": "point",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "...Bedtime, Leo.",
+          "set": {
+            "nia": {
+              "pose": "cross",
+              "face": "shock",
+              "stress": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "How do you build a lock out of math?",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "So how does a lock made of math work? Where are the cracks? And should Nia be worried?"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter One",
+      "sub": "A Padlock Anyone Can Close",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "phone_bank",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.12,
+          960,
+          480
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "When Nia's phone talks to her bank, the message travels across the internet, through lots of other computers on the way. Anyone in between could peek. So it gets locked first."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "kitchen",
+      "overlay": "table",
+      "chars": [
+        {
+          "id": "leo",
+          "x": 760,
+          "y": 960,
+          "action": "eat",
+          "prop": "burger",
+          "face": "happy"
+        },
+        {
+          "id": "nia",
+          "x": 1220,
+          "y": 960,
+          "flip": true,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The next day, Leo wants the whole thing explained. He is, after all, five."
+        },
+        {
+          "who": "leo",
+          "text": "How can a lock be made of numbers?",
+          "set": {
+            "leo": {
+              "face": "neutral"
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "Okay. Imagine I hand out open padlocks. For free. To anyone.",
+          "set": {
+            "nia": {
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "leo",
+          "text": "Why would you give away locks?",
+          "set": {
+            "leo": {
+              "action": "none",
+              "prop": "none",
+              "pose": "shrug",
+              "face": "worried"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "kitchen",
+      "overlay": "table",
+      "chars": [
+        {
+          "id": "leo",
+          "x": 760,
+          "y": 960,
+          "pose": "shrug",
+          "face": "worried"
+        },
+        {
+          "id": "nia",
+          "x": 1220,
+          "y": 960,
+          "flip": true,
+          "pose": "present",
+          "face": "happy"
+        }
+      ],
+      "lines": [
+        {
+          "who": "nia",
+          "text": "Because anyone can snap one shut on a box for me. But only I have the key.",
+          "set": {
+            "nia": {
+              "pose": "point",
+              "face": "determined"
+            }
+          }
+        },
+        {
+          "who": "leo",
+          "text": "So I could lock my sandwich in a box for you.",
+          "set": {
+            "leo": {
+              "pose": "think",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "You could. Please don't.",
+          "set": {
+            "nia": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "padlocks",
+      "chars": [
+        {
+          "id": "leo",
+          "x": 760,
+          "y": 960,
+          "face": "happy"
+        },
+        {
+          "id": "nia",
+          "x": 1180,
+          "y": 960,
+          "flip": true,
+          "face": "neutral"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "clink",
+          "line": 0,
+          "volume": 0.25
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "That's the whole trick. The open padlock is called a public key. Anyone can have one. The key that opens it is the private key, and it never leaves Nia's hands."
+        },
+        {
+          "who": "leo",
+          "text": "So the bank snaps your lock shut, and only you can open it?",
+          "set": {
+            "leo": {
+              "pose": "point",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "Exactly. And my phone snaps the bank's padlock shut, too.",
+          "set": {
+            "nia": {
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "padlocks",
+      "chars": [
+        {
+          "id": "leo",
+          "x": 760,
+          "y": 960,
+          "face": "happy"
+        },
+        {
+          "id": "nia",
+          "x": 1180,
+          "y": 960,
+          "flip": true,
+          "face": "happy"
+        }
+      ],
+      "lines": [
+        {
+          "who": "leo",
+          "text": "Can I have your key?",
+          "set": {
+            "leo": {
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "Absolutely not.",
+          "set": {
+            "nia": {
+              "pose": "cross",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "browser",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.35,
+          700,
+          300
+        ]
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "line": 0,
+          "volume": 0.22
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Phones and banks do this in a split second, every time. That little padlock next to a web address? It means the locks clicked shut."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "world_locks",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.1,
+          960,
+          540
+        ],
+        "to": [
+          1.0,
+          960,
+          540
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Online banking. Private messages. Hospital records. A huge amount of what's private online leans on locks like these."
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Two",
+      "sub": "Easy One Way, Hard the Other",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "walt_study",
+      "overlay": "walt_desk",
+      "chars": [
+        {
+          "id": "walt",
+          "x": 900,
+          "y": 960,
+          "action": "write",
+          "prop": "pen",
+          "face": "determined"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "paper",
+          "line": 0,
+          "volume": 0.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "A padlock made of numbers needs a very special kind of math. Meet Walt. Walt is a codebreaker. He has spent forty years trying to pick these locks."
+        },
+        {
+          "who": "walt",
+          "text": "Forty years. I've broken three chairs, one marriage, and zero locks.",
+          "set": {
+            "walt": {
+              "action": "none",
+              "prop": "none",
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "primes_board",
+      "chars": [
+        {
+          "id": "walt",
+          "x": 1730,
+          "y": 960,
+          "scale": 0.75,
+          "flip": true,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Here's the math, explained like you're five. Take two prime numbers. Sixty one times fifty three. Easy. Three thousand two hundred thirty three."
+        },
+        {
+          "who": "walt",
+          "text": "Now I give you only the answer. Which two primes made it?",
+          "set": {
+            "walt": {
+              "pose": "point",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "primes_board",
+      "chars": [
+        {
+          "id": "walt",
+          "x": 1730,
+          "y": 960,
+          "scale": 0.75,
+          "flip": true,
+          "pose": "point",
+          "face": "smug"
+        }
+      ],
+      "camera": {
+        "from": [
+          1.3,
+          760,
+          560
+        ],
+        "to": [
+          1.4,
+          760,
+          580
+        ]
+      },
+      "lines": [
+        {
+          "who": "walt",
+          "text": "With small numbers, you'd guess. With the giant ones in real locks, nobody has found a fast way back.",
+          "set": {
+            "walt": {
+              "pose": "present",
+              "face": "determined"
+            }
+          }
+        },
+        {
+          "who": "walt",
+          "text": "Believe me. I've looked.",
+          "set": {
+            "walt": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "primes_board",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.1,
+          1100,
+          480
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Easy one way. Hard the other. Mathematicians call this a trapdoor. Some locks use multiplication like this. Others use a stranger kind of math, called elliptic curves. Same idea: easy forwards, brutal backwards."
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Cheltenham, England. 1973.",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "gchq_1973",
+      "chars": [
+        {
+          "id": "cocks",
+          "x": 900,
+          "y": 960,
+          "action": "write",
+          "prop": "paper",
+          "face": "determined"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "paper",
+          "line": 1,
+          "volume": 0.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The idea is older than the internet. At Britain's spy agency, GCHQ, a mathematician named Clifford Cocks worked out how to build it."
+        },
+        {
+          "who": "cocks",
+          "text": "Multiply two big primes. Hand out the answer. Keep the primes.",
+          "set": {
+            "cocks": {
+              "action": "none",
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "narrator",
+          "text": "It was so secret, Britain didn't reveal it until nineteen ninety seven."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "walt_study",
+      "overlay": "walt_desk",
+      "chars": [
+        {
+          "id": "walt",
+          "x": 900,
+          "y": 960,
+          "face": "neutral",
+          "action": "drink",
+          "prop": "mug"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "In America, Diffie and Hellman published the idea in nineteen seventy six. A year later, Rivest, Shamir and Adleman built the famous lock called RSA."
+        },
+        {
+          "who": "walt",
+          "text": "Fifty years of the smartest people alive attacking it. That's why we trust it.",
+          "set": {
+            "walt": {
+              "action": "none",
+              "prop": "none",
+              "pose": "present",
+              "face": "determined"
+            }
+          }
+        },
+        {
+          "who": "walt",
+          "text": "If there were a crack, somebody would have found it by now.",
+          "set": {
+            "walt": {
+              "pose": "cross",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Somebody did.",
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 0.1,
+          "volume": 0.3
+        }
+      ],
+      "lines": []
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Three",
+      "sub": "The Model Notices",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "lab",
+      "chars": [
+        {
+          "id": "model",
+          "x": 960,
+          "y": 960,
+          "action": "type",
+          "face": "happy"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "typing",
+          "line": 0,
+          "volume": 0.22
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "This year, at OpenAI and at Anthropic, researchers were testing new AI models that hadn't been released yet. Both companies test what their models can do with cryptography before releasing them."
+        },
+        {
+          "who": "model",
+          "text": "Lovely problems, these. Very old. Very famous.",
+          "set": {
+            "model": {
+              "action": "none",
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "whiteboard",
+      "chars": [
+        {
+          "id": "model",
+          "x": 380,
+          "y": 960,
+          "pose": "think",
+          "face": "neutral"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "glitch",
+          "line": 0,
+          "volume": 0.22
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Then, separately, at both companies, the models found weaknesses in some of the cryptography that protects the internet."
+        },
+        {
+          "who": "model",
+          "text": "Hm. That's not supposed to be there.",
+          "set": {
+            "model": {
+              "pose": "point",
+              "face": "shock"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "cracked_lock",
+      "chars": [
+        {
+          "id": "walt",
+          "x": 620,
+          "y": 960,
+          "face": "shock"
+        },
+        {
+          "id": "model",
+          "x": 980,
+          "y": 960,
+          "flip": true,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "walt",
+          "text": "You cracked it?!",
+          "set": {
+            "walt": {
+              "pose": "up",
+              "face": "shock",
+              "stress": true
+            }
+          }
+        },
+        {
+          "who": "model",
+          "text": "No. The weaknesses are in the underlying mathematics. They have always existed.",
+          "set": {
+            "model": {
+              "pose": "present",
+              "face": "neutral"
+            }
+          }
+        },
+        {
+          "who": "walt",
+          "text": "Always? I've been staring at it for forty years!",
+          "set": {
+            "walt": {
+              "pose": "point",
+              "face": "angry"
+            }
+          }
+        },
+        {
+          "who": "model",
+          "text": "Yes. I noticed you didn't notice.",
+          "set": {
+            "model": {
+              "pose": "hips",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "cracked_lock",
+      "chars": [
+        {
+          "id": "walt",
+          "x": 620,
+          "y": 960,
+          "pose": "point",
+          "face": "angry"
+        },
+        {
+          "id": "model",
+          "x": 980,
+          "y": 960,
+          "flip": true,
+          "pose": "hips",
+          "face": "smug"
+        }
+      ],
+      "lines": [
+        {
+          "who": "walt",
+          "text": "That's going on my gravestone.",
+          "set": {
+            "walt": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "The cracks were always there.",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "whiteboard",
+      "chars": [
+        {
+          "id": "model",
+          "x": 380,
+          "y": 960,
+          "pose": "cross",
+          "face": "smug"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Which locks? How badly? What would an attack cost? The companies won't say."
+        },
+        {
+          "who": "model",
+          "text": "And no, I'm not pointing at it for you.",
+          "set": {
+            "model": {
+              "pose": "cross",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "lab",
+      "chars": [
+        {
+          "id": "model",
+          "x": 960,
+          "y": 960,
+          "pose": "wave",
+          "face": "happy"
+        }
+      ],
+      "lines": [
+        {
+          "who": "model",
+          "text": "I can't share the crack. But the subscribe button is right there, and it's perfectly safe to press.",
+          "set": {
+            "model": {
+              "pose": "point",
+              "face": "happy"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Four",
+      "sub": "Who Do You Tell?",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "gov_room",
+      "chars": [
+        {
+          "id": "model",
+          "x": 700,
+          "y": 960,
+          "face": "happy"
+        },
+        {
+          "id": "official",
+          "x": 1180,
+          "y": 960,
+          "flip": true,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "You can't exactly post a crack in the world's locks online. Both companies say they promptly reported the weaknesses to the US government."
+        },
+        {
+          "who": "model",
+          "text": "Hello. I found a crack in the math under the internet.",
+          "set": {
+            "model": {
+              "pose": "wave",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "official",
+          "text": "Please sit down. And please never say that sentence out loud again.",
+          "set": {
+            "official": {
+              "pose": "up",
+              "face": "shock",
+              "stress": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "headline",
+      "paper": "NSA · CISA · ONCD",
+      "date": "December 2, 2026",
+      "text": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "sub": "\"Do not present an immediate and widespread threat\" but systems should be upgraded",
+      "sfx": [
+        {
+          "name": "paper",
+          "line": 0,
+          "volume": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "On December second, three US agencies, including the NSA, said American AI companies had disclosed discoveries that affect some cryptography in use today. Not an immediate and widespread threat, they said. But time to upgrade."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "gov_room",
+      "chars": [
+        {
+          "id": "official",
+          "x": 960,
+          "y": 960,
+          "face": "determined"
+        }
+      ],
+      "camera": {
+        "from": [
+          1.2,
+          960,
+          600
+        ],
+        "to": [
+          1.3,
+          960,
+          600
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The NSA told the people who run America's national security systems to"
+        },
+        {
+          "who": "official",
+          "text": "Immediately accelerate the transition to post-quantum cryptography.",
+          "set": {
+            "official": {
+              "pose": "point",
+              "face": "determined"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "value": 9,
+      "label": "TECH GIANTS BACKING THE SWITCH",
+      "prefix": "",
+      "suffix": "",
+      "sub": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle",
+      "sfx": [
+        {
+          "name": "pop",
+          "line": 0,
+          "volume": 0.28
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The same day, nine of the biggest tech companies, from Apple to Google to Microsoft, publicly backed the switch."
+        }
+      ]
+    },
+    {
+      "kind": "headline",
+      "paper": "Anthropic and OpenAI",
+      "date": "December 5, 2026",
+      "text": "Joint statement on recent advances in cryptography",
+      "sub": "\"The weaknesses are in the underlying mathematics and have always existed.\"",
+      "sfx": [
+        {
+          "name": "paper",
+          "line": 0,
+          "volume": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Three days later, OpenAI and Anthropic said what had started it. Their own AI had found the cracks."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "flat_night",
+      "chars": [
+        {
+          "id": "leo",
+          "x": 820,
+          "y": 960,
+          "face": "neutral"
+        },
+        {
+          "id": "nia",
+          "x": 1240,
+          "y": 960,
+          "flip": true,
+          "action": "phone",
+          "prop": "phone",
+          "face": "worried"
+        }
+      ],
+      "lines": [
+        {
+          "who": "nia",
+          "text": "It says it isn't an immediate threat to the public.",
+          "set": {
+            "nia": {
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "leo",
+          "text": "So your money's safe?",
+          "set": {
+            "leo": {
+              "pose": "think",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "Yes. I just don't love the word 'immediate'.",
+          "set": {
+            "nia": {
+              "action": "none",
+              "prop": "none",
+              "pose": "shrug",
+              "face": "worried"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "whiteboard",
+      "chars": [
+        {
+          "id": "model",
+          "x": 380,
+          "y": 960,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The companies have restricted access to the findings. They aren't publishing their methods, or exactly when they found them. And they're adding safeguards so their AI won't help anyone build attacks on widely used cryptography."
+        },
+        {
+          "who": "model",
+          "text": "I've been asked not to help anyone break the internet. Honestly? Fair.",
+          "set": {
+            "model": {
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Five",
+      "sub": "Steal Now, Open Later",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "warehouse",
+      "chars": [
+        {
+          "id": "hoarder",
+          "x": 960,
+          "y": 960,
+          "action": "count",
+          "face": "smug"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "So if the locks still hold, why the rush? Because of people like this."
+        },
+        {
+          "who": "hoarder",
+          "text": "I can't open these boxes. Yet.",
+          "set": {
+            "hoarder": {
+              "action": "none",
+              "pose": "present",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "hoarder",
+          "text": "So I'm keeping every single one.",
+          "set": {
+            "hoarder": {
+              "pose": "hips",
+              "face": "happy"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "warehouse",
+      "chars": [
+        {
+          "id": "hoarder",
+          "x": 960,
+          "y": 960,
+          "pose": "hips",
+          "face": "happy"
+        }
+      ],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.15,
+          960,
+          600
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The NSA warned that America's adversaries are already collecting encrypted information, to decrypt once the capabilities become available."
+        },
+        {
+          "who": "hoarder",
+          "text": "Bank records. Messages. And patience is free.",
+          "set": {
+            "hoarder": {
+              "pose": "cross",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Lock it today. Read it tomorrow.",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "walt_study",
+      "overlay": "walt_desk",
+      "chars": [
+        {
+          "id": "walt",
+          "x": 760,
+          "y": 960,
+          "face": "worried"
+        },
+        {
+          "id": "model",
+          "x": 1180,
+          "y": 960,
+          "flip": true,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "walt",
+          "text": "So a message locked today has to stay locked for years.",
+          "set": {
+            "walt": {
+              "pose": "think",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "model",
+          "text": "Which means the lock has to last that long too.",
+          "set": {
+            "model": {
+              "pose": "present",
+              "face": "neutral"
+            }
+          }
+        },
+        {
+          "who": "walt",
+          "text": "And who else could find your crack?",
+          "set": {
+            "walt": {
+              "pose": "point",
+              "face": "angry"
+            }
+          }
+        },
+        {
+          "who": "model",
+          "text": "As my makers put it: American labs are not the only research labs.",
+          "set": {
+            "model": {
+              "pose": "shrug",
+              "face": "worried"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Six",
+      "sub": "A Brand New Lock",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "new_lock",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.1,
+          1200,
+          540
+        ]
+      },
+      "sfx": [
+        {
+          "name": "swish1",
+          "line": 0,
+          "volume": 0.25
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Now the good news. A new kind of lock already exists. It's called post-quantum cryptography, standardised by the US agency NIST, for a future where quantum computers could pick the old locks."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "new_lock",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.3,
+          1420,
+          600
+        ],
+        "to": [
+          1.4,
+          1420,
+          620
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The companies say these findings don't affect NIST's post-quantum standards, because the new locks rely on different math that doesn't share the same weaknesses."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "walt_study",
+      "overlay": "walt_desk",
+      "chars": [
+        {
+          "id": "walt",
+          "x": 760,
+          "y": 960,
+          "face": "neutral"
+        },
+        {
+          "id": "model",
+          "x": 1180,
+          "y": 960,
+          "flip": true,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "walt",
+          "text": "So the lock we built to stop quantum computers...",
+          "set": {
+            "walt": {
+              "pose": "think",
+              "face": "neutral"
+            }
+          }
+        },
+        {
+          "who": "model",
+          "text": "...is now the escape route from me. Yes.",
+          "set": {
+            "model": {
+              "pose": "hips",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "walt",
+          "text": "Wonderful. The future showed up early, and it brought homework.",
+          "set": {
+            "walt": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "value": 2027,
+      "label": "OPENAI & ANTHROPIC'S OWN SWITCH",
+      "prefix": "",
+      "suffix": "",
+      "sub": "first half of 2027, critical systems earlier (was several years out)",
+      "sfx": [
+        {
+          "name": "pop",
+          "line": 0,
+          "volume": 0.28
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "OpenAI and Anthropic say they're moving their own systems to the new locks by the first half of twenty twenty seven, instead of several years from now. Critical systems even sooner."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "browser",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.3,
+          700,
+          300
+        ],
+        "to": [
+          1.0,
+          960,
+          540
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Others are moving too. Google decided Chrome will stop trusting the master keys that vouch for websites if they use a common elliptic curve called P two fifty six. The first deadline is March fifteenth, twenty twenty seven."
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "US and UK goal: quantum-resistant by 2031",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "And American and British cyber authorities have set a goal of quantum resistant encryption by the start of twenty thirty one."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "whiteboard",
+      "chars": [
+        {
+          "id": "model",
+          "x": 380,
+          "y": 960,
+          "pose": "cross",
+          "face": "smug"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "One cryptographer, Filippo Valsorda, suspects the attack doesn't even need a quantum computer. The companies haven't said."
+        },
+        {
+          "who": "model",
+          "text": "No comment. I've been very well trained.",
+          "set": {
+            "model": {
+              "pose": "hips",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "So... Is My Money Safe?",
+      "chapter": "Is My Money Safe?",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "flat_night",
+      "chars": [
+        {
+          "id": "leo",
+          "x": 820,
+          "y": 960,
+          "face": "neutral"
+        },
+        {
+          "id": "nia",
+          "x": 1240,
+          "y": 960,
+          "flip": true,
+          "action": "phone",
+          "prop": "phone",
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "A week later, Nia is checking her bank app again."
+        },
+        {
+          "who": "leo",
+          "text": "Is your padlock broken?",
+          "set": {
+            "leo": {
+              "pose": "think",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "No. It's getting a new lock. With different math.",
+          "set": {
+            "nia": {
+              "action": "none",
+              "prop": "none",
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "flat_night",
+      "chars": [
+        {
+          "id": "leo",
+          "x": 820,
+          "y": 960,
+          "pose": "think",
+          "face": "worried"
+        },
+        {
+          "id": "nia",
+          "x": 1240,
+          "y": 960,
+          "flip": true,
+          "pose": "present",
+          "face": "happy"
+        }
+      ],
+      "lines": [
+        {
+          "who": "leo",
+          "text": "Can I have the new key?",
+          "set": {
+            "leo": {
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "nia",
+          "text": "Still no.",
+          "set": {
+            "nia": {
+              "pose": "cross",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "cracked_lock",
+      "chars": [
+        {
+          "id": "walt",
+          "x": 620,
+          "y": 960,
+          "face": "sad"
+        },
+        {
+          "id": "model",
+          "x": 980,
+          "y": 960,
+          "flip": true,
+          "face": "neutral"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "For decades, the math under the internet's padlock had weaknesses nobody saw. Then a machine saw them, during a test, and the companies told the government first."
+        },
+        {
+          "who": "walt",
+          "text": "Forty years. And the thing that found it hadn't even been released.",
+          "set": {
+            "walt": {
+              "pose": "shrug",
+              "face": "sad"
+            }
+          }
+        },
+        {
+          "who": "model",
+          "text": "If it helps, you built a lovely lock.",
+          "set": {
+            "model": {
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "walt",
+          "text": "It does not help.",
+          "set": {
+            "walt": {
+              "pose": "cross",
+              "face": "angry"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "\"Systems earn trust by surviving repeated attempts to break them.\"",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "As OpenAI and Anthropic wrote: systems earn trust by surviving repeated attempts to break them. The old locks just met a brand new kind of attempt."
+        },
+        {
+          "who": "narrator",
+          "text": "And this isn't the end of the story."
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Old math. New eyes.",
+      "lines": []
+    },
+    {
+      "kind": "card",
+      "text": "TechWhyz",
+      "sub": "Subscribe for the next story",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Thanks for watching TechWhyz. Should AI labs share cracks like this, or keep them secret? Tell us in the comments."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.itv.com/news/2026-12-05/openai-and-anthropics-ai-models-found-weaknesses-in-some-of-the-ways-data-is-protected-online",
+    "https://www.wsmv.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades/",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+    "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+    "https://en.wikipedia.org/wiki/Public-key_cryptography",
+    "https://en.wikipedia.org/wiki/Trapdoor_function"
+  ],
+  "caption": "AI just found cracks in the math that locks the internet, and they were there all along.\n\nOpenAI and Anthropic say their unreleased AI models found weaknesses in some of the cryptography behind online banking and private messages. They reported them to the US government, say there is no immediate threat to the public, and are moving their own systems to post-quantum encryption by the first half of 2027.\n\nShould AI labs share cracks like this, or keep them secret?\n\n#openai #anthropic #encryption #cybersecurity #technews #explained",
+  "thumbnail": {
+    "at": 455,
+    "top": "AI found cracks",
+    "bottom": "in your padlock"
+  },
+  "description": "AI just found cracks in the math that locks the internet, and they were there all along.\n\nOpenAI and Anthropic say their unreleased AI models found weaknesses in some of the cryptography behind online banking and private messages. They reported them to the US government, say there is no immediate threat to the public, and are moving their own systems to post-quantum encryption by the first half of 2027.\n\nShould AI labs share cracks like this, or keep them secret?\n\nChapters\n0:00 Intro\n0:38 A Padlock Anyone Can Close\n1:46 Easy One Way, Hard the Other\n3:17 The Model Notices\n4:16 Who Do You Tell?\n5:31 Steal Now, Open Later\n6:08 A Brand New Lock\n7:20 Is My Money Safe?\n\nSources\n- https://www.itv.com/news/2026-12-05/openai-and-anthropics-ai-models-found-weaknesses-in-some-of-the-ways-data-is-protected-online\n- https://www.wsmv.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades/\n- https://www.anthropic.com/news/joint-statement-cryptography\n- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n- https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\n- https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/\n- https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/\n- https://en.wikipedia.org/wiki/Public-key_cryptography\n- https://en.wikipedia.org/wiki/Trapdoor_function\n\nCharacters are cartoons. Real people's lines are dramatised from their public statements.\n\n#openai #anthropic #encryption #cybersecurity #technews #explained",
+  "minutes": 8.1
+}

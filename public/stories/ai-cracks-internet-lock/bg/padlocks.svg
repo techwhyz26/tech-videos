@@ -1,0 +1,40 @@
+<rect width="1920" height="1080" fill="#d9d4c6"/>
+<rect y="880" width="1920" height="200" fill="#8f7d66" stroke="#2a2622" stroke-width="6"/>
+<!-- LEFT: shelf of free open padlocks (public keys) -->
+<g stroke="#2a2622" stroke-width="7" stroke-linejoin="round">
+<rect x="60" y="150" width="380" height="120" rx="10" fill="#f4f1ea"/>
+<rect x="60" y="560" width="380" height="24" fill="#8c6340"/><rect x="60" y="400" width="380" height="24" fill="#8c6340"/>
+<rect x="70" y="584" width="20" height="296" fill="#6b4a33"/><rect x="410" y="584" width="20" height="296" fill="#6b4a33"/>
+</g>
+<text x="250" y="205" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="44" fill="#2a2622">FREE! TAKE ONE</text>
+<text x="250" y="252" text-anchor="middle" font-family="Kalam, cursive" font-size="34" fill="#3c8a52">(public key)</text>
+<g id="paOpen">
+<g transform="translate(120 400)"><path d="M-18 -40 v-26 q0 -24 24 -24 q24 0 24 24 v6" fill="none" stroke="#2a2622" stroke-width="9"/><rect x="-28" y="-44" width="56" height="44" rx="8" fill="#e0b84a" stroke="#2a2622" stroke-width="6"/></g>
+</g>
+<g transform="translate(110 0)"><path d="M102 360 v-26 q0 -24 24 -24 q24 0 24 24 v6" fill="none" stroke="#2a2622" stroke-width="9"/><rect x="92" y="356" width="56" height="44" rx="8" fill="#e0b84a" stroke="#2a2622" stroke-width="6"/></g>
+<g transform="translate(220 0)"><path d="M102 360 v-26 q0 -24 24 -24 q24 0 24 24 v6" fill="none" stroke="#2a2622" stroke-width="9"/><rect x="92" y="356" width="56" height="44" rx="8" fill="#e0b84a" stroke="#2a2622" stroke-width="6"/></g>
+<g transform="translate(0 160)"><path d="M102 360 v-26 q0 -24 24 -24 q24 0 24 24 v6" fill="none" stroke="#2a2622" stroke-width="9"/><rect x="92" y="356" width="56" height="44" rx="8" fill="#e0b84a" stroke="#2a2622" stroke-width="6"/></g>
+<g transform="translate(110 160)"><path d="M102 360 v-26 q0 -24 24 -24 q24 0 24 24 v6" fill="none" stroke="#2a2622" stroke-width="9"/><rect x="92" y="356" width="56" height="44" rx="8" fill="#e0b84a" stroke="#2a2622" stroke-width="6"/>
+<animateTransform attributeName="transform" type="translate" values="110 160;110 160;110 130;110 160" dur="3s" repeatCount="indefinite"/></g>
+<g transform="translate(220 160)"><path d="M102 360 v-26 q0 -24 24 -24 q24 0 24 24 v6" fill="none" stroke="#2a2622" stroke-width="9"/><rect x="92" y="356" width="56" height="44" rx="8" fill="#e0b84a" stroke="#2a2622" stroke-width="6"/></g>
+<!-- CENTRE: a box snapping shut (high, out of the way) -->
+<g transform="translate(960 200)">
+<rect x="-110" y="-40" width="220" height="140" rx="10" fill="#b58a5e" stroke="#2a2622" stroke-width="7"/>
+<line x1="-110" y1="0" x2="110" y2="0" stroke="#2a2622" stroke-width="6"/>
+<text y="70" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="36" fill="#2a2622">FOR NIA</text>
+<g transform="translate(0 -6)"><path d="M-18 0 v-26 q0 -24 18 -24 q18 0 18 24 v26" fill="none" stroke="#2a2622" stroke-width="9"><animateTransform attributeName="transform" type="translate" values="0 -22;0 -22;0 0;0 0" keyTimes="0;0.4;0.5;1" dur="4s" repeatCount="indefinite"/></path>
+<rect x="-30" y="-4" width="60" height="46" rx="8" fill="#e0b84a" stroke="#2a2622" stroke-width="6"/></g>
+<text x="150" y="-20" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#c8372d">click!<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.48;0.55;0.8" dur="4s" repeatCount="indefinite"/></text>
+</g>
+<!-- RIGHT: the private key in a glass case -->
+<g stroke="#2a2622" stroke-width="7">
+<rect x="1500" y="150" width="360" height="120" rx="10" fill="#f4f1ea"/>
+<rect x="1560" y="560" width="240" height="320" fill="#6b4a33"/>
+<rect x="1540" y="320" width="280" height="240" rx="10" fill="#cfe3ea" opacity="0.85"/>
+</g>
+<text x="1680" y="205" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="44" fill="#2a2622">NIA ONLY</text>
+<text x="1680" y="252" text-anchor="middle" font-family="Kalam, cursive" font-size="34" fill="#c8372d">(private key)</text>
+<g transform="translate(1680 440)"><g><circle cx="-60" r="34" fill="none" stroke="#2a2622" stroke-width="22"/><circle cx="-60" r="34" fill="none" stroke="#e0b84a" stroke-width="12"/>
+<rect x="-28" y="-9" width="120" height="18" fill="#e0b84a" stroke="#2a2622" stroke-width="5"/><rect x="60" y="6" width="14" height="30" fill="#e0b84a" stroke="#2a2622" stroke-width="5"/><rect x="82" y="6" width="10" height="22" fill="#e0b84a" stroke="#2a2622" stroke-width="5"/>
+<animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="4s" repeatCount="indefinite"/></g></g>
+<path d="M1560 340 l40 0 M1560 360 l20 0" stroke="#fff" stroke-width="6" opacity="0.8"/>

@@ -1,0 +1,30 @@
+<rect width="1920" height="1080" fill="#2b3a4a"/>
+<g stroke="#3a4b5e" stroke-width="2" fill="none"><path d="M0 270 H1920 M0 540 H1920 M0 810 H1920 M480 0 V1080 M960 0 V1080 M1440 0 V1080"/></g>
+<!-- simple continents -->
+<g fill="#6f8a6e" stroke="#2a2622" stroke-width="7" stroke-linejoin="round">
+<path d="M220 220 Q340 150 520 190 Q640 230 600 330 Q560 400 480 430 Q430 470 450 540 Q400 560 360 500 Q300 440 240 420 Q170 340 220 220 Z"/>
+<path d="M470 600 Q560 580 600 650 Q620 760 560 860 Q520 930 490 880 Q470 780 440 700 Q430 630 470 600 Z"/>
+<path d="M880 200 Q980 160 1060 200 Q1080 260 1020 300 Q960 320 920 300 Q860 260 880 200 Z"/>
+<path d="M900 360 Q1010 340 1060 420 Q1090 520 1040 640 Q1000 740 950 720 Q910 620 880 520 Q860 420 900 360 Z"/>
+<path d="M1100 190 Q1300 140 1520 200 Q1640 250 1600 340 Q1520 400 1400 390 Q1300 420 1220 380 Q1120 330 1100 190 Z"/>
+<path d="M1500 680 Q1600 650 1680 700 Q1700 780 1620 800 Q1520 800 1500 740 Z"/>
+</g>
+<!-- locks over cities, blinking in turn -->
+<g id="wlLocks">
+<g transform="translate(400 300)"><g><path d="M-12 -4 v-14 q0 -14 12 -14 q12 0 12 14 v14" fill="none" stroke="#2a2622" stroke-width="6"/><rect x="-20" y="-6" width="40" height="32" rx="6" fill="#e0b84a" stroke="#2a2622" stroke-width="5"/><animate attributeName="opacity" values="0.4;1;0.4" dur="2s" begin="0s" repeatCount="indefinite"/></g></g>
+<g transform="translate(540 720)"><g><path d="M-12 -4 v-14 q0 -14 12 -14 q12 0 12 14 v14" fill="none" stroke="#2a2622" stroke-width="6"/><rect x="-20" y="-6" width="40" height="32" rx="6" fill="#e0b84a" stroke="#2a2622" stroke-width="5"/><animate attributeName="opacity" values="0.4;1;0.4" dur="2s" begin="0.3s" repeatCount="indefinite"/></g></g>
+<g transform="translate(960 240)"><g><path d="M-12 -4 v-14 q0 -14 12 -14 q12 0 12 14 v14" fill="none" stroke="#2a2622" stroke-width="6"/><rect x="-20" y="-6" width="40" height="32" rx="6" fill="#e0b84a" stroke="#2a2622" stroke-width="5"/><animate attributeName="opacity" values="0.4;1;0.4" dur="2s" begin="0.6s" repeatCount="indefinite"/></g></g>
+<g transform="translate(990 520)"><g><path d="M-12 -4 v-14 q0 -14 12 -14 q12 0 12 14 v14" fill="none" stroke="#2a2622" stroke-width="6"/><rect x="-20" y="-6" width="40" height="32" rx="6" fill="#e0b84a" stroke="#2a2622" stroke-width="5"/><animate attributeName="opacity" values="0.4;1;0.4" dur="2s" begin="0.9s" repeatCount="indefinite"/></g></g>
+<g transform="translate(1250 280)"><g><path d="M-12 -4 v-14 q0 -14 12 -14 q12 0 12 14 v14" fill="none" stroke="#2a2622" stroke-width="6"/><rect x="-20" y="-6" width="40" height="32" rx="6" fill="#e0b84a" stroke="#2a2622" stroke-width="5"/><animate attributeName="opacity" values="0.4;1;0.4" dur="2s" begin="1.2s" repeatCount="indefinite"/></g></g>
+<g transform="translate(1480 300)"><g><path d="M-12 -4 v-14 q0 -14 12 -14 q12 0 12 14 v14" fill="none" stroke="#2a2622" stroke-width="6"/><rect x="-20" y="-6" width="40" height="32" rx="6" fill="#e0b84a" stroke="#2a2622" stroke-width="5"/><animate attributeName="opacity" values="0.4;1;0.4" dur="2s" begin="1.5s" repeatCount="indefinite"/></g></g>
+<g transform="translate(1600 740)"><g><path d="M-12 -4 v-14 q0 -14 12 -14 q12 0 12 14 v14" fill="none" stroke="#2a2622" stroke-width="6"/><rect x="-20" y="-6" width="40" height="32" rx="6" fill="#e0b84a" stroke="#2a2622" stroke-width="5"/><animate attributeName="opacity" values="0.4;1;0.4" dur="2s" begin="1.8s" repeatCount="indefinite"/></g></g>
+</g>
+<!-- dashed links between locks -->
+<g fill="none" stroke="#e0b84a" stroke-width="4" stroke-dasharray="12 12" opacity="0.6">
+<path d="M400 300 Q680 180 960 240"><animate attributeName="stroke-dashoffset" values="0;-48" dur="1s" repeatCount="indefinite"/></path>
+<path d="M960 240 Q1100 230 1250 280"><animate attributeName="stroke-dashoffset" values="0;-48" dur="1s" repeatCount="indefinite"/></path>
+<path d="M990 520 Q1300 600 1600 740"><animate attributeName="stroke-dashoffset" values="0;-48" dur="1s" repeatCount="indefinite"/></path>
+<path d="M540 720 Q760 640 990 520"><animate attributeName="stroke-dashoffset" values="0;-48" dur="1s" repeatCount="indefinite"/></path></g>
+<!-- labels on the bottom band -->
+<g font-family="Kalam, cursive" font-weight="700" font-size="46" fill="#f4f1ea" text-anchor="middle">
+<text x="400" y="990">BANKING</text><text x="960" y="990">MESSAGES</text><text x="1520" y="990">HOSPITALS</text></g>

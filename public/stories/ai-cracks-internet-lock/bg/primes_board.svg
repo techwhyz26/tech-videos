@@ -1,0 +1,24 @@
+<rect width="1920" height="1080" fill="#5a4a3c"/>
+<rect y="900" width="1920" height="180" fill="#3e3228" stroke="#2a2622" stroke-width="6"/>
+<!-- the chalkboard -->
+<rect x="120" y="70" width="1420" height="800" rx="14" fill="#8c6340" stroke="#2a2622" stroke-width="9"/>
+<rect x="150" y="100" width="1360" height="740" rx="6" fill="#2f4a3c" stroke="#2a2622" stroke-width="6"/>
+<rect x="150" y="100" width="1360" height="740" fill="#000" opacity="0.08"/>
+<rect x="400" y="858" width="160" height="20" rx="6" fill="#e9e2d0" stroke="#2a2622" stroke-width="4"/>
+<!-- EASY: write-on -->
+<text x="210" y="210" font-family="Kalam, cursive" font-weight="700" font-size="58" fill="#9fe0b0">EASY</text>
+<text x="210" y="330" font-family="Kalam, cursive" font-weight="700" font-size="96" fill="#f4f1ea">61 × 53 <tspan fill="#9fe0b0">=</tspan> <tspan>3233</tspan>
+<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.3s" fill="freeze"/></text>
+<path d="M210 360 H1000" stroke="#9fe0b0" stroke-width="6" stroke-dasharray="800" stroke-dashoffset="800"><animate attributeName="stroke-dashoffset" values="800;0" dur="0.8s" begin="1s" fill="freeze"/></path>
+<!-- HARD -->
+<text x="210" y="500" font-family="Kalam, cursive" font-weight="700" font-size="58" fill="#ff9a8a">HARD</text>
+<text x="210" y="620" font-family="Kalam, cursive" font-weight="700" font-size="96" fill="#f4f1ea">3233 <tspan fill="#ff9a8a">=</tspan> ? × ?</text>
+<g font-family="Kalam, cursive" font-weight="700" font-size="96" fill="#ff9a8a"><text x="690" y="620">?<animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></text><text x="870" y="620">?<animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" repeatCount="indefinite"/></text></g>
+<!-- one-way arrow -->
+<g stroke="#f2c230" stroke-width="10" fill="none" stroke-linecap="round"><path d="M1120 260 H1400"/><path d="M1370 230 L1405 260 L1370 290"/></g>
+<g stroke="#ff9a8a" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="20 18"><path d="M1400 560 H1120"/><path d="M1150 530 L1115 560 L1150 590" stroke-dasharray="none"/></g>
+<text x="1260" y="440" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="44" fill="#f2c230">ONE WAY</text>
+<text x="830" y="780" text-anchor="middle" font-family="Kalam, cursive" font-size="44" fill="#cfd8d0">real locks use MUCH bigger numbers</text>
+<!-- chalk dust drifting -->
+<g fill="#f4f1ea" opacity="0.5"><circle cx="1000" cy="360" r="4"><animate attributeName="cy" values="360;420" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="980" cy="620" r="3"><animate attributeName="cy" values="620;690" dur="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="2.5s" repeatCount="indefinite"/></circle></g>

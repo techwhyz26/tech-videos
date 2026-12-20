@@ -1,0 +1,34 @@
+<rect width="1920" height="1080" fill="#b9a586"/>
+<rect width="1920" height="1080" fill="#5a3f20" opacity="0.12"/>
+<!-- wood panelling -->
+<rect y="560" width="1920" height="320" fill="#8a6a48"/>
+<g stroke="#6e5236" stroke-width="5"><path d="M0 560 H1920 M240 560 V880 M480 560 V880 M720 560 V880 M1200 560 V880 M1440 560 V880 M1680 560 V880"/></g>
+<line x1="0" y1="560" x2="1920" y2="560" stroke="#2a2622" stroke-width="7"/>
+<!-- sign -->
+<rect x="660" y="90" width="600" height="120" rx="10" fill="#3e4a3a" stroke="#2a2622" stroke-width="7"/>
+<text x="960" y="148" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="52" fill="#e9e2d0">GCHQ</text>
+<text x="960" y="192" text-anchor="middle" font-family="Kalam, cursive" font-size="32" fill="#cdbf9a">CHELTENHAM</text>
+<!-- window with rain -->
+<rect x="120" y="120" width="380" height="360" rx="6" fill="#8d9aa0" stroke="#2a2622" stroke-width="8"/>
+<line x1="310" y1="120" x2="310" y2="480" stroke="#2a2622" stroke-width="7"/><line x1="120" y1="300" x2="500" y2="300" stroke="#2a2622" stroke-width="7"/>
+<g stroke="#dfe6e8" stroke-width="3" opacity="0.7"><path d="M150 140 l-8 30 M210 220 l-8 30 M270 160 l-8 30 M350 200 l-8 30 M430 150 l-8 30 M470 330 l-8 30 M180 360 l-8 30 M390 400 l-8 30"/>
+<animateTransform attributeName="transform" type="translate" values="0 -40;0 50" dur="0.8s" repeatCount="indefinite"/></g>
+<!-- wall calendar 1973 -->
+<g stroke="#2a2622" stroke-width="5"><rect x="1400" y="130" width="200" height="240" fill="#f4ecd8"/><rect x="1400" y="130" width="200" height="56" fill="#8c3a2a"/></g>
+<text x="1500" y="172" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="36" fill="#f4ecd8">1973</text>
+<g fill="#6b5a44"><rect x="1420" y="210" width="30" height="24"/><rect x="1460" y="210" width="30" height="24"/><rect x="1500" y="210" width="30" height="24"/><rect x="1540" y="210" width="30" height="24"/><rect x="1420" y="250" width="30" height="24"/><rect x="1460" y="250" width="30" height="24"/><rect x="1500" y="250" width="30" height="24"/><rect x="1540" y="250" width="30" height="24"/><rect x="1420" y="290" width="30" height="24"/><rect x="1460" y="290" width="30" height="24"/></g>
+<!-- filing cabinet with TOP SECRET -->
+<g stroke="#2a2622" stroke-width="7"><rect x="1660" y="420" width="220" height="460" fill="#7d8577"/>
+<line x1="1660" y1="570" x2="1880" y2="570"/><line x1="1660" y1="720" x2="1880" y2="720"/>
+<rect x="1740" y="480" width="60" height="16" fill="#cfd3d6"/><rect x="1740" y="630" width="60" height="16" fill="#cfd3d6"/><rect x="1740" y="780" width="60" height="16" fill="#cfd3d6"/></g>
+<g transform="rotate(-12 1770 330)"><rect x="1660" y="300" width="230" height="64" fill="none" stroke="#b0302a" stroke-width="6"/>
+<text x="1775" y="346" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#b0302a">TOP SECRET</text>
+<animate attributeName="opacity" values="0;0;1" dur="1.2s" fill="freeze"/></g>
+<!-- ceiling light -->
+<line x1="960" y1="0" x2="960" y2="40" stroke="#2a2622" stroke-width="6"/>
+<path d="M910 40 h100 l20 36 h-140 Z" fill="#e8d9a8" stroke="#2a2622" stroke-width="6"/>
+<path d="M900 80 L700 880 L1220 880 L1020 80 Z" fill="#fff4c8" opacity="0.08"><animate attributeName="opacity" values="0.06;0.1;0.06" dur="2.6s" repeatCount="indefinite"/></path>
+<!-- floor -->
+<rect y="880" width="1920" height="200" fill="#5a4530" stroke="#2a2622" stroke-width="6"/>
+<!-- sepia wash -->
+<rect width="1920" height="1080" fill="#c8a060" opacity="0.08"/>

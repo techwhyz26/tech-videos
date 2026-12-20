@@ -1,0 +1,27 @@
+<rect width="1920" height="1080" fill="#c9ced1"/>
+<rect y="900" width="1920" height="180" fill="#6f7680" stroke="#2a2622" stroke-width="6"/>
+<!-- whiteboard on the right two thirds -->
+<rect x="620" y="80" width="1240" height="740" rx="12" fill="#fbfbf8" stroke="#2a2622" stroke-width="9"/>
+<rect x="620" y="820" width="1240" height="22" fill="#9ea6ab" stroke="#2a2622" stroke-width="6"/>
+<rect x="680" y="806" width="60" height="18" rx="5" fill="#3a6ea5" stroke="#2a2622" stroke-width="3"/><rect x="760" y="806" width="60" height="18" rx="5" fill="#c8372d" stroke="#2a2622" stroke-width="3"/>
+<g font-family="Kalam, cursive" font-size="46" fill="#3a4a6a">
+<text x="680" y="170">y² = x³ + ax + b</text>
+<text x="680" y="250">n = p · q</text>
+<text x="1180" y="250">e · d ≡ 1 (mod φ)</text>
+<text x="680" y="340">g^a mod p → ?</text>
+<text x="1180" y="340">Σ ... ≈ 0</text>
+<text x="680" y="430">if  k ≥ 2  then ...</text>
+<text x="680" y="520">⇒  structure  ⇒  shortcut?</text>
+<text x="680" y="610">check:  ✓  ✓  ✓</text>
+<text x="1180" y="610">old  since 1970s</text>
+</g>
+<!-- the red circle that draws itself around one line -->
+<ellipse cx="900" cy="505" rx="250" ry="62" fill="none" stroke="#c8372d" stroke-width="9" stroke-dasharray="1200" stroke-dashoffset="1200"><animate attributeName="stroke-dashoffset" values="1200;0" dur="1.6s" begin="0.8s" fill="freeze"/></ellipse>
+<text x="1200" y="530" font-family="Kalam, cursive" font-weight="700" font-size="58" fill="#c8372d" opacity="0">huh.<animate attributeName="opacity" values="0;1" dur="0.3s" begin="2.4s" fill="freeze"/></text>
+<!-- BLURRED notice -->
+<g transform="rotate(-4 1600 700)"><rect x="1460" y="660" width="300" height="90" fill="#f6eecc" stroke="#2a2622" stroke-width="5"/>
+<text x="1610" y="718" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#c8372d">DO NOT PUBLISH</text></g>
+<!-- clock -->
+<g transform="translate(300 200)"><circle r="66" fill="#f4f1ea" stroke="#2a2622" stroke-width="7"/>
+<line x1="0" y1="0" x2="0" y2="-36" stroke="#2a2622" stroke-width="7" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="40" y2="0" stroke="#2a2622" stroke-width="4" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="12s" repeatCount="indefinite"/></line><circle r="6" fill="#2a2622"/></g>

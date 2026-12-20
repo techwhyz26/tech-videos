@@ -1,0 +1,33 @@
+<defs><linearGradient id="kiSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b98a"/><stop offset="1" stop-color="#c9a8b8"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#cfc6b4"/>
+<!-- tiles behind counter -->
+<g stroke="#b8ae9a" stroke-width="3"><path d="M0 420 H1920 M0 480 H1920 M0 540 H1920"/></g>
+<!-- upper cabinets -->
+<g stroke="#2a2622" stroke-width="7" stroke-linejoin="round">
+<rect x="60" y="80" width="560" height="260" fill="#8fa39a"/><line x1="340" y1="80" x2="340" y2="340"/>
+<rect x="1500" y="80" width="380" height="260" fill="#8fa39a"/><line x1="1690" y1="80" x2="1690" y2="340"/>
+</g>
+<g fill="#2a2622"><rect x="310" y="280" width="14" height="40" rx="6"/><rect x="356" y="280" width="14" height="40" rx="6"/><rect x="1660" y="280" width="14" height="40" rx="6"/><rect x="1706" y="280" width="14" height="40" rx="6"/></g>
+<!-- window at dusk -->
+<rect x="760" y="100" width="560" height="340" rx="8" fill="url(#kiSky)" stroke="#2a2622" stroke-width="8"/>
+<circle cx="1180" cy="330" r="50" fill="#f6d98a" opacity="0.9"/>
+<g fill="#8a7e8f"><rect x="780" y="340" width="120" height="100"/><rect x="910" y="300" width="90" height="140"/><rect x="1010" y="360" width="150" height="80"/><rect x="1200" y="320" width="100" height="120"/></g>
+<line x1="1040" y1="100" x2="1040" y2="440" stroke="#2a2622" stroke-width="8"/>
+<!-- counter left with kettle steam -->
+<g stroke="#2a2622" stroke-width="7"><rect x="40" y="560" width="620" height="40" fill="#e6dfd0"/><rect x="60" y="600" width="580" height="280" fill="#7d8f86"/>
+<line x1="350" y1="600" x2="350" y2="880"/>
+<path d="M150 560 q0 -90 70 -90 q70 0 70 90 Z" fill="#c8372d"/><path d="M290 510 l40 -20" fill="none"/></g>
+<g stroke="#fff" stroke-width="6" fill="none" opacity="0.6" stroke-linecap="round"><path d="M330 480 q-14 -24 0 -48 q14 -24 0 -48"><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0.2;0.7" dur="2.4s" repeatCount="indefinite"/></path></g>
+<!-- fridge right with a kid's drawing of a padlock -->
+<g stroke="#2a2622" stroke-width="7"><rect x="1560" y="380" width="300" height="500" rx="20" fill="#e8e6e0"/><line x1="1560" y1="560" x2="1860" y2="560"/>
+<rect x="1590" y="460" width="14" height="70" rx="6" fill="#9aa5ad"/><rect x="1590" y="590" width="14" height="90" rx="6" fill="#9aa5ad"/></g>
+<g transform="rotate(4 1740 680)"><rect x="1660" y="600" width="160" height="170" fill="#fbfaf5" stroke="#2a2622" stroke-width="4"/>
+<path d="M1715 670 v-20 q0 -25 25 -25 q25 0 25 25 v20" fill="none" stroke="#c8372d" stroke-width="6"/><rect x="1700" y="668" width="80" height="60" rx="8" fill="none" stroke="#3a6ea5" stroke-width="6"/>
+<text x="1740" y="758" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="24" fill="#2a2622">LEO</text></g>
+<circle cx="1745" cy="604" r="10" fill="#c8372d" stroke="#2a2622" stroke-width="3"/>
+<!-- floor -->
+<rect y="880" width="1920" height="200" fill="#9b8b74" stroke="#2a2622" stroke-width="6"/>
+<g stroke="#8a7a64" stroke-width="4"><path d="M0 960 H1920 M300 880 L260 1080 M800 880 L780 1080 M1300 880 L1320 1080"/></g>
+<!-- hanging lamp -->
+<line x1="960" y1="0" x2="960" y2="40" stroke="#2a2622" stroke-width="6"/>
+<path d="M900 40 h120 l30 50 h-180 Z" fill="#d6c27a" stroke="#2a2622" stroke-width="6"><animateTransform attributeName="transform" type="rotate" values="-1.5 960 0;1.5 960 0;-1.5 960 0" dur="5s" repeatCount="indefinite"/></path>

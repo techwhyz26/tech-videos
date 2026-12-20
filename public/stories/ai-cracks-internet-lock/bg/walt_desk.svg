@@ -1,0 +1,12 @@
+<g stroke="#2a2622" stroke-width="7" stroke-linejoin="round">
+<rect x="420" y="855" width="1080" height="40" fill="#7a5640"/>
+<rect x="440" y="895" width="1040" height="200" fill="#5f4230"/>
+<rect x="1180" y="760" width="180" height="95" rx="8" fill="#3a3d45"/>
+<rect x="1196" y="772" width="148" height="70" fill="#1d3a2a"/>
+</g>
+<g font-family="monospace" font-size="18" fill="#7fd8a0"><text x="1204" y="798">factor(n)</text><text x="1204" y="826">... still running<animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/></text></g>
+<g stroke="#2a2622" stroke-width="5">
+<rect x="560" y="800" width="54" height="56" rx="8" fill="#f4f1ea"/><rect x="622" y="810" width="50" height="46" rx="8" fill="#c8372d"/><rect x="590" y="752" width="50" height="50" rx="8" fill="#9fc4d8"/>
+<rect x="760" y="830" width="200" height="26" fill="#fbfaf5" transform="rotate(-3 860 843)"/><rect x="780" y="812" width="190" height="24" fill="#f6eecc" transform="rotate(4 875 824)"/>
+</g>
+<g stroke="#fff" stroke-width="5" fill="none" opacity="0.5" stroke-linecap="round"><path d="M588 790 q-10 -18 0 -36 q10 -18 0 -36"><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="2.6s" repeatCount="indefinite"/></path></g>
