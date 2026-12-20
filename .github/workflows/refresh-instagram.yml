@@ -37,6 +37,20 @@ jobs:
           gh secret set INSTAGRAM_TOKEN -R "$GITHUB_REPOSITORY" < new_token.txt
           rm new_token.txt
           echo "Instagram token refreshed for another 60 days."
+      - name: Refresh and save the read-only insights token
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_INSIGHTS_TOKEN }}
+        run: |
+          if [ -z "$INSTAGRAM_TOKEN" ]; then echo "No insights token set."; exit 0; fi
+          if [ "$(python -c 'from pipeline import instagram; print(instagram.needs_refresh())')" != "True" ]; then
+            echo "The insights token never expires; nothing to refresh."
+            exit 0
+          fi
+          python -c "from pipeline import instagram; print(instagram.refresh())" > new_token.txt
+          echo "::add-mask::$(cat new_token.txt)"
+          gh secret set INSTAGRAM_INSIGHTS_TOKEN -R "$GITHUB_REPOSITORY" < new_token.txt
+          rm new_token.txt
+          echo "Insights token refreshed for another 60 days."
       - name: Tell Telegram if it failed
         if: failure()
         run: python run.py notify "Instagram token refresh failed. Posting to Instagram will stop when the token expires. Details - ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
