@@ -1,0 +1,45 @@
+# Put a custom cover (thumbnail) on a YouTube video that is already up, e.g. after the channel was verified.
+name: Set a YouTube cover
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "YouTube video id (the part after watch?v=)"
+        type: string
+        required: true
+      image:
+        description: "Cover image in this repo, e.g. public/stories/<slug>/thumb.jpg"
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      VIDEO: ${{ inputs.video }}
+      IMAGE: ${{ inputs.image }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Set the cover
+        run: |
+          python - <<'PY'
+          import os, sys
+          from pathlib import Path
+          from pipeline import youtube
+          problem = youtube.set_thumbnail(os.environ["VIDEO"], Path(os.environ["IMAGE"]))
+          print("Cover set." if problem is None else f"YouTube refused the cover: {problem}")
+          sys.exit(1 if problem else 0)
+          PY
