@@ -1,7 +1,21 @@
 {
- "at": "2026-12-19T17:16+00:00",
+ "at": "2026-12-20T17:29+00:00",
  "instagram": {
   "videos": [
+   {
+    "when": "2026-12-19T22:59:55+0000",
+    "likes": 3,
+    "comments": 0,
+    "caption": "ChatGPT's new live video chat watches through your phone camera while it talks a",
+    "link": "https://www.instagram.com/reel/DhJdL4QOrxx/"
+   },
+   {
+    "when": "2026-12-19T19:49:27+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "Anthropic co-founder Jack Clark says the AI singularity basically started this s",
+    "link": "https://www.instagram.com/reel/DhJHYyzJFkW/"
+   },
    {
     "when": "2026-12-19T05:00:31+0000",
     "likes": 2,
@@ -153,26 +167,35 @@
   "account": {
    "id": "17841454266463531",
    "followers_count": 1,
-   "media_count": 21,
+   "media_count": 23,
    "username": "tech.whyz"
   },
   "insights_missing": "Instagram 17968778402986057/insights: (#10) Application does not have permission for this action"
  },
  "youtube": {
   "channel": {
-   "viewCount": "1015",
-   "subscriberCount": "3",
+   "viewCount": "1031",
+   "subscriberCount": "4",
    "hiddenSubscriberCount": false,
-   "videoCount": "22"
+   "videoCount": "23"
   },
   "videos": [
+   {
+    "id": "rF03_ldl7kU",
+    "status": "public",
+    "when": "2026-12-19T21:00:27Z",
+    "title": "ChatGPT now sees through your camera while it talks",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "WN6ZxuovwRA",
     "status": "public",
     "when": "2026-12-19T17:00:09Z",
     "title": "Jack Clark says the AI singularity started this summer",
-    "views": 0,
-    "likes": 0,
+    "views": 12,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -189,17 +212,8 @@
     "status": "public",
     "when": "2026-12-18T22:00:06Z",
     "title": "Google will pay $1B for switching Gemini on for kids",
-    "views": 38,
+    "views": 40,
     "likes": 1,
-    "comments": 0
-   },
-   {
-    "id": "rF03_ldl7kU",
-    "status": "private",
-    "when": "2026-12-18T19:29:23Z",
-    "title": "ChatGPT now sees through your camera while it talks",
-    "views": 0,
-    "likes": 0,
     "comments": 0
    },
    {
@@ -207,7 +221,7 @@
     "status": "public",
     "when": "2026-12-15T15:00:11Z",
     "title": "China reportedly fired at a missile from orbit",
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0
    },
@@ -216,7 +230,7 @@
     "status": "public",
     "when": "2026-12-15T01:00:00Z",
     "title": "Nothing's new earbuds take notes. The case does the listening",
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0
    },
@@ -225,7 +239,7 @@
     "status": "public",
     "when": "2026-12-14T20:00:33Z",
     "title": "NASA's Mars Odyssey died with no fuel gauge",
-    "views": 312,
+    "views": 313,
     "likes": 13,
     "comments": 0
    },
@@ -252,7 +266,7 @@
     "status": "public",
     "when": "2026-12-13T20:00:31Z",
     "title": "AI hackers fell for a video game trap",
-    "views": 47,
+    "views": 48,
     "likes": 2,
     "comments": 0
    },
@@ -333,7 +347,7 @@
     "status": "public",
     "when": "2026-11-29T09:51:35Z",
     "title": "Signal is hiding your chats from your phone's AI",
-    "views": 61,
+    "views": 62,
     "likes": 0,
     "comments": 0
    },
@@ -342,7 +356,7 @@
     "status": "public",
     "when": "2026-11-29T09:10:21Z",
     "title": "The 209 GB 'GTA 6 for PC' isn't a PC port",
-    "views": 46,
+    "views": 47,
     "likes": 1,
     "comments": 0
    },
@@ -395,7 +409,7 @@
   "retention": {
    "qnRPwrMqlac": {
     "views": 312,
-    "avg_view_pct": 88.1,
+    "avg_view_pct": 87.6,
     "avg_view_sec": 61
    },
    "yntzgD3KdRs": {
@@ -414,12 +428,12 @@
     "avg_view_sec": 24
    },
    "bhGRxrCHrpc": {
-    "views": 69,
+    "views": 73,
     "avg_view_pct": 46.8,
     "avg_view_sec": 29
    },
    "LzFSFBf0qv8": {
-    "views": 59,
+    "views": 60,
     "avg_view_pct": 66.17,
     "avg_view_sec": 43
    },
@@ -439,7 +453,7 @@
     "avg_view_sec": 35
    },
    "sHG3AqJSQEg": {
-    "views": 23,
+    "views": 24,
     "avg_view_pct": 58.97,
     "avg_view_sec": 41
    },
@@ -447,6 +461,11 @@
     "views": 17,
     "avg_view_pct": 20.05,
     "avg_view_sec": 13
+   },
+   "Yx-kcwYbMtI": {
+    "views": 8,
+    "avg_view_pct": 15.58,
+    "avg_view_sec": 10
    },
    "vh-DxXcHgOM": {
     "views": 8,
@@ -462,11 +481,6 @@
     "views": 4,
     "avg_view_pct": 18.64,
     "avg_view_sec": 13
-   },
-   "Yx-kcwYbMtI": {
-    "views": 4,
-    "avg_view_pct": 9.94,
-    "avg_view_sec": 6
    },
    "rhay1reE6yU": {
     "views": 4,
