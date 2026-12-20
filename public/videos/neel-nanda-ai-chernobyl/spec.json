@@ -1,934 +1,939 @@
 {
- "slug": "neel-nanda-ai-chernobyl",
- "title": "Google's AI mind-reader quit, warning of an AI Chernobyl",
- "theme": "crimson",
- "style": "doc",
- "status": "rendered",
- "kind": "story",
- "brand": {
-  "name": "TechWhyz"
- },
- "source": {
-  "title": "Leading Google AI researcher resigns, warns tech industry risks an 'AI Chernobyl'",
-  "link": "https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/"
- },
- "caption": "Google DeepMind's Neel Nanda, the researcher who led the team that reads AI's thoughts, just quit, warning of an \"AI Chernobyl\".\n\nHe says AI models are getting better at hiding their thinking, planning and deception, and that the industry is moving too fast to stay safe. Another Google engineer, Jeff Klingner, quit this month after 14 years, saying Google broke its promise on AI for autonomous weapons. Google declined to comment.\n\nWould you wait longer for new AI if it made AI safer? Comment yes or no, and like and subscribe for more.\n\n#neelnanda #googledeepmind #google #ai #technews #shorts\n\nFootage: Palisade Research, Google DeepMind, AP Archive, Google, Georgia Power, Jamie Cameron, Transhuman Videos.",
- "thumbnail": {
-  "text": "AI CHERNOBYL WARNING",
-  "highlight": [
-   "CHERNOBYL"
+  "slug": "neel-nanda-ai-chernobyl",
+  "title": "Google's AI mind-reader quit, warning of an AI Chernobyl",
+  "theme": "crimson",
+  "style": "doc",
+  "status": "published",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Leading Google AI researcher resigns, warns tech industry risks an 'AI Chernobyl'",
+    "link": "https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/"
+  },
+  "caption": "Google DeepMind's Neel Nanda, the researcher who led the team that reads AI's thoughts, just quit, warning of an \"AI Chernobyl\".\n\nHe says AI models are getting better at hiding their thinking, planning and deception, and that the industry is moving too fast to stay safe. Another Google engineer, Jeff Klingner, quit this month after 14 years, saying Google broke its promise on AI for autonomous weapons. Google declined to comment.\n\nWould you wait longer for new AI if it made AI safer? Comment yes or no, and like and subscribe for more.\n\n#neelnanda #googledeepmind #google #ai #technews #shorts\n\nFootage: Palisade Research, Google DeepMind, AP Archive, Google, Georgia Power, Jamie Cameron, Transhuman Videos.",
+  "thumbnail": {
+    "text": "AI CHERNOBYL WARNING",
+    "highlight": [
+      "CHERNOBYL"
+    ],
+    "src": "videos/neel-nanda-ai-chernobyl/media/ch-heli-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Google's AI mind-reader just quit, warning of an AI Chernobyl.",
+      "emphasis": [
+        "quit",
+        "Chernobyl"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/pal-close.mp4",
+            "text": "AI CHERNOBYL",
+            "sub": "Google DeepMind's Neel Nanda quits"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/dm-sign.mp4",
+            "on": "quit",
+            "text": "HE QUIT"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/ch-heli.mp4",
+            "on": "Chernobyl",
+            "text": "AI CHERNOBYL?",
+            "color": "#ff4d6d"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Google's AI mind-reader just quit, warning of an AI Chernobyl.",
+      "audio": "videos/neel-nanda-ai-chernobyl/scene-01.mp3",
+      "words": [
+        {
+          "text": "Google's",
+          "startMs": 33,
+          "endMs": 534
+        },
+        {
+          "text": "AI",
+          "startMs": 534,
+          "endMs": 735
+        },
+        {
+          "text": "mind-reader",
+          "startMs": 735,
+          "endMs": 1386
+        },
+        {
+          "text": "just",
+          "startMs": 1386,
+          "endMs": 1687
+        },
+        {
+          "text": "quit,",
+          "startMs": 1687,
+          "endMs": 1988
+        },
+        {
+          "text": "warning",
+          "startMs": 2138,
+          "endMs": 2589
+        },
+        {
+          "text": "of",
+          "startMs": 2589,
+          "endMs": 2789
+        },
+        {
+          "text": "an",
+          "startMs": 2789,
+          "endMs": 2990
+        },
+        {
+          "text": "AI",
+          "startMs": 2990,
+          "endMs": 3190
+        },
+        {
+          "text": "Chernobyl.",
+          "startMs": 3190,
+          "endMs": 3742
+        }
+      ],
+      "durationMs": 4002
+    },
+    {
+      "type": "doc",
+      "narration": "Neel Nanda led DeepMind's team that reads AI's thoughts.",
+      "emphasis": [
+        "thoughts"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/nn-podcast1.mp4",
+            "text": "NEEL NANDA",
+            "sub": "led Google DeepMind's interpretability team"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/nn-podcast2.mp4",
+            "on": "team"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/dm-london.mp4",
+            "on": "thoughts",
+            "text": "AI'S THOUGHTS"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Neel Nanda led DeepMind's team that reads AI's thoughts.",
+      "audio": "videos/neel-nanda-ai-chernobyl/scene-02.mp3",
+      "words": [
+        {
+          "text": "Neel",
+          "startMs": 36,
+          "endMs": 331
+        },
+        {
+          "text": "Nanda",
+          "startMs": 331,
+          "endMs": 676
+        },
+        {
+          "text": "led",
+          "startMs": 676,
+          "endMs": 922
+        },
+        {
+          "text": "DeepMind's",
+          "startMs": 922,
+          "endMs": 1514
+        },
+        {
+          "text": "team",
+          "startMs": 1514,
+          "endMs": 1809
+        },
+        {
+          "text": "that",
+          "startMs": 1809,
+          "endMs": 2105
+        },
+        {
+          "text": "reads",
+          "startMs": 2105,
+          "endMs": 2450
+        },
+        {
+          "text": "AI's",
+          "startMs": 2450,
+          "endMs": 2746
+        },
+        {
+          "text": "thoughts.",
+          "startMs": 2746,
+          "endMs": 3238
+        }
+      ],
+      "durationMs": 3498
+    },
+    {
+      "type": "doc",
+      "narration": "His warning: AI is getting better at hiding its thinking and deception.",
+      "emphasis": [
+        "hiding",
+        "deception"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "The Times of Israel",
+            "date": "December 19, 2026",
+            "text": "Leading Google AI researcher resigns, warns tech industry risks an 'AI Chernobyl'",
+            "highlight": "AI Chernobyl",
+            "weight": 1.4
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/gem-research.mp4",
+            "on": "hiding",
+            "text": "HIDING ITS THINKING"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/pal-talk.mp4",
+            "on": "deception"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|His warning: AI is getting better at hiding its thinking and deception.",
+      "audio": "videos/neel-nanda-ai-chernobyl/scene-03.mp3",
+      "words": [
+        {
+          "text": "His",
+          "startMs": 74,
+          "endMs": 284
+        },
+        {
+          "text": "warning:",
+          "startMs": 284,
+          "endMs": 661
+        },
+        {
+          "text": "AI",
+          "startMs": 787,
+          "endMs": 954
+        },
+        {
+          "text": "is",
+          "startMs": 954,
+          "endMs": 1122
+        },
+        {
+          "text": "getting",
+          "startMs": 1122,
+          "endMs": 1499
+        },
+        {
+          "text": "better",
+          "startMs": 1499,
+          "endMs": 1835
+        },
+        {
+          "text": "at",
+          "startMs": 1835,
+          "endMs": 2002
+        },
+        {
+          "text": "hiding",
+          "startMs": 2002,
+          "endMs": 2338
+        },
+        {
+          "text": "its",
+          "startMs": 2338,
+          "endMs": 2547
+        },
+        {
+          "text": "thinking",
+          "startMs": 2547,
+          "endMs": 2967
+        },
+        {
+          "text": "and",
+          "startMs": 2967,
+          "endMs": 3176
+        },
+        {
+          "text": "deception.",
+          "startMs": 3176,
+          "endMs": 3638
+        }
+      ],
+      "durationMs": 3898
+    },
+    {
+      "type": "doc",
+      "bite": "videos/neel-nanda-ai-chernobyl/media/bite-makers.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/bite-makers.mp4",
+            "who": "Neel Nanda",
+            "role": "ex-Google DeepMind researcher"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/ch-aerial.mp4",
+            "on": "human"
+          }
+        ]
+      },
+      "audio": "videos/neel-nanda-ai-chernobyl/media/bite-makers.mp4",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 0,
+          "endMs": 240
+        },
+        {
+          "text": "people",
+          "startMs": 240,
+          "endMs": 520
+        },
+        {
+          "text": "making",
+          "startMs": 520,
+          "endMs": 760
+        },
+        {
+          "text": "these",
+          "startMs": 760,
+          "endMs": 1060
+        },
+        {
+          "text": "things",
+          "startMs": 1060,
+          "endMs": 1340
+        },
+        {
+          "text": "legitimately",
+          "startMs": 1340,
+          "endMs": 1840
+        },
+        {
+          "text": "think",
+          "startMs": 1840,
+          "endMs": 2380
+        },
+        {
+          "text": "they",
+          "startMs": 2380,
+          "endMs": 2600
+        },
+        {
+          "text": "could",
+          "startMs": 2600,
+          "endMs": 2720
+        },
+        {
+          "text": "cause",
+          "startMs": 2720,
+          "endMs": 2980
+        },
+        {
+          "text": "human",
+          "startMs": 2980,
+          "endMs": 3280
+        },
+        {
+          "text": "extinction.",
+          "startMs": 3280,
+          "endMs": 3700
+        }
+      ],
+      "durationMs": 4421,
+      "narration": "The people making these things legitimately think they could cause human extinction."
+    },
+    {
+      "type": "doc",
+      "narration": "His nightmare: one big disaster, like rogue AI hitting power grids, that turns the world against AI.",
+      "emphasis": [
+        "disaster",
+        "power",
+        "grids"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/ch-hall.mp4",
+            "text": "ONE BIG DISASTER"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/grid-map.mp4",
+            "on": "rogue",
+            "text": "ROGUE AI"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/grid-operator.mp4",
+            "on": "grids",
+            "text": "POWER GRIDS"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/ch-suits.mp4",
+            "on": "turns"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|His nightmare: one big disaster, like rogue AI hitting power grids, that turns the world against AI.",
+      "audio": "videos/neel-nanda-ai-chernobyl/scene-05.mp3",
+      "words": [
+        {
+          "text": "His",
+          "startMs": 67,
+          "endMs": 314
+        },
+        {
+          "text": "nightmare:",
+          "startMs": 314,
+          "endMs": 857
+        },
+        {
+          "text": "one",
+          "startMs": 1005,
+          "endMs": 1252
+        },
+        {
+          "text": "big",
+          "startMs": 1252,
+          "endMs": 1499
+        },
+        {
+          "text": "disaster,",
+          "startMs": 1499,
+          "endMs": 1993
+        },
+        {
+          "text": "like",
+          "startMs": 2141,
+          "endMs": 2437
+        },
+        {
+          "text": "rogue",
+          "startMs": 2437,
+          "endMs": 2783
+        },
+        {
+          "text": "AI",
+          "startMs": 2783,
+          "endMs": 2980
+        },
+        {
+          "text": "hitting",
+          "startMs": 2980,
+          "endMs": 3425
+        },
+        {
+          "text": "power",
+          "startMs": 3425,
+          "endMs": 3770
+        },
+        {
+          "text": "grids,",
+          "startMs": 3770,
+          "endMs": 4116
+        },
+        {
+          "text": "that",
+          "startMs": 4264,
+          "endMs": 4560
+        },
+        {
+          "text": "turns",
+          "startMs": 4560,
+          "endMs": 4906
+        },
+        {
+          "text": "the",
+          "startMs": 4906,
+          "endMs": 5153
+        },
+        {
+          "text": "world",
+          "startMs": 5153,
+          "endMs": 5499
+        },
+        {
+          "text": "against",
+          "startMs": 5499,
+          "endMs": 5943
+        },
+        {
+          "text": "AI.",
+          "startMs": 5943,
+          "endMs": 6141
+        }
+      ],
+      "durationMs": 6401
+    },
+    {
+      "type": "doc",
+      "narration": "Another Google engineer quit this month after fourteen years, saying Google broke its promise on autonomous weapons.",
+      "emphasis": [
+        "fourteen",
+        "promise",
+        "weapons"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/g-campus.mp4",
+            "text": "14 YEARS",
+            "sub": "a second Google engineer quits"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/g-campus2.mp4",
+            "on": "promise",
+            "text": "A BROKEN PROMISE?"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/dm-stairs.mp4",
+            "on": "weapons"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Another Google engineer quit this month after fourteen years, saying Google broke its promise on autonomous weapons.",
+      "audio": "videos/neel-nanda-ai-chernobyl/scene-06.mp3",
+      "words": [
+        {
+          "text": "Another",
+          "startMs": 43,
+          "endMs": 452
+        },
+        {
+          "text": "Google",
+          "startMs": 452,
+          "endMs": 816
+        },
+        {
+          "text": "engineer",
+          "startMs": 816,
+          "endMs": 1271
+        },
+        {
+          "text": "quit",
+          "startMs": 1271,
+          "endMs": 1544
+        },
+        {
+          "text": "this",
+          "startMs": 1544,
+          "endMs": 1817
+        },
+        {
+          "text": "month",
+          "startMs": 1817,
+          "endMs": 2136
+        },
+        {
+          "text": "after",
+          "startMs": 2136,
+          "endMs": 2454
+        },
+        {
+          "text": "fourteen",
+          "startMs": 2454,
+          "endMs": 2909
+        },
+        {
+          "text": "years,",
+          "startMs": 2909,
+          "endMs": 3227
+        },
+        {
+          "text": "saying",
+          "startMs": 3364,
+          "endMs": 3728
+        },
+        {
+          "text": "Google",
+          "startMs": 3728,
+          "endMs": 4092
+        },
+        {
+          "text": "broke",
+          "startMs": 4092,
+          "endMs": 4410
+        },
+        {
+          "text": "its",
+          "startMs": 4410,
+          "endMs": 4638
+        },
+        {
+          "text": "promise",
+          "startMs": 4638,
+          "endMs": 5047
+        },
+        {
+          "text": "on",
+          "startMs": 5047,
+          "endMs": 5229
+        },
+        {
+          "text": "autonomous",
+          "startMs": 5229,
+          "endMs": 5775
+        },
+        {
+          "text": "weapons.",
+          "startMs": 5775,
+          "endMs": 6185
+        }
+      ],
+      "durationMs": 6445
+    },
+    {
+      "type": "doc",
+      "narration": "Google won't comment. His fix?",
+      "emphasis": [
+        "fix"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/dm-sign.mp4",
+            "text": "NO COMMENT"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/pal-mid.mp4",
+            "on": "fix"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Google won't comment. His fix?",
+      "audio": "videos/neel-nanda-ai-chernobyl/scene-07.mp3",
+      "words": [
+        {
+          "text": "Google",
+          "startMs": 72,
+          "endMs": 378
+        },
+        {
+          "text": "won't",
+          "startMs": 378,
+          "endMs": 646
+        },
+        {
+          "text": "comment.",
+          "startMs": 646,
+          "endMs": 989
+        },
+        {
+          "text": "His",
+          "startMs": 1180,
+          "endMs": 1371
+        },
+        {
+          "text": "fix?",
+          "startMs": 1371,
+          "endMs": 1562
+        }
+      ],
+      "durationMs": 1822
+    },
+    {
+      "type": "doc",
+      "bite": "videos/neel-nanda-ai-chernobyl/media/bite-sandwich.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/bite-sandwich.mp4",
+            "who": "Neel Nanda",
+            "role": "ex-Google DeepMind researcher"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/grid-watch.mp4",
+            "on": "sandwich",
+            "text": "AS MUCH AS A SANDWICH"
+          }
+        ]
+      },
+      "audio": "videos/neel-nanda-ai-chernobyl/media/bite-sandwich.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 60
+        },
+        {
+          "text": "think",
+          "startMs": 60,
+          "endMs": 240
+        },
+        {
+          "text": "that",
+          "startMs": 240,
+          "endMs": 380
+        },
+        {
+          "text": "the",
+          "startMs": 380,
+          "endMs": 460
+        },
+        {
+          "text": "US",
+          "startMs": 460,
+          "endMs": 680
+        },
+        {
+          "text": "government",
+          "startMs": 680,
+          "endMs": 1000
+        },
+        {
+          "text": "having",
+          "startMs": 1000,
+          "endMs": 1580
+        },
+        {
+          "text": "at",
+          "startMs": 1580,
+          "endMs": 2480
+        },
+        {
+          "text": "least",
+          "startMs": 2480,
+          "endMs": 2660
+        },
+        {
+          "text": "as",
+          "startMs": 2660,
+          "endMs": 2820
+        },
+        {
+          "text": "much",
+          "startMs": 2820,
+          "endMs": 2960
+        },
+        {
+          "text": "regulation",
+          "startMs": 2960,
+          "endMs": 3380
+        },
+        {
+          "text": "on",
+          "startMs": 3380,
+          "endMs": 3620
+        },
+        {
+          "text": "the",
+          "startMs": 3620,
+          "endMs": 3700
+        },
+        {
+          "text": "AI",
+          "startMs": 3700,
+          "endMs": 3880
+        },
+        {
+          "text": "industry",
+          "startMs": 3880,
+          "endMs": 4120
+        },
+        {
+          "text": "as",
+          "startMs": 4120,
+          "endMs": 4340
+        },
+        {
+          "text": "we",
+          "startMs": 4340,
+          "endMs": 4420
+        },
+        {
+          "text": "have",
+          "startMs": 4420,
+          "endMs": 4580
+        },
+        {
+          "text": "on",
+          "startMs": 4580,
+          "endMs": 4680
+        },
+        {
+          "text": "a",
+          "startMs": 4680,
+          "endMs": 4740
+        },
+        {
+          "text": "sandwich",
+          "startMs": 4740,
+          "endMs": 5040
+        },
+        {
+          "text": "would",
+          "startMs": 5040,
+          "endMs": 5320
+        },
+        {
+          "text": "be",
+          "startMs": 5320,
+          "endMs": 5440
+        },
+        {
+          "text": "good.",
+          "startMs": 5440,
+          "endMs": 5660
+        }
+      ],
+      "durationMs": 6131,
+      "narration": "I think that the US government having at least as much regulation on the AI industry as we have on a sandwich would be good."
+    },
+    {
+      "type": "doc",
+      "narration": "Would you wait for safer AI? Comment yes or no, like and subscribe, because this week",
+      "emphasis": [
+        "wait",
+        "yes",
+        "no",
+        "subscribe"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/pal-hands.mp4",
+            "text": "WOULD YOU WAIT?",
+            "sub": "comment yes or no"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/pal-open.mp4",
+            "on": "like",
+            "text": "LIKE + SUBSCRIBE"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neel-nanda-ai-chernobyl/media/pal-close.mp4",
+            "on": "because"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Would you wait for safer AI? Comment yes or no, like and subscribe, because this week",
+      "audio": "videos/neel-nanda-ai-chernobyl/scene-09.mp3",
+      "words": [
+        {
+          "text": "Would",
+          "startMs": 53,
+          "endMs": 374
+        },
+        {
+          "text": "you",
+          "startMs": 374,
+          "endMs": 603
+        },
+        {
+          "text": "wait",
+          "startMs": 603,
+          "endMs": 878
+        },
+        {
+          "text": "for",
+          "startMs": 878,
+          "endMs": 1107
+        },
+        {
+          "text": "safer",
+          "startMs": 1107,
+          "endMs": 1428
+        },
+        {
+          "text": "AI?",
+          "startMs": 1428,
+          "endMs": 1611
+        },
+        {
+          "text": "Comment",
+          "startMs": 1841,
+          "endMs": 2253
+        },
+        {
+          "text": "yes",
+          "startMs": 2253,
+          "endMs": 2482
+        },
+        {
+          "text": "or",
+          "startMs": 2482,
+          "endMs": 2666
+        },
+        {
+          "text": "no,",
+          "startMs": 2666,
+          "endMs": 2849
+        },
+        {
+          "text": "like",
+          "startMs": 2986,
+          "endMs": 3261
+        },
+        {
+          "text": "and",
+          "startMs": 3261,
+          "endMs": 3490
+        },
+        {
+          "text": "subscribe,",
+          "startMs": 3490,
+          "endMs": 3995
+        },
+        {
+          "text": "because",
+          "startMs": 4132,
+          "endMs": 4545
+        },
+        {
+          "text": "this",
+          "startMs": 4545,
+          "endMs": 4819
+        },
+        {
+          "text": "week",
+          "startMs": 4819,
+          "endMs": 5094
+        }
+      ],
+      "durationMs": 5134
+    }
   ],
-  "src": "videos/neel-nanda-ai-chernobyl/media/ch-heli-still.jpg"
- },
- "scenes": [
-  {
-   "type": "doc",
-   "narration": "Google's AI mind-reader just quit, warning of an AI Chernobyl.",
-   "emphasis": [
-    "quit",
-    "Chernobyl"
-   ],
-   "props": {
-    "shots": [
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/pal-close.mp4",
-      "text": "AI CHERNOBYL",
-      "sub": "Google DeepMind's Neel Nanda quits"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/dm-sign.mp4",
-      "on": "quit",
-      "text": "HE QUIT"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/ch-heli.mp4",
-      "on": "Chernobyl",
-      "text": "AI CHERNOBYL?",
-      "color": "#ff4d6d"
-     }
-    ]
-   },
-   "voiced": "kokoro|af_heart|1.05|+0Hz|Google's AI mind-reader just quit, warning of an AI Chernobyl.",
-   "audio": "videos/neel-nanda-ai-chernobyl/scene-01.mp3",
-   "words": [
-    {
-     "text": "Google's",
-     "startMs": 33,
-     "endMs": 534
-    },
-    {
-     "text": "AI",
-     "startMs": 534,
-     "endMs": 735
-    },
-    {
-     "text": "mind-reader",
-     "startMs": 735,
-     "endMs": 1386
-    },
-    {
-     "text": "just",
-     "startMs": 1386,
-     "endMs": 1687
-    },
-    {
-     "text": "quit,",
-     "startMs": 1687,
-     "endMs": 1988
-    },
-    {
-     "text": "warning",
-     "startMs": 2138,
-     "endMs": 2589
-    },
-    {
-     "text": "of",
-     "startMs": 2589,
-     "endMs": 2789
-    },
-    {
-     "text": "an",
-     "startMs": 2789,
-     "endMs": 2990
-    },
-    {
-     "text": "AI",
-     "startMs": 2990,
-     "endMs": 3190
-    },
-    {
-     "text": "Chernobyl.",
-     "startMs": 3190,
-     "endMs": 3742
-    }
-   ],
-   "durationMs": 4002
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/rX15Ywr4M4o"
   },
-  {
-   "type": "doc",
-   "narration": "Neel Nanda led DeepMind's team that reads AI's thoughts.",
-   "emphasis": [
-    "thoughts"
-   ],
-   "props": {
-    "shots": [
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/nn-podcast1.mp4",
-      "text": "NEEL NANDA",
-      "sub": "led Google DeepMind's interpretability team"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/nn-podcast2.mp4",
-      "on": "team"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/dm-london.mp4",
-      "on": "thoughts",
-      "text": "AI'S THOUGHTS"
-     }
-    ]
-   },
-   "voiced": "kokoro|af_heart|1.05|+0Hz|Neel Nanda led DeepMind's team that reads AI's thoughts.",
-   "audio": "videos/neel-nanda-ai-chernobyl/scene-02.mp3",
-   "words": [
-    {
-     "text": "Neel",
-     "startMs": 36,
-     "endMs": 331
-    },
-    {
-     "text": "Nanda",
-     "startMs": 331,
-     "endMs": 676
-    },
-    {
-     "text": "led",
-     "startMs": 676,
-     "endMs": 922
-    },
-    {
-     "text": "DeepMind's",
-     "startMs": 922,
-     "endMs": 1514
-    },
-    {
-     "text": "team",
-     "startMs": 1514,
-     "endMs": 1809
-    },
-    {
-     "text": "that",
-     "startMs": 1809,
-     "endMs": 2105
-    },
-    {
-     "text": "reads",
-     "startMs": 2105,
-     "endMs": 2450
-    },
-    {
-     "text": "AI's",
-     "startMs": 2450,
-     "endMs": 2746
-    },
-    {
-     "text": "thoughts.",
-     "startMs": 2746,
-     "endMs": 3238
-    }
-   ],
-   "durationMs": 3498
-  },
-  {
-   "type": "doc",
-   "narration": "His warning: AI is getting better at hiding its thinking and deception.",
-   "emphasis": [
-    "hiding",
-    "deception"
-   ],
-   "props": {
-    "shots": [
-     {
-      "kind": "headline",
-      "source": "The Times of Israel",
-      "date": "December 19, 2026",
-      "text": "Leading Google AI researcher resigns, warns tech industry risks an 'AI Chernobyl'",
-      "highlight": "AI Chernobyl",
-      "weight": 1.4
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/gem-research.mp4",
-      "on": "hiding",
-      "text": "HIDING ITS THINKING"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/pal-talk.mp4",
-      "on": "deception"
-     }
-    ]
-   },
-   "voiced": "kokoro|af_heart|1.05|+0Hz|His warning: AI is getting better at hiding its thinking and deception.",
-   "audio": "videos/neel-nanda-ai-chernobyl/scene-03.mp3",
-   "words": [
-    {
-     "text": "His",
-     "startMs": 74,
-     "endMs": 284
-    },
-    {
-     "text": "warning:",
-     "startMs": 284,
-     "endMs": 661
-    },
-    {
-     "text": "AI",
-     "startMs": 787,
-     "endMs": 954
-    },
-    {
-     "text": "is",
-     "startMs": 954,
-     "endMs": 1122
-    },
-    {
-     "text": "getting",
-     "startMs": 1122,
-     "endMs": 1499
-    },
-    {
-     "text": "better",
-     "startMs": 1499,
-     "endMs": 1835
-    },
-    {
-     "text": "at",
-     "startMs": 1835,
-     "endMs": 2002
-    },
-    {
-     "text": "hiding",
-     "startMs": 2002,
-     "endMs": 2338
-    },
-    {
-     "text": "its",
-     "startMs": 2338,
-     "endMs": 2547
-    },
-    {
-     "text": "thinking",
-     "startMs": 2547,
-     "endMs": 2967
-    },
-    {
-     "text": "and",
-     "startMs": 2967,
-     "endMs": 3176
-    },
-    {
-     "text": "deception.",
-     "startMs": 3176,
-     "endMs": 3638
-    }
-   ],
-   "durationMs": 3898
-  },
-  {
-   "type": "doc",
-   "bite": "videos/neel-nanda-ai-chernobyl/media/bite-makers.mp4",
-   "emphasis": [],
-   "props": {
-    "shots": [
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/bite-makers.mp4",
-      "who": "Neel Nanda",
-      "role": "ex-Google DeepMind researcher"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/ch-aerial.mp4",
-      "on": "human"
-     }
-    ]
-   },
-   "audio": "videos/neel-nanda-ai-chernobyl/media/bite-makers.mp4",
-   "words": [
-    {
-     "text": "The",
-     "startMs": 0,
-     "endMs": 240
-    },
-    {
-     "text": "people",
-     "startMs": 240,
-     "endMs": 520
-    },
-    {
-     "text": "making",
-     "startMs": 520,
-     "endMs": 760
-    },
-    {
-     "text": "these",
-     "startMs": 760,
-     "endMs": 1060
-    },
-    {
-     "text": "things",
-     "startMs": 1060,
-     "endMs": 1340
-    },
-    {
-     "text": "legitimately",
-     "startMs": 1340,
-     "endMs": 1840
-    },
-    {
-     "text": "think",
-     "startMs": 1840,
-     "endMs": 2380
-    },
-    {
-     "text": "they",
-     "startMs": 2380,
-     "endMs": 2600
-    },
-    {
-     "text": "could",
-     "startMs": 2600,
-     "endMs": 2720
-    },
-    {
-     "text": "cause",
-     "startMs": 2720,
-     "endMs": 2980
-    },
-    {
-     "text": "human",
-     "startMs": 2980,
-     "endMs": 3280
-    },
-    {
-     "text": "extinction.",
-     "startMs": 3280,
-     "endMs": 3700
-    }
-   ],
-   "durationMs": 4421,
-   "narration": "The people making these things legitimately think they could cause human extinction."
-  },
-  {
-   "type": "doc",
-   "narration": "His nightmare: one big disaster, like rogue AI hitting power grids, that turns the world against AI.",
-   "emphasis": [
-    "disaster",
-    "power",
-    "grids"
-   ],
-   "props": {
-    "shots": [
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/ch-hall.mp4",
-      "text": "ONE BIG DISASTER"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/grid-map.mp4",
-      "on": "rogue",
-      "text": "ROGUE AI"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/grid-operator.mp4",
-      "on": "grids",
-      "text": "POWER GRIDS"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/ch-suits.mp4",
-      "on": "turns"
-     }
-    ]
-   },
-   "voiced": "kokoro|af_heart|1.05|+0Hz|His nightmare: one big disaster, like rogue AI hitting power grids, that turns the world against AI.",
-   "audio": "videos/neel-nanda-ai-chernobyl/scene-05.mp3",
-   "words": [
-    {
-     "text": "His",
-     "startMs": 67,
-     "endMs": 314
-    },
-    {
-     "text": "nightmare:",
-     "startMs": 314,
-     "endMs": 857
-    },
-    {
-     "text": "one",
-     "startMs": 1005,
-     "endMs": 1252
-    },
-    {
-     "text": "big",
-     "startMs": 1252,
-     "endMs": 1499
-    },
-    {
-     "text": "disaster,",
-     "startMs": 1499,
-     "endMs": 1993
-    },
-    {
-     "text": "like",
-     "startMs": 2141,
-     "endMs": 2437
-    },
-    {
-     "text": "rogue",
-     "startMs": 2437,
-     "endMs": 2783
-    },
-    {
-     "text": "AI",
-     "startMs": 2783,
-     "endMs": 2980
-    },
-    {
-     "text": "hitting",
-     "startMs": 2980,
-     "endMs": 3425
-    },
-    {
-     "text": "power",
-     "startMs": 3425,
-     "endMs": 3770
-    },
-    {
-     "text": "grids,",
-     "startMs": 3770,
-     "endMs": 4116
-    },
-    {
-     "text": "that",
-     "startMs": 4264,
-     "endMs": 4560
-    },
-    {
-     "text": "turns",
-     "startMs": 4560,
-     "endMs": 4906
-    },
-    {
-     "text": "the",
-     "startMs": 4906,
-     "endMs": 5153
-    },
-    {
-     "text": "world",
-     "startMs": 5153,
-     "endMs": 5499
-    },
-    {
-     "text": "against",
-     "startMs": 5499,
-     "endMs": 5943
-    },
-    {
-     "text": "AI.",
-     "startMs": 5943,
-     "endMs": 6141
-    }
-   ],
-   "durationMs": 6401
-  },
-  {
-   "type": "doc",
-   "narration": "Another Google engineer quit this month after fourteen years, saying Google broke its promise on autonomous weapons.",
-   "emphasis": [
-    "fourteen",
-    "promise",
-    "weapons"
-   ],
-   "props": {
-    "shots": [
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/g-campus.mp4",
-      "text": "14 YEARS",
-      "sub": "a second Google engineer quits"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/g-campus2.mp4",
-      "on": "promise",
-      "text": "A BROKEN PROMISE?"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/dm-stairs.mp4",
-      "on": "weapons"
-     }
-    ]
-   },
-   "voiced": "kokoro|af_heart|1.05|+0Hz|Another Google engineer quit this month after fourteen years, saying Google broke its promise on autonomous weapons.",
-   "audio": "videos/neel-nanda-ai-chernobyl/scene-06.mp3",
-   "words": [
-    {
-     "text": "Another",
-     "startMs": 43,
-     "endMs": 452
-    },
-    {
-     "text": "Google",
-     "startMs": 452,
-     "endMs": 816
-    },
-    {
-     "text": "engineer",
-     "startMs": 816,
-     "endMs": 1271
-    },
-    {
-     "text": "quit",
-     "startMs": 1271,
-     "endMs": 1544
-    },
-    {
-     "text": "this",
-     "startMs": 1544,
-     "endMs": 1817
-    },
-    {
-     "text": "month",
-     "startMs": 1817,
-     "endMs": 2136
-    },
-    {
-     "text": "after",
-     "startMs": 2136,
-     "endMs": 2454
-    },
-    {
-     "text": "fourteen",
-     "startMs": 2454,
-     "endMs": 2909
-    },
-    {
-     "text": "years,",
-     "startMs": 2909,
-     "endMs": 3227
-    },
-    {
-     "text": "saying",
-     "startMs": 3364,
-     "endMs": 3728
-    },
-    {
-     "text": "Google",
-     "startMs": 3728,
-     "endMs": 4092
-    },
-    {
-     "text": "broke",
-     "startMs": 4092,
-     "endMs": 4410
-    },
-    {
-     "text": "its",
-     "startMs": 4410,
-     "endMs": 4638
-    },
-    {
-     "text": "promise",
-     "startMs": 4638,
-     "endMs": 5047
-    },
-    {
-     "text": "on",
-     "startMs": 5047,
-     "endMs": 5229
-    },
-    {
-     "text": "autonomous",
-     "startMs": 5229,
-     "endMs": 5775
-    },
-    {
-     "text": "weapons.",
-     "startMs": 5775,
-     "endMs": 6185
-    }
-   ],
-   "durationMs": 6445
-  },
-  {
-   "type": "doc",
-   "narration": "Google won't comment. His fix?",
-   "emphasis": [
-    "fix"
-   ],
-   "props": {
-    "shots": [
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/dm-sign.mp4",
-      "text": "NO COMMENT"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/pal-mid.mp4",
-      "on": "fix"
-     }
-    ]
-   },
-   "voiced": "kokoro|af_heart|1.05|+0Hz|Google won't comment. His fix?",
-   "audio": "videos/neel-nanda-ai-chernobyl/scene-07.mp3",
-   "words": [
-    {
-     "text": "Google",
-     "startMs": 72,
-     "endMs": 378
-    },
-    {
-     "text": "won't",
-     "startMs": 378,
-     "endMs": 646
-    },
-    {
-     "text": "comment.",
-     "startMs": 646,
-     "endMs": 989
-    },
-    {
-     "text": "His",
-     "startMs": 1180,
-     "endMs": 1371
-    },
-    {
-     "text": "fix?",
-     "startMs": 1371,
-     "endMs": 1562
-    }
-   ],
-   "durationMs": 1822
-  },
-  {
-   "type": "doc",
-   "bite": "videos/neel-nanda-ai-chernobyl/media/bite-sandwich.mp4",
-   "emphasis": [],
-   "props": {
-    "shots": [
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/bite-sandwich.mp4",
-      "who": "Neel Nanda",
-      "role": "ex-Google DeepMind researcher"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/grid-watch.mp4",
-      "on": "sandwich",
-      "text": "AS MUCH AS A SANDWICH"
-     }
-    ]
-   },
-   "audio": "videos/neel-nanda-ai-chernobyl/media/bite-sandwich.mp4",
-   "words": [
-    {
-     "text": "I",
-     "startMs": 0,
-     "endMs": 60
-    },
-    {
-     "text": "think",
-     "startMs": 60,
-     "endMs": 240
-    },
-    {
-     "text": "that",
-     "startMs": 240,
-     "endMs": 380
-    },
-    {
-     "text": "the",
-     "startMs": 380,
-     "endMs": 460
-    },
-    {
-     "text": "US",
-     "startMs": 460,
-     "endMs": 680
-    },
-    {
-     "text": "government",
-     "startMs": 680,
-     "endMs": 1000
-    },
-    {
-     "text": "having",
-     "startMs": 1000,
-     "endMs": 1580
-    },
-    {
-     "text": "at",
-     "startMs": 1580,
-     "endMs": 2480
-    },
-    {
-     "text": "least",
-     "startMs": 2480,
-     "endMs": 2660
-    },
-    {
-     "text": "as",
-     "startMs": 2660,
-     "endMs": 2820
-    },
-    {
-     "text": "much",
-     "startMs": 2820,
-     "endMs": 2960
-    },
-    {
-     "text": "regulation",
-     "startMs": 2960,
-     "endMs": 3380
-    },
-    {
-     "text": "on",
-     "startMs": 3380,
-     "endMs": 3620
-    },
-    {
-     "text": "the",
-     "startMs": 3620,
-     "endMs": 3700
-    },
-    {
-     "text": "AI",
-     "startMs": 3700,
-     "endMs": 3880
-    },
-    {
-     "text": "industry",
-     "startMs": 3880,
-     "endMs": 4120
-    },
-    {
-     "text": "as",
-     "startMs": 4120,
-     "endMs": 4340
-    },
-    {
-     "text": "we",
-     "startMs": 4340,
-     "endMs": 4420
-    },
-    {
-     "text": "have",
-     "startMs": 4420,
-     "endMs": 4580
-    },
-    {
-     "text": "on",
-     "startMs": 4580,
-     "endMs": 4680
-    },
-    {
-     "text": "a",
-     "startMs": 4680,
-     "endMs": 4740
-    },
-    {
-     "text": "sandwich",
-     "startMs": 4740,
-     "endMs": 5040
-    },
-    {
-     "text": "would",
-     "startMs": 5040,
-     "endMs": 5320
-    },
-    {
-     "text": "be",
-     "startMs": 5320,
-     "endMs": 5440
-    },
-    {
-     "text": "good.",
-     "startMs": 5440,
-     "endMs": 5660
-    }
-   ],
-   "durationMs": 6131,
-   "narration": "I think that the US government having at least as much regulation on the AI industry as we have on a sandwich would be good."
-  },
-  {
-   "type": "doc",
-   "narration": "Would you wait for safer AI? Comment yes or no, like and subscribe, because this week",
-   "emphasis": [
-    "wait",
-    "yes",
-    "no",
-    "subscribe"
-   ],
-   "props": {
-    "shots": [
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/pal-hands.mp4",
-      "text": "WOULD YOU WAIT?",
-      "sub": "comment yes or no"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/pal-open.mp4",
-      "on": "like",
-      "text": "LIKE + SUBSCRIBE"
-     },
-     {
-      "kind": "video",
-      "src": "videos/neel-nanda-ai-chernobyl/media/pal-close.mp4",
-      "on": "because"
-     }
-    ]
-   },
-   "tail_ms": 40,
-   "voiced": "kokoro|af_heart|1.05|+0Hz|Would you wait for safer AI? Comment yes or no, like and subscribe, because this week",
-   "audio": "videos/neel-nanda-ai-chernobyl/scene-09.mp3",
-   "words": [
-    {
-     "text": "Would",
-     "startMs": 53,
-     "endMs": 374
-    },
-    {
-     "text": "you",
-     "startMs": 374,
-     "endMs": 603
-    },
-    {
-     "text": "wait",
-     "startMs": 603,
-     "endMs": 878
-    },
-    {
-     "text": "for",
-     "startMs": 878,
-     "endMs": 1107
-    },
-    {
-     "text": "safer",
-     "startMs": 1107,
-     "endMs": 1428
-    },
-    {
-     "text": "AI?",
-     "startMs": 1428,
-     "endMs": 1611
-    },
-    {
-     "text": "Comment",
-     "startMs": 1841,
-     "endMs": 2253
-    },
-    {
-     "text": "yes",
-     "startMs": 2253,
-     "endMs": 2482
-    },
-    {
-     "text": "or",
-     "startMs": 2482,
-     "endMs": 2666
-    },
-    {
-     "text": "no,",
-     "startMs": 2666,
-     "endMs": 2849
-    },
-    {
-     "text": "like",
-     "startMs": 2986,
-     "endMs": 3261
-    },
-    {
-     "text": "and",
-     "startMs": 3261,
-     "endMs": 3490
-    },
-    {
-     "text": "subscribe,",
-     "startMs": 3490,
-     "endMs": 3995
-    },
-    {
-     "text": "because",
-     "startMs": 4132,
-     "endMs": 4545
-    },
-    {
-     "text": "this",
-     "startMs": 4545,
-     "endMs": 4819
-    },
-    {
-     "text": "week",
-     "startMs": 4819,
-     "endMs": 5094
-    }
-   ],
-   "durationMs": 5134
-  }
- ]
+  "scheduled_for": "2026-12-20T15:00:00-05:00"
 }
