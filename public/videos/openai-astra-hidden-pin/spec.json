@@ -1,0 +1,745 @@
+{
+  "slug": "openai-astra-hidden-pin",
+  "title": "OpenAI's new AI guessed phone PINs it never saw",
+  "theme": "crimson",
+  "kind": "news",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "OpenAI's new AI, GPT-6.3 Astra, guessed phone PINs from videos where the screen was hidden.\nIn a small test by the startup Intelligence, the clips showed only the back of the phone and a hand typing a four-digit code, and Astra had the right PIN in its top ten guesses in 4 of 5 videos. It also rebuilt four shredded documents from a single photo.\nWould you still film yourself unlocking your phone?\n\n#openai #gpt63astra #chatgpt #privacy #technews #shorts",
+  "source": {
+    "title": "GPT-6.3 Astra Accurately Guesses PIN Codes from Videos with Hidden Smartphone Screens",
+    "link": "https://forklog.com/en/gpt-6-3-astra-accurately-guesses-pin-codes-from-videos-with-hidden-smartphone-screens/"
+  },
+  "thumbnail": {
+    "text": "IT GUESSED YOUR PIN",
+    "highlight": [
+      "PIN"
+    ],
+    "art": "hook"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "OpenAI's new AI guessed phone PINs it never saw.",
+      "emphasis": [
+        "PINs"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|OpenAI's new AI guessed phone PINs it never saw.",
+      "audio": "videos/openai-astra-hidden-pin/scene-01.mp3",
+      "words": [
+        {
+          "text": "OpenAI's",
+          "startMs": 32,
+          "endMs": 569
+        },
+        {
+          "text": "new",
+          "startMs": 569,
+          "endMs": 838
+        },
+        {
+          "text": "AI",
+          "startMs": 838,
+          "endMs": 1053
+        },
+        {
+          "text": "guessed",
+          "startMs": 1053,
+          "endMs": 1537
+        },
+        {
+          "text": "phone",
+          "startMs": 1537,
+          "endMs": 1913
+        },
+        {
+          "text": "PINs",
+          "startMs": 1913,
+          "endMs": 2236
+        },
+        {
+          "text": "it",
+          "startMs": 2236,
+          "endMs": 2451
+        },
+        {
+          "text": "never",
+          "startMs": 2451,
+          "endMs": 2827
+        },
+        {
+          "text": "saw.",
+          "startMs": 2827,
+          "endMs": 3096
+        }
+      ],
+      "durationMs": 3356
+    },
+    {
+      "type": "art",
+      "narration": "The videos showed only the phone's back and a hand.",
+      "emphasis": [
+        "back"
+      ],
+      "props": {
+        "art": "webcam"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The videos showed only the phone's back and a hand.",
+      "audio": "videos/openai-astra-hidden-pin/scene-02.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 198
+        },
+        {
+          "text": "videos",
+          "startMs": 198,
+          "endMs": 472
+        },
+        {
+          "text": "showed",
+          "startMs": 472,
+          "endMs": 746
+        },
+        {
+          "text": "only",
+          "startMs": 746,
+          "endMs": 952
+        },
+        {
+          "text": "the",
+          "startMs": 952,
+          "endMs": 1123
+        },
+        {
+          "text": "phone's",
+          "startMs": 1123,
+          "endMs": 1431
+        },
+        {
+          "text": "back",
+          "startMs": 1431,
+          "endMs": 1637
+        },
+        {
+          "text": "and",
+          "startMs": 1637,
+          "endMs": 1808
+        },
+        {
+          "text": "a",
+          "startMs": 1808,
+          "endMs": 1911
+        },
+        {
+          "text": "hand.",
+          "startMs": 1911,
+          "endMs": 2117
+        }
+      ],
+      "durationMs": 2377
+    },
+    {
+      "type": "art",
+      "narration": "Four times out of five, the right code was in its top ten guesses.",
+      "emphasis": [
+        "ten"
+      ],
+      "props": {
+        "art": "score"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Four times out of five, the right code was in its top ten guesses.",
+      "audio": "videos/openai-astra-hidden-pin/scene-03.mp3",
+      "words": [
+        {
+          "text": "Four",
+          "startMs": 99,
+          "endMs": 332
+        },
+        {
+          "text": "times",
+          "startMs": 332,
+          "endMs": 603
+        },
+        {
+          "text": "out",
+          "startMs": 603,
+          "endMs": 797
+        },
+        {
+          "text": "of",
+          "startMs": 797,
+          "endMs": 952
+        },
+        {
+          "text": "five,",
+          "startMs": 952,
+          "endMs": 1184
+        },
+        {
+          "text": "the",
+          "startMs": 1300,
+          "endMs": 1494
+        },
+        {
+          "text": "right",
+          "startMs": 1494,
+          "endMs": 1765
+        },
+        {
+          "text": "code",
+          "startMs": 1765,
+          "endMs": 1998
+        },
+        {
+          "text": "was",
+          "startMs": 1998,
+          "endMs": 2192
+        },
+        {
+          "text": "in",
+          "startMs": 2192,
+          "endMs": 2347
+        },
+        {
+          "text": "its",
+          "startMs": 2347,
+          "endMs": 2540
+        },
+        {
+          "text": "top",
+          "startMs": 2540,
+          "endMs": 2734
+        },
+        {
+          "text": "ten",
+          "startMs": 2734,
+          "endMs": 2928
+        },
+        {
+          "text": "guesses.",
+          "startMs": 2928,
+          "endMs": 3277
+        }
+      ],
+      "durationMs": 3537
+    },
+    {
+      "type": "art",
+      "narration": "So how do you read a hidden screen?",
+      "emphasis": [
+        "hidden"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So how do you read a hidden screen?",
+      "audio": "videos/openai-astra-hidden-pin/scene-04.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 50,
+          "endMs": 170
+        },
+        {
+          "text": "how",
+          "startMs": 170,
+          "endMs": 321
+        },
+        {
+          "text": "do",
+          "startMs": 321,
+          "endMs": 441
+        },
+        {
+          "text": "you",
+          "startMs": 441,
+          "endMs": 591
+        },
+        {
+          "text": "read",
+          "startMs": 591,
+          "endMs": 772
+        },
+        {
+          "text": "a",
+          "startMs": 772,
+          "endMs": 862
+        },
+        {
+          "text": "hidden",
+          "startMs": 862,
+          "endMs": 1103
+        },
+        {
+          "text": "screen?",
+          "startMs": 1103,
+          "endMs": 1343
+        }
+      ],
+      "durationMs": 1603
+    },
+    {
+      "type": "art",
+      "narration": "Watch the hand instead.",
+      "emphasis": [
+        "hand"
+      ],
+      "props": {
+        "art": "hand"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Watch the hand instead.",
+      "audio": "videos/openai-astra-hidden-pin/scene-05.mp3",
+      "words": [
+        {
+          "text": "Watch",
+          "startMs": 44,
+          "endMs": 282
+        },
+        {
+          "text": "the",
+          "startMs": 282,
+          "endMs": 453
+        },
+        {
+          "text": "hand",
+          "startMs": 453,
+          "endMs": 657
+        },
+        {
+          "text": "instead.",
+          "startMs": 657,
+          "endMs": 963
+        }
+      ],
+      "durationMs": 1223
+    },
+    {
+      "type": "art",
+      "narration": "Each digit sits somewhere else, so every code moves your hand differently.",
+      "emphasis": [
+        "differently"
+      ],
+      "props": {
+        "art": "paths"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Each digit sits somewhere else, so every code moves your hand differently.",
+      "audio": "videos/openai-astra-hidden-pin/scene-06.mp3",
+      "words": [
+        {
+          "text": "Each",
+          "startMs": 42,
+          "endMs": 282
+        },
+        {
+          "text": "digit",
+          "startMs": 282,
+          "endMs": 562
+        },
+        {
+          "text": "sits",
+          "startMs": 562,
+          "endMs": 802
+        },
+        {
+          "text": "somewhere",
+          "startMs": 802,
+          "endMs": 1242
+        },
+        {
+          "text": "else,",
+          "startMs": 1242,
+          "endMs": 1482
+        },
+        {
+          "text": "so",
+          "startMs": 1602,
+          "endMs": 1762
+        },
+        {
+          "text": "every",
+          "startMs": 1762,
+          "endMs": 2042
+        },
+        {
+          "text": "code",
+          "startMs": 2042,
+          "endMs": 2283
+        },
+        {
+          "text": "moves",
+          "startMs": 2283,
+          "endMs": 2563
+        },
+        {
+          "text": "your",
+          "startMs": 2563,
+          "endMs": 2803
+        },
+        {
+          "text": "hand",
+          "startMs": 2803,
+          "endMs": 3043
+        },
+        {
+          "text": "differently.",
+          "startMs": 3043,
+          "endMs": 3563
+        }
+      ],
+      "durationMs": 3823
+    },
+    {
+      "type": "art",
+      "narration": "The model, GPT six point three Astra, tracks motion frame by frame.",
+      "emphasis": [
+        "frame"
+      ],
+      "props": {
+        "art": "frames"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The model, GPT six point three Astra, tracks motion frame by frame.",
+      "audio": "videos/openai-astra-hidden-pin/scene-07.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 275
+        },
+        {
+          "text": "model,",
+          "startMs": 275,
+          "endMs": 624
+        },
+        {
+          "text": "GPT",
+          "startMs": 773,
+          "endMs": 1022
+        },
+        {
+          "text": "six",
+          "startMs": 1022,
+          "endMs": 1271
+        },
+        {
+          "text": "point",
+          "startMs": 1271,
+          "endMs": 1619
+        },
+        {
+          "text": "three",
+          "startMs": 1619,
+          "endMs": 1968
+        },
+        {
+          "text": "Astra,",
+          "startMs": 1968,
+          "endMs": 2316
+        },
+        {
+          "text": "tracks",
+          "startMs": 2466,
+          "endMs": 2864
+        },
+        {
+          "text": "motion",
+          "startMs": 2864,
+          "endMs": 3262
+        },
+        {
+          "text": "frame",
+          "startMs": 3262,
+          "endMs": 3610
+        },
+        {
+          "text": "by",
+          "startMs": 3610,
+          "endMs": 3810
+        },
+        {
+          "text": "frame.",
+          "startMs": 3810,
+          "endMs": 4158
+        }
+      ],
+      "durationMs": 4418
+    },
+    {
+      "type": "art",
+      "narration": "It even rebuilt four shredded documents from a single photo.",
+      "emphasis": [
+        "shredded"
+      ],
+      "props": {
+        "art": "shred"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It even rebuilt four shredded documents from a single photo.",
+      "audio": "videos/openai-astra-hidden-pin/scene-08.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 45,
+          "endMs": 213
+        },
+        {
+          "text": "even",
+          "startMs": 213,
+          "endMs": 464
+        },
+        {
+          "text": "rebuilt",
+          "startMs": 464,
+          "endMs": 841
+        },
+        {
+          "text": "four",
+          "startMs": 841,
+          "endMs": 1092
+        },
+        {
+          "text": "shredded",
+          "startMs": 1092,
+          "endMs": 1510
+        },
+        {
+          "text": "documents",
+          "startMs": 1510,
+          "endMs": 1971
+        },
+        {
+          "text": "from",
+          "startMs": 1971,
+          "endMs": 2222
+        },
+        {
+          "text": "a",
+          "startMs": 2222,
+          "endMs": 2348
+        },
+        {
+          "text": "single",
+          "startMs": 2348,
+          "endMs": 2683
+        },
+        {
+          "text": "photo.",
+          "startMs": 2683,
+          "endMs": 2976
+        }
+      ],
+      "durationMs": 3236
+    },
+    {
+      "type": "art",
+      "narration": "It was a tiny test, just five clips, all with sound.",
+      "emphasis": [
+        "five"
+      ],
+      "props": {
+        "art": "sound"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It was a tiny test, just five clips, all with sound.",
+      "audio": "videos/openai-astra-hidden-pin/scene-09.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 42,
+          "endMs": 193
+        },
+        {
+          "text": "was",
+          "startMs": 193,
+          "endMs": 382
+        },
+        {
+          "text": "a",
+          "startMs": 382,
+          "endMs": 495
+        },
+        {
+          "text": "tiny",
+          "startMs": 495,
+          "endMs": 721
+        },
+        {
+          "text": "test,",
+          "startMs": 721,
+          "endMs": 948
+        },
+        {
+          "text": "just",
+          "startMs": 1061,
+          "endMs": 1287
+        },
+        {
+          "text": "five",
+          "startMs": 1287,
+          "endMs": 1514
+        },
+        {
+          "text": "clips,",
+          "startMs": 1514,
+          "endMs": 1778
+        },
+        {
+          "text": "all",
+          "startMs": 1891,
+          "endMs": 2080
+        },
+        {
+          "text": "with",
+          "startMs": 2080,
+          "endMs": 2306
+        },
+        {
+          "text": "sound.",
+          "startMs": 2306,
+          "endMs": 2570
+        }
+      ],
+      "durationMs": 2830
+    },
+    {
+      "type": "art",
+      "narration": "So hiding your screen isn't enough. Pause the camera before you unlock.",
+      "emphasis": [
+        "Pause"
+      ],
+      "props": {
+        "art": "pause"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So hiding your screen isn't enough. Pause the camera before you unlock.",
+      "audio": "videos/openai-astra-hidden-pin/scene-10.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 42,
+          "endMs": 201
+        },
+        {
+          "text": "hiding",
+          "startMs": 201,
+          "endMs": 518
+        },
+        {
+          "text": "your",
+          "startMs": 518,
+          "endMs": 756
+        },
+        {
+          "text": "screen",
+          "startMs": 756,
+          "endMs": 1074
+        },
+        {
+          "text": "isn't",
+          "startMs": 1074,
+          "endMs": 1351
+        },
+        {
+          "text": "enough.",
+          "startMs": 1351,
+          "endMs": 1668
+        },
+        {
+          "text": "Pause",
+          "startMs": 1867,
+          "endMs": 2144
+        },
+        {
+          "text": "the",
+          "startMs": 2144,
+          "endMs": 2343
+        },
+        {
+          "text": "camera",
+          "startMs": 2343,
+          "endMs": 2660
+        },
+        {
+          "text": "before",
+          "startMs": 2660,
+          "endMs": 2977
+        },
+        {
+          "text": "you",
+          "startMs": 2977,
+          "endMs": 3176
+        },
+        {
+          "text": "unlock.",
+          "startMs": 3176,
+          "endMs": 3493
+        }
+      ],
+      "durationMs": 3753
+    },
+    {
+      "type": "art",
+      "narration": "Send this to the friend who films everything, because",
+      "emphasis": [
+        "everything"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to the friend who films everything, because",
+      "audio": "videos/openai-astra-hidden-pin/scene-11.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 34,
+          "endMs": 273
+        },
+        {
+          "text": "this",
+          "startMs": 273,
+          "endMs": 512
+        },
+        {
+          "text": "to",
+          "startMs": 512,
+          "endMs": 671
+        },
+        {
+          "text": "the",
+          "startMs": 671,
+          "endMs": 870
+        },
+        {
+          "text": "friend",
+          "startMs": 870,
+          "endMs": 1189
+        },
+        {
+          "text": "who",
+          "startMs": 1189,
+          "endMs": 1388
+        },
+        {
+          "text": "films",
+          "startMs": 1388,
+          "endMs": 1667
+        },
+        {
+          "text": "everything,",
+          "startMs": 1667,
+          "endMs": 2145
+        },
+        {
+          "text": "because",
+          "startMs": 2264,
+          "endMs": 2623
+        }
+      ],
+      "durationMs": 2663
+    }
+  ]
+}
