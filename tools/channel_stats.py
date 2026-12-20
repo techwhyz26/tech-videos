@@ -4,7 +4,9 @@
     python tools/channel_stats.py --boost   also switch to config schedule.boosted_times once any video
                                             has reached schedule.boost_at_views views (used by the workflow)
 
-Instagram per-video views need the instagram_business_manage_insights permission on INSTAGRAM_TOKEN, and
+Instagram per-video views need an insights permission (instagram_manage_insights for a Facebook-style token,
+instagram_business_manage_insights for an Instagram-login token). They are read with INSTAGRAM_INSIGHTS_TOKEN
+when that is set (a separate read-only token, so the posting token never has to change), else INSTAGRAM_TOKEN;
 YouTube retention needs the yt-analytics.readonly scope on YOUTUBE_REFRESH_TOKEN. Without them the
 script prints what it can and says what is missing.
 """
@@ -12,6 +14,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -25,6 +28,20 @@ from pipeline import instagram as ig, youtube as yt  # noqa: E402
 YT = "https://www.googleapis.com/youtube/v3"
 
 
+def _insights(media_id: str) -> dict:
+    metric = "views,reach,saved,shares,total_interactions,ig_reels_avg_watch_time"
+    tok = os.environ.get("INSTAGRAM_INSIGHTS_TOKEN", "").strip().lstrip("\ufeff")
+    if not tok:
+        return ig._call("GET", f"{media_id}/insights", metric=metric)
+    host = "graph.instagram.com" if tok.startswith("IG") else "graph.facebook.com"
+    r = httpx.get(f"https://{host}/{ig.VERSION}/{media_id}/insights",
+                  params={"metric": metric, "access_token": tok}, timeout=60)
+    body = r.json()
+    if r.status_code >= 400 or "error" in body:
+        raise ig.InstagramError(f"insights: {body.get('error', {}).get('message', r.text[:160])}")
+    return body
+
+
 def instagram_stats() -> dict:
     out = {"videos": []}
     uid = ig._user_id()
@@ -34,8 +51,7 @@ def instagram_stats() -> dict:
         row = {"when": m["timestamp"], "likes": m.get("like_count"), "comments": m.get("comments_count"),
                "caption": (m.get("caption") or "").split("\n")[0][:80], "link": m.get("permalink")}
         try:
-            ins = ig._call("GET", f"{m['id']}/insights",
-                           metric="views,reach,saved,shares,total_interactions,ig_reels_avg_watch_time")
+            ins = _insights(m["id"])
             row.update({d["name"]: d["values"][0]["value"] for d in ins.get("data", [])})
         except Exception as err:  # permission missing
             out["insights_missing"] = str(err)[:160]
