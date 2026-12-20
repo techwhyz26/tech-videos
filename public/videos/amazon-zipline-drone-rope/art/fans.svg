@@ -1,0 +1,37 @@
+<defs>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a56"/><stop offset="1" stop-color="#1e1e25"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f8"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#050507"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e5da"/></linearGradient>
+</defs><defs>
+<linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#e3e7ef"/><stop offset="1" stop-color="#a9b1c2"/></linearGradient>
+<linearGradient id="hulld" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9cfdb"/><stop offset="1" stop-color="#7e8798"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98350"/><stop offset="1" stop-color="#6e4422"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1e6d2"/><stop offset="1" stop-color="#c9b89a"/></linearGradient>
+<linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c25a46"/><stop offset="1" stop-color="#7a2f24"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfe6ff"/><stop offset="1" stop-color="#3a7bb8"/></linearGradient>
+<linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fbf6a"/><stop offset="1" stop-color="#23703a"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0b07a"/><stop offset="1" stop-color="#a8733e"/></linearGradient>
+<linearGradient id="tower" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a4a66"/><stop offset="1" stop-color="#1c2538"/></linearGradient>
+<linearGradient id="store" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8ecf2"/><stop offset="1" stop-color="#a7afbd"/></linearGradient>
+</defs>
+<path d="M170 470 H40" class="nf sw" stroke-width="8" stroke-linecap="round" stroke-dasharray="40 50" opacity="0.5"><animate attributeName="stroke-dashoffset" from="0" to="-90" dur="0.4s" repeatCount="indefinite"/></path><path d="M170 530 H60" class="nf sw" stroke-width="8" stroke-linecap="round" stroke-dasharray="40 50" opacity="0.5"><animate attributeName="stroke-dashoffset" from="0" to="-90" dur="0.4s" repeatCount="indefinite"/></path><path d="M830 470 H960" class="nf sw" stroke-width="8" stroke-linecap="round" stroke-dasharray="40 50" opacity="0.5"><animate attributeName="stroke-dashoffset" from="0" to="90" dur="0.4s" repeatCount="indefinite"/></path><path d="M830 530 H940" class="nf sw" stroke-width="8" stroke-linecap="round" stroke-dasharray="40 50" opacity="0.5"><animate attributeName="stroke-dashoffset" from="0" to="90" dur="0.4s" repeatCount="indefinite"/></path>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;46 0;-46 0;0 0" dur="2.6s" repeatCount="indefinite"/>
+  <line x1="500" y1="-10" x2="500" y2="250" stroke="#e9edf3" stroke-width="8"/>
+  <g transform="translate(500 490)"><g><animateTransform attributeName="transform" type="rotate" values="0;-6;6;0" dur="2.6s" repeatCount="indefinite"/>
+    <g transform="scale(2.4)">
+<line x1="-80" y1="10" x2="-100" y2="10" stroke="#a9b1c2" stroke-width="12"/>
+<line x1="80" y1="10" x2="100" y2="10" stroke="#a9b1c2" stroke-width="12"/>
+<circle cx="-100" cy="10" r="38" fill="#1d222c" stroke="#d6dbe4" stroke-width="8"/><g transform="translate(-100 10)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.22s" repeatCount="indefinite"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(0)"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(90)"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(180)"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(270)"/></g><circle r="8" fill="#d6dbe4"/></g><circle cx="100" cy="10" r="38" fill="#1d222c" stroke="#d6dbe4" stroke-width="8"/><g transform="translate(100 10)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.22s" repeatCount="indefinite"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(0)"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(90)"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(180)"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(270)"/></g><circle r="8" fill="#d6dbe4"/></g>
+<clipPath id="drf"><path d="M0 -90 C60 -90 80 -40 80 10 C80 60 50 95 0 95 C-50 95 -80 60 -80 10 C-80 -40 -60 -90 0 -90 z"/></clipPath>
+<path d="M0 -90 C60 -90 80 -40 80 10 C80 60 50 95 0 95 C-50 95 -80 60 -80 10 C-80 -40 -60 -90 0 -90 z" fill="url(#hull)" stroke="#8a93a5" stroke-width="3"/>
+<g clip-path="url(#drf)"><rect x="-90" y="-8" width="180" height="20" class="fa"/>
+  <path d="M-60 52 Q0 70 60 52 L60 120 L-60 120 z" fill="#3a4150"/><rect x="-34" y="58" width="68" height="26" rx="4" fill="url(#card)"/></g>
+<path d="M-40 -70 Q-55 -40 -55 -10" class="nf" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+<circle cx="0" cy="-42" r="13" fill="#0b1220"/><circle cx="-4" cy="-46" r="4" fill="#fff" opacity="0.8"/>
+<circle cx="0" cy="-98" r="9" fill="none" stroke="#d6dbe4" stroke-width="5"/>
+</g></g></g>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.35s" fill="freeze"/><text x="500" y="900" font-size="92" text-anchor="middle" class="display fa">STEERS ITSELF</text></g>

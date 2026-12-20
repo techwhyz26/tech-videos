@@ -1,0 +1,72 @@
+<defs>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a56"/><stop offset="1" stop-color="#1e1e25"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f8"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#050507"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e5da"/></linearGradient>
+</defs><defs>
+<linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#e3e7ef"/><stop offset="1" stop-color="#a9b1c2"/></linearGradient>
+<linearGradient id="hulld" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9cfdb"/><stop offset="1" stop-color="#7e8798"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98350"/><stop offset="1" stop-color="#6e4422"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1e6d2"/><stop offset="1" stop-color="#c9b89a"/></linearGradient>
+<linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c25a46"/><stop offset="1" stop-color="#7a2f24"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfe6ff"/><stop offset="1" stop-color="#3a7bb8"/></linearGradient>
+<linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fbf6a"/><stop offset="1" stop-color="#23703a"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0b07a"/><stop offset="1" stop-color="#a8733e"/></linearGradient>
+<linearGradient id="tower" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a4a66"/><stop offset="1" stop-color="#1c2538"/></linearGradient>
+<linearGradient id="store" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8ecf2"/><stop offset="1" stop-color="#a7afbd"/></linearGradient>
+</defs><g opacity="0.16"><animateTransform attributeName="transform" type="translate" values="0 0;60 0;0 0" dur="14s" repeatCount="indefinite"/><g transform="translate(150 330) scale(1.0)"><ellipse cx="0" cy="0" rx="110" ry="40" fill="#fff"/><ellipse cx="-40" cy="-28" rx="60" ry="44" fill="#fff"/><ellipse cx="40" cy="-34" rx="70" ry="52" fill="#fff"/></g></g><g opacity="0.16"><animateTransform attributeName="transform" type="translate" values="0 0;-50 0;0 0" dur="12s" repeatCount="indefinite"/><g transform="translate(850 560) scale(0.8)"><ellipse cx="0" cy="0" rx="110" ry="40" fill="#fff"/><ellipse cx="-40" cy="-28" rx="60" ry="44" fill="#fff"/><ellipse cx="40" cy="-34" rx="70" ry="52" fill="#fff"/></g></g>
+<text x="500" y="112" font-size="92" text-anchor="middle" class="display fw">AMAZON DRONES</text>
+<text x="500" y="214" font-size="100" text-anchor="middle" class="display fa">NEVER LAND</text>
+<rect x="0" y="950" width="1000" height="50" fill="url(#grass)"/>
+<g transform="translate(230 955) scale(0.58)"><ellipse cx="0" cy="4" rx="240" ry="18" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<rect x="130" y="-360" width="44" height="90" fill="#8c3b2e"/>
+<rect x="-200" y="-230" width="400" height="230" fill="url(#wall)"/>
+<polygon points="-245,-222 0,-385 245,-222" fill="url(#roof)"/>
+<rect x="-245" y="-232" width="490" height="16" rx="6" fill="#5e2219"/>
+<rect x="-170" y="-170" width="80" height="70" rx="6" fill="url(#glass)" stroke="#fff" stroke-width="6"/><line x1="-130" y1="-170" x2="-130" y2="-100" stroke="#fff" stroke-width="5"/><rect x="90" y="-170" width="80" height="70" rx="6" fill="url(#glass)" stroke="#fff" stroke-width="6"/><line x1="130" y1="-170" x2="130" y2="-100" stroke="#fff" stroke-width="5"/>
+<rect x="-42" y="-140" width="84" height="140" rx="6" fill="#6b3f22"/>
+<circle cx="24" cy="-70" r="7" fill="#e8b84a"/>
+<rect x="-70" y="-14" width="140" height="14" fill="#9a8f80"/>
+</g>
+<g transform="translate(640 952) scale(0.42)"><ellipse cx="0" cy="4" rx="170" ry="16" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<rect x="-12" y="-150" width="24" height="150" fill="#4a3018"/>
+<path d="M-90 0 L0 -40 L90 0" class="nf" stroke="#4a3018" stroke-width="14" stroke-linecap="round"/>
+<ellipse cx="0" cy="-138" rx="170" ry="50" fill="#5e3a1c"/>
+<ellipse cx="0" cy="-150" rx="170" ry="50" fill="url(#wood)"/>
+<ellipse cx="-40" cy="-162" rx="90" ry="18" fill="#fff" opacity="0.12"/>
+<ellipse cx="0" cy="-152" rx="30" ry="9" class="nf sa" stroke-width="6" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="1.2s" begin="0.0s" repeatCount="indefinite"/></ellipse><ellipse cx="0" cy="-152" rx="70" ry="21" class="nf sa" stroke-width="6" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></ellipse><ellipse cx="0" cy="-152" rx="110" ry="33" class="nf sa" stroke-width="6" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></ellipse></g>
+<line x1="560" y1="430" x2="560" y2="640" stroke="#e9edf3" stroke-width="5">
+  <animate attributeName="y2" values="640;658;640" dur="3s" repeatCount="indefinite"/></line>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 18;0 0" dur="3s" repeatCount="indefinite"/><g transform="translate(560 700) scale(0.6)">
+<line x1="-80" y1="10" x2="-100" y2="10" stroke="#a9b1c2" stroke-width="12"/>
+<line x1="80" y1="10" x2="100" y2="10" stroke="#a9b1c2" stroke-width="12"/>
+<circle cx="-100" cy="10" r="38" fill="#1d222c" stroke="#d6dbe4" stroke-width="8"/><g transform="translate(-100 10)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.22s" repeatCount="indefinite"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(0)"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(90)"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(180)"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(270)"/></g><circle r="8" fill="#d6dbe4"/></g><circle cx="100" cy="10" r="38" fill="#1d222c" stroke="#d6dbe4" stroke-width="8"/><g transform="translate(100 10)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.22s" repeatCount="indefinite"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(0)"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(90)"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(180)"/><path d="M0 0 L32 -8 L32 8 z" fill="#8a93a5" transform="rotate(270)"/></g><circle r="8" fill="#d6dbe4"/></g>
+<clipPath id="drh"><path d="M0 -90 C60 -90 80 -40 80 10 C80 60 50 95 0 95 C-50 95 -80 60 -80 10 C-80 -40 -60 -90 0 -90 z"/></clipPath>
+<path d="M0 -90 C60 -90 80 -40 80 10 C80 60 50 95 0 95 C-50 95 -80 60 -80 10 C-80 -40 -60 -90 0 -90 z" fill="url(#hull)" stroke="#8a93a5" stroke-width="3"/>
+<g clip-path="url(#drh)"><rect x="-90" y="-8" width="180" height="20" class="fa"/>
+  <path d="M-60 52 Q0 70 60 52 L60 120 L-60 120 z" fill="#3a4150"/><rect x="-34" y="58" width="68" height="26" rx="4" fill="url(#card)"/></g>
+<path d="M-40 -70 Q-55 -40 -55 -10" class="nf" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+<circle cx="0" cy="-42" r="13" fill="#0b1220"/><circle cx="-4" cy="-46" r="4" fill="#fff" opacity="0.8"/>
+<circle cx="0" cy="-98" r="9" fill="none" stroke="#d6dbe4" stroke-width="5"/>
+</g></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" begin="0s" dur="3s" repeatCount="indefinite"/><g transform="translate(560 410) scale(0.85)">
+<polygon points="-40,-52 60,-52 175,-150 95,-150" fill="url(#hulld)"/>
+<rect x="-70" y="-162" width="420" height="20" rx="10" fill="#b3bac8"/>
+<line x1="-40" y1="-182" x2="-40" y2="-156" stroke="#7e8798" stroke-width="9"/><ellipse cx="-40" cy="-182" rx="80" ry="12.8" fill="#fff" opacity="0.22"/><g transform="translate(-40 -182)"><g><animateTransform attributeName="transform" type="scale" values="1 1;0.05 1;-1 1;0.05 1;1 1" dur="0.14s" repeatCount="indefinite"/><rect x="-80" y="-4" width="160" height="8" rx="4" fill="#2a2f3a"/></g></g><circle cx="-40" cy="-182" r="7" fill="#2a2f3a"/><line x1="300" y1="-182" x2="300" y2="-156" stroke="#7e8798" stroke-width="9"/><ellipse cx="300" cy="-182" rx="80" ry="12.8" fill="#fff" opacity="0.22"/><g transform="translate(300 -182)"><g><animateTransform attributeName="transform" type="scale" values="1 1;0.05 1;-1 1;0.05 1;1 1" dur="0.14s" repeatCount="indefinite"/><rect x="-80" y="-4" width="160" height="8" rx="4" fill="#2a2f3a"/></g></g><circle cx="300" cy="-182" r="7" fill="#2a2f3a"/>
+<path d="M-260 -5 C-260 -60 -190 -82 -100 -82 L150 -72 C215 -68 262 -45 300 -24 L300 8 C240 30 150 42 -100 42 C-205 42 -260 30 -260 -5 z" fill="url(#hull)" stroke="#8a93a5" stroke-width="3"/>
+<path d="M-250 4 C-180 18 100 22 300 -6" class="nf sa" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="-222" cy="-22" rx="22" ry="14" fill="#0b1220"/><circle cx="-228" cy="-27" r="5" fill="#fff" opacity="0.7"/>
+<polygon points="250,-40 292,-140 326,-140 312,-26" fill="url(#hull)" stroke="#8a93a5" stroke-width="3"/>
+<g transform="translate(326 -8)"><ellipse rx="9" ry="62" fill="#fff" opacity="0.22"/>
+  <g><animateTransform attributeName="transform" type="scale" values="1 1;1 0.05;1 -1;1 0.05;1 1" dur="0.12s" repeatCount="indefinite"/>
+  <rect x="-4" y="-62" width="8" height="124" rx="4" fill="#2a2f3a"/></g></g>
+<rect x="-34" y="30" width="68" height="16" rx="6" fill="#4a5160"/>
+<polygon points="-60,8 40,8 -95,118 -195,118" fill="url(#hull)" stroke="#8a93a5" stroke-width="3"/>
+<rect x="-370" y="106" width="450" height="24" rx="12" fill="url(#hulld)"/>
+<line x1="-325" y1="84" x2="-325" y2="110" stroke="#7e8798" stroke-width="9"/><ellipse cx="-325" cy="84" rx="88" ry="14.1" fill="#fff" opacity="0.22"/><g transform="translate(-325 84)"><g><animateTransform attributeName="transform" type="scale" values="1 1;0.05 1;-1 1;0.05 1;1 1" dur="0.14s" repeatCount="indefinite"/><rect x="-88" y="-4" width="176" height="8" rx="4" fill="#2a2f3a"/></g></g><circle cx="-325" cy="84" r="7" fill="#2a2f3a"/><line x1="40" y1="84" x2="40" y2="110" stroke="#7e8798" stroke-width="9"/><ellipse cx="40" cy="84" rx="88" ry="14.1" fill="#fff" opacity="0.22"/><g transform="translate(40 84)"><g><animateTransform attributeName="transform" type="scale" values="1 1;0.05 1;-1 1;0.05 1;1 1" dur="0.14s" repeatCount="indefinite"/><rect x="-88" y="-4" width="176" height="8" rx="4" fill="#2a2f3a"/></g></g><circle cx="40" cy="84" r="7" fill="#2a2f3a"/>
+<circle cx="-372" cy="118" r="6" fill="#ff5a5a"><animate attributeName="opacity" values="1;0.1;1" dur="1s" repeatCount="indefinite"/></circle>
+</g></g>
+<line x1="945" y1="430" x2="945" y2="945" class="sa" stroke-width="6" stroke-dasharray="14 10"/><line x1="923" y1="430" x2="967" y2="430" class="sa" stroke-width="6" stroke-linecap="round"/><line x1="923" y1="945" x2="967" y2="945" class="sa" stroke-width="6" stroke-linecap="round"/>
+<text x="915" y="705" font-size="54" text-anchor="end" class="display fa">300 FT</text>

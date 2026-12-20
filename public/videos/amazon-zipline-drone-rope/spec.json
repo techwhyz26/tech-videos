@@ -1,0 +1,744 @@
+{
+  "slug": "amazon-zipline-drone-rope",
+  "title": "Amazon's new drones never land. A robot rides a rope down",
+  "theme": "ocean",
+  "kind": "explainer",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "Amazon's new delivery drones never land: Zipline's drone hovers about 300 feet up and lowers a robot on a rope.\nOn December 18, Amazon signed Zipline, its first outside drone delivery partner, to fly Amazon Now 30-minute orders starting in 2027. Amazon's own Prime Air MK30 drone comes down to about 13 feet and drops the box; Zipline's droid steers itself down a tether with fans onto a spot as small as a patio table.\nWould you let a robot on a rope drop off your order?\n\n#amazon #zipline #dronedelivery #drones #technews #shorts",
+  "source": {
+    "title": "Amazon signs Zipline drone delivery agreement for Amazon Now, starting in 2027 (DroneXL)",
+    "link": "https://dronexl.co/2026/12/18/amazon-zipline-drone-delivery-agreement-amazon-now-2027/"
+  },
+  "thumbnail": {
+    "text": "AMAZON'S DRONE NEVER LANDS",
+    "highlight": [
+      "NEVER"
+    ],
+    "art": "answer"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "Amazon's new delivery drones never land. They hover about three hundred feet up.",
+      "emphasis": [
+        "never",
+        "land"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Amazon's new delivery drones never land. They hover about three hundred feet up.",
+      "audio": "videos/amazon-zipline-drone-rope/scene-01.mp3",
+      "words": [
+        {
+          "text": "Amazon's",
+          "startMs": 35,
+          "endMs": 480
+        },
+        {
+          "text": "new",
+          "startMs": 480,
+          "endMs": 703
+        },
+        {
+          "text": "delivery",
+          "startMs": 703,
+          "endMs": 1148
+        },
+        {
+          "text": "drones",
+          "startMs": 1148,
+          "endMs": 1505
+        },
+        {
+          "text": "never",
+          "startMs": 1505,
+          "endMs": 1816
+        },
+        {
+          "text": "land.",
+          "startMs": 1816,
+          "endMs": 2083
+        },
+        {
+          "text": "They",
+          "startMs": 2306,
+          "endMs": 2573
+        },
+        {
+          "text": "hover",
+          "startMs": 2573,
+          "endMs": 2885
+        },
+        {
+          "text": "about",
+          "startMs": 2885,
+          "endMs": 3197
+        },
+        {
+          "text": "three",
+          "startMs": 3197,
+          "endMs": 3508
+        },
+        {
+          "text": "hundred",
+          "startMs": 3508,
+          "endMs": 3909
+        },
+        {
+          "text": "feet",
+          "startMs": 3909,
+          "endMs": 4176
+        },
+        {
+          "text": "up.",
+          "startMs": 4176,
+          "endMs": 4355
+        }
+      ],
+      "durationMs": 4615
+    },
+    {
+      "type": "art",
+      "narration": "So how does your order get down?",
+      "emphasis": [
+        "down"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So how does your order get down?",
+      "audio": "videos/amazon-zipline-drone-rope/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 34,
+          "endMs": 160
+        },
+        {
+          "text": "how",
+          "startMs": 160,
+          "endMs": 318
+        },
+        {
+          "text": "does",
+          "startMs": 318,
+          "endMs": 507
+        },
+        {
+          "text": "your",
+          "startMs": 507,
+          "endMs": 697
+        },
+        {
+          "text": "order",
+          "startMs": 697,
+          "endMs": 918
+        },
+        {
+          "text": "get",
+          "startMs": 918,
+          "endMs": 1075
+        },
+        {
+          "text": "down?",
+          "startMs": 1075,
+          "endMs": 1265
+        }
+      ],
+      "durationMs": 1525
+    },
+    {
+      "type": "art",
+      "narration": "A little robot rides down a rope with it.",
+      "emphasis": [
+        "robot",
+        "rope"
+      ],
+      "props": {
+        "art": "answer"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|A little robot rides down a rope with it.",
+      "audio": "videos/amazon-zipline-drone-rope/scene-03.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 102,
+          "endMs": 213
+        },
+        {
+          "text": "little",
+          "startMs": 213,
+          "endMs": 507
+        },
+        {
+          "text": "robot",
+          "startMs": 507,
+          "endMs": 765
+        },
+        {
+          "text": "rides",
+          "startMs": 765,
+          "endMs": 1023
+        },
+        {
+          "text": "down",
+          "startMs": 1023,
+          "endMs": 1244
+        },
+        {
+          "text": "a",
+          "startMs": 1244,
+          "endMs": 1354
+        },
+        {
+          "text": "rope",
+          "startMs": 1354,
+          "endMs": 1575
+        },
+        {
+          "text": "with",
+          "startMs": 1575,
+          "endMs": 1796
+        },
+        {
+          "text": "it.",
+          "startMs": 1796,
+          "endMs": 1944
+        }
+      ],
+      "durationMs": 2204
+    },
+    {
+      "type": "art",
+      "narration": "On Friday, Amazon signed Zipline for its thirty-minute orders.",
+      "emphasis": [
+        "Zipline"
+      ],
+      "props": {
+        "art": "deal"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|On Friday, Amazon signed Zipline for its thirty-minute orders.",
+      "audio": "videos/amazon-zipline-drone-rope/scene-04.mp3",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 40,
+          "endMs": 226
+        },
+        {
+          "text": "Friday,",
+          "startMs": 226,
+          "endMs": 598
+        },
+        {
+          "text": "Amazon",
+          "startMs": 737,
+          "endMs": 1109
+        },
+        {
+          "text": "signed",
+          "startMs": 1109,
+          "endMs": 1480
+        },
+        {
+          "text": "Zipline",
+          "startMs": 1480,
+          "endMs": 1898
+        },
+        {
+          "text": "for",
+          "startMs": 1898,
+          "endMs": 2131
+        },
+        {
+          "text": "its",
+          "startMs": 2131,
+          "endMs": 2363
+        },
+        {
+          "text": "thirty-minute",
+          "startMs": 2363,
+          "endMs": 3060
+        },
+        {
+          "text": "orders.",
+          "startMs": 3060,
+          "endMs": 3432
+        }
+      ],
+      "durationMs": 3692
+    },
+    {
+      "type": "art",
+      "narration": "Amazon's own drone drops boxes from thirteen feet. Zipline's never comes down.",
+      "emphasis": [
+        "thirteen",
+        "never"
+      ],
+      "props": {
+        "art": "compare"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Amazon's own drone drops boxes from thirteen feet. Zipline's never comes down.",
+      "audio": "videos/amazon-zipline-drone-rope/scene-05.mp3",
+      "words": [
+        {
+          "text": "Amazon's",
+          "startMs": 39,
+          "endMs": 529
+        },
+        {
+          "text": "own",
+          "startMs": 529,
+          "endMs": 774
+        },
+        {
+          "text": "drone",
+          "startMs": 774,
+          "endMs": 1117
+        },
+        {
+          "text": "drops",
+          "startMs": 1117,
+          "endMs": 1460
+        },
+        {
+          "text": "boxes",
+          "startMs": 1460,
+          "endMs": 1804
+        },
+        {
+          "text": "from",
+          "startMs": 1804,
+          "endMs": 2098
+        },
+        {
+          "text": "thirteen",
+          "startMs": 2098,
+          "endMs": 2588
+        },
+        {
+          "text": "feet.",
+          "startMs": 2588,
+          "endMs": 2882
+        },
+        {
+          "text": "Zipline's",
+          "startMs": 3127,
+          "endMs": 3667
+        },
+        {
+          "text": "never",
+          "startMs": 3667,
+          "endMs": 4010
+        },
+        {
+          "text": "comes",
+          "startMs": 4010,
+          "endMs": 4353
+        },
+        {
+          "text": "down.",
+          "startMs": 4353,
+          "endMs": 4647
+        }
+      ],
+      "durationMs": 4907
+    },
+    {
+      "type": "art",
+      "narration": "The droid isn't dangling. It steers itself with fans.",
+      "emphasis": [
+        "steers"
+      ],
+      "props": {
+        "art": "fans"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The droid isn't dangling. It steers itself with fans.",
+      "audio": "videos/amazon-zipline-drone-rope/scene-06.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 43,
+          "endMs": 246
+        },
+        {
+          "text": "droid",
+          "startMs": 246,
+          "endMs": 530
+        },
+        {
+          "text": "isn't",
+          "startMs": 530,
+          "endMs": 814
+        },
+        {
+          "text": "dangling.",
+          "startMs": 814,
+          "endMs": 1220
+        },
+        {
+          "text": "It",
+          "startMs": 1422,
+          "endMs": 1585
+        },
+        {
+          "text": "steers",
+          "startMs": 1585,
+          "endMs": 1909
+        },
+        {
+          "text": "itself",
+          "startMs": 1909,
+          "endMs": 2234
+        },
+        {
+          "text": "with",
+          "startMs": 2234,
+          "endMs": 2477
+        },
+        {
+          "text": "fans.",
+          "startMs": 2477,
+          "endMs": 2720
+        }
+      ],
+      "durationMs": 2980
+    },
+    {
+      "type": "art",
+      "narration": "It can hit a spot as small as a patio table.",
+      "emphasis": [
+        "patio",
+        "table"
+      ],
+      "props": {
+        "art": "table"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It can hit a spot as small as a patio table.",
+      "audio": "videos/amazon-zipline-drone-rope/scene-07.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 42,
+          "endMs": 204
+        },
+        {
+          "text": "can",
+          "startMs": 204,
+          "endMs": 408
+        },
+        {
+          "text": "hit",
+          "startMs": 408,
+          "endMs": 612
+        },
+        {
+          "text": "a",
+          "startMs": 612,
+          "endMs": 734
+        },
+        {
+          "text": "spot",
+          "startMs": 734,
+          "endMs": 978
+        },
+        {
+          "text": "as",
+          "startMs": 978,
+          "endMs": 1141
+        },
+        {
+          "text": "small",
+          "startMs": 1141,
+          "endMs": 1426
+        },
+        {
+          "text": "as",
+          "startMs": 1426,
+          "endMs": 1589
+        },
+        {
+          "text": "a",
+          "startMs": 1589,
+          "endMs": 1711
+        },
+        {
+          "text": "patio",
+          "startMs": 1711,
+          "endMs": 1996
+        },
+        {
+          "text": "table.",
+          "startMs": 1996,
+          "endMs": 2281
+        }
+      ],
+      "durationMs": 2541
+    },
+    {
+      "type": "art",
+      "narration": "It sets your package down, then zips back up.",
+      "emphasis": [
+        "zips"
+      ],
+      "props": {
+        "art": "drop"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It sets your package down, then zips back up.",
+      "audio": "videos/amazon-zipline-drone-rope/scene-08.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 31,
+          "endMs": 187
+        },
+        {
+          "text": "sets",
+          "startMs": 187,
+          "endMs": 420
+        },
+        {
+          "text": "your",
+          "startMs": 420,
+          "endMs": 653
+        },
+        {
+          "text": "package",
+          "startMs": 653,
+          "endMs": 1002
+        },
+        {
+          "text": "down,",
+          "startMs": 1002,
+          "endMs": 1236
+        },
+        {
+          "text": "then",
+          "startMs": 1352,
+          "endMs": 1585
+        },
+        {
+          "text": "zips",
+          "startMs": 1585,
+          "endMs": 1818
+        },
+        {
+          "text": "back",
+          "startMs": 1818,
+          "endMs": 2051
+        },
+        {
+          "text": "up.",
+          "startMs": 2051,
+          "endMs": 2207
+        }
+      ],
+      "durationMs": 2467
+    },
+    {
+      "type": "art",
+      "narration": "Zipline says it did a million deliveries around Dallas this year.",
+      "emphasis": [
+        "million"
+      ],
+      "props": {
+        "art": "million"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Zipline says it did a million deliveries around Dallas this year.",
+      "audio": "videos/amazon-zipline-drone-rope/scene-09.mp3",
+      "words": [
+        {
+          "text": "Zipline",
+          "startMs": 36,
+          "endMs": 414
+        },
+        {
+          "text": "says",
+          "startMs": 414,
+          "endMs": 666
+        },
+        {
+          "text": "it",
+          "startMs": 666,
+          "endMs": 834
+        },
+        {
+          "text": "did",
+          "startMs": 834,
+          "endMs": 1044
+        },
+        {
+          "text": "a",
+          "startMs": 1044,
+          "endMs": 1170
+        },
+        {
+          "text": "million",
+          "startMs": 1170,
+          "endMs": 1548
+        },
+        {
+          "text": "deliveries",
+          "startMs": 1548,
+          "endMs": 2052
+        },
+        {
+          "text": "around",
+          "startMs": 2052,
+          "endMs": 2388
+        },
+        {
+          "text": "Dallas",
+          "startMs": 2388,
+          "endMs": 2723
+        },
+        {
+          "text": "this",
+          "startMs": 2723,
+          "endMs": 2975
+        },
+        {
+          "text": "year.",
+          "startMs": 2975,
+          "endMs": 3227
+        }
+      ],
+      "durationMs": 3487
+    },
+    {
+      "type": "art",
+      "narration": "So your next order may come down a rope.",
+      "emphasis": [
+        "rope"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So your next order may come down a rope.",
+      "audio": "videos/amazon-zipline-drone-rope/scene-10.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 45,
+          "endMs": 176
+        },
+        {
+          "text": "your",
+          "startMs": 176,
+          "endMs": 373
+        },
+        {
+          "text": "next",
+          "startMs": 373,
+          "endMs": 570
+        },
+        {
+          "text": "order",
+          "startMs": 570,
+          "endMs": 800
+        },
+        {
+          "text": "may",
+          "startMs": 800,
+          "endMs": 964
+        },
+        {
+          "text": "come",
+          "startMs": 964,
+          "endMs": 1162
+        },
+        {
+          "text": "down",
+          "startMs": 1162,
+          "endMs": 1359
+        },
+        {
+          "text": "a",
+          "startMs": 1359,
+          "endMs": 1457
+        },
+        {
+          "text": "rope.",
+          "startMs": 1457,
+          "endMs": 1654
+        }
+      ],
+      "durationMs": 1914
+    },
+    {
+      "type": "art",
+      "narration": "Send this to the friend who'd try to catch it, because",
+      "emphasis": [
+        "catch"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "art": "loop"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to the friend who'd try to catch it, because",
+      "audio": "videos/amazon-zipline-drone-rope/scene-11.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 46,
+          "endMs": 281
+        },
+        {
+          "text": "this",
+          "startMs": 281,
+          "endMs": 515
+        },
+        {
+          "text": "to",
+          "startMs": 515,
+          "endMs": 671
+        },
+        {
+          "text": "the",
+          "startMs": 671,
+          "endMs": 866
+        },
+        {
+          "text": "friend",
+          "startMs": 866,
+          "endMs": 1179
+        },
+        {
+          "text": "who'd",
+          "startMs": 1179,
+          "endMs": 1452
+        },
+        {
+          "text": "try",
+          "startMs": 1452,
+          "endMs": 1647
+        },
+        {
+          "text": "to",
+          "startMs": 1647,
+          "endMs": 1804
+        },
+        {
+          "text": "catch",
+          "startMs": 1804,
+          "endMs": 2077
+        },
+        {
+          "text": "it,",
+          "startMs": 2077,
+          "endMs": 2233
+        },
+        {
+          "text": "because",
+          "startMs": 2350,
+          "endMs": 2702
+        }
+      ],
+      "durationMs": 2742
+    }
+  ]
+}
