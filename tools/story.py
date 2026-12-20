@@ -36,6 +36,7 @@ Commands (from the project root):
 Packaging fields in story.json:
   "caption": "hook line\n\n1-2 sentences with the key facts and names\n\nA question for the comments\n\n#tags"
   "thumbnail": {"at": 30, "top": "ONE FILE", "bottom": "BROKE THE WORLD"}   frame second + two text lines
+               or {"image": "thumb.jpg"}: a hand-made 16:9 cover in the story folder
   a card becomes a YouTube chapter when its text starts with "Chapter" (its "sub" is the name) or it has
   "chapter": "<name>"
 """
@@ -232,6 +233,12 @@ def package(slug: str) -> Path:
     out.write_text(f"{story['title']}\n\n{body}", encoding="utf-8")
 
     th = story.get("thumbnail", {})
+    jpg = out.with_suffix(".jpg")
+    if th.get("image"):   # a hand-made cover (e.g. a logo collage) in the story folder: use it as it is
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(base / th["image"]), "-vf", "scale=1280:720",
+                        "-q:v", "2", str(jpg)], check=True)
+        print(f"Description: {out}\nThumbnail: {jpg}")
+        return out
     frame = still(slug, int(th.get("at", 10)))
     import tempfile
     tmp = Path(tempfile.gettempdir())

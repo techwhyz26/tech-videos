@@ -230,8 +230,15 @@ In story.json:
 - `"title"`: at most 70 characters, the searched name first ("The CrowdStrike Outage Explained Like You're 5").
 - `"caption"`: the hook line; 1-2 sentences with the key facts and names; a question for the comments;
   then 4-6 hashtags (specific names first, then the topic, then #technews #explained).
-- `"thumbnail"`: `{"at": <second of a frame with the main character big>, "top": "<2-3 words>",
-  "bottom": "<2-4 words>"}`.
+- `"thumbnail"`: the owner prefers a **made cover** (approved 2026-12-20, `public/stories/ai-cracks-internet-lock/thumb.jpg`):
+  one big character in the middle with the story's main object in front of it (a cracked padlock, a chip, a
+  rocket), the logos of every company in the story on glowing buildings or screens around it, streams of
+  money or data joining them to the centre, a dark night background with a warm glow behind the subject,
+  and 2-4 huge Impact words at the top. Draw it as a one-shot render.json (a `scene` with a custom `bg`, the
+  character scaled up and the object as a `logos` entry with `"plate": false` so it sits in front), take a
+  `npx remotion still` after every logo has popped in, add the words with ffmpeg, save it as `thumb.jpg` in
+  the story folder and set `{"image": "thumb.jpg"}`. Check it at 320 pixels wide. Fallback:
+  `{"at": <second of a frame with the main character big>, "top": "<2-3 words>", "bottom": "<2-4 words>"}`.
 - Chapter cards: `"text": "Chapter One", "sub": "<name>"`, or `"chapter": "<name>"` on any other card.
 - `"sources"`: every link you used.
 
