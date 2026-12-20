@@ -1,0 +1,1265 @@
+{
+  "slug": "musk-spacex-shares-kids",
+  "title": "Elon Musk is giving American kids $18B in SpaceX stock",
+  "theme": "gold",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+    "link": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html"
+  },
+  "caption": "Elon Musk and SpaceX are giving SpaceX stock to American kids through Trump Accounts, a gift valued near $18 billion.\n\nSpaceX pledged one share to every active Trump Account and Musk is matching it with one of his own, about $255 per child at the pledge price. Goldman Sachs waived Musk's lockup so he can give early, and the kids can't sell for up to five years.\n\nGenerous gift or the smartest ad SpaceX ever ran? Tell us in the comments.\n\n#elonmusk #spacex #trumpaccounts #stocks #technews #shorts\n\nFootage: NASA, SpaceX, The White House.\n\nPhotos & footage: Wikimedia Commons (see source), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "MUSK'S $18B GIFT",
+    "highlight": [
+      "$18B"
+    ],
+    "src": "videos/musk-spacex-shares-kids/media/pad-musk-group-still.jpg",
+    "focus": "56% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Eighteen billion dollars. Elon Musk is giving SpaceX stock to American kids.",
+      "emphasis": [
+        "billion",
+        "SpaceX"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/ss-pad.mp4",
+            "text": "$18 BILLION"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/pad-musk-group.mp4",
+            "focus": "53% 40%",
+            "on": "Elon"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/ss-liftoff.mp4",
+            "on": "SpaceX",
+            "text": "SPACEX STOCK"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/wh-dreams.mp4",
+            "start": 10.5,
+            "on": "kids."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Eighteen billion dollars. Elon Musk is giving SpaceX stock to American kids.",
+      "audio": "videos/musk-spacex-shares-kids/scene-01.mp3",
+      "words": [
+        {
+          "text": "Eighteen",
+          "startMs": 31,
+          "endMs": 523
+        },
+        {
+          "text": "billion",
+          "startMs": 523,
+          "endMs": 966
+        },
+        {
+          "text": "dollars.",
+          "startMs": 966,
+          "endMs": 1409
+        },
+        {
+          "text": "Elon",
+          "startMs": 1655,
+          "endMs": 1951
+        },
+        {
+          "text": "Musk",
+          "startMs": 1951,
+          "endMs": 2246
+        },
+        {
+          "text": "is",
+          "startMs": 2246,
+          "endMs": 2443
+        },
+        {
+          "text": "giving",
+          "startMs": 2443,
+          "endMs": 2837
+        },
+        {
+          "text": "SpaceX",
+          "startMs": 2837,
+          "endMs": 3231
+        },
+        {
+          "text": "stock",
+          "startMs": 3231,
+          "endMs": 3575
+        },
+        {
+          "text": "to",
+          "startMs": 3575,
+          "endMs": 3772
+        },
+        {
+          "text": "American",
+          "startMs": 3772,
+          "endMs": 4264
+        },
+        {
+          "text": "kids.",
+          "startMs": 4264,
+          "endMs": 4560
+        }
+      ],
+      "durationMs": 4820
+    },
+    {
+      "type": "doc",
+      "narration": "SpaceX promised one share to every active Trump Account.",
+      "emphasis": [
+        "one",
+        "Trump"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/demo2-drone.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/f9-liftoff.mp4",
+            "on": "one",
+            "text": "1 SHARE",
+            "sub": "from SpaceX"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/president-trump-rings-the-opening-bell-f.mp4",
+            "focus": "62% 50%",
+            "on": "Trump"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|SpaceX promised one share to every active Trump Account.",
+      "audio": "videos/musk-spacex-shares-kids/scene-02.mp3",
+      "words": [
+        {
+          "text": "SpaceX",
+          "startMs": 46,
+          "endMs": 419
+        },
+        {
+          "text": "promised",
+          "startMs": 419,
+          "endMs": 884
+        },
+        {
+          "text": "one",
+          "startMs": 884,
+          "endMs": 1117
+        },
+        {
+          "text": "share",
+          "startMs": 1117,
+          "endMs": 1443
+        },
+        {
+          "text": "to",
+          "startMs": 1443,
+          "endMs": 1629
+        },
+        {
+          "text": "every",
+          "startMs": 1629,
+          "endMs": 1955
+        },
+        {
+          "text": "active",
+          "startMs": 1955,
+          "endMs": 2328
+        },
+        {
+          "text": "Trump",
+          "startMs": 2328,
+          "endMs": 2654
+        },
+        {
+          "text": "Account.",
+          "startMs": 2654,
+          "endMs": 3073
+        }
+      ],
+      "durationMs": 3333
+    },
+    {
+      "type": "doc",
+      "narration": "Then Musk said he'd match it, with a share of his own.",
+      "emphasis": [
+        "match"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/pad-musk-phone.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/suitup-musk.mp4",
+            "focus": "22% 40%",
+            "on": "match"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/pad-rocket-up.mp4",
+            "on": "share",
+            "text": "+1 SHARE",
+            "sub": "from Musk"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then Musk said he'd match it, with a share of his own.",
+      "audio": "videos/musk-spacex-shares-kids/scene-03.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 54,
+          "endMs": 260
+        },
+        {
+          "text": "Musk",
+          "startMs": 260,
+          "endMs": 466
+        },
+        {
+          "text": "said",
+          "startMs": 466,
+          "endMs": 672
+        },
+        {
+          "text": "he'd",
+          "startMs": 672,
+          "endMs": 878
+        },
+        {
+          "text": "match",
+          "startMs": 878,
+          "endMs": 1118
+        },
+        {
+          "text": "it,",
+          "startMs": 1118,
+          "endMs": 1256
+        },
+        {
+          "text": "with",
+          "startMs": 1358,
+          "endMs": 1564
+        },
+        {
+          "text": "a",
+          "startMs": 1564,
+          "endMs": 1667
+        },
+        {
+          "text": "share",
+          "startMs": 1667,
+          "endMs": 1908
+        },
+        {
+          "text": "of",
+          "startMs": 1908,
+          "endMs": 2045
+        },
+        {
+          "text": "his",
+          "startMs": 2045,
+          "endMs": 2216
+        },
+        {
+          "text": "own.",
+          "startMs": 2216,
+          "endMs": 2388
+        }
+      ],
+      "durationMs": 2648
+    },
+    {
+      "type": "doc",
+      "narration": "Two shares, worth about two hundred fifty-five dollars when he promised.",
+      "emphasis": [
+        "Two",
+        "fifty-five"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/president-trump-rings-the-opening-bell-f.mp4",
+            "start": 4,
+            "focus": "18% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/ss-rise.mp4",
+            "on": "about",
+            "text": "$255",
+            "sub": "per child"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Two shares, worth about two hundred fifty-five dollars when he promised.",
+      "audio": "videos/musk-spacex-shares-kids/scene-04.mp3",
+      "words": [
+        {
+          "text": "Two",
+          "startMs": 32,
+          "endMs": 237
+        },
+        {
+          "text": "shares,",
+          "startMs": 237,
+          "endMs": 566
+        },
+        {
+          "text": "worth",
+          "startMs": 689,
+          "endMs": 976
+        },
+        {
+          "text": "about",
+          "startMs": 976,
+          "endMs": 1264
+        },
+        {
+          "text": "two",
+          "startMs": 1264,
+          "endMs": 1469
+        },
+        {
+          "text": "hundred",
+          "startMs": 1469,
+          "endMs": 1838
+        },
+        {
+          "text": "fifty-five",
+          "startMs": 1838,
+          "endMs": 2331
+        },
+        {
+          "text": "dollars",
+          "startMs": 2331,
+          "endMs": 2700
+        },
+        {
+          "text": "when",
+          "startMs": 2700,
+          "endMs": 2947
+        },
+        {
+          "text": "he",
+          "startMs": 2947,
+          "endMs": 3111
+        },
+        {
+          "text": "promised.",
+          "startMs": 3111,
+          "endMs": 3521
+        }
+      ],
+      "durationMs": 3781
+    },
+    {
+      "type": "doc",
+      "narration": "If all seventy million accounts qualify, that's nearly eighteen billion dollars.",
+      "emphasis": [
+        "seventy",
+        "eighteen"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/demo2-liftoff.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/ss-plume.mp4",
+            "on": "seventy",
+            "text": "70 MILLION",
+            "sub": "accounts"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/ss-two-views.mp4",
+            "on": "eighteen",
+            "text": "$18 BILLION",
+            "color": "#ffd166"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|If all seventy million accounts qualify, that's nearly eighteen billion dollars.",
+      "audio": "videos/musk-spacex-shares-kids/scene-05.mp3",
+      "words": [
+        {
+          "text": "If",
+          "startMs": 36,
+          "endMs": 211
+        },
+        {
+          "text": "all",
+          "startMs": 211,
+          "endMs": 430
+        },
+        {
+          "text": "seventy",
+          "startMs": 430,
+          "endMs": 824
+        },
+        {
+          "text": "million",
+          "startMs": 824,
+          "endMs": 1218
+        },
+        {
+          "text": "accounts",
+          "startMs": 1218,
+          "endMs": 1656
+        },
+        {
+          "text": "qualify,",
+          "startMs": 1656,
+          "endMs": 2050
+        },
+        {
+          "text": "that's",
+          "startMs": 2182,
+          "endMs": 2532
+        },
+        {
+          "text": "nearly",
+          "startMs": 2532,
+          "endMs": 2882
+        },
+        {
+          "text": "eighteen",
+          "startMs": 2882,
+          "endMs": 3320
+        },
+        {
+          "text": "billion",
+          "startMs": 3320,
+          "endMs": 3714
+        },
+        {
+          "text": "dollars.",
+          "startMs": 3714,
+          "endMs": 4108
+        }
+      ],
+      "durationMs": 4368
+    },
+    {
+      "type": "doc",
+      "narration": "Musk says the Treasury will most likely send them on Tuesday.",
+      "emphasis": [
+        "Tuesday"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "CNBC",
+            "date": "Dec 17, 2026",
+            "text": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+            "highlight": "Tuesday",
+            "weight": 1.6
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/pad-musk-close.mp4",
+            "focus": "35% 50%",
+            "on": "Tuesday."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Musk says the Treasury will most likely send them on Tuesday.",
+      "audio": "videos/musk-spacex-shares-kids/scene-06.mp3",
+      "words": [
+        {
+          "text": "Musk",
+          "startMs": 51,
+          "endMs": 290
+        },
+        {
+          "text": "says",
+          "startMs": 290,
+          "endMs": 528
+        },
+        {
+          "text": "the",
+          "startMs": 528,
+          "endMs": 727
+        },
+        {
+          "text": "Treasury",
+          "startMs": 727,
+          "endMs": 1125
+        },
+        {
+          "text": "will",
+          "startMs": 1125,
+          "endMs": 1363
+        },
+        {
+          "text": "most",
+          "startMs": 1363,
+          "endMs": 1602
+        },
+        {
+          "text": "likely",
+          "startMs": 1602,
+          "endMs": 1920
+        },
+        {
+          "text": "send",
+          "startMs": 1920,
+          "endMs": 2158
+        },
+        {
+          "text": "them",
+          "startMs": 2158,
+          "endMs": 2397
+        },
+        {
+          "text": "on",
+          "startMs": 2397,
+          "endMs": 2556
+        },
+        {
+          "text": "Tuesday.",
+          "startMs": 2556,
+          "endMs": 2913
+        }
+      ],
+      "durationMs": 3173
+    },
+    {
+      "type": "doc",
+      "narration": "His own shares were locked until June, so Goldman Sachs waived the lock.",
+      "emphasis": [
+        "locked",
+        "waived"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/suitup-talk.mp4",
+            "focus": "76% 40%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/pad-rocket-night.mp4",
+            "on": "locked",
+            "text": "LOCKED TILL JUNE"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/booster-barge.mp4",
+            "on": "Goldman",
+            "text": "WAIVED",
+            "color": "#ffd166"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|His own shares were locked until June, so Goldman Sachs waived the lock.",
+      "audio": "videos/musk-spacex-shares-kids/scene-07.mp3",
+      "words": [
+        {
+          "text": "His",
+          "startMs": 67,
+          "endMs": 284
+        },
+        {
+          "text": "own",
+          "startMs": 284,
+          "endMs": 501
+        },
+        {
+          "text": "shares",
+          "startMs": 501,
+          "endMs": 848
+        },
+        {
+          "text": "were",
+          "startMs": 848,
+          "endMs": 1109
+        },
+        {
+          "text": "locked",
+          "startMs": 1109,
+          "endMs": 1457
+        },
+        {
+          "text": "until",
+          "startMs": 1457,
+          "endMs": 1761
+        },
+        {
+          "text": "June,",
+          "startMs": 1761,
+          "endMs": 2021
+        },
+        {
+          "text": "so",
+          "startMs": 2152,
+          "endMs": 2325
+        },
+        {
+          "text": "Goldman",
+          "startMs": 2325,
+          "endMs": 2716
+        },
+        {
+          "text": "Sachs",
+          "startMs": 2716,
+          "endMs": 3020
+        },
+        {
+          "text": "waived",
+          "startMs": 3020,
+          "endMs": 3368
+        },
+        {
+          "text": "the",
+          "startMs": 3368,
+          "endMs": 3585
+        },
+        {
+          "text": "lock.",
+          "startMs": 3585,
+          "endMs": 3846
+        }
+      ],
+      "durationMs": 4106
+    },
+    {
+      "type": "doc",
+      "narration": "The catch: the kids can't sell for up to five years.",
+      "emphasis": [
+        "catch",
+        "five"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/wh-dreams.mp4",
+            "start": 17
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/f9-landing.mp4",
+            "on": "sell",
+            "text": "5 YEARS",
+            "sub": "no selling"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The catch: the kids can't sell for up to five years.",
+      "audio": "videos/musk-spacex-shares-kids/scene-08.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 48,
+          "endMs": 232
+        },
+        {
+          "text": "catch:",
+          "startMs": 232,
+          "endMs": 489
+        },
+        {
+          "text": "the",
+          "startMs": 600,
+          "endMs": 784
+        },
+        {
+          "text": "kids",
+          "startMs": 784,
+          "endMs": 1005
+        },
+        {
+          "text": "can't",
+          "startMs": 1005,
+          "endMs": 1263
+        },
+        {
+          "text": "sell",
+          "startMs": 1263,
+          "endMs": 1484
+        },
+        {
+          "text": "for",
+          "startMs": 1484,
+          "endMs": 1668
+        },
+        {
+          "text": "up",
+          "startMs": 1668,
+          "endMs": 1815
+        },
+        {
+          "text": "to",
+          "startMs": 1815,
+          "endMs": 1962
+        },
+        {
+          "text": "five",
+          "startMs": 1962,
+          "endMs": 2183
+        },
+        {
+          "text": "years.",
+          "startMs": 2183,
+          "endMs": 2441
+        }
+      ],
+      "durationMs": 2701
+    },
+    {
+      "type": "doc",
+      "narration": "So what do they own? The company that took eighteen years to fly its first astronauts.",
+      "emphasis": [
+        "own",
+        "eighteen"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/demo2-capsule.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/pad-musk-tower.mp4",
+            "focus": "86% 40%",
+            "on": "company"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/demo2-liftoff.mp4",
+            "start": 1,
+            "on": "eighteen",
+            "text": "18 YEARS"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/suitup-astronauts.mp4",
+            "on": "astronauts."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So what do they own? The company that took eighteen years to fly its first astronauts.",
+      "audio": "videos/musk-spacex-shares-kids/scene-09.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 44,
+          "endMs": 210
+        },
+        {
+          "text": "what",
+          "startMs": 210,
+          "endMs": 460
+        },
+        {
+          "text": "do",
+          "startMs": 460,
+          "endMs": 627
+        },
+        {
+          "text": "they",
+          "startMs": 627,
+          "endMs": 877
+        },
+        {
+          "text": "own?",
+          "startMs": 877,
+          "endMs": 1086
+        },
+        {
+          "text": "The",
+          "startMs": 1294,
+          "endMs": 1502
+        },
+        {
+          "text": "company",
+          "startMs": 1502,
+          "endMs": 1877
+        },
+        {
+          "text": "that",
+          "startMs": 1877,
+          "endMs": 2127
+        },
+        {
+          "text": "took",
+          "startMs": 2127,
+          "endMs": 2377
+        },
+        {
+          "text": "eighteen",
+          "startMs": 2377,
+          "endMs": 2794
+        },
+        {
+          "text": "years",
+          "startMs": 2794,
+          "endMs": 3086
+        },
+        {
+          "text": "to",
+          "startMs": 3086,
+          "endMs": 3252
+        },
+        {
+          "text": "fly",
+          "startMs": 3252,
+          "endMs": 3461
+        },
+        {
+          "text": "its",
+          "startMs": 3461,
+          "endMs": 3669
+        },
+        {
+          "text": "first",
+          "startMs": 3669,
+          "endMs": 3961
+        },
+        {
+          "text": "astronauts.",
+          "startMs": 3961,
+          "endMs": 4461
+        }
+      ],
+      "durationMs": 4721
+    },
+    {
+      "type": "doc",
+      "bite": "videos/musk-spacex-shares-kids/media/bite-musk-18-years.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/bite-musk-18-years.mp4",
+            "who": "Elon Musk",
+            "role": "SpaceX CEO"
+          }
+        ]
+      },
+      "audio": "videos/musk-spacex-shares-kids/media/bite-musk-18-years.mp4",
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 0,
+          "endMs": 540
+        },
+        {
+          "text": "been",
+          "startMs": 540,
+          "endMs": 620
+        },
+        {
+          "text": "18",
+          "startMs": 620,
+          "endMs": 920
+        },
+        {
+          "text": "years",
+          "startMs": 920,
+          "endMs": 1160
+        },
+        {
+          "text": "working",
+          "startMs": 1160,
+          "endMs": 1500
+        },
+        {
+          "text": "towards",
+          "startMs": 1500,
+          "endMs": 1760
+        },
+        {
+          "text": "this",
+          "startMs": 1760,
+          "endMs": 1920
+        },
+        {
+          "text": "goal.",
+          "startMs": 1920,
+          "endMs": 2160
+        }
+      ],
+      "durationMs": 3600,
+      "narration": "It's been 18 years working towards this goal."
+    },
+    {
+      "type": "doc",
+      "narration": "And its next goal is even bigger.",
+      "emphasis": [
+        "bigger"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/ss-rise.mp4",
+            "start": 2
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/ss-ship-space.mp4",
+            "on": "bigger."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And its next goal is even bigger.",
+      "audio": "videos/musk-spacex-shares-kids/scene-11.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 75,
+          "endMs": 244
+        },
+        {
+          "text": "its",
+          "startMs": 244,
+          "endMs": 413
+        },
+        {
+          "text": "next",
+          "startMs": 413,
+          "endMs": 616
+        },
+        {
+          "text": "goal",
+          "startMs": 616,
+          "endMs": 818
+        },
+        {
+          "text": "is",
+          "startMs": 818,
+          "endMs": 953
+        },
+        {
+          "text": "even",
+          "startMs": 953,
+          "endMs": 1156
+        },
+        {
+          "text": "bigger.",
+          "startMs": 1156,
+          "endMs": 1426
+        }
+      ],
+      "durationMs": 1686
+    },
+    {
+      "type": "doc",
+      "bite": "videos/musk-spacex-shares-kids/media/bite-musk-planets.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/bite-musk-planets.mp4",
+            "who": "Elon Musk",
+            "role": "SpaceX CEO"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/dragon-earth.mp4",
+            "on": "travel"
+          }
+        ]
+      },
+      "audio": "videos/musk-spacex-shares-kids/media/bite-musk-planets.mp4",
+      "words": [
+        {
+          "text": "thousands",
+          "startMs": 0,
+          "endMs": 540
+        },
+        {
+          "text": "and",
+          "startMs": 540,
+          "endMs": 800
+        },
+        {
+          "text": "perhaps",
+          "startMs": 800,
+          "endMs": 1080
+        },
+        {
+          "text": "ultimately",
+          "startMs": 1080,
+          "endMs": 1440
+        },
+        {
+          "text": "millions",
+          "startMs": 1440,
+          "endMs": 1840
+        },
+        {
+          "text": "of",
+          "startMs": 1840,
+          "endMs": 2000
+        },
+        {
+          "text": "people",
+          "startMs": 2000,
+          "endMs": 2220
+        },
+        {
+          "text": "can",
+          "startMs": 2220,
+          "endMs": 2480
+        },
+        {
+          "text": "travel",
+          "startMs": 2480,
+          "endMs": 2820
+        },
+        {
+          "text": "to",
+          "startMs": 2820,
+          "endMs": 3560
+        },
+        {
+          "text": "other",
+          "startMs": 3560,
+          "endMs": 4000
+        },
+        {
+          "text": "planets.",
+          "startMs": 4000,
+          "endMs": 4260
+        }
+      ],
+      "durationMs": 4800,
+      "narration": "thousands and perhaps ultimately millions of people can travel to other planets."
+    },
+    {
+      "type": "doc",
+      "narration": "A gift for a generation, or the biggest ad SpaceX ever ran?",
+      "emphasis": [
+        "gift",
+        "ad"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/pad-musk-lookup.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/ss-plume.mp4",
+            "start": 2,
+            "on": "or",
+            "text": "GIFT OR AD?"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|A gift for a generation, or the biggest ad SpaceX ever ran?",
+      "audio": "videos/musk-spacex-shares-kids/scene-13.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 35,
+          "endMs": 171
+        },
+        {
+          "text": "gift",
+          "startMs": 171,
+          "endMs": 443
+        },
+        {
+          "text": "for",
+          "startMs": 443,
+          "endMs": 669
+        },
+        {
+          "text": "a",
+          "startMs": 669,
+          "endMs": 805
+        },
+        {
+          "text": "generation,",
+          "startMs": 805,
+          "endMs": 1349
+        },
+        {
+          "text": "or",
+          "startMs": 1485,
+          "endMs": 1666
+        },
+        {
+          "text": "the",
+          "startMs": 1666,
+          "endMs": 1892
+        },
+        {
+          "text": "biggest",
+          "startMs": 1892,
+          "endMs": 2300
+        },
+        {
+          "text": "ad",
+          "startMs": 2300,
+          "endMs": 2481
+        },
+        {
+          "text": "SpaceX",
+          "startMs": 2481,
+          "endMs": 2844
+        },
+        {
+          "text": "ever",
+          "startMs": 2844,
+          "endMs": 3115
+        },
+        {
+          "text": "ran?",
+          "startMs": 3115,
+          "endMs": 3342
+        }
+      ],
+      "durationMs": 3602
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you claim it for your kid, when the gift is worth",
+      "emphasis": [
+        "yes",
+        "no"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/demo2-ascent.mp4",
+            "start": 1.5,
+            "text": "WOULD YOU CLAIM?",
+            "sub": "comment yes or no"
+          },
+          {
+            "kind": "video",
+            "src": "videos/musk-spacex-shares-kids/media/ss-pad.mp4",
+            "on": "gift"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you claim it for your kid, when the gift is worth",
+      "audio": "videos/musk-spacex-shares-kids/scene-14.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 24,
+          "endMs": 374
+        },
+        {
+          "text": "yes",
+          "startMs": 374,
+          "endMs": 569
+        },
+        {
+          "text": "or",
+          "startMs": 569,
+          "endMs": 725
+        },
+        {
+          "text": "no:",
+          "startMs": 725,
+          "endMs": 880
+        },
+        {
+          "text": "would",
+          "startMs": 997,
+          "endMs": 1269
+        },
+        {
+          "text": "you",
+          "startMs": 1269,
+          "endMs": 1464
+        },
+        {
+          "text": "claim",
+          "startMs": 1464,
+          "endMs": 1736
+        },
+        {
+          "text": "it",
+          "startMs": 1736,
+          "endMs": 1892
+        },
+        {
+          "text": "for",
+          "startMs": 1892,
+          "endMs": 2087
+        },
+        {
+          "text": "your",
+          "startMs": 2087,
+          "endMs": 2320
+        },
+        {
+          "text": "kid,",
+          "startMs": 2320,
+          "endMs": 2515
+        },
+        {
+          "text": "when",
+          "startMs": 2631,
+          "endMs": 2865
+        },
+        {
+          "text": "the",
+          "startMs": 2865,
+          "endMs": 3060
+        },
+        {
+          "text": "gift",
+          "startMs": 3060,
+          "endMs": 3293
+        },
+        {
+          "text": "is",
+          "startMs": 3293,
+          "endMs": 3449
+        },
+        {
+          "text": "worth",
+          "startMs": 3449,
+          "endMs": 3721
+        }
+      ],
+      "durationMs": 3761
+    }
+  ]
+}
