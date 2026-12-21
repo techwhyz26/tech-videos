@@ -1,7 +1,14 @@
 {
- "at": "2026-12-20T17:29+00:00",
+ "at": "2026-12-21T21:16+00:00",
  "instagram": {
   "videos": [
+   {
+    "when": "2026-12-20T23:28:17+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "Google DeepMind's Neel Nanda, the researcher who led the team that reads AI's th",
+    "link": "https://www.instagram.com/reel/DhMFRUQKd3b/"
+   },
    {
     "when": "2026-12-19T22:59:55+0000",
     "likes": 3,
@@ -109,7 +116,7 @@
    },
    {
     "when": "2026-11-29T23:03:33+0000",
-    "likes": 5,
+    "likes": 4,
     "comments": 0,
     "caption": "Five AI model files on Hugging Face hid malware: a poisoned chat template that g",
     "link": "https://www.instagram.com/reel/DgV9tLnpZcS/"
@@ -167,25 +174,43 @@
   "account": {
    "id": "17841454266463531",
    "followers_count": 1,
-   "media_count": 23,
+   "media_count": 24,
    "username": "tech.whyz"
   },
   "insights_missing": "Instagram 17968778402986057/insights: (#10) Application does not have permission for this action"
  },
  "youtube": {
   "channel": {
-   "viewCount": "1031",
-   "subscriberCount": "4",
+   "viewCount": "3287",
+   "subscriberCount": "6",
    "hiddenSubscriberCount": false,
-   "videoCount": "23"
+   "videoCount": "25"
   },
   "videos": [
+   {
+    "id": "rX15Ywr4M4o",
+    "status": "public",
+    "when": "2026-12-20T20:00:37Z",
+    "title": "Google's AI mind-reader quit, warning of an AI Chernobyl",
+    "views": 1102,
+    "likes": 20,
+    "comments": 6
+   },
+   {
+    "id": "6Jj1J5nAQtw",
+    "status": "public",
+    "when": "2026-12-20T17:39:52Z",
+    "title": "AI Found Cracks in the Internet's Math. Is Bitcoin Next?",
+    "views": 1,
+    "likes": 1,
+    "comments": 0
+   },
    {
     "id": "rF03_ldl7kU",
     "status": "public",
     "when": "2026-12-19T21:00:27Z",
     "title": "ChatGPT now sees through your camera while it talks",
-    "views": 0,
+    "views": 58,
     "likes": 0,
     "comments": 0
    },
@@ -194,16 +219,16 @@
     "status": "public",
     "when": "2026-12-19T17:00:09Z",
     "title": "Jack Clark says the AI singularity started this summer",
-    "views": 12,
-    "likes": 1,
-    "comments": 0
+    "views": 1087,
+    "likes": 14,
+    "comments": 1
    },
    {
     "id": "KMFJGPy_K50",
     "status": "public",
     "when": "2026-12-19T01:00:26Z",
     "title": "TikTok was fined $2 billion for a feed with no bottom",
-    "views": 43,
+    "views": 48,
     "likes": 1,
     "comments": 0
    },
@@ -212,7 +237,7 @@
     "status": "public",
     "when": "2026-12-18T22:00:06Z",
     "title": "Google will pay $1B for switching Gemini on for kids",
-    "views": 40,
+    "views": 49,
     "likes": 1,
     "comments": 0
    },
@@ -221,7 +246,7 @@
     "status": "public",
     "when": "2026-12-15T15:00:11Z",
     "title": "China reportedly fired at a missile from orbit",
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0
    },
@@ -230,7 +255,7 @@
     "status": "public",
     "when": "2026-12-15T01:00:00Z",
     "title": "Nothing's new earbuds take notes. The case does the listening",
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0
    },
@@ -239,7 +264,7 @@
     "status": "public",
     "when": "2026-12-14T20:00:33Z",
     "title": "NASA's Mars Odyssey died with no fuel gauge",
-    "views": 313,
+    "views": 314,
     "likes": 13,
     "comments": 0
    },
@@ -248,7 +273,7 @@
     "status": "public",
     "when": "2026-12-14T15:00:18Z",
     "title": "Hackers used Microsoft's own fix as a map",
-    "views": 25,
+    "views": 26,
     "likes": 1,
     "comments": 0
    },
@@ -257,7 +282,7 @@
     "status": "public",
     "when": "2026-12-14T01:00:33Z",
     "title": "NASA fixed Voyager 1 by turning it off and on again",
-    "views": 133,
+    "views": 134,
     "likes": 7,
     "comments": 0
    },
@@ -266,7 +291,7 @@
     "status": "public",
     "when": "2026-12-13T20:00:31Z",
     "title": "AI hackers fell for a video game trap",
-    "views": 48,
+    "views": 49,
     "likes": 2,
     "comments": 0
    },
@@ -284,7 +309,7 @@
     "status": "public",
     "when": "2026-12-09T23:00:05Z",
     "title": "Why AI made your RAM four times more expensive",
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0
    },
@@ -293,7 +318,7 @@
     "status": "public",
     "when": "2026-12-08T23:00:20Z",
     "title": "Free AI models on Hugging Face were hiding malware",
-    "views": 24,
+    "views": 27,
     "likes": 0,
     "comments": 0
    },
@@ -302,7 +327,7 @@
     "status": "public",
     "when": "2026-12-07T23:00:36Z",
     "title": "Google's new translator talks in your ear while they speak",
-    "views": 81,
+    "views": 85,
     "likes": 1,
     "comments": 0
    },
@@ -418,7 +443,7 @@
     "avg_view_sec": 123
    },
    "ir_rslIckOg": {
-    "views": 80,
+    "views": 81,
     "avg_view_pct": 42.58,
     "avg_view_sec": 28
    },
@@ -428,27 +453,37 @@
     "avg_view_sec": 24
    },
    "bhGRxrCHrpc": {
-    "views": 73,
-    "avg_view_pct": 46.8,
+    "views": 74,
+    "avg_view_pct": 45.75,
     "avg_view_sec": 29
    },
    "LzFSFBf0qv8": {
-    "views": 60,
-    "avg_view_pct": 66.17,
-    "avg_view_sec": 43
+    "views": 62,
+    "avg_view_pct": 64.07,
+    "avg_view_sec": 41
    },
    "ZWZOFjOQgXU": {
-    "views": 47,
+    "views": 48,
     "avg_view_pct": 59.599999999999994,
     "avg_view_sec": 41
    },
    "k9RdPuzwVzw": {
-    "views": 45,
-    "avg_view_pct": 54.81,
-    "avg_view_sec": 40
+    "views": 47,
+    "avg_view_pct": 52.14,
+    "avg_view_sec": 38
+   },
+   "KMFJGPy_K50": {
+    "views": 44,
+    "avg_view_pct": 58.440000000000005,
+    "avg_view_sec": 32
+   },
+   "i6Kx0FG0MLA": {
+    "views": 42,
+    "avg_view_pct": 33.89,
+    "avg_view_sec": 19
    },
    "1B2hZ7_ZvzY": {
-    "views": 24,
+    "views": 25,
     "avg_view_pct": 51.04,
     "avg_view_sec": 35
    },
@@ -462,6 +497,16 @@
     "avg_view_pct": 20.05,
     "avg_view_sec": 13
    },
+   "-rN0IvgPs_g": {
+    "views": 8,
+    "avg_view_pct": 10.13,
+    "avg_view_sec": 6
+   },
+   "WN6ZxuovwRA": {
+    "views": 8,
+    "avg_view_pct": 81.79,
+    "avg_view_sec": 45
+   },
    "Yx-kcwYbMtI": {
     "views": 8,
     "avg_view_pct": 15.58,
@@ -471,11 +516,6 @@
     "views": 8,
     "avg_view_pct": 17.66,
     "avg_view_sec": 11
-   },
-   "-rN0IvgPs_g": {
-    "views": 7,
-    "avg_view_pct": 10.13,
-    "avg_view_sec": 6
    },
    "-gmYoEyY64A": {
     "views": 4,
@@ -501,12 +541,17 @@
     "views": 2,
     "avg_view_pct": 0,
     "avg_view_sec": 0
+   },
+   "rF03_ldl7kU": {
+    "views": 0,
+    "avg_view_pct": 0,
+    "avg_view_sec": 0
    }
   },
   "countries": [
    [
     "US",
-    396
+    476
    ],
    [
     "DE",
