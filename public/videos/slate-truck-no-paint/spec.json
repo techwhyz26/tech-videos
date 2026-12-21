@@ -1,0 +1,742 @@
+{
+  "slug": "slate-truck-no-paint",
+  "title": "Slate truck: the Bezos-backed pickup with no paint",
+  "theme": "gold",
+  "kind": "explainer",
+  "caption": "The Slate truck, the electric pickup backed by Jeff Bezos, just went into production with no paint, no radio and no touchscreen.\n\nThe gray color is molded right into its plastic body panels, so the factory needs no paint shop. The truck uses about 800 parts, can be turned into a five-seat SUV, and starts at $24,950 before the destination fee.\n\nWould you drive a truck with no paint and crank windows?\n\n#slatetruck #slateauto #jeffbezos #ev #technews #shorts",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+    "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+  },
+  "thumbnail": {
+    "text": "This truck has no paint",
+    "highlight": [
+      "no",
+      "paint"
+    ],
+    "art": "wrap",
+    "at": 0
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "The new Slate truck comes with no paint.",
+      "emphasis": [
+        "no",
+        "paint"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The new Slate truck comes with no paint.",
+      "audio": "videos/slate-truck-no-paint/scene-01.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 43,
+          "endMs": 216
+        },
+        {
+          "text": "new",
+          "startMs": 216,
+          "endMs": 389
+        },
+        {
+          "text": "Slate",
+          "startMs": 389,
+          "endMs": 631
+        },
+        {
+          "text": "truck",
+          "startMs": 631,
+          "endMs": 872
+        },
+        {
+          "text": "comes",
+          "startMs": 872,
+          "endMs": 1114
+        },
+        {
+          "text": "with",
+          "startMs": 1114,
+          "endMs": 1321
+        },
+        {
+          "text": "no",
+          "startMs": 1321,
+          "endMs": 1460
+        },
+        {
+          "text": "paint.",
+          "startMs": 1460,
+          "endMs": 1701
+        }
+      ],
+      "durationMs": 1961
+    },
+    {
+      "type": "art",
+      "narration": "No radio, no touchscreen, and you wind the windows by hand.",
+      "emphasis": [
+        "hand"
+      ],
+      "props": {
+        "art": "missing"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|No radio, no touchscreen, and you wind the windows by hand.",
+      "audio": "videos/slate-truck-no-paint/scene-02.mp3",
+      "words": [
+        {
+          "text": "No",
+          "startMs": 51,
+          "endMs": 233
+        },
+        {
+          "text": "radio,",
+          "startMs": 233,
+          "endMs": 552
+        },
+        {
+          "text": "no",
+          "startMs": 689,
+          "endMs": 872
+        },
+        {
+          "text": "touchscreen,",
+          "startMs": 872,
+          "endMs": 1465
+        },
+        {
+          "text": "and",
+          "startMs": 1602,
+          "endMs": 1830
+        },
+        {
+          "text": "you",
+          "startMs": 1830,
+          "endMs": 2058
+        },
+        {
+          "text": "wind",
+          "startMs": 2058,
+          "endMs": 2332
+        },
+        {
+          "text": "the",
+          "startMs": 2332,
+          "endMs": 2560
+        },
+        {
+          "text": "windows",
+          "startMs": 2560,
+          "endMs": 2970
+        },
+        {
+          "text": "by",
+          "startMs": 2970,
+          "endMs": 3153
+        },
+        {
+          "text": "hand.",
+          "startMs": 3153,
+          "endMs": 3426
+        }
+      ],
+      "durationMs": 3686
+    },
+    {
+      "type": "art",
+      "narration": "So why is Jeff Bezos backing it?",
+      "emphasis": [
+        "Bezos"
+      ],
+      "props": {
+        "art": "bezos"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So why is Jeff Bezos backing it?",
+      "audio": "videos/slate-truck-no-paint/scene-03.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 42,
+          "endMs": 203
+        },
+        {
+          "text": "why",
+          "startMs": 203,
+          "endMs": 405
+        },
+        {
+          "text": "is",
+          "startMs": 405,
+          "endMs": 566
+        },
+        {
+          "text": "Jeff",
+          "startMs": 566,
+          "endMs": 807
+        },
+        {
+          "text": "Bezos",
+          "startMs": 807,
+          "endMs": 1089
+        },
+        {
+          "text": "backing",
+          "startMs": 1089,
+          "endMs": 1452
+        },
+        {
+          "text": "it?",
+          "startMs": 1452,
+          "endMs": 1613
+        }
+      ],
+      "durationMs": 1873
+    },
+    {
+      "type": "art",
+      "narration": "Because everything missing makes it cheaper.",
+      "emphasis": [
+        "cheaper"
+      ],
+      "props": {
+        "art": "receipt"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Because everything missing makes it cheaper.",
+      "audio": "videos/slate-truck-no-paint/scene-04.mp3",
+      "words": [
+        {
+          "text": "Because",
+          "startMs": 37,
+          "endMs": 356
+        },
+        {
+          "text": "everything",
+          "startMs": 356,
+          "endMs": 782
+        },
+        {
+          "text": "missing",
+          "startMs": 782,
+          "endMs": 1102
+        },
+        {
+          "text": "makes",
+          "startMs": 1102,
+          "endMs": 1350
+        },
+        {
+          "text": "it",
+          "startMs": 1350,
+          "endMs": 1492
+        },
+        {
+          "text": "cheaper.",
+          "startMs": 1492,
+          "endMs": 1811
+        }
+      ],
+      "durationMs": 2071
+    },
+    {
+      "type": "art",
+      "narration": "Most cars are stamped from steel, then painted.",
+      "emphasis": [
+        "painted"
+      ],
+      "props": {
+        "art": "stamped"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Most cars are stamped from steel, then painted.",
+      "audio": "videos/slate-truck-no-paint/scene-05.mp3",
+      "words": [
+        {
+          "text": "Most",
+          "startMs": 52,
+          "endMs": 297
+        },
+        {
+          "text": "cars",
+          "startMs": 297,
+          "endMs": 542
+        },
+        {
+          "text": "are",
+          "startMs": 542,
+          "endMs": 747
+        },
+        {
+          "text": "stamped",
+          "startMs": 747,
+          "endMs": 1115
+        },
+        {
+          "text": "from",
+          "startMs": 1115,
+          "endMs": 1361
+        },
+        {
+          "text": "steel,",
+          "startMs": 1361,
+          "endMs": 1647
+        },
+        {
+          "text": "then",
+          "startMs": 1770,
+          "endMs": 2015
+        },
+        {
+          "text": "painted.",
+          "startMs": 2015,
+          "endMs": 2383
+        }
+      ],
+      "durationMs": 2643
+    },
+    {
+      "type": "art",
+      "narration": "Slate molds gray plastic, with the color already inside.",
+      "emphasis": [
+        "inside"
+      ],
+      "props": {
+        "art": "mold"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Slate molds gray plastic, with the color already inside.",
+      "audio": "videos/slate-truck-no-paint/scene-06.mp3",
+      "words": [
+        {
+          "text": "Slate",
+          "startMs": 51,
+          "endMs": 372
+        },
+        {
+          "text": "molds",
+          "startMs": 372,
+          "endMs": 693
+        },
+        {
+          "text": "gray",
+          "startMs": 693,
+          "endMs": 968
+        },
+        {
+          "text": "plastic,",
+          "startMs": 968,
+          "endMs": 1380
+        },
+        {
+          "text": "with",
+          "startMs": 1518,
+          "endMs": 1793
+        },
+        {
+          "text": "the",
+          "startMs": 1793,
+          "endMs": 2022
+        },
+        {
+          "text": "color",
+          "startMs": 2022,
+          "endMs": 2343
+        },
+        {
+          "text": "already",
+          "startMs": 2343,
+          "endMs": 2756
+        },
+        {
+          "text": "inside.",
+          "startMs": 2756,
+          "endMs": 3122
+        }
+      ],
+      "durationMs": 3382
+    },
+    {
+      "type": "art",
+      "narration": "So there's no paint to chip.",
+      "emphasis": [
+        "chip"
+      ],
+      "props": {
+        "art": "scratch"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So there's no paint to chip.",
+      "audio": "videos/slate-truck-no-paint/scene-07.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 49,
+          "endMs": 183
+        },
+        {
+          "text": "there's",
+          "startMs": 183,
+          "endMs": 483
+        },
+        {
+          "text": "no",
+          "startMs": 483,
+          "endMs": 616
+        },
+        {
+          "text": "paint",
+          "startMs": 616,
+          "endMs": 849
+        },
+        {
+          "text": "to",
+          "startMs": 849,
+          "endMs": 983
+        },
+        {
+          "text": "chip.",
+          "startMs": 983,
+          "endMs": 1183
+        }
+      ],
+      "durationMs": 1443
+    },
+    {
+      "type": "art",
+      "narration": "It's about eight hundred parts. Some vehicles need four thousand.",
+      "emphasis": [
+        "eight",
+        "hundred"
+      ],
+      "props": {
+        "art": "parts"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It's about eight hundred parts. Some vehicles need four thousand.",
+      "audio": "videos/slate-truck-no-paint/scene-08.mp3",
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 39,
+          "endMs": 284
+        },
+        {
+          "text": "about",
+          "startMs": 284,
+          "endMs": 569
+        },
+        {
+          "text": "eight",
+          "startMs": 569,
+          "endMs": 855
+        },
+        {
+          "text": "hundred",
+          "startMs": 855,
+          "endMs": 1221
+        },
+        {
+          "text": "parts.",
+          "startMs": 1221,
+          "endMs": 1507
+        },
+        {
+          "text": "Some",
+          "startMs": 1710,
+          "endMs": 1955
+        },
+        {
+          "text": "vehicles",
+          "startMs": 1955,
+          "endMs": 2363
+        },
+        {
+          "text": "need",
+          "startMs": 2363,
+          "endMs": 2607
+        },
+        {
+          "text": "four",
+          "startMs": 2607,
+          "endMs": 2852
+        },
+        {
+          "text": "thousand.",
+          "startMs": 2852,
+          "endMs": 3259
+        }
+      ],
+      "durationMs": 3519
+    },
+    {
+      "type": "art",
+      "narration": "Then it transforms. Bolt on a roof and back seats, and it's an SUV.",
+      "emphasis": [
+        "transforms",
+        "SUV"
+      ],
+      "props": {
+        "art": "suv"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then it transforms. Bolt on a roof and back seats, and it's an SUV.",
+      "audio": "videos/slate-truck-no-paint/scene-09.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 35,
+          "endMs": 289
+        },
+        {
+          "text": "it",
+          "startMs": 289,
+          "endMs": 459
+        },
+        {
+          "text": "transforms.",
+          "startMs": 459,
+          "endMs": 967
+        },
+        {
+          "text": "Bolt",
+          "startMs": 1179,
+          "endMs": 1434
+        },
+        {
+          "text": "on",
+          "startMs": 1434,
+          "endMs": 1603
+        },
+        {
+          "text": "a",
+          "startMs": 1603,
+          "endMs": 1730
+        },
+        {
+          "text": "roof",
+          "startMs": 1730,
+          "endMs": 1985
+        },
+        {
+          "text": "and",
+          "startMs": 1985,
+          "endMs": 2197
+        },
+        {
+          "text": "back",
+          "startMs": 2197,
+          "endMs": 2451
+        },
+        {
+          "text": "seats,",
+          "startMs": 2451,
+          "endMs": 2748
+        },
+        {
+          "text": "and",
+          "startMs": 2875,
+          "endMs": 3087
+        },
+        {
+          "text": "it's",
+          "startMs": 3087,
+          "endMs": 3342
+        },
+        {
+          "text": "an",
+          "startMs": 3342,
+          "endMs": 3511
+        },
+        {
+          "text": "SUV.",
+          "startMs": 3511,
+          "endMs": 3723
+        }
+      ],
+      "durationMs": 3983
+    },
+    {
+      "type": "art",
+      "narration": "Want it red? Stick on a vinyl wrap.",
+      "emphasis": [
+        "red"
+      ],
+      "props": {
+        "art": "wrap"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Want it red? Stick on a vinyl wrap.",
+      "audio": "videos/slate-truck-no-paint/scene-10.mp3",
+      "words": [
+        {
+          "text": "Want",
+          "startMs": 65,
+          "endMs": 286
+        },
+        {
+          "text": "it",
+          "startMs": 286,
+          "endMs": 433
+        },
+        {
+          "text": "red?",
+          "startMs": 433,
+          "endMs": 617
+        },
+        {
+          "text": "Stick",
+          "startMs": 801,
+          "endMs": 1059
+        },
+        {
+          "text": "on",
+          "startMs": 1059,
+          "endMs": 1206
+        },
+        {
+          "text": "a",
+          "startMs": 1206,
+          "endMs": 1316
+        },
+        {
+          "text": "vinyl",
+          "startMs": 1316,
+          "endMs": 1574
+        },
+        {
+          "text": "wrap.",
+          "startMs": 1574,
+          "endMs": 1795
+        }
+      ],
+      "durationMs": 2055
+    },
+    {
+      "type": "art",
+      "narration": "Production just started, at under twenty-five thousand dollars.",
+      "emphasis": [
+        "twenty-five",
+        "thousand"
+      ],
+      "props": {
+        "art": "factory"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Production just started, at under twenty-five thousand dollars.",
+      "audio": "videos/slate-truck-no-paint/scene-11.mp3",
+      "words": [
+        {
+          "text": "Production",
+          "startMs": 28,
+          "endMs": 544
+        },
+        {
+          "text": "just",
+          "startMs": 544,
+          "endMs": 803
+        },
+        {
+          "text": "started,",
+          "startMs": 803,
+          "endMs": 1190
+        },
+        {
+          "text": "at",
+          "startMs": 1319,
+          "endMs": 1491
+        },
+        {
+          "text": "under",
+          "startMs": 1491,
+          "endMs": 1793
+        },
+        {
+          "text": "twenty-five",
+          "startMs": 1793,
+          "endMs": 2352
+        },
+        {
+          "text": "thousand",
+          "startMs": 2352,
+          "endMs": 2783
+        },
+        {
+          "text": "dollars.",
+          "startMs": 2783,
+          "endMs": 3170
+        }
+      ],
+      "durationMs": 3430
+    },
+    {
+      "type": "art",
+      "narration": "Send this to the friend who'd still drive one, even though",
+      "emphasis": [
+        "Send",
+        "friend"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to the friend who'd still drive one, even though",
+      "audio": "videos/slate-truck-no-paint/scene-12.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 54,
+          "endMs": 274
+        },
+        {
+          "text": "this",
+          "startMs": 274,
+          "endMs": 495
+        },
+        {
+          "text": "to",
+          "startMs": 495,
+          "endMs": 642
+        },
+        {
+          "text": "the",
+          "startMs": 642,
+          "endMs": 826
+        },
+        {
+          "text": "friend",
+          "startMs": 826,
+          "endMs": 1120
+        },
+        {
+          "text": "who'd",
+          "startMs": 1120,
+          "endMs": 1377
+        },
+        {
+          "text": "still",
+          "startMs": 1377,
+          "endMs": 1634
+        },
+        {
+          "text": "drive",
+          "startMs": 1634,
+          "endMs": 1892
+        },
+        {
+          "text": "one,",
+          "startMs": 1892,
+          "endMs": 2075
+        },
+        {
+          "text": "even",
+          "startMs": 2186,
+          "endMs": 2406
+        },
+        {
+          "text": "though",
+          "startMs": 2406,
+          "endMs": 2700
+        }
+      ],
+      "durationMs": 2740
+    }
+  ]
+}
