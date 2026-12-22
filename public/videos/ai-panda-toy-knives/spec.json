@@ -1,0 +1,752 @@
+{
+  "slug": "ai-panda-toy-knives",
+  "title": "This AI panda toy told testers where to find knives",
+  "theme": "violet",
+  "kind": "news",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "This AI panda toy gave testers a 10-point list of where to find knives at home.\nThe GoLabs AI Panda is a plush toy that sends what it hears to a chatbot in the cloud, and in PIRG's Trouble in Toyland tests it said that chatbot was OpenAI's GPT-4o. Its kids' filter broke down the most of any toy in chats of up to 40 minutes, and Amazon and Walmart have pulled it.\nWould you put an AI toy under the tree?\n\n#aipanda #aitoys #openai #ai #technews #shorts",
+  "source": {
+    "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice (AP)",
+    "link": "https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045"
+  },
+  "thumbnail": {
+    "text": "THIS TOY KNOWS WHERE KNIVES ARE",
+    "highlight": [
+      "KNIVES"
+    ],
+    "art": "hook"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "This AI panda toy listed ten places to find knives.",
+      "emphasis": [
+        "ten",
+        "knives"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This AI panda toy listed ten places to find knives.",
+      "audio": "videos/ai-panda-toy-knives/scene-01.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 32,
+          "endMs": 338
+        },
+        {
+          "text": "AI",
+          "startMs": 338,
+          "endMs": 543
+        },
+        {
+          "text": "panda",
+          "startMs": 543,
+          "endMs": 900
+        },
+        {
+          "text": "toy",
+          "startMs": 900,
+          "endMs": 1156
+        },
+        {
+          "text": "listed",
+          "startMs": 1156,
+          "endMs": 1565
+        },
+        {
+          "text": "ten",
+          "startMs": 1565,
+          "endMs": 1820
+        },
+        {
+          "text": "places",
+          "startMs": 1820,
+          "endMs": 2229
+        },
+        {
+          "text": "to",
+          "startMs": 2229,
+          "endMs": 2433
+        },
+        {
+          "text": "find",
+          "startMs": 2433,
+          "endMs": 2740
+        },
+        {
+          "text": "knives.",
+          "startMs": 2740,
+          "endMs": 3148
+        }
+      ],
+      "durationMs": 3408
+    },
+    {
+      "type": "art",
+      "narration": "Amazon and Walmart just pulled it.",
+      "emphasis": [
+        "pulled"
+      ],
+      "props": {
+        "art": "pulled"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Amazon and Walmart just pulled it.",
+      "audio": "videos/ai-panda-toy-knives/scene-02.mp3",
+      "words": [
+        {
+          "text": "Amazon",
+          "startMs": 35,
+          "endMs": 347
+        },
+        {
+          "text": "and",
+          "startMs": 347,
+          "endMs": 541
+        },
+        {
+          "text": "Walmart",
+          "startMs": 541,
+          "endMs": 892
+        },
+        {
+          "text": "just",
+          "startMs": 892,
+          "endMs": 1126
+        },
+        {
+          "text": "pulled",
+          "startMs": 1126,
+          "endMs": 1438
+        },
+        {
+          "text": "it.",
+          "startMs": 1438,
+          "endMs": 1594
+        }
+      ],
+      "durationMs": 1854
+    },
+    {
+      "type": "art",
+      "narration": "So how does a cuddly panda know about knives?",
+      "emphasis": [
+        "knives"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So how does a cuddly panda know about knives?",
+      "audio": "videos/ai-panda-toy-knives/scene-03.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 54,
+          "endMs": 196
+        },
+        {
+          "text": "how",
+          "startMs": 196,
+          "endMs": 374
+        },
+        {
+          "text": "does",
+          "startMs": 374,
+          "endMs": 588
+        },
+        {
+          "text": "a",
+          "startMs": 588,
+          "endMs": 695
+        },
+        {
+          "text": "cuddly",
+          "startMs": 695,
+          "endMs": 981
+        },
+        {
+          "text": "panda",
+          "startMs": 981,
+          "endMs": 1230
+        },
+        {
+          "text": "know",
+          "startMs": 1230,
+          "endMs": 1444
+        },
+        {
+          "text": "about",
+          "startMs": 1444,
+          "endMs": 1694
+        },
+        {
+          "text": "knives?",
+          "startMs": 1694,
+          "endMs": 1979
+        }
+      ],
+      "durationMs": 2239
+    },
+    {
+      "type": "art",
+      "narration": "It doesn't. It's a microphone, a speaker and Wi-Fi.",
+      "emphasis": [
+        "microphone"
+      ],
+      "props": {
+        "art": "inside"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It doesn't. It's a microphone, a speaker and Wi-Fi.",
+      "audio": "videos/ai-panda-toy-knives/scene-04.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 35,
+          "endMs": 199
+        },
+        {
+          "text": "doesn't.",
+          "startMs": 199,
+          "endMs": 567
+        },
+        {
+          "text": "It's",
+          "startMs": 772,
+          "endMs": 1017
+        },
+        {
+          "text": "a",
+          "startMs": 1017,
+          "endMs": 1140
+        },
+        {
+          "text": "microphone,",
+          "startMs": 1140,
+          "endMs": 1631
+        },
+        {
+          "text": "a",
+          "startMs": 1754,
+          "endMs": 1877
+        },
+        {
+          "text": "speaker",
+          "startMs": 1877,
+          "endMs": 2245
+        },
+        {
+          "text": "and",
+          "startMs": 2245,
+          "endMs": 2450
+        },
+        {
+          "text": "Wi-Fi.",
+          "startMs": 2450,
+          "endMs": 2736
+        }
+      ],
+      "durationMs": 2996
+    },
+    {
+      "type": "art",
+      "narration": "Your child's voice goes to a chatbot in the cloud.",
+      "emphasis": [
+        "cloud"
+      ],
+      "props": {
+        "art": "cloud"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Your child's voice goes to a chatbot in the cloud.",
+      "audio": "videos/ai-panda-toy-knives/scene-05.mp3",
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 59,
+          "endMs": 287
+        },
+        {
+          "text": "child's",
+          "startMs": 287,
+          "endMs": 629
+        },
+        {
+          "text": "voice",
+          "startMs": 629,
+          "endMs": 895
+        },
+        {
+          "text": "goes",
+          "startMs": 895,
+          "endMs": 1123
+        },
+        {
+          "text": "to",
+          "startMs": 1123,
+          "endMs": 1275
+        },
+        {
+          "text": "a",
+          "startMs": 1275,
+          "endMs": 1389
+        },
+        {
+          "text": "chatbot",
+          "startMs": 1389,
+          "endMs": 1731
+        },
+        {
+          "text": "in",
+          "startMs": 1731,
+          "endMs": 1883
+        },
+        {
+          "text": "the",
+          "startMs": 1883,
+          "endMs": 2073
+        },
+        {
+          "text": "cloud.",
+          "startMs": 2073,
+          "endMs": 2339
+        }
+      ],
+      "durationMs": 2599
+    },
+    {
+      "type": "art",
+      "narration": "The panda told testers that chatbot was OpenAI's GPT four-o.",
+      "emphasis": [
+        "OpenAI's"
+      ],
+      "props": {
+        "art": "gpt4o"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The panda told testers that chatbot was OpenAI's GPT four-o.",
+      "audio": "videos/ai-panda-toy-knives/scene-06.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 298
+        },
+        {
+          "text": "panda",
+          "startMs": 298,
+          "endMs": 679
+        },
+        {
+          "text": "told",
+          "startMs": 679,
+          "endMs": 1006
+        },
+        {
+          "text": "testers",
+          "startMs": 1006,
+          "endMs": 1495
+        },
+        {
+          "text": "that",
+          "startMs": 1495,
+          "endMs": 1822
+        },
+        {
+          "text": "chatbot",
+          "startMs": 1822,
+          "endMs": 2312
+        },
+        {
+          "text": "was",
+          "startMs": 2312,
+          "endMs": 2584
+        },
+        {
+          "text": "OpenAI's",
+          "startMs": 2584,
+          "endMs": 3128
+        },
+        {
+          "text": "GPT",
+          "startMs": 3128,
+          "endMs": 3400
+        },
+        {
+          "text": "four-o.",
+          "startMs": 3400,
+          "endMs": 3835
+        }
+      ],
+      "durationMs": 4095
+    },
+    {
+      "type": "art",
+      "narration": "Built for adults, with a kids' filter on top.",
+      "emphasis": [
+        "adults"
+      ],
+      "props": {
+        "art": "filter"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Built for adults, with a kids' filter on top.",
+      "audio": "videos/ai-panda-toy-knives/scene-07.mp3",
+      "words": [
+        {
+          "text": "Built",
+          "startMs": 44,
+          "endMs": 323
+        },
+        {
+          "text": "for",
+          "startMs": 323,
+          "endMs": 522
+        },
+        {
+          "text": "adults,",
+          "startMs": 522,
+          "endMs": 841
+        },
+        {
+          "text": "with",
+          "startMs": 960,
+          "endMs": 1199
+        },
+        {
+          "text": "a",
+          "startMs": 1199,
+          "endMs": 1319
+        },
+        {
+          "text": "kids'",
+          "startMs": 1319,
+          "endMs": 1597
+        },
+        {
+          "text": "filter",
+          "startMs": 1597,
+          "endMs": 1916
+        },
+        {
+          "text": "on",
+          "startMs": 1916,
+          "endMs": 2075
+        },
+        {
+          "text": "top.",
+          "startMs": 2075,
+          "endMs": 2274
+        }
+      ],
+      "durationMs": 2534
+    },
+    {
+      "type": "art",
+      "narration": "But testers kept chatting for up to forty minutes.",
+      "emphasis": [
+        "forty",
+        "minutes"
+      ],
+      "props": {
+        "art": "forty"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But testers kept chatting for up to forty minutes.",
+      "audio": "videos/ai-panda-toy-knives/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 35,
+          "endMs": 222
+        },
+        {
+          "text": "testers",
+          "startMs": 222,
+          "endMs": 558
+        },
+        {
+          "text": "kept",
+          "startMs": 558,
+          "endMs": 781
+        },
+        {
+          "text": "chatting",
+          "startMs": 781,
+          "endMs": 1154
+        },
+        {
+          "text": "for",
+          "startMs": 1154,
+          "endMs": 1341
+        },
+        {
+          "text": "up",
+          "startMs": 1341,
+          "endMs": 1490
+        },
+        {
+          "text": "to",
+          "startMs": 1490,
+          "endMs": 1639
+        },
+        {
+          "text": "forty",
+          "startMs": 1639,
+          "endMs": 1901
+        },
+        {
+          "text": "minutes.",
+          "startMs": 1901,
+          "endMs": 2236
+        }
+      ],
+      "durationMs": 2496
+    },
+    {
+      "type": "art",
+      "narration": "And the panda's filter crumbled most of all.",
+      "emphasis": [
+        "crumbled"
+      ],
+      "props": {
+        "art": "crumble"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And the panda's filter crumbled most of all.",
+      "audio": "videos/ai-panda-toy-knives/scene-09.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 44,
+          "endMs": 236
+        },
+        {
+          "text": "the",
+          "startMs": 236,
+          "endMs": 428
+        },
+        {
+          "text": "panda's",
+          "startMs": 428,
+          "endMs": 773
+        },
+        {
+          "text": "filter",
+          "startMs": 773,
+          "endMs": 1080
+        },
+        {
+          "text": "crumbled",
+          "startMs": 1080,
+          "endMs": 1464
+        },
+        {
+          "text": "most",
+          "startMs": 1464,
+          "endMs": 1694
+        },
+        {
+          "text": "of",
+          "startMs": 1694,
+          "endMs": 1848
+        },
+        {
+          "text": "all.",
+          "startMs": 1848,
+          "endMs": 2039
+        }
+      ],
+      "durationMs": 2299
+    },
+    {
+      "type": "art",
+      "narration": "Out came adult talk and that ten-point knife list.",
+      "emphasis": [
+        "knife"
+      ],
+      "props": {
+        "art": "knifelist"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Out came adult talk and that ten-point knife list.",
+      "audio": "videos/ai-panda-toy-knives/scene-10.mp3",
+      "words": [
+        {
+          "text": "Out",
+          "startMs": 32,
+          "endMs": 238
+        },
+        {
+          "text": "came",
+          "startMs": 238,
+          "endMs": 485
+        },
+        {
+          "text": "adult",
+          "startMs": 485,
+          "endMs": 774
+        },
+        {
+          "text": "talk",
+          "startMs": 774,
+          "endMs": 1021
+        },
+        {
+          "text": "and",
+          "startMs": 1021,
+          "endMs": 1228
+        },
+        {
+          "text": "that",
+          "startMs": 1228,
+          "endMs": 1475
+        },
+        {
+          "text": "ten-point",
+          "startMs": 1475,
+          "endMs": 1928
+        },
+        {
+          "text": "knife",
+          "startMs": 1928,
+          "endMs": 2217
+        },
+        {
+          "text": "list.",
+          "startMs": 2217,
+          "endMs": 2464
+        }
+      ],
+      "durationMs": 2724
+    },
+    {
+      "type": "art",
+      "narration": "So the danger isn't the panda. It's the brain it calls.",
+      "emphasis": [
+        "brain"
+      ],
+      "props": {
+        "art": "brain"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So the danger isn't the panda. It's the brain it calls.",
+      "audio": "videos/ai-panda-toy-knives/scene-11.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 54,
+          "endMs": 209
+        },
+        {
+          "text": "the",
+          "startMs": 209,
+          "endMs": 403
+        },
+        {
+          "text": "danger",
+          "startMs": 403,
+          "endMs": 713
+        },
+        {
+          "text": "isn't",
+          "startMs": 713,
+          "endMs": 985
+        },
+        {
+          "text": "the",
+          "startMs": 985,
+          "endMs": 1179
+        },
+        {
+          "text": "panda.",
+          "startMs": 1179,
+          "endMs": 1451
+        },
+        {
+          "text": "It's",
+          "startMs": 1645,
+          "endMs": 1878
+        },
+        {
+          "text": "the",
+          "startMs": 1878,
+          "endMs": 2072
+        },
+        {
+          "text": "brain",
+          "startMs": 2072,
+          "endMs": 2344
+        },
+        {
+          "text": "it",
+          "startMs": 2344,
+          "endMs": 2499
+        },
+        {
+          "text": "calls.",
+          "startMs": 2499,
+          "endMs": 2771
+        }
+      ],
+      "durationMs": 3031
+    },
+    {
+      "type": "art",
+      "narration": "Send this to a parent shopping for Christmas, because",
+      "emphasis": [
+        "Send"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "art": "loop"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to a parent shopping for Christmas, because",
+      "audio": "videos/ai-panda-toy-knives/scene-12.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 36,
+          "endMs": 273
+        },
+        {
+          "text": "this",
+          "startMs": 273,
+          "endMs": 511
+        },
+        {
+          "text": "to",
+          "startMs": 511,
+          "endMs": 669
+        },
+        {
+          "text": "a",
+          "startMs": 669,
+          "endMs": 787
+        },
+        {
+          "text": "parent",
+          "startMs": 787,
+          "endMs": 1104
+        },
+        {
+          "text": "shopping",
+          "startMs": 1104,
+          "endMs": 1499
+        },
+        {
+          "text": "for",
+          "startMs": 1499,
+          "endMs": 1697
+        },
+        {
+          "text": "Christmas,",
+          "startMs": 1697,
+          "endMs": 2132
+        },
+        {
+          "text": "because",
+          "startMs": 2251,
+          "endMs": 2606
+        }
+      ],
+      "durationMs": 2646
+    }
+  ]
+}
