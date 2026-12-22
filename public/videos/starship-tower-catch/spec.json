@@ -1,0 +1,880 @@
+{
+  "slug": "starship-tower-catch",
+  "title": "SpaceX Starship catch: the idea engineers called crazy",
+  "theme": "ocean",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit",
+    "link": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
+  },
+  "caption": "SpaceX just caught a Starship booster with Elon Musk's giant \"chopsticks\" again, on Flight 16.\n\nWhen Musk first pitched catching a rocket with the launch tower, former SpaceX engineer Tom Mueller says \"we all just rolled our eyes\". In 2024 the Mechazilla tower caught a Super Heavy booster on the first try. In November 2026 it caught the ship too, back from orbit. Flight 16 is booster catch number four.\n\nWould you have told your boss it was crazy? Yes or no in the comments.\n\n#spacex #starship #elonmusk #space #technews #shorts\n\nCatch shots are from Flights 5, 7 and 15.\nFootage: SpaceX, Everyday Astronaut, City of Brownsville.",
+  "thumbnail": {
+    "text": "CAUGHT WITH CHOPSTICKS",
+    "highlight": [
+      "CHOPSTICKS"
+    ],
+    "src": "videos/starship-tower-catch/media/dp-boost-a-still.jpg",
+    "focus": "67% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "SpaceX just caught a falling rocket with chopsticks.",
+      "emphasis": [
+        "SpaceX",
+        "chopsticks."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/f5-c.mp4",
+            "start": 1.3,
+            "focus": "43% 50%",
+            "text": "CAUGHT MID-AIR",
+            "sub": "SpaceX Starship"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/dp-boost-a.mp4",
+            "start": 1.5,
+            "focus": "66% 50%",
+            "on": "falling"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/dp-boost-b.mp4",
+            "start": 0.8,
+            "focus": "54% 50%",
+            "on": "chopsticks."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|SpaceX just caught a falling rocket with chopsticks.",
+      "audio": "videos/starship-tower-catch/scene-01.mp3",
+      "words": [
+        {
+          "text": "SpaceX",
+          "startMs": 45,
+          "endMs": 368
+        },
+        {
+          "text": "just",
+          "startMs": 368,
+          "endMs": 610
+        },
+        {
+          "text": "caught",
+          "startMs": 610,
+          "endMs": 933
+        },
+        {
+          "text": "a",
+          "startMs": 933,
+          "endMs": 1054
+        },
+        {
+          "text": "falling",
+          "startMs": 1054,
+          "endMs": 1418
+        },
+        {
+          "text": "rocket",
+          "startMs": 1418,
+          "endMs": 1741
+        },
+        {
+          "text": "with",
+          "startMs": 1741,
+          "endMs": 1983
+        },
+        {
+          "text": "chopsticks.",
+          "startMs": 1983,
+          "endMs": 2467
+        }
+      ],
+      "durationMs": 2727
+    },
+    {
+      "type": "doc",
+      "narration": "The chopsticks? Two giant arms on the launch tower.",
+      "emphasis": [
+        "giant",
+        "arms"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/f5-d.mp4",
+            "focus": "32% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/dp-cheer.mp4",
+            "start": 0.4,
+            "focus": "47% 50%",
+            "on": "giant"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/f7-liftoff.mp4",
+            "start": 1,
+            "focus": "49% 50%",
+            "on": "launch"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The chopsticks? Two giant arms on the launch tower.",
+      "audio": "videos/starship-tower-catch/scene-02.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 41,
+          "endMs": 234
+        },
+        {
+          "text": "chopsticks?",
+          "startMs": 234,
+          "endMs": 698
+        },
+        {
+          "text": "Two",
+          "startMs": 891,
+          "endMs": 1085
+        },
+        {
+          "text": "giant",
+          "startMs": 1085,
+          "endMs": 1355
+        },
+        {
+          "text": "arms",
+          "startMs": 1355,
+          "endMs": 1587
+        },
+        {
+          "text": "on",
+          "startMs": 1587,
+          "endMs": 1742
+        },
+        {
+          "text": "the",
+          "startMs": 1742,
+          "endMs": 1936
+        },
+        {
+          "text": "launch",
+          "startMs": 1936,
+          "endMs": 2245
+        },
+        {
+          "text": "tower.",
+          "startMs": 2245,
+          "endMs": 2516
+        }
+      ],
+      "durationMs": 2776
+    },
+    {
+      "type": "doc",
+      "narration": "When Elon Musk pitched it, his own engineers rolled their eyes.",
+      "emphasis": [
+        "Musk",
+        "rolled",
+        "eyes."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/musk-top.mp4",
+            "focus": "37% 50%"
+          },
+          {
+            "kind": "headline",
+            "source": "24/7 Wall St.",
+            "date": "Sep 22, 2026",
+            "text": "Former SpaceX Engineer: 'We All Rolled Our Eyes' When Elon Musk Proposed Catching a Rocket With Chopsticks",
+            "highlight": "We All Rolled Our Eyes",
+            "on": "own"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|When Elon Musk pitched it, his own engineers rolled their eyes.",
+      "audio": "videos/starship-tower-catch/scene-03.mp3",
+      "words": [
+        {
+          "text": "When",
+          "startMs": 44,
+          "endMs": 292
+        },
+        {
+          "text": "Elon",
+          "startMs": 292,
+          "endMs": 540
+        },
+        {
+          "text": "Musk",
+          "startMs": 540,
+          "endMs": 789
+        },
+        {
+          "text": "pitched",
+          "startMs": 789,
+          "endMs": 1161
+        },
+        {
+          "text": "it,",
+          "startMs": 1161,
+          "endMs": 1326
+        },
+        {
+          "text": "his",
+          "startMs": 1450,
+          "endMs": 1657
+        },
+        {
+          "text": "own",
+          "startMs": 1657,
+          "endMs": 1864
+        },
+        {
+          "text": "engineers",
+          "startMs": 1864,
+          "endMs": 2319
+        },
+        {
+          "text": "rolled",
+          "startMs": 2319,
+          "endMs": 2650
+        },
+        {
+          "text": "their",
+          "startMs": 2650,
+          "endMs": 2940
+        },
+        {
+          "text": "eyes.",
+          "startMs": 2940,
+          "endMs": 3188
+        }
+      ],
+      "durationMs": 3448
+    },
+    {
+      "type": "doc",
+      "narration": "They wanted normal landing legs. Musk didn't.",
+      "emphasis": [
+        "legs.",
+        "didn't."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/f7-fall.mp4",
+            "start": 3.6,
+            "focus": "57% 50%",
+            "text": "NO LEGS"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/musk-walk.mp4",
+            "start": 0.5,
+            "focus": "42% 50%",
+            "on": "Musk"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|They wanted normal landing legs. Musk didn't.",
+      "audio": "videos/starship-tower-catch/scene-04.mp3",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 26,
+          "endMs": 274
+        },
+        {
+          "text": "wanted",
+          "startMs": 274,
+          "endMs": 603
+        },
+        {
+          "text": "normal",
+          "startMs": 603,
+          "endMs": 933
+        },
+        {
+          "text": "landing",
+          "startMs": 933,
+          "endMs": 1304
+        },
+        {
+          "text": "legs.",
+          "startMs": 1304,
+          "endMs": 1552
+        },
+        {
+          "text": "Musk",
+          "startMs": 1758,
+          "endMs": 2005
+        },
+        {
+          "text": "didn't.",
+          "startMs": 2005,
+          "endMs": 2335
+        }
+      ],
+      "durationMs": 2595
+    },
+    {
+      "type": "doc",
+      "bite": "videos/starship-tower-catch/media/bite-legs.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/bite-legs.mp4",
+            "focus": "76% 50%",
+            "who": "Andy Krebs",
+            "role": "SpaceX launch engineering, 2022"
+          }
+        ]
+      },
+      "audio": "videos/starship-tower-catch/media/bite-legs.mp4",
+      "words": [
+        {
+          "text": "Elon",
+          "startMs": 0,
+          "endMs": 180
+        },
+        {
+          "text": "just",
+          "startMs": 180,
+          "endMs": 640
+        },
+        {
+          "text": "said,",
+          "startMs": 640,
+          "endMs": 860
+        },
+        {
+          "text": "you",
+          "startMs": 1260,
+          "endMs": 1340
+        },
+        {
+          "text": "know,",
+          "startMs": 1340,
+          "endMs": 1480
+        },
+        {
+          "text": "delete",
+          "startMs": 1760,
+          "endMs": 1760
+        },
+        {
+          "text": "the",
+          "startMs": 1760,
+          "endMs": 1920
+        },
+        {
+          "text": "legs,",
+          "startMs": 1920,
+          "endMs": 2120
+        },
+        {
+          "text": "delete.",
+          "startMs": 2320,
+          "endMs": 2420
+        }
+      ],
+      "durationMs": 2709,
+      "narration": "Elon just said, you know, delete the legs, delete."
+    },
+    {
+      "type": "doc",
+      "narration": "And the odds it would work?",
+      "emphasis": [
+        "odds"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/musk-lugs.mp4",
+            "focus": "78% 50%"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And the odds it would work?",
+      "audio": "videos/starship-tower-catch/scene-06.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 94,
+          "endMs": 240
+        },
+        {
+          "text": "the",
+          "startMs": 240,
+          "endMs": 386
+        },
+        {
+          "text": "odds",
+          "startMs": 386,
+          "endMs": 561
+        },
+        {
+          "text": "it",
+          "startMs": 561,
+          "endMs": 678
+        },
+        {
+          "text": "would",
+          "startMs": 678,
+          "endMs": 883
+        },
+        {
+          "text": "work?",
+          "startMs": 883,
+          "endMs": 1058
+        }
+      ],
+      "durationMs": 1318
+    },
+    {
+      "type": "doc",
+      "bite": "videos/starship-tower-catch/media/bite-zero.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/arms-up.mp4",
+            "start": 0.8,
+            "focus": "86% 50%",
+            "who": "Elon Musk",
+            "role": "SpaceX CEO, 2022"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/dp-boost-a.mp4",
+            "start": 0,
+            "focus": "47% 50%",
+            "on": "but",
+            "text": "ABOVE ZERO"
+          }
+        ]
+      },
+      "audio": "videos/starship-tower-catch/media/bite-zero.mp4",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 0,
+          "endMs": 600
+        },
+        {
+          "text": "probability",
+          "startMs": 600,
+          "endMs": 940
+        },
+        {
+          "text": "is",
+          "startMs": 940,
+          "endMs": 1660
+        },
+        {
+          "text": "uncertain,",
+          "startMs": 1660,
+          "endMs": 2060
+        },
+        {
+          "text": "but",
+          "startMs": 2380,
+          "endMs": 2440
+        },
+        {
+          "text": "it",
+          "startMs": 2440,
+          "endMs": 3380
+        },
+        {
+          "text": "is",
+          "startMs": 3380,
+          "endMs": 3500
+        },
+        {
+          "text": "above",
+          "startMs": 3500,
+          "endMs": 3660
+        },
+        {
+          "text": "zero.",
+          "startMs": 3660,
+          "endMs": 3840
+        }
+      ],
+      "durationMs": 4500,
+      "narration": "The probability is uncertain, but it is above zero."
+    },
+    {
+      "type": "doc",
+      "narration": "In twenty twenty-four, it worked on the very first try.",
+      "emphasis": [
+        "first",
+        "try."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/f5-liftoff.mp4",
+            "start": 0.5,
+            "focus": "47% 50%",
+            "text": "OCTOBER 2024"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/by-fall.mp4",
+            "on": "worked"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/dp-boost-c.mp4",
+            "start": 0.3,
+            "focus": "47% 50%",
+            "on": "first",
+            "text": "FIRST TRY"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|In twenty twenty-four, it worked on the very first try.",
+      "audio": "videos/starship-tower-catch/scene-08.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 31,
+          "endMs": 198
+        },
+        {
+          "text": "twenty",
+          "startMs": 198,
+          "endMs": 532
+        },
+        {
+          "text": "twenty-four,",
+          "startMs": 532,
+          "endMs": 1074
+        },
+        {
+          "text": "it",
+          "startMs": 1200,
+          "endMs": 1367
+        },
+        {
+          "text": "worked",
+          "startMs": 1367,
+          "endMs": 1701
+        },
+        {
+          "text": "on",
+          "startMs": 1701,
+          "endMs": 1868
+        },
+        {
+          "text": "the",
+          "startMs": 1868,
+          "endMs": 2076
+        },
+        {
+          "text": "very",
+          "startMs": 2076,
+          "endMs": 2327
+        },
+        {
+          "text": "first",
+          "startMs": 2327,
+          "endMs": 2619
+        },
+        {
+          "text": "try.",
+          "startMs": 2619,
+          "endMs": 2828
+        }
+      ],
+      "durationMs": 3088
+    },
+    {
+      "type": "doc",
+      "narration": "Last month, the tower caught the ship too, fresh from orbit.",
+      "emphasis": [
+        "ship",
+        "orbit."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/dp-catch-a.mp4",
+            "focus": "56% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/dp-catch-b.mp4",
+            "focus": "47% 50%",
+            "on": "caught"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/dp-held.mp4",
+            "start": 1,
+            "focus": "50% 50%",
+            "on": "fresh",
+            "text": "FROM ORBIT"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Last month, the tower caught the ship too, fresh from orbit.",
+      "audio": "videos/starship-tower-catch/scene-09.mp3",
+      "words": [
+        {
+          "text": "Last",
+          "startMs": 62,
+          "endMs": 281
+        },
+        {
+          "text": "month,",
+          "startMs": 281,
+          "endMs": 537
+        },
+        {
+          "text": "the",
+          "startMs": 646,
+          "endMs": 829
+        },
+        {
+          "text": "tower",
+          "startMs": 829,
+          "endMs": 1084
+        },
+        {
+          "text": "caught",
+          "startMs": 1084,
+          "endMs": 1377
+        },
+        {
+          "text": "the",
+          "startMs": 1377,
+          "endMs": 1559
+        },
+        {
+          "text": "ship",
+          "startMs": 1559,
+          "endMs": 1778
+        },
+        {
+          "text": "too,",
+          "startMs": 1778,
+          "endMs": 1961
+        },
+        {
+          "text": "fresh",
+          "startMs": 2071,
+          "endMs": 2326
+        },
+        {
+          "text": "from",
+          "startMs": 2326,
+          "endMs": 2545
+        },
+        {
+          "text": "orbit.",
+          "startMs": 2545,
+          "endMs": 2801
+        }
+      ],
+      "durationMs": 3061
+    },
+    {
+      "type": "doc",
+      "narration": "Flight Sixteen makes it four boosters caught.",
+      "emphasis": [
+        "four"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/starship-tower-catch/media/flight16.jpg",
+            "focus": "50% 50%",
+            "move": "in",
+            "text": "FLIGHT 16"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/f7-hold.mp4",
+            "start": 0.5,
+            "focus": "43% 50%",
+            "on": "four",
+            "text": "4 CAUGHT"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/dp-cheer2.mp4",
+            "start": 2.1,
+            "focus": "62% 50%",
+            "on": "caught."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Flight Sixteen makes it four boosters caught.",
+      "audio": "videos/starship-tower-catch/scene-10.mp3",
+      "words": [
+        {
+          "text": "Flight",
+          "startMs": 75,
+          "endMs": 379
+        },
+        {
+          "text": "Sixteen",
+          "startMs": 379,
+          "endMs": 722
+        },
+        {
+          "text": "makes",
+          "startMs": 722,
+          "endMs": 988
+        },
+        {
+          "text": "it",
+          "startMs": 988,
+          "endMs": 1140
+        },
+        {
+          "text": "four",
+          "startMs": 1140,
+          "endMs": 1368
+        },
+        {
+          "text": "boosters",
+          "startMs": 1368,
+          "endMs": 1749
+        },
+        {
+          "text": "caught.",
+          "startMs": 1749,
+          "endMs": 2053
+        }
+      ],
+      "durationMs": 2313
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you still roll your eyes, now that",
+      "emphasis": [
+        "yes",
+        "no:",
+        "eyes,"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/musk-top.mp4",
+            "start": 0.2,
+            "focus": "37% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/f7-tower.mp4",
+            "start": 0.5,
+            "focus": "43% 50%",
+            "on": "still"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-tower-catch/media/f5-c.mp4",
+            "start": 0.5,
+            "focus": "43% 50%",
+            "on": "eyes,"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you still roll your eyes, now that",
+      "audio": "videos/starship-tower-catch/scene-11.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 26,
+          "endMs": 368
+        },
+        {
+          "text": "yes",
+          "startMs": 368,
+          "endMs": 559
+        },
+        {
+          "text": "or",
+          "startMs": 559,
+          "endMs": 711
+        },
+        {
+          "text": "no:",
+          "startMs": 711,
+          "endMs": 863
+        },
+        {
+          "text": "would",
+          "startMs": 978,
+          "endMs": 1244
+        },
+        {
+          "text": "you",
+          "startMs": 1244,
+          "endMs": 1435
+        },
+        {
+          "text": "still",
+          "startMs": 1435,
+          "endMs": 1701
+        },
+        {
+          "text": "roll",
+          "startMs": 1701,
+          "endMs": 1930
+        },
+        {
+          "text": "your",
+          "startMs": 1930,
+          "endMs": 2158
+        },
+        {
+          "text": "eyes,",
+          "startMs": 2158,
+          "endMs": 2386
+        },
+        {
+          "text": "now",
+          "startMs": 2501,
+          "endMs": 2691
+        },
+        {
+          "text": "that",
+          "startMs": 2691,
+          "endMs": 2920
+        }
+      ],
+      "durationMs": 2960
+    }
+  ]
+}
