@@ -1,0 +1,866 @@
+{
+  "slug": "nasa-throwaway-rocket",
+  "title": "NASA's $2 billion moon rocket flies once, then sinks",
+  "theme": "ember",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+    "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/"
+  },
+  "caption": "NASA's SLS moon rocket flies once, then ends up in the ocean, while SpaceX just caught both halves of Starship.\n\nNASA's inspector general estimated $4.1 billion per launch for the first four Artemis missions: $2.2 billion for the rocket, the rest for the Orion capsule and ground systems. One Artemis II engine had already flown 15 space shuttle missions. Now Congress has passed a NASA bill without its old section reaffirming the rocket, though SLS is not cancelled and Artemis III still flies on it.\n\nWould you keep paying for it? Yes or no in the comments.\n\n#nasa #artemis #spacex #starship #space #technews #shorts\n\nStarship catch shots are from Flight 5 (2024). Jared Isaacman's clip is from his April 2025 Senate hearing.\nFootage: NASA, SpaceX, Architect of the Capitol.\n\nPhotos & footage: Steve Jurvetson (CC BY 2.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "FLIES ONCE. THEN SINKS.",
+    "highlight": [
+      "SINKS."
+    ],
+    "src": "videos/nasa-throwaway-rocket/media/vab-rocket-still.jpg",
+    "focus": "50% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "NASA's two billion dollar moon rocket flies once.",
+      "emphasis": [
+        "billion",
+        "once."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/liftoff.mp4",
+            "start": 0.2,
+            "focus": "53% 50%",
+            "text": "ONE USE",
+            "sub": "NASA's moon rocket"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/ignite.mp4",
+            "start": 1.2,
+            "focus": "50% 50%",
+            "on": "dollar"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/ascent.mp4",
+            "start": 0.3,
+            "focus": "49% 50%",
+            "on": "flies"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|NASA's two billion dollar moon rocket flies once.",
+      "audio": "videos/nasa-throwaway-rocket/scene-01.mp3",
+      "words": [
+        {
+          "text": "NASA's",
+          "startMs": 70,
+          "endMs": 398
+        },
+        {
+          "text": "two",
+          "startMs": 398,
+          "endMs": 602
+        },
+        {
+          "text": "billion",
+          "startMs": 602,
+          "endMs": 970
+        },
+        {
+          "text": "dollar",
+          "startMs": 970,
+          "endMs": 1298
+        },
+        {
+          "text": "moon",
+          "startMs": 1298,
+          "endMs": 1543
+        },
+        {
+          "text": "rocket",
+          "startMs": 1543,
+          "endMs": 1870
+        },
+        {
+          "text": "flies",
+          "startMs": 1870,
+          "endMs": 2157
+        },
+        {
+          "text": "once.",
+          "startMs": 2157,
+          "endMs": 2402
+        }
+      ],
+      "durationMs": 2662
+    },
+    {
+      "type": "doc",
+      "narration": "Then it sinks in the ocean.",
+      "emphasis": [
+        "sinks"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/booster-drop.mp4",
+            "start": 0.8,
+            "focus": "32% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/earth-sep.mp4",
+            "start": 4.5,
+            "focus": "50% 50%",
+            "on": "sinks"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then it sinks in the ocean.",
+      "audio": "videos/nasa-throwaway-rocket/scene-02.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 66,
+          "endMs": 254
+        },
+        {
+          "text": "it",
+          "startMs": 254,
+          "endMs": 380
+        },
+        {
+          "text": "sinks",
+          "startMs": 380,
+          "endMs": 601
+        },
+        {
+          "text": "in",
+          "startMs": 601,
+          "endMs": 727
+        },
+        {
+          "text": "the",
+          "startMs": 727,
+          "endMs": 884
+        },
+        {
+          "text": "ocean.",
+          "startMs": 884,
+          "endMs": 1105
+        }
+      ],
+      "durationMs": 1365
+    },
+    {
+      "type": "doc",
+      "narration": "All in, NASA's watchdog estimated four billion dollars a launch.",
+      "emphasis": [
+        "four",
+        "billion"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/vab-rocket.mp4",
+            "start": 2,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/capsule.mp4",
+            "start": 1.5,
+            "focus": "42% 50%",
+            "on": "watchdog"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/a1-fire.mp4",
+            "start": 4.2,
+            "focus": "50% 50%",
+            "text": "$4 BILLION",
+            "sub": "per launch, estimated",
+            "on": "four"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|All in, NASA's watchdog estimated four billion dollars a launch.",
+      "audio": "videos/nasa-throwaway-rocket/scene-03.mp3",
+      "words": [
+        {
+          "text": "All",
+          "startMs": 30,
+          "endMs": 263
+        },
+        {
+          "text": "in,",
+          "startMs": 263,
+          "endMs": 449
+        },
+        {
+          "text": "NASA's",
+          "startMs": 589,
+          "endMs": 962
+        },
+        {
+          "text": "watchdog",
+          "startMs": 962,
+          "endMs": 1428
+        },
+        {
+          "text": "estimated",
+          "startMs": 1428,
+          "endMs": 1940
+        },
+        {
+          "text": "four",
+          "startMs": 1940,
+          "endMs": 2220
+        },
+        {
+          "text": "billion",
+          "startMs": 2220,
+          "endMs": 2639
+        },
+        {
+          "text": "dollars",
+          "startMs": 2639,
+          "endMs": 3059
+        },
+        {
+          "text": "a",
+          "startMs": 3059,
+          "endMs": 3198
+        },
+        {
+          "text": "launch.",
+          "startMs": 3198,
+          "endMs": 3571
+        }
+      ],
+      "durationMs": 3831
+    },
+    {
+      "type": "doc",
+      "narration": "Even the man now running NASA asked why.",
+      "emphasis": [
+        "NASA",
+        "why."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/isaacman-visit.mp4",
+            "start": 9,
+            "focus": "71% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/hearing-raw.mp4",
+            "start": 0.6,
+            "focus": "44% 50%",
+            "on": "NASA"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Even the man now running NASA asked why.",
+      "audio": "videos/nasa-throwaway-rocket/scene-04.mp3",
+      "words": [
+        {
+          "text": "Even",
+          "startMs": 32,
+          "endMs": 262
+        },
+        {
+          "text": "the",
+          "startMs": 262,
+          "endMs": 454
+        },
+        {
+          "text": "man",
+          "startMs": 454,
+          "endMs": 646
+        },
+        {
+          "text": "now",
+          "startMs": 646,
+          "endMs": 837
+        },
+        {
+          "text": "running",
+          "startMs": 837,
+          "endMs": 1182
+        },
+        {
+          "text": "NASA",
+          "startMs": 1182,
+          "endMs": 1412
+        },
+        {
+          "text": "asked",
+          "startMs": 1412,
+          "endMs": 1680
+        },
+        {
+          "text": "why.",
+          "startMs": 1680,
+          "endMs": 1872
+        }
+      ],
+      "durationMs": 2132
+    },
+    {
+      "type": "doc",
+      "bite": "videos/nasa-throwaway-rocket/media/bite-why.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/bite-why.mp4",
+            "focus": "44% 50%",
+            "who": "Jared Isaacman",
+            "role": "2025 Senate hearing"
+          }
+        ]
+      },
+      "audio": "videos/nasa-throwaway-rocket/media/bite-why.mp4",
+      "words": [
+        {
+          "text": "Why",
+          "startMs": 0,
+          "endMs": 260
+        },
+        {
+          "text": "has",
+          "startMs": 260,
+          "endMs": 480
+        },
+        {
+          "text": "it",
+          "startMs": 480,
+          "endMs": 640
+        },
+        {
+          "text": "taken",
+          "startMs": 640,
+          "endMs": 860
+        },
+        {
+          "text": "so",
+          "startMs": 860,
+          "endMs": 1180
+        },
+        {
+          "text": "long?",
+          "startMs": 1180,
+          "endMs": 1480
+        },
+        {
+          "text": "Why",
+          "startMs": 1680,
+          "endMs": 1720
+        },
+        {
+          "text": "does",
+          "startMs": 1720,
+          "endMs": 1880
+        },
+        {
+          "text": "it",
+          "startMs": 1880,
+          "endMs": 2020
+        },
+        {
+          "text": "cost",
+          "startMs": 2020,
+          "endMs": 2220
+        },
+        {
+          "text": "so",
+          "startMs": 2220,
+          "endMs": 2420
+        },
+        {
+          "text": "much",
+          "startMs": 2420,
+          "endMs": 2580
+        },
+        {
+          "text": "money?",
+          "startMs": 2580,
+          "endMs": 2780
+        }
+      ],
+      "durationMs": 2882,
+      "narration": "Why has it taken so long? Why does it cost so much money?"
+    },
+    {
+      "type": "doc",
+      "narration": "One of its engines survived fifteen space shuttle flights. This rocket was its last.",
+      "emphasis": [
+        "fifteen",
+        "last."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/engine-one.mp4",
+            "start": 3.5,
+            "focus": "38% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/shuttle-ignite.mp4",
+            "start": 3.5,
+            "focus": "52% 50%",
+            "on": "fifteen",
+            "text": "15 FLIGHTS",
+            "sub": "on the space shuttle"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/shuttle-climb.mp4",
+            "start": 2,
+            "focus": "50% 50%",
+            "on": "flights."
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/engines-four.mp4",
+            "start": 2,
+            "focus": "28% 50%",
+            "on": "This"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|One of its engines survived fifteen space shuttle flights. This rocket was its last.",
+      "audio": "videos/nasa-throwaway-rocket/scene-06.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 47,
+          "endMs": 277
+        },
+        {
+          "text": "of",
+          "startMs": 277,
+          "endMs": 462
+        },
+        {
+          "text": "its",
+          "startMs": 462,
+          "endMs": 692
+        },
+        {
+          "text": "engines",
+          "startMs": 692,
+          "endMs": 1107
+        },
+        {
+          "text": "survived",
+          "startMs": 1107,
+          "endMs": 1569
+        },
+        {
+          "text": "fifteen",
+          "startMs": 1569,
+          "endMs": 1984
+        },
+        {
+          "text": "space",
+          "startMs": 1984,
+          "endMs": 2307
+        },
+        {
+          "text": "shuttle",
+          "startMs": 2307,
+          "endMs": 2722
+        },
+        {
+          "text": "flights.",
+          "startMs": 2722,
+          "endMs": 3137
+        },
+        {
+          "text": "This",
+          "startMs": 3367,
+          "endMs": 3644
+        },
+        {
+          "text": "rocket",
+          "startMs": 3644,
+          "endMs": 4013
+        },
+        {
+          "text": "was",
+          "startMs": 4013,
+          "endMs": 4244
+        },
+        {
+          "text": "its",
+          "startMs": 4244,
+          "endMs": 4474
+        },
+        {
+          "text": "last.",
+          "startMs": 4474,
+          "endMs": 4751
+        }
+      ],
+      "durationMs": 5011
+    },
+    {
+      "type": "doc",
+      "narration": "This week, SpaceX caught both halves of Starship to reuse them.",
+      "emphasis": [
+        "caught",
+        "both",
+        "reuse"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/catch-raw.mp4",
+            "start": 9,
+            "focus": "42% 50%",
+            "text": "CAUGHT",
+            "sub": "2024 footage shown"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-throwaway-rocket/media/starship-booster-return-on-final-approac.jpg",
+            "move": "in",
+            "focus": "50% 30%",
+            "on": "both"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/catch-raw.mp4",
+            "start": 14,
+            "focus": "42% 50%",
+            "on": "Starship"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This week, SpaceX caught both halves of Starship to reuse them.",
+      "audio": "videos/nasa-throwaway-rocket/scene-07.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 32,
+          "endMs": 274
+        },
+        {
+          "text": "week,",
+          "startMs": 274,
+          "endMs": 517
+        },
+        {
+          "text": "SpaceX",
+          "startMs": 638,
+          "endMs": 962
+        },
+        {
+          "text": "caught",
+          "startMs": 962,
+          "endMs": 1285
+        },
+        {
+          "text": "both",
+          "startMs": 1285,
+          "endMs": 1528
+        },
+        {
+          "text": "halves",
+          "startMs": 1528,
+          "endMs": 1851
+        },
+        {
+          "text": "of",
+          "startMs": 1851,
+          "endMs": 2013
+        },
+        {
+          "text": "Starship",
+          "startMs": 2013,
+          "endMs": 2417
+        },
+        {
+          "text": "to",
+          "startMs": 2417,
+          "endMs": 2579
+        },
+        {
+          "text": "reuse",
+          "startMs": 2579,
+          "endMs": 2862
+        },
+        {
+          "text": "them.",
+          "startMs": 2862,
+          "endMs": 3105
+        }
+      ],
+      "durationMs": 3365
+    },
+    {
+      "type": "doc",
+      "narration": "And Congress just dropped its old pledge to NASA's rocket.",
+      "emphasis": [
+        "dropped",
+        "pledge"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/united-states-capitol-dome-restoration-w.mp4",
+            "start": 2.5,
+            "focus": "36% 50%"
+          },
+          {
+            "kind": "headline",
+            "source": "Ars Technica",
+            "date": "Dec 22, 2026",
+            "text": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+            "highlight": "no longer reaffirming support",
+            "on": "dropped"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And Congress just dropped its old pledge to NASA's rocket.",
+      "audio": "videos/nasa-throwaway-rocket/scene-08.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 61,
+          "endMs": 251
+        },
+        {
+          "text": "Congress",
+          "startMs": 251,
+          "endMs": 632
+        },
+        {
+          "text": "just",
+          "startMs": 632,
+          "endMs": 860
+        },
+        {
+          "text": "dropped",
+          "startMs": 860,
+          "endMs": 1202
+        },
+        {
+          "text": "its",
+          "startMs": 1202,
+          "endMs": 1392
+        },
+        {
+          "text": "old",
+          "startMs": 1392,
+          "endMs": 1583
+        },
+        {
+          "text": "pledge",
+          "startMs": 1583,
+          "endMs": 1887
+        },
+        {
+          "text": "to",
+          "startMs": 1887,
+          "endMs": 2039
+        },
+        {
+          "text": "NASA's",
+          "startMs": 2039,
+          "endMs": 2343
+        },
+        {
+          "text": "rocket.",
+          "startMs": 2343,
+          "endMs": 2648
+        }
+      ],
+      "durationMs": 2908
+    },
+    {
+      "type": "doc",
+      "narration": "It's not cancelled. The next crew still flies it.",
+      "emphasis": [
+        "not",
+        "next",
+        "crew"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/a3-core.mp4",
+            "start": 0.1,
+            "focus": "62% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/a3-crew.mp4",
+            "start": 2.5,
+            "focus": "33% 50%",
+            "on": "next"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It's not cancelled. The next crew still flies it.",
+      "audio": "videos/nasa-throwaway-rocket/scene-09.mp3",
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 33,
+          "endMs": 249
+        },
+        {
+          "text": "not",
+          "startMs": 249,
+          "endMs": 428
+        },
+        {
+          "text": "cancelled.",
+          "startMs": 428,
+          "endMs": 823
+        },
+        {
+          "text": "The",
+          "startMs": 1002,
+          "endMs": 1182
+        },
+        {
+          "text": "next",
+          "startMs": 1182,
+          "endMs": 1397
+        },
+        {
+          "text": "crew",
+          "startMs": 1397,
+          "endMs": 1612
+        },
+        {
+          "text": "still",
+          "startMs": 1612,
+          "endMs": 1863
+        },
+        {
+          "text": "flies",
+          "startMs": 1863,
+          "endMs": 2114
+        },
+        {
+          "text": "it.",
+          "startMs": 2114,
+          "endMs": 2258
+        }
+      ],
+      "durationMs": 2518
+    },
+    {
+      "type": "doc",
+      "narration": "So comment yes or no: would you keep paying, when",
+      "emphasis": [
+        "yes",
+        "no:",
+        "paying,"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/engines-four.mp4",
+            "start": 7,
+            "focus": "45% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/ascent.mp4",
+            "start": 3.5,
+            "focus": "48% 50%",
+            "on": "would"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-throwaway-rocket/media/liftoff.mp4",
+            "start": 0,
+            "focus": "53% 50%",
+            "on": "paying,"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So comment yes or no: would you keep paying, when",
+      "audio": "videos/nasa-throwaway-rocket/scene-10.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 36,
+          "endMs": 188
+        },
+        {
+          "text": "comment",
+          "startMs": 188,
+          "endMs": 531
+        },
+        {
+          "text": "yes",
+          "startMs": 531,
+          "endMs": 722
+        },
+        {
+          "text": "or",
+          "startMs": 722,
+          "endMs": 874
+        },
+        {
+          "text": "no:",
+          "startMs": 874,
+          "endMs": 1027
+        },
+        {
+          "text": "would",
+          "startMs": 1141,
+          "endMs": 1407
+        },
+        {
+          "text": "you",
+          "startMs": 1407,
+          "endMs": 1598
+        },
+        {
+          "text": "keep",
+          "startMs": 1598,
+          "endMs": 1827
+        },
+        {
+          "text": "paying,",
+          "startMs": 1827,
+          "endMs": 2131
+        },
+        {
+          "text": "when",
+          "startMs": 2246,
+          "endMs": 2474
+        }
+      ],
+      "durationMs": 2514
+    }
+  ]
+}
