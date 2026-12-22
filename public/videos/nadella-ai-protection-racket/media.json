@@ -1,0 +1,92 @@
+[
+ {
+  "title": "t-dimon",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nadella-ai-protection-racket/media/t-dimon.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of t-dimon",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nadella-ai-protection-racket/media/t-dimon-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "build-a",
+  "source": "https://archive.org/download/microsoft-build-2025-satya-nadella-opening-keynote/Microsoft%20Build%202025%20_%20Satya%20Nadella%20Opening%20Keynote.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nadella-ai-protection-racket/media/build-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of build-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nadella-ai-protection-racket/media/build-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "build-b",
+  "source": "https://archive.org/download/microsoft-build-2025-satya-nadella-opening-keynote/Microsoft%20Build%202025%20_%20Satya%20Nadella%20Opening%20Keynote.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nadella-ai-protection-racket/media/build-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dimon-a",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nadella-ai-protection-racket/media/dimon-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dimon-b",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nadella-ai-protection-racket/media/dimon-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of build-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nadella-ai-protection-racket/media/build-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of dimon-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nadella-ai-protection-racket/media/dimon-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of dimon-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nadella-ai-protection-racket/media/dimon-b-still.jpg",
+  "kind": "photo"
+ }
+]

@@ -1,0 +1,934 @@
+{
+  "slug": "dimon-ai-labs-arsonists",
+  "title": "Jamie Dimon called AI labs arsonists. Nadella gets it",
+  "theme": "ember",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+  },
+  "caption": "JPMorgan CEO Jamie Dimon compared AI labs to arsonists, and Microsoft CEO Satya Nadella says he understands why.\n\nDimon said using frontier AI for cyber defense is like \"buying a fire extinguisher from the arsonists.\" On December 20, Nadella quoted him in an essay and asked: \"As AI advances, are we breaking more things than we're building?\" Microsoft sells cyber defense too, and held about 24% of OpenAI as of September 30.\n\nWould you buy the extinguisher? Yes or no?\n\n#jamiedimon #satyanadella #microsoft #cybersecurity #technews #shorts\n\nFootage: U.S. Senate Banking Committee (2023), Microsoft Build 2025, Microsoft, OpenAI, Savannah Fire, McFarland Fire training.",
+  "thumbnail": {
+    "text": "JAMIE DIMON CALLS AI LABS ARSONISTS",
+    "highlight": [
+      "ARSONISTS"
+    ],
+    "focus": "75% 50%",
+    "src": "videos/dimon-ai-labs-arsonists/media/fire-embers-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Jamie Dimon called AI labs arsonists.",
+      "emphasis": [
+        "Dimon",
+        "arsonists"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/fire-embers.mp4",
+            "start": 0.4,
+            "focus": "75% 50%",
+            "text": "AI ARSONISTS?",
+            "sub": "Jamie Dimon"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/dimon-3.mp4",
+            "start": 2,
+            "focus": "64% 50%",
+            "on": "called"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/fire-wide.mp4",
+            "focus": "30% 50%",
+            "on": "arsonists"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Jamie Dimon called AI labs arsonists.",
+      "audio": "videos/dimon-ai-labs-arsonists/scene-01.mp3",
+      "words": [
+        {
+          "text": "Jamie",
+          "startMs": 42,
+          "endMs": 373
+        },
+        {
+          "text": "Dimon",
+          "startMs": 373,
+          "endMs": 703
+        },
+        {
+          "text": "called",
+          "startMs": 703,
+          "endMs": 1081
+        },
+        {
+          "text": "AI",
+          "startMs": 1081,
+          "endMs": 1270
+        },
+        {
+          "text": "labs",
+          "startMs": 1270,
+          "endMs": 1553
+        },
+        {
+          "text": "arsonists.",
+          "startMs": 1553,
+          "endMs": 2073
+        }
+      ],
+      "durationMs": 2333
+    },
+    {
+      "type": "doc",
+      "narration": "The JPMorgan boss says using them for cyber defense is like buying a fire extinguisher from the arsonists.",
+      "emphasis": [
+        "JPMorgan",
+        "extinguisher"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/dimon-ai-labs-arsonists/media/jpmorgan-chase-headquarters-new-york-cit.jpg",
+            "move": "in"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/dimon-2.mp4",
+            "focus": "64% 50%",
+            "on": "says"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/openai-sign.mp4",
+            "start": 3,
+            "focus": "26% 50%",
+            "on": "cyber"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/ext-b.mp4",
+            "focus": "52% 50%",
+            "on": "buying"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/fire-frame.mp4",
+            "start": 0,
+            "focus": "36% 50%",
+            "on": "arsonists"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The JPMorgan boss says using them for cyber defense is like buying a fire extinguisher from the arsonists.",
+      "audio": "videos/dimon-ai-labs-arsonists/scene-02.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 277
+        },
+        {
+          "text": "JPMorgan",
+          "startMs": 277,
+          "endMs": 780
+        },
+        {
+          "text": "boss",
+          "startMs": 780,
+          "endMs": 1081
+        },
+        {
+          "text": "says",
+          "startMs": 1081,
+          "endMs": 1382
+        },
+        {
+          "text": "using",
+          "startMs": 1382,
+          "endMs": 1734
+        },
+        {
+          "text": "them",
+          "startMs": 1734,
+          "endMs": 2035
+        },
+        {
+          "text": "for",
+          "startMs": 2035,
+          "endMs": 2287
+        },
+        {
+          "text": "cyber",
+          "startMs": 2287,
+          "endMs": 2638
+        },
+        {
+          "text": "defense",
+          "startMs": 2638,
+          "endMs": 3090
+        },
+        {
+          "text": "is",
+          "startMs": 3090,
+          "endMs": 3291
+        },
+        {
+          "text": "like",
+          "startMs": 3291,
+          "endMs": 3593
+        },
+        {
+          "text": "buying",
+          "startMs": 3593,
+          "endMs": 3994
+        },
+        {
+          "text": "a",
+          "startMs": 3994,
+          "endMs": 4145
+        },
+        {
+          "text": "fire",
+          "startMs": 4145,
+          "endMs": 4446
+        },
+        {
+          "text": "extinguisher",
+          "startMs": 4446,
+          "endMs": 5150
+        },
+        {
+          "text": "from",
+          "startMs": 5150,
+          "endMs": 5451
+        },
+        {
+          "text": "the",
+          "startMs": 5451,
+          "endMs": 5702
+        },
+        {
+          "text": "arsonists.",
+          "startMs": 5702,
+          "endMs": 6255
+        }
+      ],
+      "durationMs": 6515
+    },
+    {
+      "type": "doc",
+      "narration": "So who says he understands? Microsoft's CEO, Satya Nadella.",
+      "emphasis": [
+        "Microsoft's",
+        "Nadella"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/dimon-4.mp4",
+            "focus": "64% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/k5.mp4",
+            "focus": "54% 50%",
+            "on": "Microsoft's"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/tbl-a.mp4",
+            "focus": "50% 50%",
+            "on": "Satya"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So who says he understands? Microsoft's CEO, Satya Nadella.",
+      "audio": "videos/dimon-ai-labs-arsonists/scene-03.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 41,
+          "endMs": 232
+        },
+        {
+          "text": "who",
+          "startMs": 232,
+          "endMs": 470
+        },
+        {
+          "text": "says",
+          "startMs": 470,
+          "endMs": 756
+        },
+        {
+          "text": "he",
+          "startMs": 756,
+          "endMs": 947
+        },
+        {
+          "text": "understands?",
+          "startMs": 947,
+          "endMs": 1567
+        },
+        {
+          "text": "Microsoft's",
+          "startMs": 1806,
+          "endMs": 2426
+        },
+        {
+          "text": "CEO,",
+          "startMs": 2426,
+          "endMs": 2665
+        },
+        {
+          "text": "Satya",
+          "startMs": 2808,
+          "endMs": 3142
+        },
+        {
+          "text": "Nadella.",
+          "startMs": 3142,
+          "endMs": 3571
+        }
+      ],
+      "durationMs": 3831
+    },
+    {
+      "type": "doc",
+      "narration": "On Sunday, he asked if AI is breaking more than it's building.",
+      "emphasis": [
+        "breaking",
+        "building"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/nad-wide.mp4",
+            "focus": "51% 50%"
+          },
+          {
+            "kind": "headline",
+            "source": "Satya Nadella's blog",
+            "date": "Dec 20",
+            "text": "As AI advances, are we breaking more things than we're building?",
+            "highlight": "breaking more things",
+            "on": "asked"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|On Sunday, he asked if AI is breaking more than it's building.",
+      "audio": "videos/dimon-ai-labs-arsonists/scene-04.mp3",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 32,
+          "endMs": 200
+        },
+        {
+          "text": "Sunday,",
+          "startMs": 200,
+          "endMs": 535
+        },
+        {
+          "text": "he",
+          "startMs": 660,
+          "endMs": 828
+        },
+        {
+          "text": "asked",
+          "startMs": 828,
+          "endMs": 1121
+        },
+        {
+          "text": "if",
+          "startMs": 1121,
+          "endMs": 1289
+        },
+        {
+          "text": "AI",
+          "startMs": 1289,
+          "endMs": 1456
+        },
+        {
+          "text": "is",
+          "startMs": 1456,
+          "endMs": 1624
+        },
+        {
+          "text": "breaking",
+          "startMs": 1624,
+          "endMs": 2043
+        },
+        {
+          "text": "more",
+          "startMs": 2043,
+          "endMs": 2294
+        },
+        {
+          "text": "than",
+          "startMs": 2294,
+          "endMs": 2545
+        },
+        {
+          "text": "it's",
+          "startMs": 2545,
+          "endMs": 2797
+        },
+        {
+          "text": "building.",
+          "startMs": 2797,
+          "endMs": 3215
+        }
+      ],
+      "durationMs": 3475
+    },
+    {
+      "type": "doc",
+      "narration": "His warning: every smarter model makes everyone else pay more to stay safe.",
+      "emphasis": [
+        "smarter",
+        "pay"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/k1.mp4",
+            "focus": "53% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/openai-room.mp4",
+            "start": 1,
+            "focus": "62% 50%",
+            "on": "smarter"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/ext-a.mp4",
+            "focus": "55% 50%",
+            "on": "pay",
+            "text": "PAY MORE"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|His warning: every smarter model makes everyone else pay more to stay safe.",
+      "audio": "videos/dimon-ai-labs-arsonists/scene-05.mp3",
+      "words": [
+        {
+          "text": "His",
+          "startMs": 74,
+          "endMs": 283
+        },
+        {
+          "text": "warning:",
+          "startMs": 283,
+          "endMs": 658
+        },
+        {
+          "text": "every",
+          "startMs": 783,
+          "endMs": 1075
+        },
+        {
+          "text": "smarter",
+          "startMs": 1075,
+          "endMs": 1450
+        },
+        {
+          "text": "model",
+          "startMs": 1450,
+          "endMs": 1742
+        },
+        {
+          "text": "makes",
+          "startMs": 1742,
+          "endMs": 2034
+        },
+        {
+          "text": "everyone",
+          "startMs": 2034,
+          "endMs": 2451
+        },
+        {
+          "text": "else",
+          "startMs": 2451,
+          "endMs": 2701
+        },
+        {
+          "text": "pay",
+          "startMs": 2701,
+          "endMs": 2909
+        },
+        {
+          "text": "more",
+          "startMs": 2909,
+          "endMs": 3159
+        },
+        {
+          "text": "to",
+          "startMs": 3159,
+          "endMs": 3326
+        },
+        {
+          "text": "stay",
+          "startMs": 3326,
+          "endMs": 3576
+        },
+        {
+          "text": "safe.",
+          "startMs": 3576,
+          "endMs": 3826
+        }
+      ],
+      "durationMs": 4086
+    },
+    {
+      "type": "doc",
+      "bite": "videos/dimon-ai-labs-arsonists/media/bite-smarter.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/bite-smarter.mp4",
+            "focus": "90% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/bite-smarter.mp4",
+            "start": 0.43,
+            "focus": "56% 50%",
+            "on": "models",
+            "who": "Sam Altman",
+            "role": "OpenAI CEO, May 2025"
+          }
+        ]
+      },
+      "audio": "videos/dimon-ai-labs-arsonists/media/bite-smarter.mp4",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 0,
+          "endMs": 360
+        },
+        {
+          "text": "models",
+          "startMs": 360,
+          "endMs": 740
+        },
+        {
+          "text": "are",
+          "startMs": 740,
+          "endMs": 960
+        },
+        {
+          "text": "already",
+          "startMs": 960,
+          "endMs": 1340
+        },
+        {
+          "text": "very",
+          "startMs": 1340,
+          "endMs": 1560
+        },
+        {
+          "text": "smart.",
+          "startMs": 1560,
+          "endMs": 1860
+        },
+        {
+          "text": "They",
+          "startMs": 2020,
+          "endMs": 2060
+        },
+        {
+          "text": "will",
+          "startMs": 2060,
+          "endMs": 2220
+        },
+        {
+          "text": "continue",
+          "startMs": 2220,
+          "endMs": 2500
+        },
+        {
+          "text": "to",
+          "startMs": 2500,
+          "endMs": 2660
+        },
+        {
+          "text": "get",
+          "startMs": 2660,
+          "endMs": 2780
+        },
+        {
+          "text": "smarter",
+          "startMs": 2780,
+          "endMs": 3060
+        },
+        {
+          "text": "too.",
+          "startMs": 3060,
+          "endMs": 3360
+        }
+      ],
+      "durationMs": 3500,
+      "narration": "The models are already very smart. They will continue to get smarter too."
+    },
+    {
+      "type": "doc",
+      "narration": "The awkward part? Microsoft sells cyber defense too, and owns about a quarter of OpenAI.",
+      "emphasis": [
+        "sells",
+        "quarter"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/tbl-b.mp4",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/k2.mp4",
+            "focus": "95% 50%",
+            "on": "Microsoft"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/openai-sign.mp4",
+            "start": 3,
+            "focus": "26% 50%",
+            "on": "owns",
+            "text": "24%",
+            "sub": "of OpenAI"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The awkward part? Microsoft sells cyber defense too, and owns about a quarter of OpenAI.",
+      "audio": "videos/dimon-ai-labs-arsonists/scene-07.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 50,
+          "endMs": 300
+        },
+        {
+          "text": "awkward",
+          "startMs": 300,
+          "endMs": 750
+        },
+        {
+          "text": "part?",
+          "startMs": 750,
+          "endMs": 1051
+        },
+        {
+          "text": "Microsoft",
+          "startMs": 1301,
+          "endMs": 1852
+        },
+        {
+          "text": "sells",
+          "startMs": 1852,
+          "endMs": 2202
+        },
+        {
+          "text": "cyber",
+          "startMs": 2202,
+          "endMs": 2553
+        },
+        {
+          "text": "defense",
+          "startMs": 2553,
+          "endMs": 3003
+        },
+        {
+          "text": "too,",
+          "startMs": 3003,
+          "endMs": 3253
+        },
+        {
+          "text": "and",
+          "startMs": 3403,
+          "endMs": 3654
+        },
+        {
+          "text": "owns",
+          "startMs": 3654,
+          "endMs": 3954
+        },
+        {
+          "text": "about",
+          "startMs": 3954,
+          "endMs": 4305
+        },
+        {
+          "text": "a",
+          "startMs": 4305,
+          "endMs": 4455
+        },
+        {
+          "text": "quarter",
+          "startMs": 4455,
+          "endMs": 4905
+        },
+        {
+          "text": "of",
+          "startMs": 4905,
+          "endMs": 5105
+        },
+        {
+          "text": "OpenAI.",
+          "startMs": 5105,
+          "endMs": 5506
+        }
+      ],
+      "durationMs": 5766
+    },
+    {
+      "type": "doc",
+      "narration": "And last year, he told Altman this.",
+      "emphasis": [
+        "Altman"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/nad-c.mp4",
+            "focus": "18% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/split-a.mp4",
+            "focus": "90% 50%",
+            "on": "Altman"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And last year, he told Altman this.",
+      "audio": "videos/dimon-ai-labs-arsonists/scene-08.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 96,
+          "endMs": 290
+        },
+        {
+          "text": "last",
+          "startMs": 290,
+          "endMs": 522
+        },
+        {
+          "text": "year,",
+          "startMs": 522,
+          "endMs": 755
+        },
+        {
+          "text": "he",
+          "startMs": 871,
+          "endMs": 1027
+        },
+        {
+          "text": "told",
+          "startMs": 1027,
+          "endMs": 1259
+        },
+        {
+          "text": "Altman",
+          "startMs": 1259,
+          "endMs": 1569
+        },
+        {
+          "text": "this.",
+          "startMs": 1569,
+          "endMs": 1802
+        }
+      ],
+      "durationMs": 2062
+    },
+    {
+      "type": "doc",
+      "bite": "videos/dimon-ai-labs-arsonists/media/bite-roadmap.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/bite-roadmap.mp4",
+            "focus": "13% 50%",
+            "who": "Satya Nadella",
+            "role": "Microsoft CEO, May 2025"
+          }
+        ]
+      },
+      "audio": "videos/dimon-ai-labs-arsonists/media/bite-roadmap.mp4",
+      "words": [
+        {
+          "text": "Yeah,",
+          "startMs": 0,
+          "endMs": 160
+        },
+        {
+          "text": "I",
+          "startMs": 240,
+          "endMs": 260
+        },
+        {
+          "text": "know",
+          "startMs": 260,
+          "endMs": 340
+        },
+        {
+          "text": "we're",
+          "startMs": 340,
+          "endMs": 580
+        },
+        {
+          "text": "really",
+          "startMs": 580,
+          "endMs": 780
+        },
+        {
+          "text": "excited",
+          "startMs": 780,
+          "endMs": 1060
+        },
+        {
+          "text": "about",
+          "startMs": 1060,
+          "endMs": 1340
+        },
+        {
+          "text": "your",
+          "startMs": 1340,
+          "endMs": 1480
+        },
+        {
+          "text": "model",
+          "startMs": 1480,
+          "endMs": 1760
+        },
+        {
+          "text": "roadmap.",
+          "startMs": 1760,
+          "endMs": 1980
+        }
+      ],
+      "durationMs": 2176,
+      "narration": "Yeah, I know we're really excited about your model roadmap."
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you still buy the extinguisher, after",
+      "emphasis": [
+        "yes",
+        "no",
+        "extinguisher"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/dimon-4.mp4",
+            "start": 1.8,
+            "focus": "64% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/ext-b.mp4",
+            "start": 2,
+            "focus": "52% 50%",
+            "on": "buy"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dimon-ai-labs-arsonists/media/fire-embers.mp4",
+            "start": 0,
+            "focus": "75% 50%",
+            "on": "after"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you still buy the extinguisher, after",
+      "audio": "videos/dimon-ai-labs-arsonists/scene-10.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 28,
+          "endMs": 412
+        },
+        {
+          "text": "yes",
+          "startMs": 412,
+          "endMs": 625
+        },
+        {
+          "text": "or",
+          "startMs": 625,
+          "endMs": 796
+        },
+        {
+          "text": "no:",
+          "startMs": 796,
+          "endMs": 967
+        },
+        {
+          "text": "would",
+          "startMs": 1095,
+          "endMs": 1394
+        },
+        {
+          "text": "you",
+          "startMs": 1394,
+          "endMs": 1607
+        },
+        {
+          "text": "still",
+          "startMs": 1607,
+          "endMs": 1906
+        },
+        {
+          "text": "buy",
+          "startMs": 1906,
+          "endMs": 2119
+        },
+        {
+          "text": "the",
+          "startMs": 2119,
+          "endMs": 2333
+        },
+        {
+          "text": "extinguisher,",
+          "startMs": 2333,
+          "endMs": 2930
+        },
+        {
+          "text": "after",
+          "startMs": 3058,
+          "endMs": 3357
+        }
+      ],
+      "durationMs": 3397
+    }
+  ]
+}
