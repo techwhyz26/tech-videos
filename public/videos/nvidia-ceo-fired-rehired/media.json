@@ -1,0 +1,758 @@
+[
+ {
+  "title": "s-corp-0",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/s-corp-0.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "s-dc-0",
+  "source": "https://iprsoftwaremedia.com/219/files/202612/f3c20eaa2702c62f2e4668f20be50002/nvidia-gtc-dc-b-roll.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/s-dc-0.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "s-hear-3110",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/s-hear-3110.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of s-hear-3110",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/s-hear-3110-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of s-dc-0",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/s-dc-0-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of s-corp-0",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/s-corp-0-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "bite-mistakes",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/bite-mistakes.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-smuggled",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/bite-smuggled.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "hq-sign",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/hq-sign.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "lutnick-a",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking121726/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/lutnick-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "jensen-walk",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/jensen-walk.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "jensen-close",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/jensen-close.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "hq-aerial",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/hq-aerial.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "datacenter-logo",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/datacenter-logo.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "datacenter-techs",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/datacenter-techs.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "chip-close",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/chip-close.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "panel-a",
+  "source": "https://iprsoftwaremedia.com/219/files/202612/0bbef51704a006345ae616a5d441d7ca/nvidia-ceo-jensen-huang-gtc-dc-appearance.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/panel-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dc-a",
+  "source": "https://iprsoftwaremedia.com/219/files/202612/f3c20eaa2702c62f2e4668f20be50002/nvidia-gtc-dc-b-roll.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/dc-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dc-b",
+  "source": "https://iprsoftwaremedia.com/219/files/202612/f3c20eaa2702c62f2e4668f20be50002/nvidia-gtc-dc-b-roll.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/dc-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "hearing-open",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/hearing-open.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "warren",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/warren.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "Capitol-violence-94-afo-010621.ogv",
+  "source": "https://commons.wikimedia.org/wiki/File:Capitol-violence-94-afo-010621.ogv",
+  "author": "FBI",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/capitol-violence-94-afo-010621-ogv.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "Capitol-violence-91-afo-010621.ogv",
+  "source": "https://commons.wikimedia.org/wiki/File:Capitol-violence-91-afo-010621.ogv",
+  "author": "FBI",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/capitol-violence-91-afo-010621-ogv.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "Schumer speech following Capitol protests.ogv",
+  "source": "https://commons.wikimedia.org/wiki/File:Schumer_speech_following_Capitol_protests.ogv",
+  "author": "Chuck Schumer",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/schumer-speech-following-capitol-protest.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "Time Lapse of Capitol Rotunda Preparations for Capitol Dome Project.webm",
+  "source": "https://commons.wikimedia.org/wiki/File:Time_Lapse_of_Capitol_Rotunda_Preparations_for_Capitol_Dome_Project.webm",
+  "author": "U.S. Capitol",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/time-lapse-of-capitol-rotunda-preparatio.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of panel-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/panel-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of dc-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/dc-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of dc-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/dc-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of hearing-open",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/hearing-open-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of warren",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/warren-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of lutnick-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/lutnick-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-mistakes",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/bite-mistakes-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-smuggled",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/bite-smuggled-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-board",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/bite-board-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of time-lapse-of-capitol-rotunda-preparatio",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/time-lapse-of-capitol-rotunda-preparatio-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of schumer-speech-following-capitol-protest",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/schumer-speech-following-capitol-protest-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "US Capitol dome Jan 2006.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
+  "author": "Diliff",
+  "license": "CC BY 2.5",
+  "credit_needed": true,
+  "file": "videos/nvidia-ceo-fired-rehired/media/us-capitol-dome-jan-2006-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Capitol Building Full View.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+  "author": "Noclip",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/capitol-building-full-view-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Indiana State Capitol dome 2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Indiana_State_Capitol_dome_2.jpg",
+  "author": "Daniel Schwen",
+  "license": "CC BY-SA 4.0",
+  "credit_needed": true,
+  "file": "videos/nvidia-ceo-fired-rehired/media/indiana-state-capitol-dome-2-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Donald Trump official portrait.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+  "author": "Shealeah Craighead",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/donald-trump-official-portrait-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "President Trump Visits St. John's Episcopal Church (49963649028).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:President_Trump_Visits_St._John%27s_Episcopal_Church_(49963649028).jpg",
+  "author": "The White House from Washington, DC",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/president-trump-visits-st-john-s-episcop.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "January 2025 Official Presidential Portrait of Donald J. Trump.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg",
+  "author": "Daniel Torok",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/january-2025-official-presidential-portr.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Melania Trump 2011.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Melania_Trump_2011.jpg",
+  "author": "Toglenn",
+  "license": "CC BY-SA 3.0",
+  "credit_needed": true,
+  "file": "videos/nvidia-ceo-fired-rehired/media/melania-trump-2011-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "kennedy",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/kennedy.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "huang-listens",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/huang-listens.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "hearing-wide",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/hearing-wide.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "scott",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/scott.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "lutnick-b",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking121726/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/lutnick-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-board",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/bite-board.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of kennedy",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/kennedy-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of huang-listens",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/huang-listens-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of hearing-wide",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/hearing-wide-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of scott",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/scott-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of lutnick-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/lutnick-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "jensen-car",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/jensen-car.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "racks-gold",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/racks-gold.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "gtc-floor",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/gtc-floor.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "keynote-arena",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/keynote-arena.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "yellow-cables",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/yellow-cables.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "panel-walkon",
+  "source": "https://iprsoftwaremedia.com/219/files/202612/0bbef51704a006345ae616a5d441d7ca/nvidia-ceo-jensen-huang-gtc-dc-appearance.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/panel-walkon.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "panel-b",
+  "source": "https://iprsoftwaremedia.com/219/files/202612/0bbef51704a006345ae616a5d441d7ca/nvidia-ceo-jensen-huang-gtc-dc-appearance.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/panel-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "huang-pause",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/huang-pause.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of panel-walkon",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/panel-walkon-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of jensen-car",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/jensen-car-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of jensen-close",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/jensen-close-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of keynote-arena",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/keynote-arena-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "cover-a",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/cover-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of cover-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/cover-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "cover-b",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036799/banking/banking120326/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/cover-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of cover-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/cover-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "cover-c",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/cover-c.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of cover-c",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/cover-c-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "cover-d",
+  "source": "https://iprsoftwaremedia.com/219/files/202612/0bbef51704a006345ae616a5d441d7ca/nvidia-ceo-jensen-huang-gtc-dc-appearance.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/cover-d.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of cover-d",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/cover-d-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "chkc",
+  "source": "channel owner's clips",
+  "author": "",
+  "license": "supplied by the channel owner",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/chkc-v.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of chkc-v",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/chkc-v-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of jensen-walk",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/jensen-walk-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "walkchk",
+  "source": "channel owner's clips",
+  "author": "",
+  "license": "supplied by the channel owner",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/walkchk-v.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of walkchk-v",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/walkchk-v-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of nvidia-ceo-fired-rehired",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/nvidia-ceo-fired-rehired-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "chk",
+  "source": "channel owner's clips",
+  "author": "",
+  "license": "supplied by the channel owner",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/chk-v.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of chk-v",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/chk-v-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "chkb",
+  "source": "channel owner's clips",
+  "author": "",
+  "license": "supplied by the channel owner",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/chkb-v.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of chkb-v",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/nvidia-ceo-fired-rehired/media/chkb-v-still.jpg",
+  "kind": "photo"
+ }
+]
