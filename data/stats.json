@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T19:37+00:00",
+ "at": "2026-12-23T19:17+00:00",
  "instagram": {
   "videos": [
    {
@@ -181,7 +181,7 @@
  },
  "youtube": {
   "channel": {
-   "viewCount": "3312",
+   "viewCount": "3350",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
    "videoCount": "25"
@@ -192,7 +192,7 @@
     "status": "public",
     "when": "2026-12-20T20:00:37Z",
     "title": "Google's AI mind-reader quit, warning of an AI Chernobyl",
-    "views": 1130,
+    "views": 1133,
     "likes": 20,
     "comments": 6
    },
@@ -219,7 +219,7 @@
     "status": "public",
     "when": "2026-12-19T17:00:09Z",
     "title": "Jack Clark says the AI singularity started this summer",
-    "views": 1093,
+    "views": 1103,
     "likes": 14,
     "comments": 1
    },
@@ -327,7 +327,7 @@
     "status": "public",
     "when": "2026-12-07T23:00:36Z",
     "title": "Google's new translator talks in your ear while they speak",
-    "views": 86,
+    "views": 90,
     "likes": 1,
     "comments": 0
    },
@@ -432,18 +432,28 @@
    }
   ],
   "retention": {
+   "rX15Ywr4M4o": {
+    "views": 1090,
+    "avg_view_pct": 61.82,
+    "avg_view_sec": 25
+   },
+   "WN6ZxuovwRA": {
+    "views": 1087,
+    "avg_view_pct": 58.09000000000001,
+    "avg_view_sec": 32
+   },
    "qnRPwrMqlac": {
-    "views": 312,
-    "avg_view_pct": 87.6,
+    "views": 314,
+    "avg_view_pct": 87.19,
     "avg_view_sec": 61
    },
    "yntzgD3KdRs": {
-    "views": 133,
+    "views": 134,
     "avg_view_pct": 179.1,
     "avg_view_sec": 123
    },
    "ir_rslIckOg": {
-    "views": 81,
+    "views": 84,
     "avg_view_pct": 42.58,
     "avg_view_sec": 28
    },
@@ -462,33 +472,38 @@
     "avg_view_pct": 64.07,
     "avg_view_sec": 41
    },
+   "rF03_ldl7kU": {
+    "views": 58,
+    "avg_view_pct": 39.59,
+    "avg_view_sec": 20
+   },
+   "i6Kx0FG0MLA": {
+    "views": 50,
+    "avg_view_pct": 32.11,
+    "avg_view_sec": 18
+   },
    "ZWZOFjOQgXU": {
-    "views": 48,
+    "views": 49,
     "avg_view_pct": 59.599999999999994,
     "avg_view_sec": 41
+   },
+   "KMFJGPy_K50": {
+    "views": 48,
+    "avg_view_pct": 60.040000000000006,
+    "avg_view_sec": 33
    },
    "k9RdPuzwVzw": {
     "views": 47,
     "avg_view_pct": 52.14,
     "avg_view_sec": 38
    },
-   "KMFJGPy_K50": {
-    "views": 44,
-    "avg_view_pct": 58.440000000000005,
-    "avg_view_sec": 32
-   },
-   "i6Kx0FG0MLA": {
-    "views": 42,
-    "avg_view_pct": 33.89,
-    "avg_view_sec": 19
-   },
    "1B2hZ7_ZvzY": {
-    "views": 25,
+    "views": 26,
     "avg_view_pct": 51.04,
     "avg_view_sec": 35
    },
    "sHG3AqJSQEg": {
-    "views": 24,
+    "views": 25,
     "avg_view_pct": 58.97,
     "avg_view_sec": 41
    },
@@ -498,19 +513,14 @@
     "avg_view_sec": 13
    },
    "-rN0IvgPs_g": {
-    "views": 8,
-    "avg_view_pct": 10.13,
-    "avg_view_sec": 6
-   },
-   "WN6ZxuovwRA": {
-    "views": 8,
-    "avg_view_pct": 81.79,
-    "avg_view_sec": 45
+    "views": 10,
+    "avg_view_pct": 9.64,
+    "avg_view_sec": 5
    },
    "Yx-kcwYbMtI": {
-    "views": 8,
-    "avg_view_pct": 15.58,
-    "avg_view_sec": 10
+    "views": 10,
+    "avg_view_pct": 14.05,
+    "avg_view_sec": 9
    },
    "vh-DxXcHgOM": {
     "views": 8,
@@ -518,9 +528,9 @@
     "avg_view_sec": 11
    },
    "-gmYoEyY64A": {
-    "views": 4,
-    "avg_view_pct": 18.64,
-    "avg_view_sec": 13
+    "views": 5,
+    "avg_view_pct": 16.55,
+    "avg_view_sec": 11
    },
    "rhay1reE6yU": {
     "views": 4,
@@ -542,24 +552,52 @@
     "avg_view_pct": 0,
     "avg_view_sec": 0
    },
-   "rF03_ldl7kU": {
-    "views": 0,
-    "avg_view_pct": 0,
-    "avg_view_sec": 0
+   "6Jj1J5nAQtw": {
+    "views": 1,
+    "avg_view_pct": 86.48,
+    "avg_view_sec": 629
    }
   },
   "countries": [
    [
     "US",
-    476
+    1297
    ],
    [
     "DE",
-    43
+    176
    ],
    [
     "GB",
-    20
+    107
+   ],
+   [
+    "CA",
+    92
+   ],
+   [
+    "IN",
+    82
+   ],
+   [
+    "NL",
+    52
+   ],
+   [
+    "AU",
+    50
+   ],
+   [
+    "RO",
+    44
+   ],
+   [
+    "ZA",
+    41
+   ],
+   [
+    "SE",
+    36
    ]
   ]
  }
