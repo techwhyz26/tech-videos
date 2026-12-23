@@ -1,0 +1,641 @@
+[
+ {
+  "title": "cast-link",
+  "source": "https://www.nintendo.co.jp/corporate/release/en/2026/img_261222/Link_BenjaminEvanAinsworth.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/zelda-wes-ball-tweet/media/cast-link.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "cast-ganon",
+  "source": "https://www.nintendo.co.jp/corporate/release/en/2026/img_261222/Ganondorf_UliLatukefu.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/zelda-wes-ball-tweet/media/cast-ganon.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "cast-zelda",
+  "source": "https://www.nintendo.co.jp/corporate/release/en/2026/img_261222/Zelda_BoBragason.webp",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/zelda-wes-ball-tweet/media/cast-zelda.webp",
+  "kind": "photo"
+ },
+ {
+  "title": "poster",
+  "source": "https://assets.nintendo.com/image/upload/f_jpg/q_auto/321310/poster/MoviePoster",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/zelda-wes-ball-tweet/media/poster.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "trailer-poster",
+  "source": "https://assets.nintendo.com/image/upload/f_jpg/q_auto/321310/feature/poster",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/zelda-wes-ball-tweet/media/trailer-poster.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "bite-keys",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/bite-keys.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-justice",
+  "source": "https://archive.org/download/youtube-0fouZ27s1sE/0fouZ27s1sE.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/bite-justice.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "k-energy",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/k-energy.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "k-wes2",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/k-wes2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "k-suits",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/k-suits.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "k-headcam",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/k-headcam.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "m-set1",
+  "source": "https://archive.org/download/youtube-4HHXNneDFUI/4HHXNneDFUI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/m-set1.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "m-set2",
+  "source": "https://archive.org/download/youtube-4HHXNneDFUI/4HHXNneDFUI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/m-set2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "m-set3",
+  "source": "https://archive.org/download/youtube-4HHXNneDFUI/4HHXNneDFUI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/m-set3.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "m-film",
+  "source": "https://archive.org/download/youtube-4HHXNneDFUI/4HHXNneDFUI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/m-film.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "g-hero",
+  "source": "https://archive.org/download/youtube-54KkFHJKkXY/54KkFHJKkXY.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/g-hero.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "g-horse",
+  "source": "https://archive.org/download/youtube-54KkFHJKkXY/54KkFHJKkXY.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/g-horse.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "g-sword",
+  "source": "https://archive.org/download/youtube-54KkFHJKkXY/54KkFHJKkXY.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/g-sword.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "o-gate",
+  "source": "https://archive.org/download/ZeldaOcarinaOfTimeEnglishCommerical/ZeldaOcarinaOfTimeEnglishCommerical.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/o-gate.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "o-tree",
+  "source": "https://archive.org/download/ZeldaOcarinaOfTimeEnglishCommerical/ZeldaOcarinaOfTimeEnglishCommerical.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/o-tree.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "s-ball",
+  "source": "https://archive.org/download/youtube-gLCo8pbUAqw/gLCo8pbUAqw.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/s-ball.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "ka",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/ka.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "kb",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/kb.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "kc",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/kc.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of kb",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/kb-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "ma",
+  "source": "https://archive.org/download/youtube-4HHXNneDFUI/4HHXNneDFUI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/ma.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "mb",
+  "source": "https://archive.org/download/youtube-4HHXNneDFUI/4HHXNneDFUI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/mb.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "md",
+  "source": "https://archive.org/download/youtube-4HHXNneDFUI/4HHXNneDFUI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/md.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "twilight",
+  "source": "https://archive.org/download/g4tv.com-video9143/g4_e305live_day3_miyamoto_G4700_flv.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/twilight.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of twilight",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/twilight-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of g-sword",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/g-sword-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of g-hero",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/g-hero-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of o-gate",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/o-gate-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of o-tree",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/o-tree-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of s-ball",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/s-ball-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "kd",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/kd.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "ke",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/ke.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "kf",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/kf.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "kg",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/kg.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "kh",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/kh.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "ki",
+  "source": "https://archive.org/download/kingdom-of-the-planet-of-the-apes-bts/Kingdom%20of%20the%20Planet%20of%20the%20Apes_bts.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/ki.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of kg",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/kg-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "mc",
+  "source": "https://archive.org/download/youtube-4HHXNneDFUI/4HHXNneDFUI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/mc.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "me",
+  "source": "https://archive.org/download/youtube-4HHXNneDFUI/4HHXNneDFUI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/me.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "mf",
+  "source": "https://archive.org/download/youtube-4HHXNneDFUI/4HHXNneDFUI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/mf.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of mf",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/mf-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "g-glide",
+  "source": "https://archive.org/download/youtube-54KkFHJKkXY/54KkFHJKkXY.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/g-glide.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "g-boulder",
+  "source": "https://archive.org/download/youtube-54KkFHJKkXY/54KkFHJKkXY.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/g-boulder.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of g-glide",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/g-glide-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of g-boulder",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/g-boulder-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of ka",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/ka-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of g-horse",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/g-horse-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of kc",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/kc-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of ma",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/ma-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of kd",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/kd-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of kf",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/kf-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of kh",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/kh-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "miyamoto",
+  "source": "https://archive.org/download/g4tv.com-video9143/g4_e305live_day3_miyamoto_G4700_flv.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/miyamoto.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "profile-1",
+  "source": "https://assets.nintendo.com/image/upload/f_jpg,q_auto:best/321310/profiles/photo-1",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/zelda-wes-ball-tweet/media/profile-1.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "profile-2",
+  "source": "https://assets.nintendo.com/image/upload/f_jpg,q_auto:best/321310/profiles/photo-2",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/zelda-wes-ball-tweet/media/profile-2.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "profile-3",
+  "source": "https://assets.nintendo.com/image/upload/f_jpg,q_auto:best/321310/profiles/photo-3",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/zelda-wes-ball-tweet/media/profile-3.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of me",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/me-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of mc",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/mc-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of ki",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/ki-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of ke",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/ke-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-keys",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/bite-keys-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of md",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/md-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of mb",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/mb-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of miyamoto",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/miyamoto-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of k-wes2",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/k-wes2-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of zelda-wes-ball-tweet",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/zelda-wes-ball-tweet/media/zelda-wes-ball-tweet-still.jpg",
+  "kind": "photo"
+ }
+]

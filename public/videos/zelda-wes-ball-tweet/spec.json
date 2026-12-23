@@ -1,0 +1,989 @@
+{
+  "slug": "zelda-wes-ball-tweet",
+  "title": "Zelda movie director tweeted in 2010 he had no chance",
+  "theme": "matrix",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "13 Years Before Landing 'Zelda' Movie, Director Wes Ball Called It the 'Next Avatar-Like' Film",
+    "link": "https://www.yahoo.com/entertainment/13-years-landing-zelda-movie-153355481.html"
+  },
+  "caption": "The Legend of Zelda movie director, Wes Ball, tweeted in 2010 that he could never even hope to direct it.\n\nHe said the next big mo-cap, Avatar-like movie should be Zelda. Then he made three Maze Runner films and Kingdom of the Planet of the Apes, and in 2023 Nintendo picked him. The first trailer landed on December 22, 2026, and the film opens April 30, 2027.\n\nWhat did you once say you would never get to do?\n\n#zelda #nintendo #wesball #gaming #technews #shorts\n\nWes Ball's clips are from his Maze Runner and Planet of the Apes interviews.\nFootage: Nintendo, 20th Century Studios, G4.",
+  "thumbnail": {
+    "text": "HE TWEETED: NO CHANCE",
+    "highlight": [
+      "CHANCE"
+    ],
+    "src": "videos/zelda-wes-ball-tweet/media/trailer-poster.jpg",
+    "focus": "0% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "The Zelda director once tweeted he'd never get the job.",
+      "emphasis": [
+        "Zelda",
+        "never"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/k-wes2.mp4",
+            "start": 0,
+            "focus": "50% 50%",
+            "text": "ZELDA DIRECTOR",
+            "sub": "Tweeted: no chance"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/zelda-wes-ball-tweet/media/trailer-poster.jpg",
+            "focus": "37% 50%",
+            "move": "in",
+            "on": "tweeted"
+          },
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/mb.mp4",
+            "focus": "55% 50%",
+            "on": "never"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The Zelda director once tweeted he'd never get the job.",
+      "audio": "videos/zelda-wes-ball-tweet/scene-01.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 43,
+          "endMs": 263
+        },
+        {
+          "text": "Zelda",
+          "startMs": 263,
+          "endMs": 570
+        },
+        {
+          "text": "director",
+          "startMs": 570,
+          "endMs": 1009
+        },
+        {
+          "text": "once",
+          "startMs": 1009,
+          "endMs": 1273
+        },
+        {
+          "text": "tweeted",
+          "startMs": 1273,
+          "endMs": 1668
+        },
+        {
+          "text": "he'd",
+          "startMs": 1668,
+          "endMs": 1931
+        },
+        {
+          "text": "never",
+          "startMs": 1931,
+          "endMs": 2239
+        },
+        {
+          "text": "get",
+          "startMs": 2239,
+          "endMs": 2458
+        },
+        {
+          "text": "the",
+          "startMs": 2458,
+          "endMs": 2678
+        },
+        {
+          "text": "job.",
+          "startMs": 2678,
+          "endMs": 2897
+        }
+      ],
+      "durationMs": 3157
+    },
+    {
+      "type": "doc",
+      "narration": "January twenty ten. Avatar made motion capture huge, and Wes Ball has an idea.",
+      "emphasis": [
+        "Avatar",
+        "idea"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/g-horse.mp4",
+            "focus": "30% 50%",
+            "text": "JAN 2010"
+          },
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/ki.mp4",
+            "focus": "25% 50%",
+            "on": "Avatar"
+          },
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/kf.mp4",
+            "focus": "50% 50%",
+            "on": "capture"
+          },
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/s-ball.mp4",
+            "focus": "62% 50%",
+            "on": "Wes"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|January twenty ten. Avatar made motion capture huge, and Wes Ball has an idea.",
+      "audio": "videos/zelda-wes-ball-tweet/scene-02.mp3",
+      "words": [
+        {
+          "text": "January",
+          "startMs": 37,
+          "endMs": 489
+        },
+        {
+          "text": "twenty",
+          "startMs": 489,
+          "endMs": 891
+        },
+        {
+          "text": "ten.",
+          "startMs": 891,
+          "endMs": 1142
+        },
+        {
+          "text": "Avatar",
+          "startMs": 1393,
+          "endMs": 1795
+        },
+        {
+          "text": "made",
+          "startMs": 1795,
+          "endMs": 2096
+        },
+        {
+          "text": "motion",
+          "startMs": 2096,
+          "endMs": 2498
+        },
+        {
+          "text": "capture",
+          "startMs": 2498,
+          "endMs": 2950
+        },
+        {
+          "text": "huge,",
+          "startMs": 2950,
+          "endMs": 3251
+        },
+        {
+          "text": "and",
+          "startMs": 3402,
+          "endMs": 3653
+        },
+        {
+          "text": "Wes",
+          "startMs": 3653,
+          "endMs": 3904
+        },
+        {
+          "text": "Ball",
+          "startMs": 3904,
+          "endMs": 4205
+        },
+        {
+          "text": "has",
+          "startMs": 4205,
+          "endMs": 4457
+        },
+        {
+          "text": "an",
+          "startMs": 4457,
+          "endMs": 4657
+        },
+        {
+          "text": "idea.",
+          "startMs": 4657,
+          "endMs": 4959
+        }
+      ],
+      "durationMs": 5219
+    },
+    {
+      "type": "doc",
+      "narration": "The next big one should be Zelda, he writes. But he could never even hope to direct it.",
+      "emphasis": [
+        "Zelda",
+        "never"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/kh.mp4",
+            "focus": "75% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/g-hero.mp4",
+            "focus": "50% 50%",
+            "on": "Zelda"
+          },
+          {
+            "kind": "headline",
+            "source": "Wes Ball, Twitter",
+            "date": "Jan 29, 2010",
+            "text": "Since I could never even hope to have the chance to direct it... the next big mo-cap Avatar-like movie should be... THE LEGEND OF ZELDA.",
+            "highlight": "could never even hope to have the chance",
+            "on": "But"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The next big one should be Zelda, he writes. But he could never even hope to direct it.",
+      "audio": "videos/zelda-wes-ball-tweet/scene-03.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 43,
+          "endMs": 227
+        },
+        {
+          "text": "next",
+          "startMs": 227,
+          "endMs": 446
+        },
+        {
+          "text": "big",
+          "startMs": 446,
+          "endMs": 630
+        },
+        {
+          "text": "one",
+          "startMs": 630,
+          "endMs": 813
+        },
+        {
+          "text": "should",
+          "startMs": 813,
+          "endMs": 1106
+        },
+        {
+          "text": "be",
+          "startMs": 1106,
+          "endMs": 1252
+        },
+        {
+          "text": "Zelda,",
+          "startMs": 1252,
+          "endMs": 1509
+        },
+        {
+          "text": "he",
+          "startMs": 1619,
+          "endMs": 1765
+        },
+        {
+          "text": "writes.",
+          "startMs": 1765,
+          "endMs": 2059
+        },
+        {
+          "text": "But",
+          "startMs": 2242,
+          "endMs": 2425
+        },
+        {
+          "text": "he",
+          "startMs": 2425,
+          "endMs": 2571
+        },
+        {
+          "text": "could",
+          "startMs": 2571,
+          "endMs": 2828
+        },
+        {
+          "text": "never",
+          "startMs": 2828,
+          "endMs": 3084
+        },
+        {
+          "text": "even",
+          "startMs": 3084,
+          "endMs": 3304
+        },
+        {
+          "text": "hope",
+          "startMs": 3304,
+          "endMs": 3524
+        },
+        {
+          "text": "to",
+          "startMs": 3524,
+          "endMs": 3671
+        },
+        {
+          "text": "direct",
+          "startMs": 3671,
+          "endMs": 3964
+        },
+        {
+          "text": "it.",
+          "startMs": 3964,
+          "endMs": 4110
+        }
+      ],
+      "durationMs": 4370
+    },
+    {
+      "type": "doc",
+      "narration": "So he went and made three Maze Runner movies.",
+      "emphasis": [
+        "three"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/md.mp4",
+            "focus": "58% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/mc.mp4",
+            "focus": "42% 50%",
+            "on": "three"
+          },
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/me.mp4",
+            "focus": "75% 50%",
+            "on": "Runner"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So he went and made three Maze Runner movies.",
+      "audio": "videos/zelda-wes-ball-tweet/scene-04.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 52,
+          "endMs": 206
+        },
+        {
+          "text": "he",
+          "startMs": 206,
+          "endMs": 360
+        },
+        {
+          "text": "went",
+          "startMs": 360,
+          "endMs": 592
+        },
+        {
+          "text": "and",
+          "startMs": 592,
+          "endMs": 784
+        },
+        {
+          "text": "made",
+          "startMs": 784,
+          "endMs": 1016
+        },
+        {
+          "text": "three",
+          "startMs": 1016,
+          "endMs": 1286
+        },
+        {
+          "text": "Maze",
+          "startMs": 1286,
+          "endMs": 1517
+        },
+        {
+          "text": "Runner",
+          "startMs": 1517,
+          "endMs": 1825
+        },
+        {
+          "text": "movies.",
+          "startMs": 1825,
+          "endMs": 2134
+        }
+      ],
+      "durationMs": 2394
+    },
+    {
+      "type": "doc",
+      "narration": "Then Planet of the Apes, full of motion capture.",
+      "emphasis": [
+        "Apes",
+        "capture"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/kd.mp4",
+            "focus": "27% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/ke.mp4",
+            "focus": "64% 50%",
+            "on": "motion"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then Planet of the Apes, full of motion capture.",
+      "audio": "videos/zelda-wes-ball-tweet/scene-05.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 76,
+          "endMs": 318
+        },
+        {
+          "text": "Planet",
+          "startMs": 318,
+          "endMs": 640
+        },
+        {
+          "text": "of",
+          "startMs": 640,
+          "endMs": 802
+        },
+        {
+          "text": "the",
+          "startMs": 802,
+          "endMs": 1003
+        },
+        {
+          "text": "Apes,",
+          "startMs": 1003,
+          "endMs": 1245
+        },
+        {
+          "text": "full",
+          "startMs": 1366,
+          "endMs": 1608
+        },
+        {
+          "text": "of",
+          "startMs": 1608,
+          "endMs": 1770
+        },
+        {
+          "text": "motion",
+          "startMs": 1770,
+          "endMs": 2092
+        },
+        {
+          "text": "capture.",
+          "startMs": 2092,
+          "endMs": 2455
+        }
+      ],
+      "durationMs": 2715
+    },
+    {
+      "type": "doc",
+      "bite": "videos/zelda-wes-ball-tweet/media/bite-keys.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/bite-keys.mp4",
+            "focus": "69% 50%",
+            "who": "Wes Ball",
+            "role": "On Planet of the Apes, 2024"
+          }
+        ]
+      },
+      "audio": "videos/zelda-wes-ball-tweet/media/bite-keys.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 780
+        },
+        {
+          "text": "feel",
+          "startMs": 780,
+          "endMs": 1020
+        },
+        {
+          "text": "incredibly",
+          "startMs": 1020,
+          "endMs": 1560
+        },
+        {
+          "text": "lucky,",
+          "startMs": 1560,
+          "endMs": 1840
+        },
+        {
+          "text": "like",
+          "startMs": 2080,
+          "endMs": 2100
+        },
+        {
+          "text": "someone's",
+          "startMs": 2100,
+          "endMs": 2400
+        },
+        {
+          "text": "given",
+          "startMs": 2400,
+          "endMs": 2500
+        },
+        {
+          "text": "me",
+          "startMs": 2500,
+          "endMs": 2660
+        },
+        {
+          "text": "the",
+          "startMs": 2660,
+          "endMs": 2820
+        },
+        {
+          "text": "keys",
+          "startMs": 2820,
+          "endMs": 3060
+        },
+        {
+          "text": "to",
+          "startMs": 3060,
+          "endMs": 3260
+        },
+        {
+          "text": "the",
+          "startMs": 3260,
+          "endMs": 3300
+        },
+        {
+          "text": "expensive",
+          "startMs": 3300,
+          "endMs": 3560
+        },
+        {
+          "text": "car.",
+          "startMs": 3560,
+          "endMs": 3920
+        }
+      ],
+      "durationMs": 4300,
+      "narration": "I feel incredibly lucky, like someone's given me the keys to the expensive car."
+    },
+    {
+      "type": "doc",
+      "narration": "In twenty twenty-three, Nintendo handed him the keys to Zelda.",
+      "emphasis": [
+        "Nintendo",
+        "Zelda"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/g-sword.mp4",
+            "start": 3,
+            "focus": "50% 50%",
+            "text": "2023"
+          },
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/miyamoto.mp4",
+            "start": 0,
+            "focus": "68% 50%",
+            "on": "Nintendo"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/zelda-wes-ball-tweet/media/poster.jpg",
+            "focus": "50% 60%",
+            "move": "in",
+            "on": "him"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|In twenty twenty-three, Nintendo handed him the keys to Zelda.",
+      "audio": "videos/zelda-wes-ball-tweet/scene-07.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 32,
+          "endMs": 200
+        },
+        {
+          "text": "twenty",
+          "startMs": 200,
+          "endMs": 537
+        },
+        {
+          "text": "twenty-three,",
+          "startMs": 537,
+          "endMs": 1126
+        },
+        {
+          "text": "Nintendo",
+          "startMs": 1252,
+          "endMs": 1673
+        },
+        {
+          "text": "handed",
+          "startMs": 1673,
+          "endMs": 2010
+        },
+        {
+          "text": "him",
+          "startMs": 2010,
+          "endMs": 2220
+        },
+        {
+          "text": "the",
+          "startMs": 2220,
+          "endMs": 2430
+        },
+        {
+          "text": "keys",
+          "startMs": 2430,
+          "endMs": 2683
+        },
+        {
+          "text": "to",
+          "startMs": 2683,
+          "endMs": 2851
+        },
+        {
+          "text": "Zelda.",
+          "startMs": 2851,
+          "endMs": 3146
+        }
+      ],
+      "durationMs": 3406
+    },
+    {
+      "type": "doc",
+      "narration": "This week, his first trailer landed. Real Link, real Zelda, real Ganondorf.",
+      "emphasis": [
+        "trailer",
+        "Ganondorf"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/zelda-wes-ball-tweet/media/trailer-poster.jpg",
+            "focus": "20% 50%",
+            "move": "left",
+            "text": "APRIL 30",
+            "sub": "In cinemas 2027"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/zelda-wes-ball-tweet/media/cast-link.webp",
+            "focus": "44% 35%",
+            "on": "Real"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/zelda-wes-ball-tweet/media/cast-zelda.webp",
+            "focus": "55% 35%",
+            "move": "out",
+            "on": "real"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/zelda-wes-ball-tweet/media/cast-ganon.webp",
+            "focus": "60% 35%",
+            "on": "real"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This week, his first trailer landed. Real Link, real Zelda, real Ganondorf.",
+      "audio": "videos/zelda-wes-ball-tweet/scene-08.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 47,
+          "endMs": 323
+        },
+        {
+          "text": "week,",
+          "startMs": 323,
+          "endMs": 598
+        },
+        {
+          "text": "his",
+          "startMs": 736,
+          "endMs": 966
+        },
+        {
+          "text": "first",
+          "startMs": 966,
+          "endMs": 1287
+        },
+        {
+          "text": "trailer",
+          "startMs": 1287,
+          "endMs": 1700
+        },
+        {
+          "text": "landed.",
+          "startMs": 1700,
+          "endMs": 2068
+        },
+        {
+          "text": "Real",
+          "startMs": 2297,
+          "endMs": 2573
+        },
+        {
+          "text": "Link,",
+          "startMs": 2573,
+          "endMs": 2849
+        },
+        {
+          "text": "real",
+          "startMs": 2986,
+          "endMs": 3262
+        },
+        {
+          "text": "Zelda,",
+          "startMs": 3262,
+          "endMs": 3583
+        },
+        {
+          "text": "real",
+          "startMs": 3721,
+          "endMs": 3997
+        },
+        {
+          "text": "Ganondorf.",
+          "startMs": 3997,
+          "endMs": 4502
+        }
+      ],
+      "durationMs": 4762
+    },
+    {
+      "type": "doc",
+      "narration": "And his promise, back on Maze Runner?",
+      "emphasis": [
+        "promise"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/mb.mp4",
+            "focus": "46% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/md.mp4",
+            "start": 0.2,
+            "focus": "60% 50%",
+            "on": "back"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And his promise, back on Maze Runner?",
+      "audio": "videos/zelda-wes-ball-tweet/scene-09.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 78,
+          "endMs": 257
+        },
+        {
+          "text": "his",
+          "startMs": 257,
+          "endMs": 436
+        },
+        {
+          "text": "promise,",
+          "startMs": 436,
+          "endMs": 758
+        },
+        {
+          "text": "back",
+          "startMs": 865,
+          "endMs": 1080
+        },
+        {
+          "text": "on",
+          "startMs": 1080,
+          "endMs": 1223
+        },
+        {
+          "text": "Maze",
+          "startMs": 1223,
+          "endMs": 1438
+        },
+        {
+          "text": "Runner?",
+          "startMs": 1438,
+          "endMs": 1724
+        }
+      ],
+      "durationMs": 1984
+    },
+    {
+      "type": "doc",
+      "bite": "videos/zelda-wes-ball-tweet/media/bite-justice.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/bite-justice.mp4",
+            "focus": "28% 50%",
+            "who": "Wes Ball",
+            "role": "Maze Runner interview"
+          }
+        ]
+      },
+      "audio": "videos/zelda-wes-ball-tweet/media/bite-justice.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 400
+        },
+        {
+          "text": "want",
+          "startMs": 400,
+          "endMs": 520
+        },
+        {
+          "text": "to",
+          "startMs": 520,
+          "endMs": 640
+        },
+        {
+          "text": "do",
+          "startMs": 640,
+          "endMs": 740
+        },
+        {
+          "text": "the",
+          "startMs": 740,
+          "endMs": 920
+        },
+        {
+          "text": "fans",
+          "startMs": 920,
+          "endMs": 1180
+        },
+        {
+          "text": "justice",
+          "startMs": 1180,
+          "endMs": 1620
+        }
+      ],
+      "durationMs": 1869,
+      "narration": "I want to do the fans justice"
+    },
+    {
+      "type": "doc",
+      "narration": "Send this to the friend whose dream sounds impossible, because",
+      "emphasis": [
+        "impossible"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/g-glide.mp4",
+            "focus": "100% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/kh.mp4",
+            "start": 1,
+            "focus": "78% 50%",
+            "on": "dream"
+          },
+          {
+            "kind": "video",
+            "src": "videos/zelda-wes-ball-tweet/media/k-wes2.mp4",
+            "focus": "52% 50%",
+            "on": "because"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to the friend whose dream sounds impossible, because",
+      "audio": "videos/zelda-wes-ball-tweet/scene-11.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 34,
+          "endMs": 305
+        },
+        {
+          "text": "this",
+          "startMs": 305,
+          "endMs": 576
+        },
+        {
+          "text": "to",
+          "startMs": 576,
+          "endMs": 757
+        },
+        {
+          "text": "the",
+          "startMs": 757,
+          "endMs": 983
+        },
+        {
+          "text": "friend",
+          "startMs": 983,
+          "endMs": 1345
+        },
+        {
+          "text": "whose",
+          "startMs": 1345,
+          "endMs": 1662
+        },
+        {
+          "text": "dream",
+          "startMs": 1662,
+          "endMs": 1978
+        },
+        {
+          "text": "sounds",
+          "startMs": 1978,
+          "endMs": 2340
+        },
+        {
+          "text": "impossible,",
+          "startMs": 2340,
+          "endMs": 2883
+        },
+        {
+          "text": "because",
+          "startMs": 3018,
+          "endMs": 3425
+        }
+      ],
+      "durationMs": 3465
+    }
+  ]
+}
