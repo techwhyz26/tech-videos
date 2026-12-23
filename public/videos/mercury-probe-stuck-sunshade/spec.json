@@ -1,0 +1,798 @@
+{
+  "slug": "mercury-probe-stuck-sunshade",
+  "title": "Mercury probe BepiColombo is stuck in its own sunshade",
+  "theme": "ember",
+  "kind": "news",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "BepiColombo, Europe's Mercury probe, is stuck wearing its own sunshade.\nThe cone-shaped sunshield (MOSIF) protected Japan's Mio orbiter on the eight-year trip to Mercury. On December 16 the spacecraft's telemetry said it had been ejected. Then ESA checked other data and found all 125 kg of it still attached. ESA says the spacecraft is healthy and promises an update by mid-January.\nHow would you shake it off?\n\n#bepicolombo #mercury #esa #space #technews #shorts",
+  "source": {
+    "title": "Latest updates: BepiColombo's arrival at Mercury (ESA)",
+    "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+  },
+  "thumbnail": {
+    "text": "STUCK IN ITS SUNSHADE",
+    "highlight": [
+      "STUCK"
+    ],
+    "art": "fuel"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "This Mercury probe is stuck wearing its own sunshade.",
+      "emphasis": [
+        "stuck"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This Mercury probe is stuck wearing its own sunshade.",
+      "audio": "videos/mercury-probe-stuck-sunshade/scene-01.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 32,
+          "endMs": 262
+        },
+        {
+          "text": "Mercury",
+          "startMs": 262,
+          "endMs": 607
+        },
+        {
+          "text": "probe",
+          "startMs": 607,
+          "endMs": 876
+        },
+        {
+          "text": "is",
+          "startMs": 876,
+          "endMs": 1030
+        },
+        {
+          "text": "stuck",
+          "startMs": 1030,
+          "endMs": 1299
+        },
+        {
+          "text": "wearing",
+          "startMs": 1299,
+          "endMs": 1644
+        },
+        {
+          "text": "its",
+          "startMs": 1644,
+          "endMs": 1836
+        },
+        {
+          "text": "own",
+          "startMs": 1836,
+          "endMs": 2028
+        },
+        {
+          "text": "sunshade.",
+          "startMs": 2028,
+          "endMs": 2412
+        }
+      ],
+      "durationMs": 2672
+    },
+    {
+      "type": "art",
+      "narration": "Europe's BepiColombo spent eight years getting there.",
+      "emphasis": [
+        "eight",
+        "years"
+      ],
+      "props": {
+        "art": "journey"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Europe's BepiColombo spent eight years getting there.",
+      "audio": "videos/mercury-probe-stuck-sunshade/scene-02.mp3",
+      "words": [
+        {
+          "text": "Europe's",
+          "startMs": 44,
+          "endMs": 430
+        },
+        {
+          "text": "BepiColombo",
+          "startMs": 430,
+          "endMs": 932
+        },
+        {
+          "text": "spent",
+          "startMs": 932,
+          "endMs": 1202
+        },
+        {
+          "text": "eight",
+          "startMs": 1202,
+          "endMs": 1472
+        },
+        {
+          "text": "years",
+          "startMs": 1472,
+          "endMs": 1743
+        },
+        {
+          "text": "getting",
+          "startMs": 1743,
+          "endMs": 2090
+        },
+        {
+          "text": "there.",
+          "startMs": 2090,
+          "endMs": 2360
+        }
+      ],
+      "durationMs": 2620
+    },
+    {
+      "type": "art",
+      "narration": "So why the shade? It was carrying a smaller probe, Mio.",
+      "emphasis": [
+        "Mio"
+      ],
+      "props": {
+        "art": "inside"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So why the shade? It was carrying a smaller probe, Mio.",
+      "audio": "videos/mercury-probe-stuck-sunshade/scene-03.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 48,
+          "endMs": 200
+        },
+        {
+          "text": "why",
+          "startMs": 200,
+          "endMs": 390
+        },
+        {
+          "text": "the",
+          "startMs": 390,
+          "endMs": 581
+        },
+        {
+          "text": "shade?",
+          "startMs": 581,
+          "endMs": 847
+        },
+        {
+          "text": "It",
+          "startMs": 1038,
+          "endMs": 1190
+        },
+        {
+          "text": "was",
+          "startMs": 1190,
+          "endMs": 1381
+        },
+        {
+          "text": "carrying",
+          "startMs": 1381,
+          "endMs": 1762
+        },
+        {
+          "text": "a",
+          "startMs": 1762,
+          "endMs": 1876
+        },
+        {
+          "text": "smaller",
+          "startMs": 1876,
+          "endMs": 2219
+        },
+        {
+          "text": "probe,",
+          "startMs": 2219,
+          "endMs": 2485
+        },
+        {
+          "text": "Mio.",
+          "startMs": 2600,
+          "endMs": 2790
+        }
+      ],
+      "durationMs": 3050
+    },
+    {
+      "type": "art",
+      "narration": "Near the Sun, Mio spreads the heat by spinning, like a rotisserie chicken.",
+      "emphasis": [
+        "rotisserie",
+        "chicken"
+      ],
+      "props": {
+        "art": "rotisserie"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Near the Sun, Mio spreads the heat by spinning, like a rotisserie chicken.",
+      "audio": "videos/mercury-probe-stuck-sunshade/scene-04.mp3",
+      "words": [
+        {
+          "text": "Near",
+          "startMs": 45,
+          "endMs": 303
+        },
+        {
+          "text": "the",
+          "startMs": 303,
+          "endMs": 519
+        },
+        {
+          "text": "Sun,",
+          "startMs": 519,
+          "endMs": 735
+        },
+        {
+          "text": "Mio",
+          "startMs": 864,
+          "endMs": 1079
+        },
+        {
+          "text": "spreads",
+          "startMs": 1079,
+          "endMs": 1467
+        },
+        {
+          "text": "the",
+          "startMs": 1467,
+          "endMs": 1683
+        },
+        {
+          "text": "heat",
+          "startMs": 1683,
+          "endMs": 1941
+        },
+        {
+          "text": "by",
+          "startMs": 1941,
+          "endMs": 2114
+        },
+        {
+          "text": "spinning,",
+          "startMs": 2114,
+          "endMs": 2545
+        },
+        {
+          "text": "like",
+          "startMs": 2674,
+          "endMs": 2933
+        },
+        {
+          "text": "a",
+          "startMs": 2933,
+          "endMs": 3062
+        },
+        {
+          "text": "rotisserie",
+          "startMs": 3062,
+          "endMs": 3579
+        },
+        {
+          "text": "chicken.",
+          "startMs": 3579,
+          "endMs": 3967
+        }
+      ],
+      "durationMs": 4227
+    },
+    {
+      "type": "art",
+      "narration": "But strapped in for the trip, it couldn't spin. So it got a shade.",
+      "emphasis": [
+        "shade"
+      ],
+      "props": {
+        "art": "strapped"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But strapped in for the trip, it couldn't spin. So it got a shade.",
+      "audio": "videos/mercury-probe-stuck-sunshade/scene-05.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 31,
+          "endMs": 202
+        },
+        {
+          "text": "strapped",
+          "startMs": 202,
+          "endMs": 542
+        },
+        {
+          "text": "in",
+          "startMs": 542,
+          "endMs": 679
+        },
+        {
+          "text": "for",
+          "startMs": 679,
+          "endMs": 849
+        },
+        {
+          "text": "the",
+          "startMs": 849,
+          "endMs": 1019
+        },
+        {
+          "text": "trip,",
+          "startMs": 1019,
+          "endMs": 1224
+        },
+        {
+          "text": "it",
+          "startMs": 1326,
+          "endMs": 1462
+        },
+        {
+          "text": "couldn't",
+          "startMs": 1462,
+          "endMs": 1803
+        },
+        {
+          "text": "spin.",
+          "startMs": 1803,
+          "endMs": 2007
+        },
+        {
+          "text": "So",
+          "startMs": 2178,
+          "endMs": 2314
+        },
+        {
+          "text": "it",
+          "startMs": 2314,
+          "endMs": 2450
+        },
+        {
+          "text": "got",
+          "startMs": 2450,
+          "endMs": 2621
+        },
+        {
+          "text": "a",
+          "startMs": 2621,
+          "endMs": 2723
+        },
+        {
+          "text": "shade.",
+          "startMs": 2723,
+          "endMs": 2961
+        }
+      ],
+      "durationMs": 3221
+    },
+    {
+      "type": "art",
+      "narration": "This month, Mio flew off. The shade was next.",
+      "emphasis": [
+        "next"
+      ],
+      "props": {
+        "art": "flyoff"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This month, Mio flew off. The shade was next.",
+      "audio": "videos/mercury-probe-stuck-sunshade/scene-06.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 51,
+          "endMs": 282
+        },
+        {
+          "text": "month,",
+          "startMs": 282,
+          "endMs": 551
+        },
+        {
+          "text": "Mio",
+          "startMs": 667,
+          "endMs": 859
+        },
+        {
+          "text": "flew",
+          "startMs": 859,
+          "endMs": 1090
+        },
+        {
+          "text": "off.",
+          "startMs": 1090,
+          "endMs": 1282
+        },
+        {
+          "text": "The",
+          "startMs": 1475,
+          "endMs": 1667
+        },
+        {
+          "text": "shade",
+          "startMs": 1667,
+          "endMs": 1937
+        },
+        {
+          "text": "was",
+          "startMs": 1937,
+          "endMs": 2129
+        },
+        {
+          "text": "next.",
+          "startMs": 2129,
+          "endMs": 2360
+        }
+      ],
+      "durationMs": 2620
+    },
+    {
+      "type": "art",
+      "narration": "Springs should have pushed it away.",
+      "emphasis": [
+        "Springs"
+      ],
+      "props": {
+        "art": "springs"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Springs should have pushed it away.",
+      "audio": "videos/mercury-probe-stuck-sunshade/scene-07.mp3",
+      "words": [
+        {
+          "text": "Springs",
+          "startMs": 39,
+          "endMs": 311
+        },
+        {
+          "text": "should",
+          "startMs": 311,
+          "endMs": 553
+        },
+        {
+          "text": "have",
+          "startMs": 553,
+          "endMs": 734
+        },
+        {
+          "text": "pushed",
+          "startMs": 734,
+          "endMs": 976
+        },
+        {
+          "text": "it",
+          "startMs": 976,
+          "endMs": 1097
+        },
+        {
+          "text": "away.",
+          "startMs": 1097,
+          "endMs": 1279
+        }
+      ],
+      "durationMs": 1539
+    },
+    {
+      "type": "art",
+      "narration": "And the probe reported: all done, it's gone.",
+      "emphasis": [
+        "gone"
+      ],
+      "props": {
+        "art": "gone"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And the probe reported: all done, it's gone.",
+      "audio": "videos/mercury-probe-stuck-sunshade/scene-08.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 54,
+          "endMs": 253
+        },
+        {
+          "text": "the",
+          "startMs": 253,
+          "endMs": 453
+        },
+        {
+          "text": "probe",
+          "startMs": 453,
+          "endMs": 731
+        },
+        {
+          "text": "reported:",
+          "startMs": 731,
+          "endMs": 1130
+        },
+        {
+          "text": "all",
+          "startMs": 1249,
+          "endMs": 1448
+        },
+        {
+          "text": "done,",
+          "startMs": 1448,
+          "endMs": 1687
+        },
+        {
+          "text": "it's",
+          "startMs": 1807,
+          "endMs": 2046
+        },
+        {
+          "text": "gone.",
+          "startMs": 2046,
+          "endMs": 2285
+        }
+      ],
+      "durationMs": 2545
+    },
+    {
+      "type": "art",
+      "narration": "Hours later, other clues said: nope.",
+      "emphasis": [
+        "nope"
+      ],
+      "props": {
+        "art": "nope"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Hours later, other clues said: nope.",
+      "audio": "videos/mercury-probe-stuck-sunshade/scene-09.mp3",
+      "words": [
+        {
+          "text": "Hours",
+          "startMs": 51,
+          "endMs": 326
+        },
+        {
+          "text": "later,",
+          "startMs": 326,
+          "endMs": 601
+        },
+        {
+          "text": "other",
+          "startMs": 719,
+          "endMs": 993
+        },
+        {
+          "text": "clues",
+          "startMs": 993,
+          "endMs": 1268
+        },
+        {
+          "text": "said:",
+          "startMs": 1268,
+          "endMs": 1504
+        },
+        {
+          "text": "nope.",
+          "startMs": 1621,
+          "endMs": 1857
+        }
+      ],
+      "durationMs": 2117
+    },
+    {
+      "type": "art",
+      "narration": "All hundred and twenty-five kilos, still on. And nobody has said why yet.",
+      "emphasis": [
+        "still",
+        "on"
+      ],
+      "props": {
+        "art": "scale"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|All hundred and twenty-five kilos, still on. And nobody has said why yet.",
+      "audio": "videos/mercury-probe-stuck-sunshade/scene-10.mp3",
+      "words": [
+        {
+          "text": "All",
+          "startMs": 45,
+          "endMs": 270
+        },
+        {
+          "text": "hundred",
+          "startMs": 270,
+          "endMs": 675
+        },
+        {
+          "text": "and",
+          "startMs": 675,
+          "endMs": 899
+        },
+        {
+          "text": "twenty-five",
+          "startMs": 899,
+          "endMs": 1484
+        },
+        {
+          "text": "kilos,",
+          "startMs": 1484,
+          "endMs": 1799
+        },
+        {
+          "text": "still",
+          "startMs": 1933,
+          "endMs": 2248
+        },
+        {
+          "text": "on.",
+          "startMs": 2248,
+          "endMs": 2428
+        },
+        {
+          "text": "And",
+          "startMs": 2653,
+          "endMs": 2878
+        },
+        {
+          "text": "nobody",
+          "startMs": 2878,
+          "endMs": 3237
+        },
+        {
+          "text": "has",
+          "startMs": 3237,
+          "endMs": 3462
+        },
+        {
+          "text": "said",
+          "startMs": 3462,
+          "endMs": 3732
+        },
+        {
+          "text": "why",
+          "startMs": 3732,
+          "endMs": 3957
+        },
+        {
+          "text": "yet.",
+          "startMs": 3957,
+          "endMs": 4181
+        }
+      ],
+      "durationMs": 4441
+    },
+    {
+      "type": "art",
+      "narration": "That extra weight could cost fuel, and affect its instruments.",
+      "emphasis": [
+        "fuel"
+      ],
+      "props": {
+        "art": "fuel"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|That extra weight could cost fuel, and affect its instruments.",
+      "audio": "videos/mercury-probe-stuck-sunshade/scene-11.mp3",
+      "words": [
+        {
+          "text": "That",
+          "startMs": 32,
+          "endMs": 270
+        },
+        {
+          "text": "extra",
+          "startMs": 270,
+          "endMs": 549
+        },
+        {
+          "text": "weight",
+          "startMs": 549,
+          "endMs": 867
+        },
+        {
+          "text": "could",
+          "startMs": 867,
+          "endMs": 1146
+        },
+        {
+          "text": "cost",
+          "startMs": 1146,
+          "endMs": 1385
+        },
+        {
+          "text": "fuel,",
+          "startMs": 1385,
+          "endMs": 1624
+        },
+        {
+          "text": "and",
+          "startMs": 1743,
+          "endMs": 1942
+        },
+        {
+          "text": "affect",
+          "startMs": 1942,
+          "endMs": 2261
+        },
+        {
+          "text": "its",
+          "startMs": 2261,
+          "endMs": 2460
+        },
+        {
+          "text": "instruments.",
+          "startMs": 2460,
+          "endMs": 2977
+        }
+      ],
+      "durationMs": 3237
+    },
+    {
+      "type": "art",
+      "narration": "Send this to the friend who says \"done\" way too early, because",
+      "emphasis": [
+        "done"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to the friend who says \"done\" way too early, because",
+      "audio": "videos/mercury-probe-stuck-sunshade/scene-12.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 33,
+          "endMs": 270
+        },
+        {
+          "text": "this",
+          "startMs": 270,
+          "endMs": 507
+        },
+        {
+          "text": "to",
+          "startMs": 507,
+          "endMs": 665
+        },
+        {
+          "text": "the",
+          "startMs": 665,
+          "endMs": 863
+        },
+        {
+          "text": "friend",
+          "startMs": 863,
+          "endMs": 1178
+        },
+        {
+          "text": "who",
+          "startMs": 1178,
+          "endMs": 1376
+        },
+        {
+          "text": "says",
+          "startMs": 1376,
+          "endMs": 1613
+        },
+        {
+          "text": "\"done\"",
+          "startMs": 1613,
+          "endMs": 1929
+        },
+        {
+          "text": "way",
+          "startMs": 1929,
+          "endMs": 2126
+        },
+        {
+          "text": "too",
+          "startMs": 2126,
+          "endMs": 2324
+        },
+        {
+          "text": "early,",
+          "startMs": 2324,
+          "endMs": 2600
+        },
+        {
+          "text": "because",
+          "startMs": 2719,
+          "endMs": 3074
+        }
+      ],
+      "durationMs": 3114
+    }
+  ]
+}
