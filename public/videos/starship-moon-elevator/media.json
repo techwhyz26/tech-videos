@@ -1,0 +1,551 @@
+[
+ {
+  "title": "Artist’s Concepts Depict SpaceX’s Starship HLS on the Moon for NASA Artemis",
+  "source": "https://images.nasa.gov/details/09 24 24 First steps Axiom suits",
+  "author": "NASA",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/artist-s-concepts-depict-spacex-s-starsh.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Astronauts Practice Next Giant Leap for Artemis",
+  "source": "https://images.nasa.gov/details/hls-crew-elevator-demo-20240503-dsc00138",
+  "author": "NASA",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/astronauts-practice-next-giant-leap-for-.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Artemis III Crew Visits Launch Complex 39A",
+  "source": "https://images.nasa.gov/details/NHQ20260903_admin_0003",
+  "author": "NASA",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/artemis-iii-crew-visits-launch-complex-3.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "mock-mann",
+  "source": "https://www.nasa.gov/wp-content/uploads/2023/12/hls-elevator-demo-20231122-sx-00218.jpg",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/starship-moon-elevator/media/mock-mann.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "mock-gate",
+  "source": "https://www.nasa.gov/wp-content/uploads/2024/06/hls-crew-elevator-demo-20240503-dsc00138.jpg",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/starship-moon-elevator/media/mock-gate.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "hls-surface",
+  "source": "https://images-assets.nasa.gov/image/11%2003%2024%20artemis%203%20on%20surface/11%2003%2024%20artemis%203%20on%20surface~large.jpg",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/starship-moon-elevator/media/hls-surface.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "bite-ladder",
+  "source": "https://images-assets.nasa.gov/video/KSC-20090716-MH-NAS01-0001-Apollo_11_Restored_Moonwalk-HM_795/KSC-20090716-MH-NAS01-0001-Apollo_11_Restored_Moonwalk-HM_795~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/bite-ladder.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-back-test",
+  "source": "https://images-assets.nasa.gov/video/KSC-20090716-MH-NAS01-0001-Apollo_11_Restored_Moonwalk-HM_795/KSC-20090716-MH-NAS01-0001-Apollo_11_Restored_Moonwalk-HM_795~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/bite-back-test.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-back-up",
+  "source": "https://images-assets.nasa.gov/video/KSC-20090716-MH-NAS01-0001-Apollo_11_Restored_Moonwalk-HM_795/KSC-20090716-MH-NAS01-0001-Apollo_11_Restored_Moonwalk-HM_795~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/bite-back-up.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "suit-lift",
+  "source": "https://images-assets.nasa.gov/video/jsc2026m000052_Artemis_Lunar_Spacesuit_Testing_Resource_Reel_March_2026_260324/jsc2026m000052_Artemis_Lunar_Spacesuit_Testing_Resource_Reel_March_2026_260324~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/suit-lift.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "suit-platform",
+  "source": "https://images-assets.nasa.gov/video/jsc2026m000052_Artemis_Lunar_Spacesuit_Testing_Resource_Reel_March_2026_260324/jsc2026m000052_Artemis_Lunar_Spacesuit_Testing_Resource_Reel_March_2026_260324~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/suit-platform.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "suit-uw-ladder",
+  "source": "https://images-assets.nasa.gov/video/jsc2026m000052_Artemis_Lunar_Spacesuit_Testing_Resource_Reel_March_2026_260324/jsc2026m000052_Artemis_Lunar_Spacesuit_Testing_Resource_Reel_March_2026_260324~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/suit-uw-ladder.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "suit-uw-walk",
+  "source": "https://images-assets.nasa.gov/video/jsc2026m000052_Artemis_Lunar_Spacesuit_Testing_Resource_Reel_March_2026_260324/jsc2026m000052_Artemis_Lunar_Spacesuit_Testing_Resource_Reel_March_2026_260324~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/suit-uw-walk.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "suit-uw-glove",
+  "source": "https://images-assets.nasa.gov/video/jsc2026m000052_Artemis_Lunar_Spacesuit_Testing_Resource_Reel_March_2026_260324/jsc2026m000052_Artemis_Lunar_Spacesuit_Testing_Resource_Reel_March_2026_260324~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/suit-uw-glove.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "pad-tower",
+  "source": "https://images-assets.nasa.gov/video/KSC-20260903-MH-RCR01-0001-Artemis_III_Crew_Visit_to_KSC_LC_39A-M26960/KSC-20260903-MH-RCR01-0001-Artemis_III_Crew_Visit_to_KSC_LC_39A-M26960~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/pad-tower.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "crew-point",
+  "source": "https://images-assets.nasa.gov/video/KSC-20260903-MH-RCR01-0001-Artemis_III_Crew_Visit_to_KSC_LC_39A-M26960/KSC-20260903-MH-RCR01-0001-Artemis_III_Crew_Visit_to_KSC_LC_39A-M26960~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/crew-point.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "pad-tower-up",
+  "source": "https://images-assets.nasa.gov/video/KSC-20260903-MH-RCR01-0001-Artemis_III_Crew_Visit_to_KSC_LC_39A-M26960/KSC-20260903-MH-RCR01-0001-Artemis_III_Crew_Visit_to_KSC_LC_39A-M26960~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/pad-tower-up.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "crew-lookup",
+  "source": "https://images-assets.nasa.gov/video/KSC-20260903-MH-RCR01-0001-Artemis_III_Crew_Visit_to_KSC_LC_39A-M26960/KSC-20260903-MH-RCR01-0001-Artemis_III_Crew_Visit_to_KSC_LC_39A-M26960~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/crew-lookup.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "crew-close",
+  "source": "https://images-assets.nasa.gov/video/KSC-20260903-MH-RCR01-0001-Artemis_III_Crew_Visit_to_KSC_LC_39A-M26960/KSC-20260903-MH-RCR01-0001-Artemis_III_Crew_Visit_to_KSC_LC_39A-M26960~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/crew-close.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "apollo-descend",
+  "source": "https://images-assets.nasa.gov/video/Apollo_11_moonwalk_montage_720p/Apollo_11_moonwalk_montage_720p~medium.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/apollo-descend.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "apollo-jump",
+  "source": "https://images-assets.nasa.gov/video/Apollo_11_moonwalk_montage_720p/Apollo_11_moonwalk_montage_720p~medium.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/apollo-jump.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "apollo-ladder-close",
+  "source": "https://images-assets.nasa.gov/video/Apollo_11_moonwalk_montage_720p/Apollo_11_moonwalk_montage_720p~medium.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/apollo-ladder-close.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "apollo-flag",
+  "source": "https://images-assets.nasa.gov/video/Apollo_11_moonwalk_montage_720p/Apollo_11_moonwalk_montage_720p~medium.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/apollo-flag.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of suit-platform",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/suit-platform-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of suit-uw-ladder",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/suit-uw-ladder-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of pad-tower-up",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/pad-tower-up-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of crew-lookup",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/crew-lookup-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of crew-point",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/crew-point-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of suit-lift",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/suit-lift-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-ladder",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/bite-ladder-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-back-up",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/bite-back-up-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of apollo-ladder-close",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/apollo-ladder-close-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "mock-airlock",
+  "source": "https://www.nasa.gov/wp-content/uploads/2024/06/hls-crew-elevator-demo-20240503-dsc00030.jpg",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/starship-moon-elevator/media/mock-airlock.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "mock-prep",
+  "source": "https://www.nasa.gov/wp-content/uploads/2024/06/hls-crew-elevator-demo-20240503-dsc00109.jpg",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/starship-moon-elevator/media/mock-prep.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of apollo-descend",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/apollo-descend-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of apollo-jump",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/apollo-jump-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of suit-uw-glove",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/suit-uw-glove-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of crew-close",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/crew-close-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "f5-probe",
+  "source": "https://archive.org/download/space-x-starships-fifth-flight-test-october-13-2024/-%20SpaceX%20-%20Starship's%20Fifth%20Flight%20Test%20October%2013,%202024.ia.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/f5-probe.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "f5-probe2",
+  "source": "https://archive.org/download/space-x-starships-fifth-flight-test-october-13-2024/-%20SpaceX%20-%20Starship's%20Fifth%20Flight%20Test%20October%2013,%202024.ia.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/f5-probe2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dp-probe",
+  "source": "https://archive.org/download/youtube-ySV9CaDPTak/ySV9CaDPTak.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/dp-probe.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of f5-probe",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/f5-probe-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of f5-probe2",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/f5-probe2-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of dp-probe",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/dp-probe-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "dp-probe2",
+  "source": "https://archive.org/download/youtube-ySV9CaDPTak/ySV9CaDPTak.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/dp-probe2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "f7-fall",
+  "source": "https://archive.org/download/flight-7-test-flight-spacex/flight-7-test-flight-spacex.ia.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/f7-fall.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "f7-rise",
+  "source": "https://archive.org/download/flight-7-test-flight-spacex/flight-7-test-flight-spacex.ia.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/f7-rise.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "f7-caught",
+  "source": "https://archive.org/download/flight-7-test-flight-spacex/flight-7-test-flight-spacex.ia.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/f7-caught.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of f7-caught",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/f7-caught-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of dp-probe2",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/dp-probe2-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of f7-fall",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/f7-fall-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "dp-ship",
+  "source": "https://archive.org/download/youtube-ySV9CaDPTak/ySV9CaDPTak.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/dp-ship.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dp-cheer",
+  "source": "https://archive.org/download/youtube-ySV9CaDPTak/ySV9CaDPTak.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/dp-cheer.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "f5-orbit",
+  "source": "https://archive.org/download/space-x-starships-fifth-flight-test-october-13-2024/-%20SpaceX%20-%20Starship's%20Fifth%20Flight%20Test%20October%2013,%202024.ia.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/f5-orbit.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of f5-orbit",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/f5-orbit-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "moon-surface",
+  "source": "https://images-assets.nasa.gov/video/The_Next_Steps_social%20master/The_Next_Steps_social%20master~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/moon-surface.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of moon-surface",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/moon-surface-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "apollo-neil",
+  "source": "https://images-assets.nasa.gov/video/Apollo_11_moonwalk_montage_720p/Apollo_11_moonwalk_montage_720p~medium.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/apollo-neil.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of apollo-neil",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/apollo-neil-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of starship-moon-elevator",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/starship-moon-elevator-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of suit-uw-walk",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starship-moon-elevator/media/suit-uw-walk-still.jpg",
+  "kind": "photo"
+ }
+]

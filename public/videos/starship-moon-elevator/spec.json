@@ -1,0 +1,890 @@
+{
+  "slug": "starship-moon-elevator",
+  "title": "NASA's Starship moon lander has one way in: an elevator",
+  "theme": "violet",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Artemis Lander Program Faces Schedule Delays and Unmitigated Crew Safety Risks (NASA Office of Inspector General)",
+    "link": "https://oig.nasa.gov/news/artemis-lander-program-faces-schedule-delays-and-unmitigated-crew-safety-risks"
+  },
+  "caption": "NASA's Starship moon lander has an elevator, and if it jams, the astronauts outside have no other way back in.\n\nSpaceX caught both halves of Starship on Flight 16 this week. The Artemis moon version stands 171 feet tall, with its elevator about 115 feet above the ground. NASA's Inspector General says NASA and SpaceX are working on a backup way in. Blue Origin's Blue Moon is the other lander in the running.\n\nWould you ride it down? Yes or no in the comments.\n\n#starship #nasa #spacex #artemis #technews #shorts\n\nCatch shots are from Flights 7 and 15. Moon pictures are SpaceX concept images; the metal cage is the real test mockup.\nFootage: NASA, SpaceX.",
+  "thumbnail": {
+    "text": "LOCKED OUT ON THE MOON?",
+    "highlight": [
+      "LOCKED"
+    ],
+    "src": "videos/starship-moon-elevator/media/artist-s-concepts-depict-spacex-s-starsh.jpg",
+    "focus": "72% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "If Starship's elevator jams, NASA's moonwalkers can't get back inside.",
+      "emphasis": [
+        "elevator",
+        "can't",
+        "inside."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/starship-moon-elevator/media/artist-s-concepts-depict-spacex-s-starsh.jpg",
+            "focus": "72% 50%",
+            "move": "in",
+            "text": "LOCKED OUT OF STARSHIP",
+            "sub": "NASA's moon lander"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/suit-lift.mp4",
+            "focus": "36% 50%",
+            "on": "NASA's"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/starship-moon-elevator/media/mock-airlock.jpg",
+            "focus": "38% 50%",
+            "move": "in",
+            "on": "back"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|If Starship's elevator jams, NASA's moonwalkers can't get back inside.",
+      "audio": "videos/starship-moon-elevator/scene-01.mp3",
+      "words": [
+        {
+          "text": "If",
+          "startMs": 40,
+          "endMs": 226
+        },
+        {
+          "text": "Starship's",
+          "startMs": 226,
+          "endMs": 783
+        },
+        {
+          "text": "elevator",
+          "startMs": 783,
+          "endMs": 1247
+        },
+        {
+          "text": "jams,",
+          "startMs": 1247,
+          "endMs": 1526
+        },
+        {
+          "text": "NASA's",
+          "startMs": 1665,
+          "endMs": 2036
+        },
+        {
+          "text": "moonwalkers",
+          "startMs": 2036,
+          "endMs": 2640
+        },
+        {
+          "text": "can't",
+          "startMs": 2640,
+          "endMs": 2965
+        },
+        {
+          "text": "get",
+          "startMs": 2965,
+          "endMs": 3197
+        },
+        {
+          "text": "back",
+          "startMs": 3197,
+          "endMs": 3475
+        },
+        {
+          "text": "inside.",
+          "startMs": 3475,
+          "endMs": 3847
+        }
+      ],
+      "durationMs": 4107
+    },
+    {
+      "type": "doc",
+      "narration": "SpaceX just caught both halves of Starship.",
+      "emphasis": [
+        "caught",
+        "both"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/f7-caught.mp4",
+            "start": 1,
+            "focus": "47% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/dp-ship.mp4",
+            "focus": "53% 50%",
+            "on": "both"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|SpaceX just caught both halves of Starship.",
+      "audio": "videos/starship-moon-elevator/scene-02.mp3",
+      "words": [
+        {
+          "text": "SpaceX",
+          "startMs": 53,
+          "endMs": 365
+        },
+        {
+          "text": "just",
+          "startMs": 365,
+          "endMs": 599
+        },
+        {
+          "text": "caught",
+          "startMs": 599,
+          "endMs": 910
+        },
+        {
+          "text": "both",
+          "startMs": 910,
+          "endMs": 1144
+        },
+        {
+          "text": "halves",
+          "startMs": 1144,
+          "endMs": 1455
+        },
+        {
+          "text": "of",
+          "startMs": 1455,
+          "endMs": 1611
+        },
+        {
+          "text": "Starship.",
+          "startMs": 1611,
+          "endMs": 2000
+        }
+      ],
+      "durationMs": 2260
+    },
+    {
+      "type": "doc",
+      "narration": "NASA wants one to land astronauts on the moon.",
+      "emphasis": [
+        "land",
+        "moon."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/dp-cheer.mp4",
+            "focus": "62% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/crew-lookup.mp4",
+            "focus": "42% 50%",
+            "on": "land"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/moon-surface.mp4",
+            "focus": "45% 50%",
+            "on": "moon."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|NASA wants one to land astronauts on the moon.",
+      "audio": "videos/starship-moon-elevator/scene-03.mp3",
+      "words": [
+        {
+          "text": "NASA",
+          "startMs": 54,
+          "endMs": 295
+        },
+        {
+          "text": "wants",
+          "startMs": 295,
+          "endMs": 577
+        },
+        {
+          "text": "one",
+          "startMs": 577,
+          "endMs": 778
+        },
+        {
+          "text": "to",
+          "startMs": 778,
+          "endMs": 939
+        },
+        {
+          "text": "land",
+          "startMs": 939,
+          "endMs": 1180
+        },
+        {
+          "text": "astronauts",
+          "startMs": 1180,
+          "endMs": 1663
+        },
+        {
+          "text": "on",
+          "startMs": 1663,
+          "endMs": 1824
+        },
+        {
+          "text": "the",
+          "startMs": 1824,
+          "endMs": 2025
+        },
+        {
+          "text": "moon.",
+          "startMs": 2025,
+          "endMs": 2266
+        }
+      ],
+      "durationMs": 2526
+    },
+    {
+      "type": "doc",
+      "narration": "But the exit is a hundred and fifteen feet up.",
+      "emphasis": [
+        "hundred",
+        "fifteen",
+        "feet"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/suit-uw-walk.mp4",
+            "focus": "42% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/starship-moon-elevator/media/hls-surface.jpg",
+            "focus": "75% 50%",
+            "move": "in",
+            "on": "hundred",
+            "text": "115 FEET",
+            "color": "#ff4d6d"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But the exit is a hundred and fifteen feet up.",
+      "audio": "videos/starship-moon-elevator/scene-04.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 40,
+          "endMs": 234
+        },
+        {
+          "text": "the",
+          "startMs": 234,
+          "endMs": 427
+        },
+        {
+          "text": "exit",
+          "startMs": 427,
+          "endMs": 659
+        },
+        {
+          "text": "is",
+          "startMs": 659,
+          "endMs": 814
+        },
+        {
+          "text": "a",
+          "startMs": 814,
+          "endMs": 929
+        },
+        {
+          "text": "hundred",
+          "startMs": 929,
+          "endMs": 1277
+        },
+        {
+          "text": "and",
+          "startMs": 1277,
+          "endMs": 1471
+        },
+        {
+          "text": "fifteen",
+          "startMs": 1471,
+          "endMs": 1819
+        },
+        {
+          "text": "feet",
+          "startMs": 1819,
+          "endMs": 2051
+        },
+        {
+          "text": "up.",
+          "startMs": 2051,
+          "endMs": 2205
+        }
+      ],
+      "durationMs": 2465
+    },
+    {
+      "type": "doc",
+      "narration": "Apollo had a ladder.",
+      "emphasis": [
+        "ladder."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/apollo-descend.mp4",
+            "focus": "42% 50%",
+            "text": "1969"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Apollo had a ladder.",
+      "audio": "videos/starship-moon-elevator/scene-05.mp3",
+      "words": [
+        {
+          "text": "Apollo",
+          "startMs": 49,
+          "endMs": 330
+        },
+        {
+          "text": "had",
+          "startMs": 330,
+          "endMs": 506
+        },
+        {
+          "text": "a",
+          "startMs": 506,
+          "endMs": 612
+        },
+        {
+          "text": "ladder.",
+          "startMs": 612,
+          "endMs": 894
+        }
+      ],
+      "durationMs": 1154
+    },
+    {
+      "type": "doc",
+      "bite": "videos/starship-moon-elevator/media/bite-ladder.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/bite-ladder.mp4",
+            "focus": "42% 50%",
+            "who": "Mission Control",
+            "role": "Apollo 11, 1969"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/apollo-ladder-close.mp4",
+            "focus": "48% 50%",
+            "on": "coming"
+          }
+        ]
+      },
+      "audio": "videos/starship-moon-elevator/media/bite-ladder.mp4",
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 0,
+          "endMs": 500
+        },
+        {
+          "text": "Neil,",
+          "startMs": 600,
+          "endMs": 720
+        },
+        {
+          "text": "we",
+          "startMs": 860,
+          "endMs": 880
+        },
+        {
+          "text": "can",
+          "startMs": 880,
+          "endMs": 1000
+        },
+        {
+          "text": "see",
+          "startMs": 1000,
+          "endMs": 1200
+        },
+        {
+          "text": "you",
+          "startMs": 1200,
+          "endMs": 1320
+        },
+        {
+          "text": "coming",
+          "startMs": 1320,
+          "endMs": 1500
+        },
+        {
+          "text": "down",
+          "startMs": 1500,
+          "endMs": 1840
+        },
+        {
+          "text": "the",
+          "startMs": 1840,
+          "endMs": 2020
+        },
+        {
+          "text": "ladder",
+          "startMs": 2020,
+          "endMs": 2200
+        },
+        {
+          "text": "now.",
+          "startMs": 2200,
+          "endMs": 2540
+        }
+      ],
+      "durationMs": 3100,
+      "narration": "Okay, Neil, we can see you coming down the ladder now."
+    },
+    {
+      "type": "doc",
+      "narration": "Before his famous step, Neil Armstrong tested the way back.",
+      "emphasis": [
+        "Armstrong",
+        "back."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/apollo-flag.mp4",
+            "start": 1.8,
+            "focus": "76% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/apollo-neil.mp4",
+            "focus": "46% 50%",
+            "on": "Neil"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Before his famous step, Neil Armstrong tested the way back.",
+      "audio": "videos/starship-moon-elevator/scene-07.mp3",
+      "words": [
+        {
+          "text": "Before",
+          "startMs": 40,
+          "endMs": 376
+        },
+        {
+          "text": "his",
+          "startMs": 376,
+          "endMs": 586
+        },
+        {
+          "text": "famous",
+          "startMs": 586,
+          "endMs": 921
+        },
+        {
+          "text": "step,",
+          "startMs": 921,
+          "endMs": 1173
+        },
+        {
+          "text": "Neil",
+          "startMs": 1298,
+          "endMs": 1550
+        },
+        {
+          "text": "Armstrong",
+          "startMs": 1550,
+          "endMs": 2011
+        },
+        {
+          "text": "tested",
+          "startMs": 2011,
+          "endMs": 2347
+        },
+        {
+          "text": "the",
+          "startMs": 2347,
+          "endMs": 2556
+        },
+        {
+          "text": "way",
+          "startMs": 2556,
+          "endMs": 2766
+        },
+        {
+          "text": "back.",
+          "startMs": 2766,
+          "endMs": 3017
+        }
+      ],
+      "durationMs": 3277
+    },
+    {
+      "type": "doc",
+      "bite": "videos/starship-moon-elevator/media/bite-back-up.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/bite-back-up.mp4",
+            "focus": "42% 50%",
+            "who": "Neil Armstrong",
+            "role": "On the Moon, 1969"
+          }
+        ]
+      },
+      "audio": "videos/starship-moon-elevator/media/bite-back-up.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 180
+        },
+        {
+          "text": "just",
+          "startMs": 180,
+          "endMs": 400
+        },
+        {
+          "text": "checked",
+          "startMs": 400,
+          "endMs": 880
+        },
+        {
+          "text": "getting",
+          "startMs": 880,
+          "endMs": 2540
+        },
+        {
+          "text": "back",
+          "startMs": 2540,
+          "endMs": 2800
+        },
+        {
+          "text": "up",
+          "startMs": 2800,
+          "endMs": 3000
+        },
+        {
+          "text": "to",
+          "startMs": 3000,
+          "endMs": 3160
+        },
+        {
+          "text": "that",
+          "startMs": 3160,
+          "endMs": 3320
+        },
+        {
+          "text": "first",
+          "startMs": 3320,
+          "endMs": 3560
+        },
+        {
+          "text": "step.",
+          "startMs": 3560,
+          "endMs": 3940
+        }
+      ],
+      "durationMs": 4300,
+      "narration": "I just checked getting back up to that first step."
+    },
+    {
+      "type": "doc",
+      "narration": "Starship gets this cage. If it fails, NASA's watchdog says there's no other way in.",
+      "emphasis": [
+        "cage.",
+        "fails,",
+        "no"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/starship-moon-elevator/media/mock-mann.jpg",
+            "focus": "44% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/suit-uw-glove.mp4",
+            "focus": "38% 50%",
+            "on": "If"
+          },
+          {
+            "kind": "headline",
+            "source": "NASA Inspector General",
+            "date": "Mar 10, 2026",
+            "text": "Artemis Lander Program Faces Schedule Delays and Unmitigated Crew Safety Risks",
+            "highlight": "Unmitigated Crew Safety Risks",
+            "on": "NASA's"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/suit-uw-ladder.mp4",
+            "focus": "42% 50%",
+            "on": "no",
+            "text": "ONE WAY IN",
+            "color": "#ff4d6d"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Starship gets this cage. If it fails, NASA's watchdog says there's no other way in.",
+      "audio": "videos/starship-moon-elevator/scene-09.mp3",
+      "words": [
+        {
+          "text": "Starship",
+          "startMs": 40,
+          "endMs": 475
+        },
+        {
+          "text": "gets",
+          "startMs": 475,
+          "endMs": 736
+        },
+        {
+          "text": "this",
+          "startMs": 736,
+          "endMs": 996
+        },
+        {
+          "text": "cage.",
+          "startMs": 996,
+          "endMs": 1257
+        },
+        {
+          "text": "If",
+          "startMs": 1475,
+          "endMs": 1648
+        },
+        {
+          "text": "it",
+          "startMs": 1648,
+          "endMs": 1822
+        },
+        {
+          "text": "fails,",
+          "startMs": 1822,
+          "endMs": 2126
+        },
+        {
+          "text": "NASA's",
+          "startMs": 2257,
+          "endMs": 2605
+        },
+        {
+          "text": "watchdog",
+          "startMs": 2605,
+          "endMs": 3039
+        },
+        {
+          "text": "says",
+          "startMs": 3039,
+          "endMs": 3300
+        },
+        {
+          "text": "there's",
+          "startMs": 3300,
+          "endMs": 3691
+        },
+        {
+          "text": "no",
+          "startMs": 3691,
+          "endMs": 3865
+        },
+        {
+          "text": "other",
+          "startMs": 3865,
+          "endMs": 4169
+        },
+        {
+          "text": "way",
+          "startMs": 4169,
+          "endMs": 4387
+        },
+        {
+          "text": "in.",
+          "startMs": 4387,
+          "endMs": 4560
+        }
+      ],
+      "durationMs": 4820
+    },
+    {
+      "type": "doc",
+      "narration": "NASA and SpaceX are working on a backup.",
+      "emphasis": [
+        "backup."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/crew-point.mp4",
+            "focus": "52% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/starship-moon-elevator/media/mock-gate.jpg",
+            "focus": "24% 50%",
+            "move": "right",
+            "on": "working"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|NASA and SpaceX are working on a backup.",
+      "audio": "videos/starship-moon-elevator/scene-10.mp3",
+      "words": [
+        {
+          "text": "NASA",
+          "startMs": 66,
+          "endMs": 313
+        },
+        {
+          "text": "and",
+          "startMs": 313,
+          "endMs": 520
+        },
+        {
+          "text": "SpaceX",
+          "startMs": 520,
+          "endMs": 850
+        },
+        {
+          "text": "are",
+          "startMs": 850,
+          "endMs": 1056
+        },
+        {
+          "text": "working",
+          "startMs": 1056,
+          "endMs": 1428
+        },
+        {
+          "text": "on",
+          "startMs": 1428,
+          "endMs": 1593
+        },
+        {
+          "text": "a",
+          "startMs": 1593,
+          "endMs": 1717
+        },
+        {
+          "text": "backup.",
+          "startMs": 1717,
+          "endMs": 2047
+        }
+      ],
+      "durationMs": 2307
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you ride it, knowing that",
+      "emphasis": [
+        "yes",
+        "no:",
+        "ride"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/crew-close.mp4",
+            "focus": "52% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-moon-elevator/media/suit-platform.mp4",
+            "focus": "33% 50%",
+            "on": "would"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/starship-moon-elevator/media/artist-s-concepts-depict-spacex-s-starsh.jpg",
+            "focus": "72% 50%",
+            "move": "out",
+            "on": "knowing"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you ride it, knowing that",
+      "audio": "videos/starship-moon-elevator/scene-11.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 26,
+          "endMs": 373
+        },
+        {
+          "text": "yes",
+          "startMs": 373,
+          "endMs": 566
+        },
+        {
+          "text": "or",
+          "startMs": 566,
+          "endMs": 721
+        },
+        {
+          "text": "no:",
+          "startMs": 721,
+          "endMs": 875
+        },
+        {
+          "text": "would",
+          "startMs": 991,
+          "endMs": 1261
+        },
+        {
+          "text": "you",
+          "startMs": 1261,
+          "endMs": 1454
+        },
+        {
+          "text": "ride",
+          "startMs": 1454,
+          "endMs": 1686
+        },
+        {
+          "text": "it,",
+          "startMs": 1686,
+          "endMs": 1840
+        },
+        {
+          "text": "knowing",
+          "startMs": 1956,
+          "endMs": 2304
+        },
+        {
+          "text": "that",
+          "startMs": 2304,
+          "endMs": 2535
+        }
+      ],
+      "durationMs": 2575
+    }
+  ]
+}
