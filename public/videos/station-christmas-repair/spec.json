@@ -1,0 +1,864 @@
+{
+  "slug": "station-christmas-repair",
+  "title": "NASA's space station needs a repairman on Christmas Eve",
+  "theme": "crimson",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "NASA plans Christmas Eve spacewalk to repair critical space station cooling system",
+    "link": "https://www.cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair/"
+  },
+  "caption": "NASA's International Space Station just lost one of its two cooling loops, and the repair call is on Christmas Eve.\n\nAstronauts Anil Menon and Joshua Kutryk are due to start swapping a 780-pound ammonia pump in a spacewalk on December 24, with a second one planned for December 26. The crew is safe. In 2013 two astronauts did the same job on Christmas Eve, and leaking ammonia froze into a mini blizzard around them.\n\nWho do you know that has to work this Christmas?\n\n#nasa #spacestation #iss #spacewalk #space #technews #shorts\n\nPump swap shots and radio calls are from the December 24, 2013 spacewalk. Other spacewalk and training shots are from earlier NASA footage.\nFootage: NASA.",
+  "thumbnail": {
+    "text": "CHRISTMAS EVE REPAIR CALL",
+    "highlight": [
+      "CHRISTMAS"
+    ],
+    "src": "videos/station-christmas-repair/media/eva-glove-still.jpg",
+    "focus": "50% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Half the space station's cooling died right before Christmas.",
+      "emphasis": [
+        "Half",
+        "Christmas"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/eva-glove.mp4",
+            "start": 1.2,
+            "text": "SPACE STATION",
+            "sub": "half its cooling is dead"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/mcc-xmas.mp4",
+            "focus": "22% 50%",
+            "on": "right"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Half the space station's cooling died right before Christmas.",
+      "audio": "videos/station-christmas-repair/scene-01.mp3",
+      "words": [
+        {
+          "text": "Half",
+          "startMs": 45,
+          "endMs": 305
+        },
+        {
+          "text": "the",
+          "startMs": 305,
+          "endMs": 522
+        },
+        {
+          "text": "space",
+          "startMs": 522,
+          "endMs": 826
+        },
+        {
+          "text": "station's",
+          "startMs": 826,
+          "endMs": 1303
+        },
+        {
+          "text": "cooling",
+          "startMs": 1303,
+          "endMs": 1694
+        },
+        {
+          "text": "died",
+          "startMs": 1694,
+          "endMs": 1954
+        },
+        {
+          "text": "right",
+          "startMs": 1954,
+          "endMs": 2258
+        },
+        {
+          "text": "before",
+          "startMs": 2258,
+          "endMs": 2605
+        },
+        {
+          "text": "Christmas.",
+          "startMs": 2605,
+          "endMs": 3083
+        }
+      ],
+      "durationMs": 3343
+    },
+    {
+      "type": "doc",
+      "narration": "So two astronauts go outside on Christmas Eve to fix it.",
+      "emphasis": [
+        "two",
+        "Eve"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/menon-helmet.mp4",
+            "focus": "45% 50%",
+            "who": "Anil Menon",
+            "role": "NASA"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/kutryk-suit.mp4",
+            "focus": "38% 50%",
+            "on": "go",
+            "who": "Joshua Kutryk",
+            "role": "Canadian Space Agency"
+          },
+          {
+            "kind": "headline",
+            "source": "CBS News",
+            "date": "Dec 22, 2026",
+            "text": "NASA plans Christmas Eve spacewalk to repair critical space station cooling system",
+            "highlight": "Christmas Eve spacewalk",
+            "on": "Christmas"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So two astronauts go outside on Christmas Eve to fix it.",
+      "audio": "videos/station-christmas-repair/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 202
+        },
+        {
+          "text": "two",
+          "startMs": 202,
+          "endMs": 406
+        },
+        {
+          "text": "astronauts",
+          "startMs": 406,
+          "endMs": 894
+        },
+        {
+          "text": "go",
+          "startMs": 894,
+          "endMs": 1057
+        },
+        {
+          "text": "outside",
+          "startMs": 1057,
+          "endMs": 1423
+        },
+        {
+          "text": "on",
+          "startMs": 1423,
+          "endMs": 1585
+        },
+        {
+          "text": "Christmas",
+          "startMs": 1585,
+          "endMs": 2033
+        },
+        {
+          "text": "Eve",
+          "startMs": 2033,
+          "endMs": 2236
+        },
+        {
+          "text": "to",
+          "startMs": 2236,
+          "endMs": 2399
+        },
+        {
+          "text": "fix",
+          "startMs": 2399,
+          "endMs": 2602
+        },
+        {
+          "text": "it.",
+          "startMs": 2602,
+          "endMs": 2765
+        }
+      ],
+      "durationMs": 3025
+    },
+    {
+      "type": "doc",
+      "narration": "A pump died, and restarting it did nothing.",
+      "emphasis": [
+        "pump",
+        "nothing"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/station-earth.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/crew-santa-suits.mp4",
+            "start": 2,
+            "focus": "60% 50%",
+            "on": "restarting"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/eva-night.mp4",
+            "focus": "55% 50%",
+            "on": "nothing"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|A pump died, and restarting it did nothing.",
+      "audio": "videos/station-christmas-repair/scene-03.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 29,
+          "endMs": 143
+        },
+        {
+          "text": "pump",
+          "startMs": 143,
+          "endMs": 371
+        },
+        {
+          "text": "died,",
+          "startMs": 371,
+          "endMs": 599
+        },
+        {
+          "text": "and",
+          "startMs": 713,
+          "endMs": 903
+        },
+        {
+          "text": "restarting",
+          "startMs": 903,
+          "endMs": 1359
+        },
+        {
+          "text": "it",
+          "startMs": 1359,
+          "endMs": 1511
+        },
+        {
+          "text": "did",
+          "startMs": 1511,
+          "endMs": 1702
+        },
+        {
+          "text": "nothing.",
+          "startMs": 1702,
+          "endMs": 2044
+        }
+      ],
+      "durationMs": 2304
+    },
+    {
+      "type": "doc",
+      "narration": "The spare weighs seven hundred eighty pounds. The pipes carry toxic ammonia.",
+      "emphasis": [
+        "seven",
+        "toxic"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/pump-carry.mp4",
+            "focus": "25% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/pump-carry-2.mp4",
+            "focus": "51% 50%",
+            "on": "hundred",
+            "text": "780 LB"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/santa-console.mp4",
+            "focus": "78% 50%",
+            "on": "pipes"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/gloves-lines.mp4",
+            "focus": "45% 50%",
+            "on": "toxic",
+            "text": "TOXIC",
+            "color": "#ff4d6d"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The spare weighs seven hundred eighty pounds. The pipes carry toxic ammonia.",
+      "audio": "videos/station-christmas-repair/scene-04.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 236
+        },
+        {
+          "text": "spare",
+          "startMs": 236,
+          "endMs": 530
+        },
+        {
+          "text": "weighs",
+          "startMs": 530,
+          "endMs": 866
+        },
+        {
+          "text": "seven",
+          "startMs": 866,
+          "endMs": 1160
+        },
+        {
+          "text": "hundred",
+          "startMs": 1160,
+          "endMs": 1538
+        },
+        {
+          "text": "eighty",
+          "startMs": 1538,
+          "endMs": 1874
+        },
+        {
+          "text": "pounds.",
+          "startMs": 1874,
+          "endMs": 2209
+        },
+        {
+          "text": "The",
+          "startMs": 2419,
+          "endMs": 2629
+        },
+        {
+          "text": "pipes",
+          "startMs": 2629,
+          "endMs": 2923
+        },
+        {
+          "text": "carry",
+          "startMs": 2923,
+          "endMs": 3217
+        },
+        {
+          "text": "toxic",
+          "startMs": 3217,
+          "endMs": 3511
+        },
+        {
+          "text": "ammonia.",
+          "startMs": 3511,
+          "endMs": 3889
+        }
+      ],
+      "durationMs": 4149
+    },
+    {
+      "type": "doc",
+      "narration": "NASA did this before, on Christmas Eve, twenty thirteen.",
+      "emphasis": [
+        "before",
+        "thirteen"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/pump-earth.mp4",
+            "focus": "45% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/mcc-santa-hat.mp4",
+            "focus": "4% 50%",
+            "on": "Christmas",
+            "text": "2013",
+            "sub": "Christmas Eve"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|NASA did this before, on Christmas Eve, twenty thirteen.",
+      "audio": "videos/station-christmas-repair/scene-05.mp3",
+      "words": [
+        {
+          "text": "NASA",
+          "startMs": 40,
+          "endMs": 292
+        },
+        {
+          "text": "did",
+          "startMs": 292,
+          "endMs": 502
+        },
+        {
+          "text": "this",
+          "startMs": 502,
+          "endMs": 754
+        },
+        {
+          "text": "before,",
+          "startMs": 754,
+          "endMs": 1091
+        },
+        {
+          "text": "on",
+          "startMs": 1217,
+          "endMs": 1385
+        },
+        {
+          "text": "Christmas",
+          "startMs": 1385,
+          "endMs": 1847
+        },
+        {
+          "text": "Eve,",
+          "startMs": 1847,
+          "endMs": 2057
+        },
+        {
+          "text": "twenty",
+          "startMs": 2183,
+          "endMs": 2519
+        },
+        {
+          "text": "thirteen.",
+          "startMs": 2519,
+          "endMs": 2939
+        }
+      ],
+      "durationMs": 3199
+    },
+    {
+      "type": "doc",
+      "narration": "Then leaking ammonia became a mini blizzard.",
+      "emphasis": [
+        "mini",
+        "blizzard"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/santa-console.mp4",
+            "start": 3,
+            "focus": "45% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/gloves-lines.mp4",
+            "start": 3,
+            "focus": "60% 50%",
+            "on": "became"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then leaking ammonia became a mini blizzard.",
+      "audio": "videos/station-christmas-repair/scene-06.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 60,
+          "endMs": 324
+        },
+        {
+          "text": "leaking",
+          "startMs": 324,
+          "endMs": 721
+        },
+        {
+          "text": "ammonia",
+          "startMs": 721,
+          "endMs": 1118
+        },
+        {
+          "text": "became",
+          "startMs": 1118,
+          "endMs": 1471
+        },
+        {
+          "text": "a",
+          "startMs": 1471,
+          "endMs": 1603
+        },
+        {
+          "text": "mini",
+          "startMs": 1603,
+          "endMs": 1868
+        },
+        {
+          "text": "blizzard.",
+          "startMs": 1868,
+          "endMs": 2309
+        }
+      ],
+      "durationMs": 2569
+    },
+    {
+      "type": "doc",
+      "bite": "videos/station-christmas-repair/media/bite-snowflakes.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/bite-snowflakes.mp4",
+            "focus": "50% 50%",
+            "who": "Spacewalk radio",
+            "role": "December 24, 2013"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/pump-earth.mp4",
+            "start": 3,
+            "focus": "45% 50%",
+            "on": "coming"
+          }
+        ]
+      },
+      "audio": "videos/station-christmas-repair/media/bite-snowflakes.mp4",
+      "words": [
+        {
+          "text": "We",
+          "startMs": 0,
+          "endMs": 340
+        },
+        {
+          "text": "see",
+          "startMs": 340,
+          "endMs": 540
+        },
+        {
+          "text": "the",
+          "startMs": 540,
+          "endMs": 700
+        },
+        {
+          "text": "snowflakes",
+          "startMs": 700,
+          "endMs": 1220
+        },
+        {
+          "text": "coming",
+          "startMs": 1220,
+          "endMs": 1420
+        },
+        {
+          "text": "from",
+          "startMs": 1420,
+          "endMs": 1680
+        },
+        {
+          "text": "the",
+          "startMs": 1680,
+          "endMs": 1820
+        },
+        {
+          "text": "aft",
+          "startMs": 1820,
+          "endMs": 2140
+        },
+        {
+          "text": "side",
+          "startMs": 2140,
+          "endMs": 2620
+        },
+        {
+          "text": "forward.",
+          "startMs": 2620,
+          "endMs": 3040
+        }
+      ],
+      "durationMs": 3303,
+      "narration": "We see the snowflakes coming from the aft side forward."
+    },
+    {
+      "type": "doc",
+      "narration": "Hours later, the new pump worked.",
+      "emphasis": [
+        "worked"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/pump-carry-2.mp4",
+            "start": 3,
+            "focus": "51% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/lines-close.mp4",
+            "focus": "35% 50%",
+            "on": "pump"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Hours later, the new pump worked.",
+      "audio": "videos/station-christmas-repair/scene-08.mp3",
+      "words": [
+        {
+          "text": "Hours",
+          "startMs": 72,
+          "endMs": 316
+        },
+        {
+          "text": "later,",
+          "startMs": 316,
+          "endMs": 559
+        },
+        {
+          "text": "the",
+          "startMs": 663,
+          "endMs": 837
+        },
+        {
+          "text": "new",
+          "startMs": 837,
+          "endMs": 1011
+        },
+        {
+          "text": "pump",
+          "startMs": 1011,
+          "endMs": 1219
+        },
+        {
+          "text": "worked.",
+          "startMs": 1219,
+          "endMs": 1497
+        }
+      ],
+      "durationMs": 1757
+    },
+    {
+      "type": "doc",
+      "bite": "videos/station-christmas-repair/media/bite-merry.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/bite-merry.mp4",
+            "focus": "48% 50%",
+            "who": "Mike Hopkins",
+            "role": "NASA astronaut, 2013"
+          }
+        ]
+      },
+      "audio": "videos/station-christmas-repair/media/bite-merry.mp4",
+      "words": [
+        {
+          "text": "Merry",
+          "startMs": 0,
+          "endMs": 340
+        },
+        {
+          "text": "Christmas",
+          "startMs": 340,
+          "endMs": 820
+        },
+        {
+          "text": "to",
+          "startMs": 820,
+          "endMs": 1380
+        },
+        {
+          "text": "everybody.",
+          "startMs": 1380,
+          "endMs": 2220
+        }
+      ],
+      "durationMs": 2602,
+      "narration": "Merry Christmas to everybody."
+    },
+    {
+      "type": "doc",
+      "narration": "If the last loop fails too, this crew may come home early.",
+      "emphasis": [
+        "last",
+        "early"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/eva-helmet.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/npr-long.mp4",
+            "focus": "54% 50%",
+            "on": "this"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/station-dec21.mp4",
+            "focus": "50% 50%",
+            "on": "home"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|If the last loop fails too, this crew may come home early.",
+      "audio": "videos/station-christmas-repair/scene-10.mp3",
+      "words": [
+        {
+          "text": "If",
+          "startMs": 40,
+          "endMs": 194
+        },
+        {
+          "text": "the",
+          "startMs": 194,
+          "endMs": 387
+        },
+        {
+          "text": "last",
+          "startMs": 387,
+          "endMs": 619
+        },
+        {
+          "text": "loop",
+          "startMs": 619,
+          "endMs": 850
+        },
+        {
+          "text": "fails",
+          "startMs": 850,
+          "endMs": 1120
+        },
+        {
+          "text": "too,",
+          "startMs": 1120,
+          "endMs": 1313
+        },
+        {
+          "text": "this",
+          "startMs": 1429,
+          "endMs": 1661
+        },
+        {
+          "text": "crew",
+          "startMs": 1661,
+          "endMs": 1892
+        },
+        {
+          "text": "may",
+          "startMs": 1892,
+          "endMs": 2085
+        },
+        {
+          "text": "come",
+          "startMs": 2085,
+          "endMs": 2317
+        },
+        {
+          "text": "home",
+          "startMs": 2317,
+          "endMs": 2549
+        },
+        {
+          "text": "early.",
+          "startMs": 2549,
+          "endMs": 2819
+        }
+      ],
+      "durationMs": 3079
+    },
+    {
+      "type": "doc",
+      "narration": "Send this to whoever is working this Christmas, because",
+      "emphasis": [
+        "Send",
+        "working"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/mcc-xmas.mp4",
+            "start": 3,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/eva-wave.mp4",
+            "focus": "52% 50%",
+            "on": "whoever"
+          },
+          {
+            "kind": "video",
+            "src": "videos/station-christmas-repair/media/eva-glove.mp4",
+            "start": 0.2,
+            "on": "Christmas"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to whoever is working this Christmas, because",
+      "audio": "videos/station-christmas-repair/scene-11.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 34,
+          "endMs": 270
+        },
+        {
+          "text": "this",
+          "startMs": 270,
+          "endMs": 507
+        },
+        {
+          "text": "to",
+          "startMs": 507,
+          "endMs": 665
+        },
+        {
+          "text": "whoever",
+          "startMs": 665,
+          "endMs": 1019
+        },
+        {
+          "text": "is",
+          "startMs": 1019,
+          "endMs": 1177
+        },
+        {
+          "text": "working",
+          "startMs": 1177,
+          "endMs": 1532
+        },
+        {
+          "text": "this",
+          "startMs": 1532,
+          "endMs": 1769
+        },
+        {
+          "text": "Christmas,",
+          "startMs": 1769,
+          "endMs": 2202
+        },
+        {
+          "text": "because",
+          "startMs": 2321,
+          "endMs": 2676
+        }
+      ],
+      "durationMs": 2716
+    }
+  ]
+}
