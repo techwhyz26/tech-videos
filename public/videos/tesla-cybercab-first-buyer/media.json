@@ -1,0 +1,542 @@
+[
+ {
+  "title": "musk-price",
+  "source": "https://archive.org/download/twitch-vod-v2272915944/v2272915944.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/musk-price.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "f-street",
+  "source": "https://content.jwplatform.com/videos/0dMBvlzC.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/f-street.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "f-cabin",
+  "source": "https://content.jwplatform.com/videos/0dMBvlzC.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/f-cabin.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "f-turn",
+  "source": "https://content.jwplatform.com/videos/0dMBvlzC.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/f-turn.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "m-front",
+  "source": "https://content.jwplatform.com/videos/jTDBg1MB.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/m-front.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "m-bridge",
+  "source": "https://content.jwplatform.com/videos/jTDBg1MB.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/m-bridge.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "g-side",
+  "source": "https://content.jwplatform.com/videos/wN6AkSw6.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/g-side.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "g-cabin",
+  "source": "https://content.jwplatform.com/videos/wN6AkSw6.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/g-cabin.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "u-robots",
+  "source": "https://content.jwplatform.com/videos/AY4xABqh.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/u-robots.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "w-musk",
+  "source": "https://content.jwplatform.com/videos/LtJWtfMA.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/w-musk.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "w-getin",
+  "source": "https://content.jwplatform.com/videos/LtJWtfMA.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/w-getin.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "holm-delivery",
+  "source": "https://eletric-vehicles.com/wp-content/uploads/2026/12/Cybercab_Source_X_MattHolme.jpg",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/tesla-cybercab-first-buyer/media/holm-delivery.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of musk-price",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/musk-price-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "t-door",
+  "source": "https://archive.org/download/youtube-O4A6JKqT1t8/O4A6JKqT1t8.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/t-door.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "t-drive",
+  "source": "https://archive.org/download/youtube-O4A6JKqT1t8/O4A6JKqT1t8.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/t-drive.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "t-screen",
+  "source": "https://archive.org/download/youtube-O4A6JKqT1t8/O4A6JKqT1t8.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/t-screen.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "t-park",
+  "source": "https://archive.org/download/youtube-O4A6JKqT1t8/O4A6JKqT1t8.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/t-park.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "b-talk1",
+  "source": "https://archive.org/download/youtube-HeMIZC2rkMo/HeMIZC2rkMo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/b-talk1.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "b-talk2",
+  "source": "https://archive.org/download/youtube-HeMIZC2rkMo/HeMIZC2rkMo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/b-talk2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "b-talk3",
+  "source": "https://archive.org/download/youtube-HeMIZC2rkMo/HeMIZC2rkMo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/b-talk3.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "p-hand",
+  "source": "https://archive.org/download/youtube-T1Id2aas5wI/T1Id2aas5wI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/p-hand.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "p-empty",
+  "source": "https://archive.org/download/youtube-T1Id2aas5wI/T1Id2aas5wI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/p-empty.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "w-car",
+  "source": "https://content.jwplatform.com/videos/LtJWtfMA.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/w-car.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "g-front",
+  "source": "https://content.jwplatform.com/videos/wN6AkSw6.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/g-front.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "u-seats",
+  "source": "https://content.jwplatform.com/videos/AY4xABqh.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/u-seats.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "musk-bite",
+  "source": "https://archive.org/download/twitch-vod-v2272915944/v2272915944.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/musk-bite.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of w-musk",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/w-musk-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of w-getin",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/w-getin-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of t-screen",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/t-screen-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of p-hand",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/p-hand-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of b-talk2",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/b-talk2-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of m-front",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/m-front-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of f-street",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/f-street-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "w-musk2",
+  "source": "https://content.jwplatform.com/videos/LtJWtfMA.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/w-musk2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "w-crowd",
+  "source": "https://content.jwplatform.com/videos/LtJWtfMA.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/w-crowd.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "b-talk4",
+  "source": "https://archive.org/download/youtube-HeMIZC2rkMo/HeMIZC2rkMo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/b-talk4.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of w-car",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/w-car-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of w-musk2",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/w-musk2-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of b-talk1",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/b-talk1-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of b-talk3",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/b-talk3-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of p-empty",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/p-empty-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of g-cabin",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/g-cabin-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of m-bridge",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/m-bridge-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of g-side",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/g-side-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of g-front",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/g-front-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of t-drive",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/t-drive-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "b-talk5",
+  "source": "https://archive.org/download/youtube-HeMIZC2rkMo/HeMIZC2rkMo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/b-talk5.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of b-talk5",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/b-talk5-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "t-drive2",
+  "source": "https://archive.org/download/youtube-O4A6JKqT1t8/O4A6JKqT1t8.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/t-drive2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of t-drive2",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/t-drive2-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "f-side",
+  "source": "https://content.jwplatform.com/videos/0dMBvlzC.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/f-side.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "p-floor",
+  "source": "https://archive.org/download/youtube-T1Id2aas5wI/T1Id2aas5wI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/p-floor.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of p-floor",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/p-floor-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "p-inside",
+  "source": "https://archive.org/download/youtube-T1Id2aas5wI/T1Id2aas5wI.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/p-inside.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of w-crowd",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/w-crowd-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of b-talk4",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/b-talk4-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of f-side",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/f-side-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of p-inside",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/p-inside-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of f-turn",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/f-turn-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of tesla-cybercab-first-buyer",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/tesla-cybercab-first-buyer/media/tesla-cybercab-first-buyer-still.jpg",
+  "kind": "photo"
+ }
+]

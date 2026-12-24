@@ -1,0 +1,941 @@
+{
+  "slug": "tesla-cybercab-first-buyer",
+  "title": "Tesla Cybercab: Musk sold it partly to win a haircut bet",
+  "theme": "gold",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Tesla delivers its first Cybercab to a private customer",
+    "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+  },
+  "caption": "Elon Musk just sold the first private Tesla Cybercab, partly to win a bet with YouTuber Marques Brownlee (MKBHD).\n\nBrownlee said he would shave his head if a Cybercab reached a customer for $30,000 or less before 2027. The first one, $29,990 with no steering wheel or pedals, went to Austin real estate agent Matt Holm on December 23. It needs a $299 monthly subscription to drive.\n\nDid Musk win, or does the subscription break the deal? Yes or no in the comments.\n\n#tesla #cybercab #elonmusk #mkbhd #technews #shorts\n\nFootage: Tesla, Marques Brownlee, Matt Holm on X, Archive.org.",
+  "thumbnail": {
+    "text": "SOLD TO WIN A BET",
+    "highlight": [
+      "BET"
+    ],
+    "src": "videos/tesla-cybercab-first-buyer/media/m-front-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Elon Musk sold a Cybercab partly to win a bet.",
+      "emphasis": [
+        "Cybercab",
+        "bet."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/m-front.mp4",
+            "start": 0.9,
+            "focus": "46% 50%",
+            "text": "CYBERCAB",
+            "sub": "Tesla sold it for a bet"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/w-musk.mp4",
+            "start": 0.3,
+            "on": "partly"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Elon Musk sold a Cybercab partly to win a bet.",
+      "audio": "videos/tesla-cybercab-first-buyer/scene-01.mp3",
+      "words": [
+        {
+          "text": "Elon",
+          "startMs": 36,
+          "endMs": 320
+        },
+        {
+          "text": "Musk",
+          "startMs": 320,
+          "endMs": 605
+        },
+        {
+          "text": "sold",
+          "startMs": 605,
+          "endMs": 889
+        },
+        {
+          "text": "a",
+          "startMs": 889,
+          "endMs": 1032
+        },
+        {
+          "text": "Cybercab",
+          "startMs": 1032,
+          "endMs": 1506
+        },
+        {
+          "text": "partly",
+          "startMs": 1506,
+          "endMs": 1885
+        },
+        {
+          "text": "to",
+          "startMs": 1885,
+          "endMs": 2075
+        },
+        {
+          "text": "win",
+          "startMs": 2075,
+          "endMs": 2312
+        },
+        {
+          "text": "a",
+          "startMs": 2312,
+          "endMs": 2454
+        },
+        {
+          "text": "bet.",
+          "startMs": 2454,
+          "endMs": 2691
+        }
+      ],
+      "durationMs": 2951
+    },
+    {
+      "type": "doc",
+      "narration": "The prize? A YouTuber's hair.",
+      "emphasis": [
+        "prize?",
+        "hair."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/b-talk1.mp4",
+            "focus": "36% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/b-talk2.mp4",
+            "focus": "34% 50%",
+            "on": "YouTuber's"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The prize? A YouTuber's hair.",
+      "audio": "videos/tesla-cybercab-first-buyer/scene-02.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 65,
+          "endMs": 241
+        },
+        {
+          "text": "prize?",
+          "startMs": 241,
+          "endMs": 488
+        },
+        {
+          "text": "A",
+          "startMs": 664,
+          "endMs": 769
+        },
+        {
+          "text": "YouTuber's",
+          "startMs": 769,
+          "endMs": 1192
+        },
+        {
+          "text": "hair.",
+          "startMs": 1192,
+          "endMs": 1404
+        }
+      ],
+      "durationMs": 1664
+    },
+    {
+      "type": "doc",
+      "narration": "In twenty twenty-four, Musk promised a Tesla without a steering wheel.",
+      "emphasis": [
+        "promised",
+        "steering"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/w-getin.mp4",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/w-car.mp4",
+            "on": "promised"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/f-cabin.mp4",
+            "start": 0.5,
+            "on": "without",
+            "text": "NO WHEEL"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|In twenty twenty-four, Musk promised a Tesla without a steering wheel.",
+      "audio": "videos/tesla-cybercab-first-buyer/scene-03.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 32,
+          "endMs": 196
+        },
+        {
+          "text": "twenty",
+          "startMs": 196,
+          "endMs": 524
+        },
+        {
+          "text": "twenty-four,",
+          "startMs": 524,
+          "endMs": 1057
+        },
+        {
+          "text": "Musk",
+          "startMs": 1180,
+          "endMs": 1426
+        },
+        {
+          "text": "promised",
+          "startMs": 1426,
+          "endMs": 1836
+        },
+        {
+          "text": "a",
+          "startMs": 1836,
+          "endMs": 1960
+        },
+        {
+          "text": "Tesla",
+          "startMs": 1960,
+          "endMs": 2247
+        },
+        {
+          "text": "without",
+          "startMs": 2247,
+          "endMs": 2616
+        },
+        {
+          "text": "a",
+          "startMs": 2616,
+          "endMs": 2739
+        },
+        {
+          "text": "steering",
+          "startMs": 2739,
+          "endMs": 3149
+        },
+        {
+          "text": "wheel.",
+          "startMs": 3149,
+          "endMs": 3436
+        }
+      ],
+      "durationMs": 3696
+    },
+    {
+      "type": "doc",
+      "bite": "videos/tesla-cybercab-first-buyer/media/musk-bite.mp4",
+      "emphasis": [
+        "$30,000."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/w-musk2.mp4",
+            "start": 2,
+            "who": "Elon Musk",
+            "role": "Tesla CEO, October 2024"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/t-park.mp4",
+            "focus": "60% 50%",
+            "on": "below",
+            "text": "$30,000"
+          }
+        ]
+      },
+      "audio": "videos/tesla-cybercab-first-buyer/media/musk-bite.mp4",
+      "words": [
+        {
+          "text": "We",
+          "startMs": 400,
+          "endMs": 820
+        },
+        {
+          "text": "expect",
+          "startMs": 820,
+          "endMs": 1220
+        },
+        {
+          "text": "the",
+          "startMs": 1220,
+          "endMs": 1420
+        },
+        {
+          "text": "cost",
+          "startMs": 1420,
+          "endMs": 1640
+        },
+        {
+          "text": "to",
+          "startMs": 1640,
+          "endMs": 1840
+        },
+        {
+          "text": "be",
+          "startMs": 1840,
+          "endMs": 1960
+        },
+        {
+          "text": "below",
+          "startMs": 1960,
+          "endMs": 2160
+        },
+        {
+          "text": "$30,000.",
+          "startMs": 2160,
+          "endMs": 2760
+        }
+      ],
+      "durationMs": 3200,
+      "narration": "We expect the cost to be below $30,000."
+    },
+    {
+      "type": "doc",
+      "narration": "Marques Brownlee said he'd shave his head if one sold before twenty twenty-seven.",
+      "emphasis": [
+        "Brownlee",
+        "shave"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/b-talk5.mp4",
+            "focus": "39% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/b-talk4.mp4",
+            "focus": "36% 50%",
+            "on": "shave"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/t-door.mp4",
+            "focus": "55% 50%",
+            "on": "sold",
+            "text": "BEFORE 2027"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Marques Brownlee said he'd shave his head if one sold before twenty twenty-seven.",
+      "audio": "videos/tesla-cybercab-first-buyer/scene-05.mp3",
+      "words": [
+        {
+          "text": "Marques",
+          "startMs": 36,
+          "endMs": 419
+        },
+        {
+          "text": "Brownlee",
+          "startMs": 419,
+          "endMs": 844
+        },
+        {
+          "text": "said",
+          "startMs": 844,
+          "endMs": 1100
+        },
+        {
+          "text": "he'd",
+          "startMs": 1100,
+          "endMs": 1355
+        },
+        {
+          "text": "shave",
+          "startMs": 1355,
+          "endMs": 1652
+        },
+        {
+          "text": "his",
+          "startMs": 1652,
+          "endMs": 1865
+        },
+        {
+          "text": "head",
+          "startMs": 1865,
+          "endMs": 2120
+        },
+        {
+          "text": "if",
+          "startMs": 2120,
+          "endMs": 2291
+        },
+        {
+          "text": "one",
+          "startMs": 2291,
+          "endMs": 2503
+        },
+        {
+          "text": "sold",
+          "startMs": 2503,
+          "endMs": 2758
+        },
+        {
+          "text": "before",
+          "startMs": 2758,
+          "endMs": 3099
+        },
+        {
+          "text": "twenty",
+          "startMs": 3099,
+          "endMs": 3439
+        },
+        {
+          "text": "twenty-seven.",
+          "startMs": 3439,
+          "endMs": 4035
+        }
+      ],
+      "durationMs": 4295
+    },
+    {
+      "type": "doc",
+      "narration": "This week, the first private buyer got his. Tesla says it drove itself over.",
+      "emphasis": [
+        "first",
+        "itself"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "TechCrunch",
+            "date": "Dec 23, 2026",
+            "text": "Tesla delivers its first Cybercab to a private customer",
+            "highlight": "private customer"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/tesla-cybercab-first-buyer/media/holm-delivery.jpg",
+            "focus": "26% 50%",
+            "move": "out",
+            "on": "buyer"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/m-bridge.mp4",
+            "start": 1.5,
+            "focus": "60% 50%",
+            "on": "drove",
+            "text": "NO DRIVER"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This week, the first private buyer got his. Tesla says it drove itself over.",
+      "audio": "videos/tesla-cybercab-first-buyer/scene-06.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 51,
+          "endMs": 303
+        },
+        {
+          "text": "week,",
+          "startMs": 303,
+          "endMs": 555
+        },
+        {
+          "text": "the",
+          "startMs": 681,
+          "endMs": 891
+        },
+        {
+          "text": "first",
+          "startMs": 891,
+          "endMs": 1185
+        },
+        {
+          "text": "private",
+          "startMs": 1185,
+          "endMs": 1564
+        },
+        {
+          "text": "buyer",
+          "startMs": 1564,
+          "endMs": 1858
+        },
+        {
+          "text": "got",
+          "startMs": 1858,
+          "endMs": 2068
+        },
+        {
+          "text": "his.",
+          "startMs": 2068,
+          "endMs": 2278
+        },
+        {
+          "text": "Tesla",
+          "startMs": 2488,
+          "endMs": 2782
+        },
+        {
+          "text": "says",
+          "startMs": 2782,
+          "endMs": 3034
+        },
+        {
+          "text": "it",
+          "startMs": 3034,
+          "endMs": 3202
+        },
+        {
+          "text": "drove",
+          "startMs": 3202,
+          "endMs": 3497
+        },
+        {
+          "text": "itself",
+          "startMs": 3497,
+          "endMs": 3833
+        },
+        {
+          "text": "over.",
+          "startMs": 3833,
+          "endMs": 4085
+        }
+      ],
+      "durationMs": 4345
+    },
+    {
+      "type": "doc",
+      "narration": "There are no pedals. He moved it into his driveway with an on-screen joystick.",
+      "emphasis": [
+        "pedals.",
+        "joystick."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/p-inside.mp4",
+            "start": 1.6,
+            "focus": "46% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/g-cabin.mp4",
+            "on": "moved"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/p-hand.mp4",
+            "start": 1,
+            "focus": "52% 50%",
+            "on": "driveway"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|There are no pedals. He moved it into his driveway with an on-screen joystick.",
+      "audio": "videos/tesla-cybercab-first-buyer/scene-07.mp3",
+      "words": [
+        {
+          "text": "There",
+          "startMs": 39,
+          "endMs": 326
+        },
+        {
+          "text": "are",
+          "startMs": 326,
+          "endMs": 532
+        },
+        {
+          "text": "no",
+          "startMs": 532,
+          "endMs": 696
+        },
+        {
+          "text": "pedals.",
+          "startMs": 696,
+          "endMs": 1024
+        },
+        {
+          "text": "He",
+          "startMs": 1230,
+          "endMs": 1394
+        },
+        {
+          "text": "moved",
+          "startMs": 1394,
+          "endMs": 1681
+        },
+        {
+          "text": "it",
+          "startMs": 1681,
+          "endMs": 1846
+        },
+        {
+          "text": "into",
+          "startMs": 1846,
+          "endMs": 2092
+        },
+        {
+          "text": "his",
+          "startMs": 2092,
+          "endMs": 2298
+        },
+        {
+          "text": "driveway",
+          "startMs": 2298,
+          "endMs": 2708
+        },
+        {
+          "text": "with",
+          "startMs": 2708,
+          "endMs": 2955
+        },
+        {
+          "text": "an",
+          "startMs": 2955,
+          "endMs": 3119
+        },
+        {
+          "text": "on-screen",
+          "startMs": 3119,
+          "endMs": 3571
+        },
+        {
+          "text": "joystick.",
+          "startMs": 3571,
+          "endMs": 3981
+        }
+      ],
+      "durationMs": 4241
+    },
+    {
+      "type": "doc",
+      "narration": "And without a two ninety-nine monthly subscription, it won't drive.",
+      "emphasis": [
+        "subscription,",
+        "won't"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/m-bridge.mp4",
+            "focus": "60% 50%",
+            "text": "$299 A MONTH"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/f-turn.mp4",
+            "focus": "60% 50%",
+            "on": "subscription"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/t-screen.mp4",
+            "start": 1.2,
+            "focus": "50% 50%",
+            "on": "won't"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And without a two ninety-nine monthly subscription, it won't drive.",
+      "audio": "videos/tesla-cybercab-first-buyer/scene-08.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 48,
+          "endMs": 257
+        },
+        {
+          "text": "without",
+          "startMs": 257,
+          "endMs": 633
+        },
+        {
+          "text": "a",
+          "startMs": 633,
+          "endMs": 759
+        },
+        {
+          "text": "two",
+          "startMs": 759,
+          "endMs": 968
+        },
+        {
+          "text": "ninety-nine",
+          "startMs": 968,
+          "endMs": 1512
+        },
+        {
+          "text": "monthly",
+          "startMs": 1512,
+          "endMs": 1888
+        },
+        {
+          "text": "subscription,",
+          "startMs": 1888,
+          "endMs": 2474
+        },
+        {
+          "text": "it",
+          "startMs": 2599,
+          "endMs": 2766
+        },
+        {
+          "text": "won't",
+          "startMs": 2766,
+          "endMs": 3059
+        },
+        {
+          "text": "drive.",
+          "startMs": 3059,
+          "endMs": 3352
+        }
+      ],
+      "durationMs": 3612
+    },
+    {
+      "type": "doc",
+      "narration": "Musk told shareholders he hates losing bets.",
+      "emphasis": [
+        "hates",
+        "losing"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/w-musk.mp4",
+            "start": 0.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/w-crowd.mp4",
+            "on": "hates"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Musk told shareholders he hates losing bets.",
+      "audio": "videos/tesla-cybercab-first-buyer/scene-09.mp3",
+      "words": [
+        {
+          "text": "Musk",
+          "startMs": 49,
+          "endMs": 301
+        },
+        {
+          "text": "told",
+          "startMs": 301,
+          "endMs": 554
+        },
+        {
+          "text": "shareholders",
+          "startMs": 554,
+          "endMs": 1144
+        },
+        {
+          "text": "he",
+          "startMs": 1144,
+          "endMs": 1313
+        },
+        {
+          "text": "hates",
+          "startMs": 1313,
+          "endMs": 1608
+        },
+        {
+          "text": "losing",
+          "startMs": 1608,
+          "endMs": 1945
+        },
+        {
+          "text": "bets.",
+          "startMs": 1945,
+          "endMs": 2198
+        }
+      ],
+      "durationMs": 2458
+    },
+    {
+      "type": "doc",
+      "narration": "Now Brownlee's own Cybercab is due next week.",
+      "emphasis": [
+        "own",
+        "next"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/b-talk1.mp4",
+            "start": 1.5,
+            "focus": "36% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/g-side.mp4",
+            "focus": "50% 50%",
+            "on": "Cybercab"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/f-street.mp4",
+            "on": "next",
+            "text": "NEXT WEEK"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Now Brownlee's own Cybercab is due next week.",
+      "audio": "videos/tesla-cybercab-first-buyer/scene-10.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 69,
+          "endMs": 278
+        },
+        {
+          "text": "Brownlee's",
+          "startMs": 278,
+          "endMs": 779
+        },
+        {
+          "text": "own",
+          "startMs": 779,
+          "endMs": 988
+        },
+        {
+          "text": "Cybercab",
+          "startMs": 988,
+          "endMs": 1406
+        },
+        {
+          "text": "is",
+          "startMs": 1406,
+          "endMs": 1573
+        },
+        {
+          "text": "due",
+          "startMs": 1573,
+          "endMs": 1782
+        },
+        {
+          "text": "next",
+          "startMs": 1782,
+          "endMs": 2032
+        },
+        {
+          "text": "week.",
+          "startMs": 2032,
+          "endMs": 2283
+        }
+      ],
+      "durationMs": 2543
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you shave your head because",
+      "emphasis": [
+        "yes",
+        "shave"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/g-front.mp4",
+            "text": "YES OR NO?"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/b-talk4.mp4",
+            "start": 1,
+            "focus": "36% 50%",
+            "on": "would"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-cybercab-first-buyer/media/m-front.mp4",
+            "focus": "46% 50%",
+            "on": "head"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you shave your head because",
+      "audio": "videos/tesla-cybercab-first-buyer/scene-11.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 26,
+          "endMs": 405
+        },
+        {
+          "text": "yes",
+          "startMs": 405,
+          "endMs": 616
+        },
+        {
+          "text": "or",
+          "startMs": 616,
+          "endMs": 785
+        },
+        {
+          "text": "no:",
+          "startMs": 785,
+          "endMs": 953
+        },
+        {
+          "text": "would",
+          "startMs": 1080,
+          "endMs": 1375
+        },
+        {
+          "text": "you",
+          "startMs": 1375,
+          "endMs": 1585
+        },
+        {
+          "text": "shave",
+          "startMs": 1585,
+          "endMs": 1881
+        },
+        {
+          "text": "your",
+          "startMs": 1881,
+          "endMs": 2134
+        },
+        {
+          "text": "head",
+          "startMs": 2134,
+          "endMs": 2386
+        },
+        {
+          "text": "because",
+          "startMs": 2386,
+          "endMs": 2766
+        }
+      ],
+      "durationMs": 2806
+    }
+  ]
+}
