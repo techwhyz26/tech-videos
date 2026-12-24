@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T19:17+00:00",
+ "at": "2026-12-24T19:13+00:00",
  "instagram": {
   "videos": [
    {
@@ -181,7 +181,7 @@
  },
  "youtube": {
   "channel": {
-   "viewCount": "3350",
+   "viewCount": "3359",
    "subscriberCount": "6",
    "hiddenSubscriberCount": false,
    "videoCount": "25"
@@ -192,7 +192,7 @@
     "status": "public",
     "when": "2026-12-20T20:00:37Z",
     "title": "Google's AI mind-reader quit, warning of an AI Chernobyl",
-    "views": 1133,
+    "views": 1132,
     "likes": 20,
     "comments": 6
    },
@@ -219,7 +219,7 @@
     "status": "public",
     "when": "2026-12-19T17:00:09Z",
     "title": "Jack Clark says the AI singularity started this summer",
-    "views": 1103,
+    "views": 1105,
     "likes": 14,
     "comments": 1
    },
@@ -237,7 +237,7 @@
     "status": "public",
     "when": "2026-12-18T22:00:06Z",
     "title": "Google will pay $1B for switching Gemini on for kids",
-    "views": 49,
+    "views": 50,
     "likes": 1,
     "comments": 0
    },
@@ -318,7 +318,7 @@
     "status": "public",
     "when": "2026-12-08T23:00:20Z",
     "title": "Free AI models on Hugging Face were hiding malware",
-    "views": 27,
+    "views": 28,
     "likes": 0,
     "comments": 0
    },
@@ -336,7 +336,7 @@
     "status": "public",
     "when": "2026-12-06T23:00:11Z",
     "title": "Scientists made cement in 20 seconds in a microwave",
-    "views": 17,
+    "views": 18,
     "likes": 0,
     "comments": 0
    },
@@ -372,7 +372,7 @@
     "status": "public",
     "when": "2026-11-29T09:51:35Z",
     "title": "Signal is hiding your chats from your phone's AI",
-    "views": 62,
+    "views": 64,
     "likes": 0,
     "comments": 0
    },
@@ -390,7 +390,7 @@
     "status": "public",
     "when": "2026-11-28T23:00:20Z",
     "title": "Prisons can now jam phones. Your phone might notice",
-    "views": 74,
+    "views": 75,
     "likes": 4,
     "comments": 2
    },
@@ -433,12 +433,12 @@
   ],
   "retention": {
    "rX15Ywr4M4o": {
-    "views": 1090,
-    "avg_view_pct": 61.82,
-    "avg_view_sec": 25
+    "views": 1142,
+    "avg_view_pct": 61.919999999999995,
+    "avg_view_sec": 26
    },
    "WN6ZxuovwRA": {
-    "views": 1087,
+    "views": 1095,
     "avg_view_pct": 58.09000000000001,
     "avg_view_sec": 32
    },
@@ -453,9 +453,9 @@
     "avg_view_sec": 123
    },
    "ir_rslIckOg": {
-    "views": 84,
-    "avg_view_pct": 42.58,
-    "avg_view_sec": 28
+    "views": 86,
+    "avg_view_pct": 43.33,
+    "avg_view_sec": 29
    },
    "Nh50c3XtfA0": {
     "views": 76,
@@ -477,15 +477,15 @@
     "avg_view_pct": 39.59,
     "avg_view_sec": 20
    },
-   "i6Kx0FG0MLA": {
-    "views": 50,
-    "avg_view_pct": 32.11,
-    "avg_view_sec": 18
-   },
    "ZWZOFjOQgXU": {
     "views": 49,
     "avg_view_pct": 59.599999999999994,
     "avg_view_sec": 41
+   },
+   "i6Kx0FG0MLA": {
+    "views": 49,
+    "avg_view_pct": 32.11,
+    "avg_view_sec": 18
    },
    "KMFJGPy_K50": {
     "views": 48,
@@ -498,12 +498,12 @@
     "avg_view_sec": 38
    },
    "1B2hZ7_ZvzY": {
-    "views": 26,
+    "views": 27,
     "avg_view_pct": 51.04,
     "avg_view_sec": 35
    },
    "sHG3AqJSQEg": {
-    "views": 25,
+    "views": 27,
     "avg_view_pct": 58.97,
     "avg_view_sec": 41
    },
