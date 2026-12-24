@@ -1,0 +1,742 @@
+{
+  "slug": "norad-santa-missile-satellites",
+  "title": "NORAD tracks Santa with satellites built to spot missiles",
+  "theme": "ember",
+  "kind": "explainer",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "NORAD tracks Santa tonight with satellites built to spot missile launches.\n\nThe NORAD Santa tracker is in its 71st year. NORAD says infrared satellites pick up the heat of Rudolph's nose, 47 radar stations watch the North Pole, and fighter jets confirm it's him. In January 2020, the same kind of satellites detected more than a dozen missiles fired at US troops in Iraq.\n\nWhere is Santa right now where you live?\n\n#norad #santatracker #santa #space #technews #shorts",
+  "source": {
+    "title": "NORAD Tracks Santa Returns for 71st Year Using Fighter Jets, Satellites and 1,000 Volunteers at Peterson Space Force Base (Military.com)",
+    "link": "https://www.military.com/norads-santa-tracker-returns-using-fighter-jets-infrared-satellites-and-1000-volunteers"
+  },
+  "thumbnail": {
+    "text": "MISSILE SATELLITES TRACK SANTA",
+    "highlight": [
+      "SANTA"
+    ],
+    "art": "rudolph"
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "NORAD tracks Santa with satellites built to spot missiles.",
+      "emphasis": [
+        "Santa",
+        "missiles"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|NORAD tracks Santa with satellites built to spot missiles.",
+      "audio": "videos/norad-santa-missile-satellites/scene-01.mp3",
+      "words": [
+        {
+          "text": "NORAD",
+          "startMs": 45,
+          "endMs": 359
+        },
+        {
+          "text": "tracks",
+          "startMs": 359,
+          "endMs": 718
+        },
+        {
+          "text": "Santa",
+          "startMs": 718,
+          "endMs": 1033
+        },
+        {
+          "text": "with",
+          "startMs": 1033,
+          "endMs": 1302
+        },
+        {
+          "text": "satellites",
+          "startMs": 1302,
+          "endMs": 1841
+        },
+        {
+          "text": "built",
+          "startMs": 1841,
+          "endMs": 2155
+        },
+        {
+          "text": "to",
+          "startMs": 2155,
+          "endMs": 2334
+        },
+        {
+          "text": "spot",
+          "startMs": 2334,
+          "endMs": 2604
+        },
+        {
+          "text": "missiles.",
+          "startMs": 2604,
+          "endMs": 3053
+        }
+      ],
+      "durationMs": 3313
+    },
+    {
+      "type": "art",
+      "narration": "So how does a missile detector find a sleigh?",
+      "emphasis": [
+        "sleigh"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So how does a missile detector find a sleigh?",
+      "audio": "videos/norad-santa-missile-satellites/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 35,
+          "endMs": 169
+        },
+        {
+          "text": "how",
+          "startMs": 169,
+          "endMs": 336
+        },
+        {
+          "text": "does",
+          "startMs": 336,
+          "endMs": 536
+        },
+        {
+          "text": "a",
+          "startMs": 536,
+          "endMs": 636
+        },
+        {
+          "text": "missile",
+          "startMs": 636,
+          "endMs": 937
+        },
+        {
+          "text": "detector",
+          "startMs": 937,
+          "endMs": 1271
+        },
+        {
+          "text": "find",
+          "startMs": 1271,
+          "endMs": 1472
+        },
+        {
+          "text": "a",
+          "startMs": 1472,
+          "endMs": 1572
+        },
+        {
+          "text": "sleigh?",
+          "startMs": 1572,
+          "endMs": 1839
+        }
+      ],
+      "durationMs": 2099
+    },
+    {
+      "type": "art",
+      "narration": "It follows the heat of Rudolph's nose.",
+      "emphasis": [
+        "heat",
+        "nose"
+      ],
+      "props": {
+        "art": "rudolph"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It follows the heat of Rudolph's nose.",
+      "audio": "videos/norad-santa-missile-satellites/scene-03.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 36,
+          "endMs": 187
+        },
+        {
+          "text": "follows",
+          "startMs": 187,
+          "endMs": 527
+        },
+        {
+          "text": "the",
+          "startMs": 527,
+          "endMs": 715
+        },
+        {
+          "text": "heat",
+          "startMs": 715,
+          "endMs": 942
+        },
+        {
+          "text": "of",
+          "startMs": 942,
+          "endMs": 1093
+        },
+        {
+          "text": "Rudolph's",
+          "startMs": 1093,
+          "endMs": 1508
+        },
+        {
+          "text": "nose.",
+          "startMs": 1508,
+          "endMs": 1735
+        }
+      ],
+      "durationMs": 1995
+    },
+    {
+      "type": "art",
+      "narration": "A missile launch is one giant flame, glowing in infrared.",
+      "emphasis": [
+        "flame",
+        "infrared"
+      ],
+      "props": {
+        "art": "launch"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|A missile launch is one giant flame, glowing in infrared.",
+      "audio": "videos/norad-santa-missile-satellites/scene-04.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 42,
+          "endMs": 169
+        },
+        {
+          "text": "missile",
+          "startMs": 169,
+          "endMs": 552
+        },
+        {
+          "text": "launch",
+          "startMs": 552,
+          "endMs": 892
+        },
+        {
+          "text": "is",
+          "startMs": 892,
+          "endMs": 1062
+        },
+        {
+          "text": "one",
+          "startMs": 1062,
+          "endMs": 1275
+        },
+        {
+          "text": "giant",
+          "startMs": 1275,
+          "endMs": 1573
+        },
+        {
+          "text": "flame,",
+          "startMs": 1573,
+          "endMs": 1870
+        },
+        {
+          "text": "glowing",
+          "startMs": 1998,
+          "endMs": 2381
+        },
+        {
+          "text": "in",
+          "startMs": 2381,
+          "endMs": 2551
+        },
+        {
+          "text": "infrared.",
+          "startMs": 2551,
+          "endMs": 2976
+        }
+      ],
+      "durationMs": 3236
+    },
+    {
+      "type": "art",
+      "narration": "From twenty-two thousand miles up, they scan the whole Earth every ten seconds.",
+      "emphasis": [
+        "ten",
+        "seconds"
+      ],
+      "props": {
+        "art": "scan"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|From twenty-two thousand miles up, they scan the whole Earth every ten seconds.",
+      "audio": "videos/norad-santa-missile-satellites/scene-05.mp3",
+      "words": [
+        {
+          "text": "From",
+          "startMs": 67,
+          "endMs": 314
+        },
+        {
+          "text": "twenty-two",
+          "startMs": 314,
+          "endMs": 806
+        },
+        {
+          "text": "thousand",
+          "startMs": 806,
+          "endMs": 1216
+        },
+        {
+          "text": "miles",
+          "startMs": 1216,
+          "endMs": 1503
+        },
+        {
+          "text": "up,",
+          "startMs": 1503,
+          "endMs": 1667
+        },
+        {
+          "text": "they",
+          "startMs": 1790,
+          "endMs": 2036
+        },
+        {
+          "text": "scan",
+          "startMs": 2036,
+          "endMs": 2283
+        },
+        {
+          "text": "the",
+          "startMs": 2283,
+          "endMs": 2488
+        },
+        {
+          "text": "whole",
+          "startMs": 2488,
+          "endMs": 2775
+        },
+        {
+          "text": "Earth",
+          "startMs": 2775,
+          "endMs": 3062
+        },
+        {
+          "text": "every",
+          "startMs": 3062,
+          "endMs": 3349
+        },
+        {
+          "text": "ten",
+          "startMs": 3349,
+          "endMs": 3554
+        },
+        {
+          "text": "seconds.",
+          "startMs": 3554,
+          "endMs": 3923
+        }
+      ],
+      "durationMs": 4183
+    },
+    {
+      "type": "art",
+      "narration": "In twenty twenty, they caught over a dozen missiles fired at American troops.",
+      "emphasis": [
+        "dozen",
+        "missiles"
+      ],
+      "props": {
+        "art": "attack"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|In twenty twenty, they caught over a dozen missiles fired at American troops.",
+      "audio": "videos/norad-santa-missile-satellites/scene-06.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 39,
+          "endMs": 208
+        },
+        {
+          "text": "twenty",
+          "startMs": 208,
+          "endMs": 545
+        },
+        {
+          "text": "twenty,",
+          "startMs": 545,
+          "endMs": 882
+        },
+        {
+          "text": "they",
+          "startMs": 1008,
+          "endMs": 1261
+        },
+        {
+          "text": "caught",
+          "startMs": 1261,
+          "endMs": 1598
+        },
+        {
+          "text": "over",
+          "startMs": 1598,
+          "endMs": 1851
+        },
+        {
+          "text": "a",
+          "startMs": 1851,
+          "endMs": 1977
+        },
+        {
+          "text": "dozen",
+          "startMs": 1977,
+          "endMs": 2272
+        },
+        {
+          "text": "missiles",
+          "startMs": 2272,
+          "endMs": 2693
+        },
+        {
+          "text": "fired",
+          "startMs": 2693,
+          "endMs": 2988
+        },
+        {
+          "text": "at",
+          "startMs": 2988,
+          "endMs": 3157
+        },
+        {
+          "text": "American",
+          "startMs": 3157,
+          "endMs": 3578
+        },
+        {
+          "text": "troops.",
+          "startMs": 3578,
+          "endMs": 3915
+        }
+      ],
+      "durationMs": 4175
+    },
+    {
+      "type": "art",
+      "narration": "NORAD says Rudolph's nose glows the same way.",
+      "emphasis": [
+        "same"
+      ],
+      "props": {
+        "art": "same"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|NORAD says Rudolph's nose glows the same way.",
+      "audio": "videos/norad-santa-missile-satellites/scene-07.mp3",
+      "words": [
+        {
+          "text": "NORAD",
+          "startMs": 47,
+          "endMs": 342
+        },
+        {
+          "text": "says",
+          "startMs": 342,
+          "endMs": 594
+        },
+        {
+          "text": "Rudolph's",
+          "startMs": 594,
+          "endMs": 1057
+        },
+        {
+          "text": "nose",
+          "startMs": 1057,
+          "endMs": 1309
+        },
+        {
+          "text": "glows",
+          "startMs": 1309,
+          "endMs": 1604
+        },
+        {
+          "text": "the",
+          "startMs": 1604,
+          "endMs": 1814
+        },
+        {
+          "text": "same",
+          "startMs": 1814,
+          "endMs": 2067
+        },
+        {
+          "text": "way.",
+          "startMs": 2067,
+          "endMs": 2277
+        }
+      ],
+      "durationMs": 2537
+    },
+    {
+      "type": "art",
+      "narration": "Forty-seven radar stations watch him leave the North Pole.",
+      "emphasis": [
+        "radar"
+      ],
+      "props": {
+        "art": "radar"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Forty-seven radar stations watch him leave the North Pole.",
+      "audio": "videos/norad-santa-missile-satellites/scene-08.mp3",
+      "words": [
+        {
+          "text": "Forty-seven",
+          "startMs": 75,
+          "endMs": 640
+        },
+        {
+          "text": "radar",
+          "startMs": 640,
+          "endMs": 945
+        },
+        {
+          "text": "stations",
+          "startMs": 945,
+          "endMs": 1380
+        },
+        {
+          "text": "watch",
+          "startMs": 1380,
+          "endMs": 1684
+        },
+        {
+          "text": "him",
+          "startMs": 1684,
+          "endMs": 1902
+        },
+        {
+          "text": "leave",
+          "startMs": 1902,
+          "endMs": 2206
+        },
+        {
+          "text": "the",
+          "startMs": 2206,
+          "endMs": 2423
+        },
+        {
+          "text": "North",
+          "startMs": 2423,
+          "endMs": 2728
+        },
+        {
+          "text": "Pole.",
+          "startMs": 2728,
+          "endMs": 2989
+        }
+      ],
+      "durationMs": 3249
+    },
+    {
+      "type": "art",
+      "narration": "Then fighter jets pull alongside, to check it's really him.",
+      "emphasis": [
+        "fighter",
+        "jets"
+      ],
+      "props": {
+        "art": "jets"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then fighter jets pull alongside, to check it's really him.",
+      "audio": "videos/norad-santa-missile-satellites/scene-09.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 35,
+          "endMs": 283
+        },
+        {
+          "text": "fighter",
+          "startMs": 283,
+          "endMs": 656
+        },
+        {
+          "text": "jets",
+          "startMs": 656,
+          "endMs": 905
+        },
+        {
+          "text": "pull",
+          "startMs": 905,
+          "endMs": 1154
+        },
+        {
+          "text": "alongside,",
+          "startMs": 1154,
+          "endMs": 1610
+        },
+        {
+          "text": "to",
+          "startMs": 1734,
+          "endMs": 1900
+        },
+        {
+          "text": "check",
+          "startMs": 1900,
+          "endMs": 2190
+        },
+        {
+          "text": "it's",
+          "startMs": 2190,
+          "endMs": 2439
+        },
+        {
+          "text": "really",
+          "startMs": 2439,
+          "endMs": 2771
+        },
+        {
+          "text": "him.",
+          "startMs": 2771,
+          "endMs": 2978
+        }
+      ],
+      "durationMs": 3238
+    },
+    {
+      "type": "art",
+      "narration": "So the world's scariest alarm spends Christmas Eve following a reindeer.",
+      "emphasis": [
+        "scariest",
+        "reindeer"
+      ],
+      "props": {
+        "art": "payoff"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So the world's scariest alarm spends Christmas Eve following a reindeer.",
+      "audio": "videos/norad-santa-missile-satellites/scene-10.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 41,
+          "endMs": 215
+        },
+        {
+          "text": "the",
+          "startMs": 215,
+          "endMs": 432
+        },
+        {
+          "text": "world's",
+          "startMs": 432,
+          "endMs": 824
+        },
+        {
+          "text": "scariest",
+          "startMs": 824,
+          "endMs": 1259
+        },
+        {
+          "text": "alarm",
+          "startMs": 1259,
+          "endMs": 1563
+        },
+        {
+          "text": "spends",
+          "startMs": 1563,
+          "endMs": 1911
+        },
+        {
+          "text": "Christmas",
+          "startMs": 1911,
+          "endMs": 2390
+        },
+        {
+          "text": "Eve",
+          "startMs": 2390,
+          "endMs": 2607
+        },
+        {
+          "text": "following",
+          "startMs": 2607,
+          "endMs": 3086
+        },
+        {
+          "text": "a",
+          "startMs": 3086,
+          "endMs": 3216
+        },
+        {
+          "text": "reindeer.",
+          "startMs": 3216,
+          "endMs": 3651
+        }
+      ],
+      "durationMs": 3911
+    },
+    {
+      "type": "art",
+      "narration": "Send this to a kid who's still awake, because tonight,",
+      "emphasis": [
+        "awake"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to a kid who's still awake, because tonight,",
+      "audio": "videos/norad-santa-missile-satellites/scene-11.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 53,
+          "endMs": 265
+        },
+        {
+          "text": "this",
+          "startMs": 265,
+          "endMs": 476
+        },
+        {
+          "text": "to",
+          "startMs": 476,
+          "endMs": 617
+        },
+        {
+          "text": "a",
+          "startMs": 617,
+          "endMs": 723
+        },
+        {
+          "text": "kid",
+          "startMs": 723,
+          "endMs": 899
+        },
+        {
+          "text": "who's",
+          "startMs": 899,
+          "endMs": 1145
+        },
+        {
+          "text": "still",
+          "startMs": 1145,
+          "endMs": 1392
+        },
+        {
+          "text": "awake,",
+          "startMs": 1392,
+          "endMs": 1639
+        },
+        {
+          "text": "because",
+          "startMs": 1744,
+          "endMs": 2061
+        },
+        {
+          "text": "tonight,",
+          "startMs": 2061,
+          "endMs": 2378
+        }
+      ],
+      "durationMs": 2418
+    }
+  ]
+}
