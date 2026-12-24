@@ -1,0 +1,569 @@
+[
+ {
+  "title": "w1",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607a.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/w1.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bitefull",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607a.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/bitefull.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "elt-sky",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607b.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/elt-sky.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "f9-night",
+  "source": "https://archive.org/download/youtube-PyPahBi-iwg/PyPahBi-iwg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/f9-night.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "f9-onboard",
+  "source": "https://archive.org/download/youtube-PyPahBi-iwg/PyPahBi-iwg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/f9-onboard.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "train",
+  "source": "https://archive.org/download/youtube-22YnpYrwTLE/22YnpYrwTLE.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/train.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "vlt-dusk",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607d.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/vlt-dusk.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "musk-look",
+  "source": "https://images-assets.nasa.gov/video/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A~orig.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/musk-look.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "musk-talk",
+  "source": "https://images-assets.nasa.gov/video/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A~orig.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/musk-talk.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "Munich-by-night.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Munich-by-night.jpg",
+  "author": "Richard Bartz, Munich aka Makro Freak",
+  "license": "CC BY-SA 2.5",
+  "credit_needed": true,
+  "file": "videos/starmind-million-satellites/media/munich-by-night-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Montreal skyline by night.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Montreal_skyline_by_night.jpg",
+  "author": "Richard Bartz, Munich Makro Freak",
+  "license": "CC BY-SA 2.5",
+  "credit_needed": true,
+  "file": "videos/starmind-million-satellites/media/montreal-skyline-by-night-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Skyline (31567691).jpeg",
+  "source": "https://commons.wikimedia.org/wiki/File:Skyline_(31567691).jpeg",
+  "author": "Harmish Khambhaita",
+  "license": "CC BY-SA 3.0",
+  "credit_needed": true,
+  "file": "videos/starmind-million-satellites/media/skyline-31567691-jpeg.jpeg",
+  "kind": "photo"
+ },
+ {
+  "title": "vlt-laser",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607c.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/vlt-laser.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "Charles Johann Palmié München bei Nacht - Marienplatz 1908.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Charles_Johann_Palmi%C3%A9_M%C3%BCnchen_bei_Nacht_-_Marienplatz_1908.jpg",
+  "author": "Charles Johann Palmié",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/charles-johann-palmi-m-nchen-bei-nacht-m.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Palmié Charles - Marienplatz.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palmi%C3%A9_Charles_-_Marienplatz.jpg",
+  "author": "Charles Johann Palmié",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/palmi-charles-marienplatz-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of f9-night",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/f9-night-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of elt-sky",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/elt-sky-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of vlt-dusk",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/vlt-dusk-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of vlt-laser",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/vlt-laser-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bitefull",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/bitefull-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "munich-tram",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/99/Night-tramming_in_Munich_2012-03-05-tPN7Av-q_tE.webm/Night-tramming_in_Munich_2012-03-05-tPN7Av-q_tE.webm.480p.vp9.webm",
+  "author": "bercenicity",
+  "license": "CC BY 3.0",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/munich-tram.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "olympia",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/Olympiaturm_in_Olympiapark%2C_Munich_%282024%29-bs.webm/Olympiaturm_in_Olympiapark%2C_Munich_%282024%29-bs.webm.1080p.vp9.webm",
+  "author": "Minja Klarić",
+  "license": "CC BY-SA 4.0",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/olympia.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of olympia",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/olympia-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "globe",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607a.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/globe.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "w2",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607a.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/w2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "orbit-sun",
+  "source": "https://images-assets.nasa.gov/video/KSC-20260213-MH-AJN01-0001-SpaceX_Crew_12_ISO_Launch_and_Landing_Broll_String-M19013/KSC-20260213-MH-AJN01-0001-SpaceX_Crew_12_ISO_Launch_and_Landing_Broll_String-M19013~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/orbit-sun.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of orbit-sun",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/orbit-sun-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "f9-climb",
+  "source": "https://images-assets.nasa.gov/video/KSC-20260213-MH-AJN01-0001-SpaceX_Crew_12_ISO_Launch_and_Landing_Broll_String-M19013/KSC-20260213-MH-AJN01-0001-SpaceX_Crew_12_ISO_Launch_and_Landing_Broll_String-M19013~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/f9-climb.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of f9-climb",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/f9-climb-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of globe",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/globe-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "sat-anim",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607a.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/sat-anim.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dc-aisle",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/dc-aisle.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-million",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607a.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/bite-million.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dc-racks",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/dc-racks.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of dc-racks",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/dc-racks-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-million",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/bite-million-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "sat-cam",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607a.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/sat-cam.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of sat-cam",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/sat-cam-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of musk-talk",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/musk-talk-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of musk-look",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/musk-look-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "milky",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607a.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/milky.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-trails",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607a.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/bite-trails.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of bite-trails",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/bite-trails-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "musk-group",
+  "source": "https://images-assets.nasa.gov/video/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A~orig.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/musk-group.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of musk-group",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/musk-group-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of sat-anim",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/sat-anim-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "trails-hill",
+  "source": "https://cdn.eso.org/videos/hd_1080p25_screen/eso2607a.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/trails-hill.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of train",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/train-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "train2",
+  "source": "https://archive.org/download/youtube-22YnpYrwTLE/22YnpYrwTLE.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/train2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "deploy",
+  "source": "https://archive.org/download/starlinkmission2020-01-29/Starlink%20Mission-1KmBDCiL7MU.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/deploy.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of deploy",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/deploy-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of milky",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/milky-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of munich-tram",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/munich-tram-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "deploy2",
+  "source": "https://archive.org/download/starlinkmission2020-01-29/Starlink%20Mission-1KmBDCiL7MU.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/deploy2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of w1",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/w1-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of deploy2",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/deploy2-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of trails-hill",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/trails-hill-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of w2",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/w2-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "release",
+  "source": "https://archive.org/download/starlinkmission2020-01-29/Starlink%20Mission-1KmBDCiL7MU.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/release.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of release",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/release-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of dc-aisle",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/dc-aisle-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of f9-onboard",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/f9-onboard-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of starmind-million-satellites",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/starmind-million-satellites/media/starmind-million-satellites-still.jpg",
+  "kind": "photo"
+ }
+]
