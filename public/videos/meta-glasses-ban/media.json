@@ -1,0 +1,767 @@
+[
+ {
+  "title": "raw-rogan",
+  "source": "https://archive.org/download/youtube-0XR4x1ssblQ/0XR4x1ssblQ.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/raw-rogan.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "temple-camera",
+  "source": "https://about.fb.com/wp-content/uploads/2025/10/Meta-Smart-Glasses_Header.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/temple-camera.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "raw-connect-a",
+  "source": "https://archive.org/download/2025_09_18-www_youtube_com_watch_v_D97ILdUbYww-df0504a8/yt-mpv-D97ILdUbYww.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/raw-connect-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "raw-connect-b",
+  "source": "https://archive.org/download/2025_09_18-www_youtube_com_watch_v_D97ILdUbYww-df0504a8/yt-mpv-D97ILdUbYww.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/raw-connect-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-rogan-tape",
+  "source": "https://archive.org/download/youtube-0XR4x1ssblQ/0XR4x1ssblQ.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/bite-rogan-tape.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-zuck-tape",
+  "source": "https://archive.org/download/youtube-0XR4x1ssblQ/0XR4x1ssblQ.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/bite-zuck-tape.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "led-demo",
+  "source": "https://about.fb.com/wp-content/uploads/2026/07/01_LED.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/led-demo.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-zuck-think",
+  "source": "https://archive.org/download/youtube-0XR4x1ssblQ/0XR4x1ssblQ.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/bite-zuck-think.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "court-280",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/2021%20Rechtbank%20Amsterdam,%20Parnassusweg%20280%20(3).jpg?width=1600",
+  "author": "Ceescamel",
+  "license": "CC BY-SA 4.0",
+  "credit_needed": true,
+  "file": "videos/meta-glasses-ban/media/court-280.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "court-old",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rechtbank%20Amsterdam%20-%20Parnassusweg%20-%20panoramio%20-%20Rokus%20C.jpg?width=1600",
+  "author": "",
+  "license": "see source",
+  "credit_needed": true,
+  "file": "videos/meta-glasses-ban/media/court-old.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of temple-camera",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/temple-camera-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of raw-connect-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/raw-connect-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of raw-connect-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/raw-connect-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-rogan-tape",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/bite-rogan-tape-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-zuck-tape",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/bite-zuck-tape-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "lens-macro",
+  "source": "https://archive.org/download/meta_glasses_ad0321321/meta_glasses_ad0321321.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lens-macro.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame-macro",
+  "source": "https://archive.org/download/meta_glasses_ad0321321/meta_glasses_ad0321321.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/frame-macro.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "lisa-camera-close",
+  "source": "https://archive.org/download/youtube-9E0crkWBfwo/9E0crkWBfwo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lisa-camera-close.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "lisa-peek-over",
+  "source": "https://archive.org/download/youtube-9E0crkWBfwo/9E0crkWBfwo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lisa-peek-over.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of lisa-camera-close",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lisa-camera-close-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of lisa-peek-over",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lisa-peek-over-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "sunglasses-man",
+  "source": "https://archive.org/download/ray-ban-meta-header/Ray-Ban-Meta_Header.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/sunglasses-man.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "walk-lake",
+  "source": "https://archive.org/download/ray-ban-meta-header/Ray-Ban-Meta_Header.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/walk-lake.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of sunglasses-man",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/sunglasses-man-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of walk-lake",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/walk-lake-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "rogan-asks",
+  "source": "https://archive.org/download/youtube-0XR4x1ssblQ/0XR4x1ssblQ.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rogan-asks.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of bite-zuck-think",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/bite-zuck-think-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "zuck-1830",
+  "source": "https://archive.org/download/2025_09_18-www_youtube_com_watch_v_D97ILdUbYww-df0504a8/yt-mpv-D97ILdUbYww.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-1830.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of zuck-1830",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-1830-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "zuck-1900",
+  "source": "https://archive.org/download/2025_09_18-www_youtube_com_watch_v_D97ILdUbYww-df0504a8/yt-mpv-D97ILdUbYww.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-1900.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of zuck-1900",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-1900-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "zuck-2000",
+  "source": "https://archive.org/download/2025_09_18-www_youtube_com_watch_v_D97ILdUbYww-df0504a8/yt-mpv-D97ILdUbYww.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-2000.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of zuck-2000",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-2000-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "lisa-touch",
+  "source": "https://archive.org/download/youtube-9E0crkWBfwo/9E0crkWBfwo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lisa-touch.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of lisa-touch",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lisa-touch-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "lisa-lower",
+  "source": "https://archive.org/download/youtube-9E0crkWBfwo/9E0crkWBfwo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lisa-lower.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of lisa-lower",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lisa-lower-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "lisa-face",
+  "source": "https://archive.org/download/youtube-9E0crkWBfwo/9E0crkWBfwo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lisa-face.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of lisa-face",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lisa-face-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "man-front",
+  "source": "https://archive.org/download/ray-ban-meta-header/Ray-Ban-Meta_Header.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/man-front.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "train-window",
+  "source": "https://archive.org/download/ray-ban-meta-header/Ray-Ban-Meta_Header.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/train-window.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of train-window",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/train-window-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "blonde-tap",
+  "source": "https://archive.org/download/ray-ban-meta-header/Ray-Ban-Meta_Header.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/blonde-tap.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of blonde-tap",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/blonde-tap-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "dam-square",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Dam%20square%20Amsterdam%20115830.webm",
+  "author": "Quahadi",
+  "license": "CC0",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/dam-square.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "zuck-2070",
+  "source": "https://archive.org/download/2025_09_18-www_youtube_com_watch_v_D97ILdUbYww-df0504a8/yt-mpv-D97ILdUbYww.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-2070.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of zuck-2070",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-2070-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "zuck-2160",
+  "source": "https://archive.org/download/2025_09_18-www_youtube_com_watch_v_D97ILdUbYww-df0504a8/yt-mpv-D97ILdUbYww.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-2160.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of zuck-2160",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-2160-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "zuck-2110",
+  "source": "https://archive.org/download/2025_09_18-www_youtube_com_watch_v_D97ILdUbYww-df0504a8/yt-mpv-D97ILdUbYww.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-2110.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of zuck-2110",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-2110-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "zuck-2200",
+  "source": "https://archive.org/download/2025_09_18-www_youtube_com_watch_v_D97ILdUbYww-df0504a8/yt-mpv-D97ILdUbYww.webm",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-2200.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of zuck-2200",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/zuck-2200-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "tram",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Tram%207%20in%20Amsterdam.webm",
+  "author": "Jan Ainali",
+  "license": "CC BY-SA 4.0",
+  "credit_needed": true,
+  "file": "videos/meta-glasses-ban/media/tram.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of tram",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/tram-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of dam-square",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/dam-square-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "rogan-face",
+  "source": "https://archive.org/download/youtube-0XR4x1ssblQ/0XR4x1ssblQ.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rogan-face.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of rogan-face",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rogan-face-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "rogan-face-b",
+  "source": "https://archive.org/download/youtube-0XR4x1ssblQ/0XR4x1ssblQ.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rogan-face-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of rogan-face-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rogan-face-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "lisa-stand",
+  "source": "https://archive.org/download/youtube-9E0crkWBfwo/9E0crkWBfwo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lisa-stand.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of lisa-stand",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lisa-stand-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "kylie-pair",
+  "source": "https://archive.org/download/meta_glasses_ad0321321/meta_glasses_ad0321321.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/kylie-pair.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of kylie-pair",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/kylie-pair-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "woman-white",
+  "source": "https://archive.org/download/ray-ban-meta-header/Ray-Ban-Meta_Header.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/woman-white.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of woman-white",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/woman-white-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "billboard",
+  "source": "https://archive.org/download/meta_glasses_ad0321321/meta_glasses_ad0321321.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/billboard.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "led-demo-b",
+  "source": "https://about.fb.com/wp-content/uploads/2026/07/01_LED.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/led-demo-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "rec-light",
+  "source": "https://archive.org/download/ray-ban-meta-header/Ray-Ban-Meta_Header.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rec-light.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "rec-light-end",
+  "source": "https://archive.org/download/ray-ban-meta-header/Ray-Ban-Meta_Header.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rec-light-end.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of led-demo",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/led-demo-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "man-rec",
+  "source": "https://archive.org/download/ray-ban-meta-header/Ray-Ban-Meta_Header.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/man-rec.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of rec-light-end",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rec-light-end-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of lens-macro",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/lens-macro-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of man-rec",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/man-rec-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of rogan-asks",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rogan-asks-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of frame-macro",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/frame-macro-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of man-front",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/man-front-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of rec-light",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rec-light-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "rec-pov",
+  "source": "https://archive.org/download/ray-ban-meta-header/Ray-Ban-Meta_Header.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rec-pov.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of rec-pov",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rec-pov-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of billboard",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/billboard-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "billboard-wide",
+  "source": "https://archive.org/download/meta_glasses_ad0321321/meta_glasses_ad0321321.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/billboard-wide.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of billboard-wide",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/billboard-wide-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "rec-card",
+  "source": "https://archive.org/download/ray-ban-meta-header/Ray-Ban-Meta_Header.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/meta-glasses-ban/media/rec-card.mp4",
+  "kind": "video"
+ }
+]

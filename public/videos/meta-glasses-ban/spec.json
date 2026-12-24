@@ -1,0 +1,885 @@
+{
+  "slug": "meta-glasses-ban",
+  "title": "Meta glasses got banned. Joe Rogan saw it coming in 2022",
+  "theme": "ocean",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Dutch court orders Meta to halt sales of smart glasses",
+    "link": "https://www.rte.ie/news/2026/1224/1603985-meta-dutch-ban/"
+  },
+  "caption": "Meta glasses are banned from sale in the Netherlands, and Joe Rogan asked Mark Zuckerberg about the weak spot back in 2022.\n\nAn Amsterdam court said the recording light on the Ray-Ban and Oakley Meta smart glasses does not protect the people being filmed well enough. Dutch consumer group Consumentenbond had covered the light with a sticker, and the glasses kept filming. Meta faces fines of 100,000 euros a day from January 18 if it keeps selling them. It says it disagrees and will appeal. Owning a pair is still legal.\n\nWould you keep talking to someone wearing them?\n\n#metaglasses #rayban #zuckerberg #joerogan #technews #shorts\n\nFootage: Meta, The Joe Rogan Experience, Wikimedia Commons.\n\nPhotos & footage: Ceescamel (CC BY-SA 4.0); Jan Ainali (CC BY-SA 4.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "BANNED OVER A LIGHT",
+    "highlight": [
+      "BANNED"
+    ],
+    "src": "videos/meta-glasses-ban/media/led-demo-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Meta's smart glasses just got banned over one tiny light.",
+      "emphasis": [
+        "banned",
+        "light"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/man-rec.mp4",
+            "start": 0.9,
+            "focus": "30% 50%",
+            "text": "META GLASSES",
+            "sub": "banned over a light"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/lens-macro.mp4",
+            "focus": "52% 50%",
+            "on": "glasses",
+            "text": "BANNED",
+            "sub": "in the Netherlands",
+            "color": "#ff4d6d"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/led-demo.mp4",
+            "start": 2.0,
+            "focus": "40% 50%",
+            "on": "one"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Meta's smart glasses just got banned over one tiny light.",
+      "audio": "videos/meta-glasses-ban/scene-01.mp3",
+      "words": [
+        {
+          "text": "Meta's",
+          "startMs": 51,
+          "endMs": 410
+        },
+        {
+          "text": "smart",
+          "startMs": 410,
+          "endMs": 724
+        },
+        {
+          "text": "glasses",
+          "startMs": 724,
+          "endMs": 1128
+        },
+        {
+          "text": "just",
+          "startMs": 1128,
+          "endMs": 1397
+        },
+        {
+          "text": "got",
+          "startMs": 1397,
+          "endMs": 1621
+        },
+        {
+          "text": "banned",
+          "startMs": 1621,
+          "endMs": 1980
+        },
+        {
+          "text": "over",
+          "startMs": 1980,
+          "endMs": 2249
+        },
+        {
+          "text": "one",
+          "startMs": 2249,
+          "endMs": 2474
+        },
+        {
+          "text": "tiny",
+          "startMs": 2474,
+          "endMs": 2743
+        },
+        {
+          "text": "light.",
+          "startMs": 2743,
+          "endMs": 3057
+        }
+      ],
+      "durationMs": 3317
+    },
+    {
+      "type": "doc",
+      "narration": "Joe Rogan saw it coming in twenty twenty-two.",
+      "emphasis": [
+        "Rogan"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/rogan-face-b.mp4",
+            "focus": "39% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/rogan-asks.mp4",
+            "start": 0.4,
+            "focus": "54% 50%",
+            "on": "twenty"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Joe Rogan saw it coming in twenty twenty-two.",
+      "audio": "videos/meta-glasses-ban/scene-02.mp3",
+      "words": [
+        {
+          "text": "Joe",
+          "startMs": 32,
+          "endMs": 231
+        },
+        {
+          "text": "Rogan",
+          "startMs": 231,
+          "endMs": 509
+        },
+        {
+          "text": "saw",
+          "startMs": 509,
+          "endMs": 709
+        },
+        {
+          "text": "it",
+          "startMs": 709,
+          "endMs": 868
+        },
+        {
+          "text": "coming",
+          "startMs": 868,
+          "endMs": 1186
+        },
+        {
+          "text": "in",
+          "startMs": 1186,
+          "endMs": 1346
+        },
+        {
+          "text": "twenty",
+          "startMs": 1346,
+          "endMs": 1664
+        },
+        {
+          "text": "twenty-two.",
+          "startMs": 1664,
+          "endMs": 2142
+        }
+      ],
+      "durationMs": 2402
+    },
+    {
+      "type": "doc",
+      "bite": "videos/meta-glasses-ban/media/bite-rogan-tape.mp4",
+      "emphasis": [
+        "tape"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/rogan-face.mp4",
+            "focus": "38% 50%",
+            "who": "Joe Rogan",
+            "role": "Podcast host"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/bite-rogan-tape.mp4",
+            "start": 1.0,
+            "focus": "50% 50%",
+            "on": "over"
+          }
+        ]
+      },
+      "audio": "videos/meta-glasses-ban/media/bite-rogan-tape.mp4",
+      "words": [
+        {
+          "text": "Could",
+          "startMs": 0,
+          "endMs": 220
+        },
+        {
+          "text": "you",
+          "startMs": 220,
+          "endMs": 320
+        },
+        {
+          "text": "put",
+          "startMs": 320,
+          "endMs": 460
+        },
+        {
+          "text": "a",
+          "startMs": 460,
+          "endMs": 580
+        },
+        {
+          "text": "piece",
+          "startMs": 580,
+          "endMs": 800
+        },
+        {
+          "text": "of",
+          "startMs": 800,
+          "endMs": 980
+        },
+        {
+          "text": "tape",
+          "startMs": 980,
+          "endMs": 1140
+        },
+        {
+          "text": "over",
+          "startMs": 1140,
+          "endMs": 1380
+        },
+        {
+          "text": "the",
+          "startMs": 1380,
+          "endMs": 1520
+        },
+        {
+          "text": "light?",
+          "startMs": 1520,
+          "endMs": 1700
+        }
+      ],
+      "durationMs": 2005,
+      "narration": "Could you put a piece of tape over the light?"
+    },
+    {
+      "type": "doc",
+      "bite": "videos/meta-glasses-ban/media/bite-zuck-tape.mp4",
+      "emphasis": [
+        "interfere"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/bite-zuck-tape.mp4",
+            "focus": "48% 50%",
+            "who": "Mark Zuckerberg",
+            "role": "Meta CEO, in 2022"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/led-demo.mp4",
+            "start": 0.6,
+            "focus": "40% 50%",
+            "on": "interfere"
+          }
+        ]
+      },
+      "audio": "videos/meta-glasses-ban/media/bite-zuck-tape.mp4",
+      "words": [
+        {
+          "text": "If",
+          "startMs": 0,
+          "endMs": 720
+        },
+        {
+          "text": "you",
+          "startMs": 720,
+          "endMs": 880
+        },
+        {
+          "text": "put",
+          "startMs": 880,
+          "endMs": 1300
+        },
+        {
+          "text": "a",
+          "startMs": 1300,
+          "endMs": 1400
+        },
+        {
+          "text": "piece",
+          "startMs": 1400,
+          "endMs": 1520
+        },
+        {
+          "text": "of",
+          "startMs": 1520,
+          "endMs": 1760
+        },
+        {
+          "text": "tape",
+          "startMs": 1760,
+          "endMs": 2100
+        },
+        {
+          "text": "over",
+          "startMs": 2100,
+          "endMs": 2360
+        },
+        {
+          "text": "it,",
+          "startMs": 2360,
+          "endMs": 2480
+        },
+        {
+          "text": "it",
+          "startMs": 2540,
+          "endMs": 2540
+        },
+        {
+          "text": "would",
+          "startMs": 2540,
+          "endMs": 2660
+        },
+        {
+          "text": "probably",
+          "startMs": 2660,
+          "endMs": 3000
+        },
+        {
+          "text": "interfere",
+          "startMs": 3000,
+          "endMs": 3380
+        },
+        {
+          "text": "with",
+          "startMs": 3380,
+          "endMs": 3600
+        },
+        {
+          "text": "the",
+          "startMs": 3600,
+          "endMs": 3780
+        },
+        {
+          "text": "camera.",
+          "startMs": 3780,
+          "endMs": 4220
+        }
+      ],
+      "durationMs": 4800,
+      "narration": "If you put a piece of tape over it, it would probably interfere with the camera."
+    },
+    {
+      "type": "doc",
+      "narration": "Then Dutch testers covered that light with a sticker. It kept filming.",
+      "emphasis": [
+        "sticker.",
+        "filming."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/dam-square.mp4",
+            "start": 4
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/blonde-tap.mp4",
+            "start": 0.7,
+            "focus": "41% 50%",
+            "on": "covered"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/lisa-touch.mp4",
+            "start": 0.2,
+            "focus": "42% 50%",
+            "on": "sticker."
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/rec-card.mp4",
+            "start": 0.2,
+            "focus": "50% 50%",
+            "on": "kept"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then Dutch testers covered that light with a sticker. It kept filming.",
+      "audio": "videos/meta-glasses-ban/scene-05.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 49,
+          "endMs": 281
+        },
+        {
+          "text": "Dutch",
+          "startMs": 281,
+          "endMs": 551
+        },
+        {
+          "text": "testers",
+          "startMs": 551,
+          "endMs": 898
+        },
+        {
+          "text": "covered",
+          "startMs": 898,
+          "endMs": 1245
+        },
+        {
+          "text": "that",
+          "startMs": 1245,
+          "endMs": 1476
+        },
+        {
+          "text": "light",
+          "startMs": 1476,
+          "endMs": 1746
+        },
+        {
+          "text": "with",
+          "startMs": 1746,
+          "endMs": 1978
+        },
+        {
+          "text": "a",
+          "startMs": 1978,
+          "endMs": 2093
+        },
+        {
+          "text": "sticker.",
+          "startMs": 2093,
+          "endMs": 2440
+        },
+        {
+          "text": "It",
+          "startMs": 2633,
+          "endMs": 2787
+        },
+        {
+          "text": "kept",
+          "startMs": 2787,
+          "endMs": 3019
+        },
+        {
+          "text": "filming.",
+          "startMs": 3019,
+          "endMs": 3366
+        }
+      ],
+      "durationMs": 3626
+    },
+    {
+      "type": "doc",
+      "narration": "On Christmas Eve, an Amsterdam court ordered Meta to stop selling them there, or pay a hundred thousand euros a day.",
+      "emphasis": [
+        "stop",
+        "hundred"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/tram.mp4",
+            "start": 3,
+            "focus": "72% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/meta-glasses-ban/media/court-280.jpg",
+            "focus": "48% 50%",
+            "move": "in",
+            "on": "Amsterdam"
+          },
+          {
+            "kind": "headline",
+            "source": "RTÉ",
+            "date": "24 Dec 2026",
+            "text": "Dutch court orders Meta to halt sales of smart glasses",
+            "highlight": "halt sales",
+            "on": "ordered"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/zuck-2110.mp4",
+            "start": 0.2,
+            "focus": "37% 50%",
+            "on": "pay",
+            "text": "€100,000 A DAY"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|On Christmas Eve, an Amsterdam court ordered Meta to stop selling them there, or pay a hundred thousand euros a day.",
+      "audio": "videos/meta-glasses-ban/scene-06.mp3",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 35,
+          "endMs": 213
+        },
+        {
+          "text": "Christmas",
+          "startMs": 213,
+          "endMs": 701
+        },
+        {
+          "text": "Eve,",
+          "startMs": 701,
+          "endMs": 924
+        },
+        {
+          "text": "an",
+          "startMs": 1057,
+          "endMs": 1235
+        },
+        {
+          "text": "Amsterdam",
+          "startMs": 1235,
+          "endMs": 1723
+        },
+        {
+          "text": "court",
+          "startMs": 1723,
+          "endMs": 2034
+        },
+        {
+          "text": "ordered",
+          "startMs": 2034,
+          "endMs": 2434
+        },
+        {
+          "text": "Meta",
+          "startMs": 2434,
+          "endMs": 2701
+        },
+        {
+          "text": "to",
+          "startMs": 2701,
+          "endMs": 2878
+        },
+        {
+          "text": "stop",
+          "startMs": 2878,
+          "endMs": 3145
+        },
+        {
+          "text": "selling",
+          "startMs": 3145,
+          "endMs": 3545
+        },
+        {
+          "text": "them",
+          "startMs": 3545,
+          "endMs": 3811
+        },
+        {
+          "text": "there,",
+          "startMs": 3811,
+          "endMs": 4122
+        },
+        {
+          "text": "or",
+          "startMs": 4255,
+          "endMs": 4433
+        },
+        {
+          "text": "pay",
+          "startMs": 4433,
+          "endMs": 4655
+        },
+        {
+          "text": "a",
+          "startMs": 4655,
+          "endMs": 4789
+        },
+        {
+          "text": "hundred",
+          "startMs": 4789,
+          "endMs": 5188
+        },
+        {
+          "text": "thousand",
+          "startMs": 5188,
+          "endMs": 5633
+        },
+        {
+          "text": "euros",
+          "startMs": 5633,
+          "endMs": 5944
+        },
+        {
+          "text": "a",
+          "startMs": 5944,
+          "endMs": 6077
+        },
+        {
+          "text": "day.",
+          "startMs": 6077,
+          "endMs": 6299
+        }
+      ],
+      "durationMs": 6559
+    },
+    {
+      "type": "doc",
+      "narration": "Meta says covering the light stops the camera, and it will appeal.",
+      "emphasis": [
+        "appeal."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/zuck-2160.mp4",
+            "focus": "51% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/lisa-lower.mp4",
+            "focus": "62% 50%",
+            "on": "covering"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/zuck-2070.mp4",
+            "focus": "52% 50%",
+            "on": "and"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Meta says covering the light stops the camera, and it will appeal.",
+      "audio": "videos/meta-glasses-ban/scene-07.mp3",
+      "words": [
+        {
+          "text": "Meta",
+          "startMs": 40,
+          "endMs": 269
+        },
+        {
+          "text": "says",
+          "startMs": 269,
+          "endMs": 499
+        },
+        {
+          "text": "covering",
+          "startMs": 499,
+          "endMs": 881
+        },
+        {
+          "text": "the",
+          "startMs": 881,
+          "endMs": 1073
+        },
+        {
+          "text": "light",
+          "startMs": 1073,
+          "endMs": 1340
+        },
+        {
+          "text": "stops",
+          "startMs": 1340,
+          "endMs": 1608
+        },
+        {
+          "text": "the",
+          "startMs": 1608,
+          "endMs": 1799
+        },
+        {
+          "text": "camera,",
+          "startMs": 1799,
+          "endMs": 2105
+        },
+        {
+          "text": "and",
+          "startMs": 2220,
+          "endMs": 2411
+        },
+        {
+          "text": "it",
+          "startMs": 2411,
+          "endMs": 2564
+        },
+        {
+          "text": "will",
+          "startMs": 2564,
+          "endMs": 2794
+        },
+        {
+          "text": "appeal.",
+          "startMs": 2794,
+          "endMs": 3099
+        }
+      ],
+      "durationMs": 3359
+    },
+    {
+      "type": "doc",
+      "narration": "Over seven million pairs were sold last year.",
+      "emphasis": [
+        "seven",
+        "million"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/lisa-stand.mp4",
+            "start": 0.6,
+            "focus": "51% 50%",
+            "text": "7 MILLION",
+            "sub": "sold in 2025"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/billboard-wide.mp4",
+            "focus": "88% 50%",
+            "on": "sold"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Over seven million pairs were sold last year.",
+      "audio": "videos/meta-glasses-ban/scene-08.mp3",
+      "words": [
+        {
+          "text": "Over",
+          "startMs": 44,
+          "endMs": 279
+        },
+        {
+          "text": "seven",
+          "startMs": 279,
+          "endMs": 553
+        },
+        {
+          "text": "million",
+          "startMs": 553,
+          "endMs": 905
+        },
+        {
+          "text": "pairs",
+          "startMs": 905,
+          "endMs": 1179
+        },
+        {
+          "text": "were",
+          "startMs": 1179,
+          "endMs": 1414
+        },
+        {
+          "text": "sold",
+          "startMs": 1414,
+          "endMs": 1649
+        },
+        {
+          "text": "last",
+          "startMs": 1649,
+          "endMs": 1884
+        },
+        {
+          "text": "year.",
+          "startMs": 1884,
+          "endMs": 2118
+        }
+      ],
+      "durationMs": 2378
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you keep talking to someone wearing",
+      "emphasis": [
+        "yes",
+        "no:"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/dam-square.mp4",
+            "start": 14,
+            "text": "YES OR NO?"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/train-window.mp4",
+            "start": 0.3,
+            "focus": "78% 50%",
+            "on": "would"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-glasses-ban/media/man-rec.mp4",
+            "start": 0.9,
+            "focus": "30% 50%",
+            "on": "someone"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you keep talking to someone wearing",
+      "audio": "videos/meta-glasses-ban/scene-09.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 26,
+          "endMs": 384
+        },
+        {
+          "text": "yes",
+          "startMs": 384,
+          "endMs": 582
+        },
+        {
+          "text": "or",
+          "startMs": 582,
+          "endMs": 741
+        },
+        {
+          "text": "no:",
+          "startMs": 741,
+          "endMs": 900
+        },
+        {
+          "text": "would",
+          "startMs": 1020,
+          "endMs": 1298
+        },
+        {
+          "text": "you",
+          "startMs": 1298,
+          "endMs": 1497
+        },
+        {
+          "text": "keep",
+          "startMs": 1497,
+          "endMs": 1735
+        },
+        {
+          "text": "talking",
+          "startMs": 1735,
+          "endMs": 2093
+        },
+        {
+          "text": "to",
+          "startMs": 2093,
+          "endMs": 2252
+        },
+        {
+          "text": "someone",
+          "startMs": 2252,
+          "endMs": 2610
+        },
+        {
+          "text": "wearing",
+          "startMs": 2610,
+          "endMs": 2968
+        }
+      ],
+      "durationMs": 3008
+    }
+  ]
+}
