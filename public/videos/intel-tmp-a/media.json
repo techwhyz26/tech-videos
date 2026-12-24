@@ -1,0 +1,20 @@
+[
+ {
+  "title": "chk",
+  "source": "channel owner's clips",
+  "author": "",
+  "license": "supplied by the channel owner",
+  "credit_needed": false,
+  "file": "videos/intel-tmp-a/media/chk-v.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of chk-v",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/intel-tmp-a/media/chk-v-still.jpg",
+  "kind": "photo"
+ }
+]

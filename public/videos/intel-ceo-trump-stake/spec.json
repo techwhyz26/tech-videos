@@ -1,0 +1,927 @@
+{
+  "slug": "intel-ceo-trump-stake",
+  "title": "Trump told Intel's CEO to quit. Then the US took 10%",
+  "theme": "ocean",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Intel wins China AI chip commitments as Nvidia stalls, Reuters reports",
+    "link": "https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters"
+  },
+  "caption": "Trump told Intel CEO Lip-Bu Tan to resign over his China ties. Weeks later, the US government owned about 10% of Intel.\n\nThe 2025 deal cost $8.9 billion, and the stake has more than doubled in value since. Now Reuters reports ByteDance, Alibaba and Tencent have committed to over 2 million Intel Crescent Island AI chips, potentially worth over $20 billion, though no firm orders are placed. Trump says he will sign a chip export bill that could get in the way.\n\nWould you have quit when the president told you to? Yes or no?\n\n#intel #lipbutan #trump #aichips #technews #shorts\n\nFootage: The White House, Intel Newsroom, C-SPAN (audio), CNBC, U.S. Senate Banking Committee.\n\nPhotos & footage: Coolcaesar (CC BY-SA 4.0); Matt H. Wade (CC BY-SA 3.0); N509FZ (CC BY-SA 4.0); Nesnad (CC BY 4.0); Wishva de Silva (CC BY-SA 4.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "TRUMP TO INTEL: QUIT",
+    "highlight": [
+      "QUIT"
+    ],
+    "focus": "0% 50%",
+    "src": "videos/intel-ceo-trump-stake/media/oval-1.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Trump told Intel's boss to quit. America took ten percent.",
+      "emphasis": [
+        "quit",
+        "ten"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/tan-computex.jpg",
+            "focus": "45% 50%",
+            "text": "INTEL BOSS: QUIT!",
+            "sub": "Trump, 2025"
+          },
+          {
+            "kind": "video",
+            "src": "videos/intel-ceo-trump-stake/media/trump-gaggle.mp4",
+            "start": 5,
+            "focus": "45% 50%",
+            "on": "boss"
+          },
+          {
+            "kind": "video",
+            "src": "videos/intel-ceo-trump-stake/media/intel-yellow.mp4",
+            "focus": "88% 50%",
+            "on": "America"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Trump told Intel's boss to quit. America took ten percent.",
+      "audio": "videos/intel-ceo-trump-stake/scene-01.mp3",
+      "words": [
+        {
+          "text": "Trump",
+          "startMs": 31,
+          "endMs": 351
+        },
+        {
+          "text": "told",
+          "startMs": 351,
+          "endMs": 625
+        },
+        {
+          "text": "Intel's",
+          "startMs": 625,
+          "endMs": 1036
+        },
+        {
+          "text": "boss",
+          "startMs": 1036,
+          "endMs": 1310
+        },
+        {
+          "text": "to",
+          "startMs": 1310,
+          "endMs": 1493
+        },
+        {
+          "text": "quit.",
+          "startMs": 1493,
+          "endMs": 1767
+        },
+        {
+          "text": "America",
+          "startMs": 1996,
+          "endMs": 2407
+        },
+        {
+          "text": "took",
+          "startMs": 2407,
+          "endMs": 2681
+        },
+        {
+          "text": "ten",
+          "startMs": 2681,
+          "endMs": 2909
+        },
+        {
+          "text": "percent.",
+          "startMs": 2909,
+          "endMs": 3321
+        }
+      ],
+      "durationMs": 3581
+    },
+    {
+      "type": "doc",
+      "narration": "A senator had flagged CEO Lip-Bu Tan's ties to China.",
+      "emphasis": [
+        "flagged",
+        "China"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/tan-day1.jpg",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "headline",
+            "source": "TechCrunch",
+            "date": "Aug 7, 2025",
+            "text": "Trump says Intel CEO Lip-Bu Tan must 'resign immediately'",
+            "highlight": "resign immediately",
+            "on": "CEO"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|A senator had flagged CEO Lip-Bu Tan's ties to China.",
+      "audio": "videos/intel-ceo-trump-stake/scene-02.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 47,
+          "endMs": 196
+        },
+        {
+          "text": "senator",
+          "startMs": 196,
+          "endMs": 641
+        },
+        {
+          "text": "had",
+          "startMs": 641,
+          "endMs": 888
+        },
+        {
+          "text": "flagged",
+          "startMs": 888,
+          "endMs": 1333
+        },
+        {
+          "text": "CEO",
+          "startMs": 1333,
+          "endMs": 1580
+        },
+        {
+          "text": "Lip-Bu",
+          "startMs": 1580,
+          "endMs": 1976
+        },
+        {
+          "text": "Tan's",
+          "startMs": 1976,
+          "endMs": 2322
+        },
+        {
+          "text": "ties",
+          "startMs": 2322,
+          "endMs": 2619
+        },
+        {
+          "text": "to",
+          "startMs": 2619,
+          "endMs": 2817
+        },
+        {
+          "text": "China.",
+          "startMs": 2817,
+          "endMs": 3163
+        }
+      ],
+      "durationMs": 3423
+    },
+    {
+      "type": "doc",
+      "narration": "So Tan went to the White House. Trump had a number.",
+      "emphasis": [
+        "White",
+        "House",
+        "number"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/white-house.jpg",
+            "focus": "47% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/oval-4.jpg",
+            "focus": "84% 50%",
+            "on": "Trump"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So Tan went to the White House. Trump had a number.",
+      "audio": "videos/intel-ceo-trump-stake/scene-03.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 42,
+          "endMs": 186
+        },
+        {
+          "text": "Tan",
+          "startMs": 186,
+          "endMs": 366
+        },
+        {
+          "text": "went",
+          "startMs": 366,
+          "endMs": 582
+        },
+        {
+          "text": "to",
+          "startMs": 582,
+          "endMs": 726
+        },
+        {
+          "text": "the",
+          "startMs": 726,
+          "endMs": 906
+        },
+        {
+          "text": "White",
+          "startMs": 906,
+          "endMs": 1158
+        },
+        {
+          "text": "House.",
+          "startMs": 1158,
+          "endMs": 1410
+        },
+        {
+          "text": "Trump",
+          "startMs": 1590,
+          "endMs": 1842
+        },
+        {
+          "text": "had",
+          "startMs": 1842,
+          "endMs": 2022
+        },
+        {
+          "text": "a",
+          "startMs": 2022,
+          "endMs": 2130
+        },
+        {
+          "text": "number.",
+          "startMs": 2130,
+          "endMs": 2418
+        }
+      ],
+      "durationMs": 2678
+    },
+    {
+      "type": "doc",
+      "bite": "videos/intel-ceo-trump-stake/media/bite-ten.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/oval-2.jpg",
+            "focus": "87% 50%",
+            "text": "Trump",
+            "sub": "Aug 22, 2025"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/oval-1.jpg",
+            "focus": "0% 50%",
+            "on": "should"
+          }
+        ]
+      },
+      "audio": "videos/intel-ceo-trump-stake/media/bite-ten.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 360
+        },
+        {
+          "text": "think",
+          "startMs": 360,
+          "endMs": 540
+        },
+        {
+          "text": "the",
+          "startMs": 540,
+          "endMs": 680
+        },
+        {
+          "text": "United",
+          "startMs": 680,
+          "endMs": 920
+        },
+        {
+          "text": "States",
+          "startMs": 920,
+          "endMs": 1300
+        },
+        {
+          "text": "should",
+          "startMs": 1300,
+          "endMs": 1560
+        },
+        {
+          "text": "be",
+          "startMs": 1560,
+          "endMs": 1720
+        },
+        {
+          "text": "given",
+          "startMs": 1720,
+          "endMs": 1900
+        },
+        {
+          "text": "10",
+          "startMs": 1900,
+          "endMs": 2180
+        },
+        {
+          "text": "%",
+          "startMs": 2180,
+          "endMs": 2480
+        },
+        {
+          "text": "of",
+          "startMs": 2480,
+          "endMs": 2660
+        },
+        {
+          "text": "Intel.",
+          "startMs": 2660,
+          "endMs": 2940
+        }
+      ],
+      "durationMs": 3400,
+      "narration": "I think the United States should be given 10 % of Intel."
+    },
+    {
+      "type": "doc",
+      "narration": "Eleven days later, it was a deal.",
+      "emphasis": [
+        "Eleven",
+        "deal"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/tan-wafer.jpg",
+            "focus": "71% 50%",
+            "move": "out"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/howard-lutnick-with-intel-ceo-lip-bu-tan.jpg",
+            "focus": "56% 50%",
+            "on": "it"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Eleven days later, it was a deal.",
+      "audio": "videos/intel-ceo-trump-stake/scene-05.mp3",
+      "words": [
+        {
+          "text": "Eleven",
+          "startMs": 51,
+          "endMs": 350
+        },
+        {
+          "text": "days",
+          "startMs": 350,
+          "endMs": 575
+        },
+        {
+          "text": "later,",
+          "startMs": 575,
+          "endMs": 837
+        },
+        {
+          "text": "it",
+          "startMs": 949,
+          "endMs": 1099
+        },
+        {
+          "text": "was",
+          "startMs": 1099,
+          "endMs": 1286
+        },
+        {
+          "text": "a",
+          "startMs": 1286,
+          "endMs": 1398
+        },
+        {
+          "text": "deal.",
+          "startMs": 1398,
+          "endMs": 1622
+        }
+      ],
+      "durationMs": 1882
+    },
+    {
+      "type": "doc",
+      "bite": "videos/intel-ceo-trump-stake/media/bite-job.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/oval-1.jpg",
+            "focus": "0% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/tan-fab.jpg",
+            "focus": "60% 50%",
+            "on": "keep"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/oval-4.jpg",
+            "focus": "84% 50%",
+            "move": "out",
+            "on": "ended"
+          },
+          {
+            "kind": "video",
+            "src": "videos/intel-ceo-trump-stake/media/fab-site.mp4",
+            "start": 3.8,
+            "focus": "50% 50%",
+            "text": "$10 BILLION",
+            "on": "$10"
+          }
+        ]
+      },
+      "audio": "videos/intel-ceo-trump-stake/media/bite-job.mp4",
+      "words": [
+        {
+          "text": "He",
+          "startMs": 0,
+          "endMs": 160
+        },
+        {
+          "text": "walked",
+          "startMs": 160,
+          "endMs": 380
+        },
+        {
+          "text": "in",
+          "startMs": 380,
+          "endMs": 860
+        },
+        {
+          "text": "wanting",
+          "startMs": 860,
+          "endMs": 2020
+        },
+        {
+          "text": "to",
+          "startMs": 2020,
+          "endMs": 2420
+        },
+        {
+          "text": "keep",
+          "startMs": 2420,
+          "endMs": 2780
+        },
+        {
+          "text": "his",
+          "startMs": 2780,
+          "endMs": 2980
+        },
+        {
+          "text": "job,",
+          "startMs": 2980,
+          "endMs": 3260
+        },
+        {
+          "text": "and",
+          "startMs": 3420,
+          "endMs": 3440
+        },
+        {
+          "text": "he",
+          "startMs": 3440,
+          "endMs": 3560
+        },
+        {
+          "text": "ended",
+          "startMs": 3560,
+          "endMs": 3740
+        },
+        {
+          "text": "up",
+          "startMs": 3740,
+          "endMs": 3920
+        },
+        {
+          "text": "giving",
+          "startMs": 3920,
+          "endMs": 4120
+        },
+        {
+          "text": "us",
+          "startMs": 4120,
+          "endMs": 4360
+        },
+        {
+          "text": "$10",
+          "startMs": 4360,
+          "endMs": 4560
+        },
+        {
+          "text": "billion",
+          "startMs": 4560,
+          "endMs": 4900
+        },
+        {
+          "text": "for",
+          "startMs": 4900,
+          "endMs": 5340
+        },
+        {
+          "text": "the",
+          "startMs": 5340,
+          "endMs": 5480
+        },
+        {
+          "text": "United",
+          "startMs": 5480,
+          "endMs": 5680
+        },
+        {
+          "text": "States.",
+          "startMs": 5680,
+          "endMs": 5960
+        }
+      ],
+      "durationMs": 6100,
+      "narration": "He walked in wanting to keep his job, and he ended up giving us $10 billion for the United States."
+    },
+    {
+      "type": "doc",
+      "narration": "That stake has more than doubled in value since.",
+      "emphasis": [
+        "doubled"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/intel-ceo-trump-stake/media/fab-tool.mp4",
+            "focus": "15% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/intel-ceo-trump-stake/media/intel-b.mp4",
+            "focus": "28% 50%",
+            "text": "2X",
+            "sub": "from $8.9 billion",
+            "on": "doubled"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|That stake has more than doubled in value since.",
+      "audio": "videos/intel-ceo-trump-stake/scene-07.mp3",
+      "words": [
+        {
+          "text": "That",
+          "startMs": 35,
+          "endMs": 261
+        },
+        {
+          "text": "stake",
+          "startMs": 261,
+          "endMs": 525
+        },
+        {
+          "text": "has",
+          "startMs": 525,
+          "endMs": 714
+        },
+        {
+          "text": "more",
+          "startMs": 714,
+          "endMs": 940
+        },
+        {
+          "text": "than",
+          "startMs": 940,
+          "endMs": 1166
+        },
+        {
+          "text": "doubled",
+          "startMs": 1166,
+          "endMs": 1506
+        },
+        {
+          "text": "in",
+          "startMs": 1506,
+          "endMs": 1657
+        },
+        {
+          "text": "value",
+          "startMs": 1657,
+          "endMs": 1921
+        },
+        {
+          "text": "since.",
+          "startMs": 1921,
+          "endMs": 2185
+        }
+      ],
+      "durationMs": 2445
+    },
+    {
+      "type": "doc",
+      "narration": "This week, Reuters says Chinese giants want two million Intel AI chips.",
+      "emphasis": [
+        "Chinese",
+        "two",
+        "million"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/intel-ceo-trump-stake/media/shanghai-night-july-2019-ogv.mp4",
+            "focus": "28% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/bytedance-1733-commercial-space-20240731.jpg",
+            "focus": "60% 50%",
+            "on": "Chinese"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/tencent-binhai-mansion-jpg.jpg",
+            "focus": "70% 20%",
+            "on": "giants"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/tan-wafer.jpg",
+            "focus": "71% 50%",
+            "text": "2 MILLION",
+            "sub": "Intel AI chips",
+            "on": "two"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This week, Reuters says Chinese giants want two million Intel AI chips.",
+      "audio": "videos/intel-ceo-trump-stake/scene-08.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 30,
+          "endMs": 315
+        },
+        {
+          "text": "week,",
+          "startMs": 315,
+          "endMs": 601
+        },
+        {
+          "text": "Reuters",
+          "startMs": 744,
+          "endMs": 1172
+        },
+        {
+          "text": "says",
+          "startMs": 1172,
+          "endMs": 1458
+        },
+        {
+          "text": "Chinese",
+          "startMs": 1458,
+          "endMs": 1886
+        },
+        {
+          "text": "giants",
+          "startMs": 1886,
+          "endMs": 2267
+        },
+        {
+          "text": "want",
+          "startMs": 2267,
+          "endMs": 2552
+        },
+        {
+          "text": "two",
+          "startMs": 2552,
+          "endMs": 2790
+        },
+        {
+          "text": "million",
+          "startMs": 2790,
+          "endMs": 3219
+        },
+        {
+          "text": "Intel",
+          "startMs": 3219,
+          "endMs": 3552
+        },
+        {
+          "text": "AI",
+          "startMs": 3552,
+          "endMs": 3742
+        },
+        {
+          "text": "chips.",
+          "startMs": 3742,
+          "endMs": 4076
+        }
+      ],
+      "durationMs": 4336
+    },
+    {
+      "type": "doc",
+      "narration": "But Trump says he'll sign a bill that could choke those sales.",
+      "emphasis": [
+        "sign",
+        "choke"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/intel-ceo-trump-stake/media/trump-aug7.mp4",
+            "start": 16,
+            "focus": "85% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/intel-ceo-trump-stake/media/lutnick-a.mp4",
+            "focus": "56% 50%",
+            "on": "bill"
+          },
+          {
+            "kind": "video",
+            "src": "videos/intel-ceo-trump-stake/media/lutnick-b.mp4",
+            "focus": "53% 50%",
+            "on": "choke"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But Trump says he'll sign a bill that could choke those sales.",
+      "audio": "videos/intel-ceo-trump-stake/scene-09.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 39,
+          "endMs": 212
+        },
+        {
+          "text": "Trump",
+          "startMs": 212,
+          "endMs": 455
+        },
+        {
+          "text": "says",
+          "startMs": 455,
+          "endMs": 663
+        },
+        {
+          "text": "he'll",
+          "startMs": 663,
+          "endMs": 905
+        },
+        {
+          "text": "sign",
+          "startMs": 905,
+          "endMs": 1113
+        },
+        {
+          "text": "a",
+          "startMs": 1113,
+          "endMs": 1217
+        },
+        {
+          "text": "bill",
+          "startMs": 1217,
+          "endMs": 1425
+        },
+        {
+          "text": "that",
+          "startMs": 1425,
+          "endMs": 1633
+        },
+        {
+          "text": "could",
+          "startMs": 1633,
+          "endMs": 1876
+        },
+        {
+          "text": "choke",
+          "startMs": 1876,
+          "endMs": 2119
+        },
+        {
+          "text": "those",
+          "startMs": 2119,
+          "endMs": 2361
+        },
+        {
+          "text": "sales.",
+          "startMs": 2361,
+          "endMs": 2604
+        }
+      ],
+      "durationMs": 2864
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you have quit the day",
+      "emphasis": [
+        "yes",
+        "no",
+        "quit"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/intel-headquarters-in-2023-jpg.jpg",
+            "focus": "87% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/oval-2.jpg",
+            "focus": "87% 50%",
+            "on": "would"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/intel-ceo-trump-stake/media/tan-computex.jpg",
+            "focus": "45% 50%",
+            "on": "quit"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you have quit the day",
+      "audio": "videos/intel-ceo-trump-stake/scene-10.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 24,
+          "endMs": 366
+        },
+        {
+          "text": "yes",
+          "startMs": 366,
+          "endMs": 555
+        },
+        {
+          "text": "or",
+          "startMs": 555,
+          "endMs": 707
+        },
+        {
+          "text": "no:",
+          "startMs": 707,
+          "endMs": 859
+        },
+        {
+          "text": "would",
+          "startMs": 972,
+          "endMs": 1238
+        },
+        {
+          "text": "you",
+          "startMs": 1238,
+          "endMs": 1428
+        },
+        {
+          "text": "have",
+          "startMs": 1428,
+          "endMs": 1655
+        },
+        {
+          "text": "quit",
+          "startMs": 1655,
+          "endMs": 1883
+        },
+        {
+          "text": "the",
+          "startMs": 1883,
+          "endMs": 2072
+        },
+        {
+          "text": "day",
+          "startMs": 2072,
+          "endMs": 2262
+        }
+      ],
+      "durationMs": 2302
+    }
+  ]
+}
