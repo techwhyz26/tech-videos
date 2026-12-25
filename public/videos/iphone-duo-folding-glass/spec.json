@@ -3,7 +3,7 @@
   "title": "How the iPhone Duo folds glass without snapping",
   "theme": "ocean",
   "caption": "Apple's first folding iPhone bends its screen in half every time you open it. The trick is a stack of layers, held by glue that lets them shift as it bends.\n\n#iphoneduo #apple #foldable #iphone #tech",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1316,5 +1316,10 @@
       ],
       "durationMs": 4745
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-29T20:00:00-05:00"
 }
