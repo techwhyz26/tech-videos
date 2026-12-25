@@ -1,0 +1,916 @@
+{
+  "slug": "microduck",
+  "title": "Nvidia's viral robot duck runs on a Chinese chip",
+  "theme": "crimson",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Hugging Face's new duck robot is selling fast. A Chinese chip powers it",
+    "link": "https://www.cnbc.com/2026/09/01/hugging-faces-new-duck-robot-is-selling-fast-a-chinese-chip-powers-it.html"
+  },
+  "caption": "Microduck, the robot duck Nvidia CEO Jensen Huang made famous, runs on a Chinese chip.\n\nThe $399 toy comes from Pollen Robotics, part of Hugging Face, which Nvidia agreed to buy for about $12.9 billion. Its brain is a Rockchip RK3566. This week Congress passed a bill limiting sales of Nvidia's most advanced AI chips to China.\n\nWould you care whose chip is inside your robot? Yes or no in the comments.\n\n#nvidia #microduck #jensenhuang #robot #technews #shorts\n\nFootage: Pollen Robotics, Hugging Face, NVIDIA, U.S. Senate Banking Committee, Architect of the Capitol.\n\nPhotos & footage: Dahlwoo (CC BY-SA 4.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "NVIDIA DUCK, CHINESE CHIP",
+    "highlight": [
+      "CHINESE"
+    ],
+    "src": "videos/microduck/media/duck-choir-still.jpg",
+    "focus": "51% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Nvidia's viral robot duck runs on a Chinese chip.",
+      "emphasis": [
+        "Nvidia's",
+        "Chinese"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-stand.mp4",
+            "start": 0.5,
+            "focus": "54% 50%",
+            "text": "NVIDIA DUCK, CHINESE CHIP"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-duo.mp4",
+            "start": 2.9,
+            "focus": "36% 50%",
+            "on": "duck"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/microduck/media/rockchip-rk3566-png.png",
+            "fit": "contain",
+            "on": "Chinese"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Nvidia's viral robot duck runs on a Chinese chip.",
+      "audio": "videos/microduck/scene-01.mp3",
+      "words": [
+        {
+          "text": "Nvidia's",
+          "startMs": 45,
+          "endMs": 567
+        },
+        {
+          "text": "viral",
+          "startMs": 567,
+          "endMs": 932
+        },
+        {
+          "text": "robot",
+          "startMs": 932,
+          "endMs": 1296
+        },
+        {
+          "text": "duck",
+          "startMs": 1296,
+          "endMs": 1609
+        },
+        {
+          "text": "runs",
+          "startMs": 1609,
+          "endMs": 1922
+        },
+        {
+          "text": "on",
+          "startMs": 1922,
+          "endMs": 2130
+        },
+        {
+          "text": "a",
+          "startMs": 2130,
+          "endMs": 2287
+        },
+        {
+          "text": "Chinese",
+          "startMs": 2287,
+          "endMs": 2756
+        },
+        {
+          "text": "chip.",
+          "startMs": 2756,
+          "endMs": 3069
+        }
+      ],
+      "durationMs": 3329
+    },
+    {
+      "type": "doc",
+      "narration": "Jensen Huang played with four Microducks on stage. Preorders passed twenty thousand the next day.",
+      "emphasis": [
+        "Microducks",
+        "twenty"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/jensen-close.mp4",
+            "focus": "58% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/microduck/media/stage-ducks.jpeg",
+            "focus": "44% 50%",
+            "on": "four"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-choir.mp4",
+            "focus": "55% 50%",
+            "on": "Preorders"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-pair.mp4",
+            "start": 1.5,
+            "focus": "83% 50%",
+            "on": "twenty",
+            "text": "20,000",
+            "sub": "preorders"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Jensen Huang played with four Microducks on stage. Preorders passed twenty thousand the next day.",
+      "audio": "videos/microduck/scene-02.mp3",
+      "words": [
+        {
+          "text": "Jensen",
+          "startMs": 44,
+          "endMs": 396
+        },
+        {
+          "text": "Huang",
+          "startMs": 396,
+          "endMs": 703
+        },
+        {
+          "text": "played",
+          "startMs": 703,
+          "endMs": 1055
+        },
+        {
+          "text": "with",
+          "startMs": 1055,
+          "endMs": 1318
+        },
+        {
+          "text": "four",
+          "startMs": 1318,
+          "endMs": 1582
+        },
+        {
+          "text": "Microducks",
+          "startMs": 1582,
+          "endMs": 2109
+        },
+        {
+          "text": "on",
+          "startMs": 2109,
+          "endMs": 2285
+        },
+        {
+          "text": "stage.",
+          "startMs": 2285,
+          "endMs": 2593
+        },
+        {
+          "text": "Preorders",
+          "startMs": 2812,
+          "endMs": 3296
+        },
+        {
+          "text": "passed",
+          "startMs": 3296,
+          "endMs": 3647
+        },
+        {
+          "text": "twenty",
+          "startMs": 3647,
+          "endMs": 3999
+        },
+        {
+          "text": "thousand",
+          "startMs": 3999,
+          "endMs": 4438
+        },
+        {
+          "text": "the",
+          "startMs": 4438,
+          "endMs": 4658
+        },
+        {
+          "text": "next",
+          "startMs": 4658,
+          "endMs": 4921
+        },
+        {
+          "text": "day.",
+          "startMs": 4921,
+          "endMs": 5141
+        }
+      ],
+      "durationMs": 5401
+    },
+    {
+      "type": "doc",
+      "narration": "They walk, skate, even get back up.",
+      "emphasis": [
+        "skate,"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-walk.mp4",
+            "start": 1.5,
+            "focus": "60% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-skate.mp4",
+            "start": 2.2,
+            "focus": "24% 50%",
+            "on": "skate"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-getup.mp4",
+            "focus": "50% 50%",
+            "on": "even"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|They walk, skate, even get back up.",
+      "audio": "videos/microduck/scene-03.mp3",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 56,
+          "endMs": 273
+        },
+        {
+          "text": "walk,",
+          "startMs": 273,
+          "endMs": 490
+        },
+        {
+          "text": "skate,",
+          "startMs": 598,
+          "endMs": 851
+        },
+        {
+          "text": "even",
+          "startMs": 959,
+          "endMs": 1176
+        },
+        {
+          "text": "get",
+          "startMs": 1176,
+          "endMs": 1357
+        },
+        {
+          "text": "back",
+          "startMs": 1357,
+          "endMs": 1573
+        },
+        {
+          "text": "up.",
+          "startMs": 1573,
+          "endMs": 1718
+        }
+      ],
+      "durationMs": 1978
+    },
+    {
+      "type": "doc",
+      "narration": "Nvidia agreed to buy the company behind them for thirteen billion dollars.",
+      "emphasis": [
+        "thirteen",
+        "billion"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/hq-sign.mp4",
+            "focus": "81% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/film-sticker.mp4",
+            "focus": "45% 50%",
+            "on": "company"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-choir.mp4",
+            "start": 3,
+            "focus": "36% 50%",
+            "on": "thirteen",
+            "text": "$13B",
+            "sub": "for Hugging Face"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Nvidia agreed to buy the company behind them for thirteen billion dollars.",
+      "audio": "videos/microduck/scene-04.mp3",
+      "words": [
+        {
+          "text": "Nvidia",
+          "startMs": 44,
+          "endMs": 426
+        },
+        {
+          "text": "agreed",
+          "startMs": 426,
+          "endMs": 809
+        },
+        {
+          "text": "to",
+          "startMs": 809,
+          "endMs": 1000
+        },
+        {
+          "text": "buy",
+          "startMs": 1000,
+          "endMs": 1239
+        },
+        {
+          "text": "the",
+          "startMs": 1239,
+          "endMs": 1478
+        },
+        {
+          "text": "company",
+          "startMs": 1478,
+          "endMs": 1908
+        },
+        {
+          "text": "behind",
+          "startMs": 1908,
+          "endMs": 2291
+        },
+        {
+          "text": "them",
+          "startMs": 2291,
+          "endMs": 2578
+        },
+        {
+          "text": "for",
+          "startMs": 2578,
+          "endMs": 2817
+        },
+        {
+          "text": "thirteen",
+          "startMs": 2817,
+          "endMs": 3295
+        },
+        {
+          "text": "billion",
+          "startMs": 3295,
+          "endMs": 3725
+        },
+        {
+          "text": "dollars.",
+          "startMs": 3725,
+          "endMs": 4155
+        }
+      ],
+      "durationMs": 4415
+    },
+    {
+      "type": "doc",
+      "narration": "So the brain inside must be Nvidia's, right?",
+      "emphasis": [
+        "Nvidia's,"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-solo.mp4",
+            "start": 2.4,
+            "focus": "51% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/nvidia-chip.mp4",
+            "focus": "50% 50%",
+            "on": "Nvidia's"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So the brain inside must be Nvidia's, right?",
+      "audio": "videos/microduck/scene-05.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 39,
+          "endMs": 189
+        },
+        {
+          "text": "the",
+          "startMs": 189,
+          "endMs": 378
+        },
+        {
+          "text": "brain",
+          "startMs": 378,
+          "endMs": 642
+        },
+        {
+          "text": "inside",
+          "startMs": 642,
+          "endMs": 943
+        },
+        {
+          "text": "must",
+          "startMs": 943,
+          "endMs": 1170
+        },
+        {
+          "text": "be",
+          "startMs": 1170,
+          "endMs": 1320
+        },
+        {
+          "text": "Nvidia's,",
+          "startMs": 1320,
+          "endMs": 1697
+        },
+        {
+          "text": "right?",
+          "startMs": 1810,
+          "endMs": 2074
+        }
+      ],
+      "durationMs": 2334
+    },
+    {
+      "type": "doc",
+      "narration": "Nope. It's a Rockchip, the kind found in TV boxes.",
+      "emphasis": [
+        "Rockchip,"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-duo.mp4",
+            "start": 3.6,
+            "focus": "36% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/microduck/media/rockchip-rk3566-png.png",
+            "fit": "contain",
+            "on": "Rockchip"
+          },
+          {
+            "kind": "headline",
+            "source": "CNBC",
+            "date": "Sep 1, 2026",
+            "text": "Hugging Face's new duck robot is selling fast. A Chinese chip powers it",
+            "highlight": "A Chinese chip powers it",
+            "on": "kind"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Nope. It's a Rockchip, the kind found in TV boxes.",
+      "audio": "videos/microduck/scene-06.mp3",
+      "words": [
+        {
+          "text": "Nope.",
+          "startMs": 36,
+          "endMs": 307
+        },
+        {
+          "text": "It's",
+          "startMs": 532,
+          "endMs": 802
+        },
+        {
+          "text": "a",
+          "startMs": 802,
+          "endMs": 938
+        },
+        {
+          "text": "Rockchip,",
+          "startMs": 938,
+          "endMs": 1388
+        },
+        {
+          "text": "the",
+          "startMs": 1523,
+          "endMs": 1749
+        },
+        {
+          "text": "kind",
+          "startMs": 1749,
+          "endMs": 2019
+        },
+        {
+          "text": "found",
+          "startMs": 2019,
+          "endMs": 2334
+        },
+        {
+          "text": "in",
+          "startMs": 2334,
+          "endMs": 2515
+        },
+        {
+          "text": "TV",
+          "startMs": 2515,
+          "endMs": 2695
+        },
+        {
+          "text": "boxes.",
+          "startMs": 2695,
+          "endMs": 3010
+        }
+      ],
+      "durationMs": 3270
+    },
+    {
+      "type": "doc",
+      "narration": "Weeks ago, Huang told senators under oath:",
+      "emphasis": [
+        "oath:"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/united-states-capitol-dome-restoration-w.mp4",
+            "start": 2.6,
+            "focus": "36% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/jensen-walk.mp4",
+            "focus": "45% 50%",
+            "on": "Huang"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/warren.mp4",
+            "start": 1,
+            "focus": "50% 50%",
+            "on": "senators"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Weeks ago, Huang told senators under oath:",
+      "audio": "videos/microduck/scene-07.mp3",
+      "words": [
+        {
+          "text": "Weeks",
+          "startMs": 51,
+          "endMs": 326
+        },
+        {
+          "text": "ago,",
+          "startMs": 326,
+          "endMs": 522
+        },
+        {
+          "text": "Huang",
+          "startMs": 640,
+          "endMs": 915
+        },
+        {
+          "text": "told",
+          "startMs": 915,
+          "endMs": 1150
+        },
+        {
+          "text": "senators",
+          "startMs": 1150,
+          "endMs": 1543
+        },
+        {
+          "text": "under",
+          "startMs": 1543,
+          "endMs": 1818
+        },
+        {
+          "text": "oath:",
+          "startMs": 1818,
+          "endMs": 2053
+        }
+      ],
+      "durationMs": 2313
+    },
+    {
+      "type": "doc",
+      "bite": "videos/microduck/media/bite-rely.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/bite-rely.mp4",
+            "focus": "37% 50%",
+            "who": "Jensen Huang",
+            "role": "Nvidia CEO, U.S. Senate"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-solo.mp4",
+            "start": 3.6,
+            "focus": "51% 50%",
+            "on": "Chinese"
+          }
+        ]
+      },
+      "audio": "videos/microduck/media/bite-rely.mp4",
+      "words": [
+        {
+          "text": "American",
+          "startMs": 0,
+          "endMs": 680
+        },
+        {
+          "text": "military",
+          "startMs": 680,
+          "endMs": 1180
+        },
+        {
+          "text": "would",
+          "startMs": 1180,
+          "endMs": 1520
+        },
+        {
+          "text": "not",
+          "startMs": 1520,
+          "endMs": 1760
+        },
+        {
+          "text": "rely",
+          "startMs": 1760,
+          "endMs": 2240
+        },
+        {
+          "text": "on",
+          "startMs": 2240,
+          "endMs": 2720
+        },
+        {
+          "text": "Chinese",
+          "startMs": 2720,
+          "endMs": 3220
+        },
+        {
+          "text": "technology.",
+          "startMs": 3220,
+          "endMs": 3980
+        }
+      ],
+      "durationMs": 4500,
+      "narration": "American military would not rely on Chinese technology."
+    },
+    {
+      "type": "doc",
+      "narration": "He meant armies, not toys. But this week, Congress voted to keep Nvidia's best chips from China.",
+      "emphasis": [
+        "toys.",
+        "Congress"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/jensen-close.mp4",
+            "start": 2,
+            "focus": "58% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-pick.mp4",
+            "start": 5,
+            "focus": "56% 50%",
+            "on": "toys"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/united-states-capitol-dome-restoration-w.mp4",
+            "start": 2.6,
+            "focus": "36% 50%",
+            "on": "Congress",
+            "text": "331 TO 0",
+            "sub": "House vote"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/nvidia-chip.mp4",
+            "start": 1.5,
+            "focus": "50% 50%",
+            "on": "best"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|He meant armies, not toys. But this week, Congress voted to keep Nvidia's best chips from China.",
+      "audio": "videos/microduck/scene-09.mp3",
+      "words": [
+        {
+          "text": "He",
+          "startMs": 88,
+          "endMs": 271
+        },
+        {
+          "text": "meant",
+          "startMs": 271,
+          "endMs": 592
+        },
+        {
+          "text": "armies,",
+          "startMs": 592,
+          "endMs": 958
+        },
+        {
+          "text": "not",
+          "startMs": 1095,
+          "endMs": 1324
+        },
+        {
+          "text": "toys.",
+          "startMs": 1324,
+          "endMs": 1599
+        },
+        {
+          "text": "But",
+          "startMs": 1828,
+          "endMs": 2057
+        },
+        {
+          "text": "this",
+          "startMs": 2057,
+          "endMs": 2331
+        },
+        {
+          "text": "week,",
+          "startMs": 2331,
+          "endMs": 2606
+        },
+        {
+          "text": "Congress",
+          "startMs": 2743,
+          "endMs": 3201
+        },
+        {
+          "text": "voted",
+          "startMs": 3201,
+          "endMs": 3522
+        },
+        {
+          "text": "to",
+          "startMs": 3522,
+          "endMs": 3705
+        },
+        {
+          "text": "keep",
+          "startMs": 3705,
+          "endMs": 3979
+        },
+        {
+          "text": "Nvidia's",
+          "startMs": 3979,
+          "endMs": 4437
+        },
+        {
+          "text": "best",
+          "startMs": 4437,
+          "endMs": 4712
+        },
+        {
+          "text": "chips",
+          "startMs": 4712,
+          "endMs": 5032
+        },
+        {
+          "text": "from",
+          "startMs": 5032,
+          "endMs": 5307
+        },
+        {
+          "text": "China.",
+          "startMs": 5307,
+          "endMs": 5627
+        }
+      ],
+      "durationMs": 5887
+    },
+    {
+      "type": "doc",
+      "narration": "Send this to the friend who wanted one for Christmas, because",
+      "emphasis": [
+        "Send",
+        "Christmas,"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/film-skatepark.mp4",
+            "start": 2,
+            "focus": "17% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-skate.mp4",
+            "start": 2,
+            "focus": "24% 50%",
+            "on": "friend"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-hand.mp4",
+            "start": 2.3,
+            "focus": "45% 50%",
+            "on": "one"
+          },
+          {
+            "kind": "video",
+            "src": "videos/microduck/media/duck-stand.mp4",
+            "start": 0,
+            "focus": "54% 50%",
+            "on": "because"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to the friend who wanted one for Christmas, because",
+      "audio": "videos/microduck/scene-10.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 48,
+          "endMs": 305
+        },
+        {
+          "text": "this",
+          "startMs": 305,
+          "endMs": 563
+        },
+        {
+          "text": "to",
+          "startMs": 563,
+          "endMs": 735
+        },
+        {
+          "text": "the",
+          "startMs": 735,
+          "endMs": 950
+        },
+        {
+          "text": "friend",
+          "startMs": 950,
+          "endMs": 1293
+        },
+        {
+          "text": "who",
+          "startMs": 1293,
+          "endMs": 1508
+        },
+        {
+          "text": "wanted",
+          "startMs": 1508,
+          "endMs": 1852
+        },
+        {
+          "text": "one",
+          "startMs": 1852,
+          "endMs": 2067
+        },
+        {
+          "text": "for",
+          "startMs": 2067,
+          "endMs": 2281
+        },
+        {
+          "text": "Christmas,",
+          "startMs": 2281,
+          "endMs": 2754
+        },
+        {
+          "text": "because",
+          "startMs": 2883,
+          "endMs": 3269
+        }
+      ],
+      "durationMs": 3309
+    }
+  ]
+}
