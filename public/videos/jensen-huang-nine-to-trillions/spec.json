@@ -3,7 +3,7 @@
   "title": "Jensen Huang: toilet cleaner at 9, Nvidia's $1 CEO now",
   "theme": "matrix",
   "caption": "Jensen Huang and Nvidia: from cleaning toilets at nine to a five trillion dollar company, a resignation, and a thirty-one percent comeback.\n\nHe quit as CEO on November 11, Nvidia lost $1.16 trillion in value, and twelve days later the board took him back. His base salary is now $1.\n\nShould the board have taken him back? Comment yes or no.\n\n#nvidia #jensenhuang #nvda #stocks #technews",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1023,5 +1023,10 @@
       ],
       "durationMs": 3670
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-29T09:00:00-05:00"
 }
