@@ -3,7 +3,7 @@
   "title": "Hackers got into 1Password. Your passwords weren't there",
   "theme": "gold",
   "caption": "Hackers broke into 1Password's systems and took names and emails, but not a single vault. The key that opens your vault is built on your own device, and 1Password never gets a copy.\n\n#tech #cybersecurity #1password #passwords #technews",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1236,5 +1236,10 @@
       ],
       "durationMs": 4076
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-29T23:00:00-05:00"
 }
