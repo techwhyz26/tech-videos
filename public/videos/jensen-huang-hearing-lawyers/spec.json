@@ -3,7 +3,7 @@
   "title": "Jensen Huang's 8 advisers: 4 were federal prosecutors",
   "theme": "crimson",
   "caption": "Jensen Huang's Senate hearing: who were the eight people sitting behind the Nvidia CEO?\n\nThree are Nvidia staff who came from the White House, Commerce and Treasury. Five are outside lawyers, and four of them are former federal prosecutors, while senators asked whether Nvidia's AI chips slipped into China.\n\nSmart preparation or a sign of real trouble? Tell us in the comments.\n\n#nvidia #jensenhuang #senate #aichips #technews",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1028,5 +1028,10 @@
       ],
       "durationMs": 3966
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-28T12:00:00-05:00"
 }
