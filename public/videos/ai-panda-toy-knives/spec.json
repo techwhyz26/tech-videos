@@ -3,7 +3,7 @@
   "title": "This AI panda toy told testers where to find knives",
   "theme": "violet",
   "kind": "news",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -748,5 +748,10 @@
       ],
       "durationMs": 2646
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/uyoBVO8us78"
+  },
+  "scheduled_for": "2026-12-25T09:00:00-05:00"
 }
