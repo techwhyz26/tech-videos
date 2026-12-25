@@ -3,7 +3,7 @@
   "title": "The first new browser engine in years just launched",
   "theme": "crimson",
   "caption": "Ladybird just entered alpha with a browser engine written from scratch. Most browsers you know run on one of three engines: Blink, WebKit or Gecko.\n\n#ladybird #browser #webdev #tech #opensource",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1305,5 +1305,10 @@
       ],
       "durationMs": 4218
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-30T09:00:00-05:00"
 }
