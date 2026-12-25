@@ -3,7 +3,7 @@
   "title": "Amazon's new drones never land. A robot rides a rope down",
   "theme": "ocean",
   "kind": "explainer",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -740,5 +740,10 @@
       ],
       "durationMs": 2742
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/1tANEAjqi7Q"
+  },
+  "scheduled_for": "2026-12-26T12:00:00-05:00"
 }
