@@ -3,7 +3,7 @@
   "title": "Elon Musk is giving American kids $18B in SpaceX stock",
   "theme": "gold",
   "style": "doc",
-  "status": "rendered",
+  "status": "published",
   "kind": "story",
   "brand": {
     "name": "TechWhyz"
@@ -1261,5 +1261,10 @@
       ],
       "durationMs": 3761
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/k7hfBbrRMxQ"
+  },
+  "scheduled_for": "2026-12-26T23:00:00-05:00"
 }
