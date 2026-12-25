@@ -3,7 +3,7 @@
   "title": "Chrome will stop trusting a quarter of new padlocks",
   "theme": "ocean",
   "caption": "From March 15, 2027, Chrome will stop trusting certificate chains with a P-256 key in them, days after the NSA urged a faster move to post-quantum encryption. Here's how the padlock chain works and what changes.\n\n#tech #chrome #cybersecurity #encryption #https",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1275,5 +1275,10 @@
       ],
       "durationMs": 2859
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-29T12:00:00-05:00"
 }
