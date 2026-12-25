@@ -1,0 +1,763 @@
+{
+  "slug": "gta6-pregnancy-test-screen",
+  "title": "GTA 6 got played on a pregnancy test screen",
+  "theme": "violet",
+  "kind": "explainer",
+  "status": "rendered",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "GTA 6 is running on a pregnancy test. Sort of.\n\nCreator MORPH fitted a 160 x 80 colour screen and an ESP32-S3 Wi-Fi chip inside a Clearblue digital pregnancy test. An Xbox Series X runs GTA 6, a computer running MicroStream shrinks every frame and sends it over Wi-Fi, and after two days of work it went from half a frame per second to over 12 FPS.\n\nWould you play GTA 6 on a screen this small?\n\n#gta6 #clearblue #xbox #gaming #technews #shorts",
+  "source": {
+    "title": "Someone just turned a Clearblue pregnancy test into a tiny GTA 6 screen (MakeUseOf)",
+    "link": "https://www.makeuseof.com/someone-just-got-gta-6-playable-on-a-pregnancy-test/"
+  },
+  "thumbnail": {
+    "text": "GTA 6 ON A PREGNANCY TEST",
+    "highlight": [
+      "PREGNANCY"
+    ],
+    "art": "slow",
+    "at": 0.3
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "GTA Six is running on a pregnancy test.",
+      "emphasis": [
+        "pregnancy",
+        "test"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|GTA Six is running on a pregnancy test.",
+      "audio": "videos/gta6-pregnancy-test-screen/scene-01.mp3",
+      "words": [
+        {
+          "text": "GTA",
+          "startMs": 39,
+          "endMs": 307
+        },
+        {
+          "text": "Six",
+          "startMs": 307,
+          "endMs": 576
+        },
+        {
+          "text": "is",
+          "startMs": 576,
+          "endMs": 791
+        },
+        {
+          "text": "running",
+          "startMs": 791,
+          "endMs": 1274
+        },
+        {
+          "text": "on",
+          "startMs": 1274,
+          "endMs": 1489
+        },
+        {
+          "text": "a",
+          "startMs": 1489,
+          "endMs": 1650
+        },
+        {
+          "text": "pregnancy",
+          "startMs": 1650,
+          "endMs": 2241
+        },
+        {
+          "text": "test.",
+          "startMs": 2241,
+          "endMs": 2563
+        }
+      ],
+      "durationMs": 2823
+    },
+    {
+      "type": "art",
+      "narration": "So how does a test stick play GTA?",
+      "emphasis": [
+        "GTA"
+      ],
+      "props": {
+        "art": "question"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So how does a test stick play GTA?",
+      "audio": "videos/gta6-pregnancy-test-screen/scene-02.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 52,
+          "endMs": 201
+        },
+        {
+          "text": "how",
+          "startMs": 201,
+          "endMs": 387
+        },
+        {
+          "text": "does",
+          "startMs": 387,
+          "endMs": 611
+        },
+        {
+          "text": "a",
+          "startMs": 611,
+          "endMs": 723
+        },
+        {
+          "text": "test",
+          "startMs": 723,
+          "endMs": 947
+        },
+        {
+          "text": "stick",
+          "startMs": 947,
+          "endMs": 1208
+        },
+        {
+          "text": "play",
+          "startMs": 1208,
+          "endMs": 1431
+        },
+        {
+          "text": "GTA?",
+          "startMs": 1431,
+          "endMs": 1618
+        }
+      ],
+      "durationMs": 1878
+    },
+    {
+      "type": "art",
+      "narration": "It doesn't. An Xbox plays; the test just watches.",
+      "emphasis": [
+        "Xbox"
+      ],
+      "props": {
+        "art": "answer"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It doesn't. An Xbox plays; the test just watches.",
+      "audio": "videos/gta6-pregnancy-test-screen/scene-03.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 35,
+          "endMs": 205
+        },
+        {
+          "text": "doesn't.",
+          "startMs": 205,
+          "endMs": 589
+        },
+        {
+          "text": "An",
+          "startMs": 802,
+          "endMs": 972
+        },
+        {
+          "text": "Xbox",
+          "startMs": 972,
+          "endMs": 1228
+        },
+        {
+          "text": "plays;",
+          "startMs": 1228,
+          "endMs": 1526
+        },
+        {
+          "text": "the",
+          "startMs": 1654,
+          "endMs": 1867
+        },
+        {
+          "text": "test",
+          "startMs": 1867,
+          "endMs": 2123
+        },
+        {
+          "text": "just",
+          "startMs": 2123,
+          "endMs": 2379
+        },
+        {
+          "text": "watches.",
+          "startMs": 2379,
+          "endMs": 2762
+        }
+      ],
+      "durationMs": 3022
+    },
+    {
+      "type": "art",
+      "narration": "A creator called Morph hid a color screen inside a Clearblue test.",
+      "emphasis": [
+        "screen"
+      ],
+      "props": {
+        "art": "inside"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|A creator called Morph hid a color screen inside a Clearblue test.",
+      "audio": "videos/gta6-pregnancy-test-screen/scene-04.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 42,
+          "endMs": 171
+        },
+        {
+          "text": "creator",
+          "startMs": 171,
+          "endMs": 561
+        },
+        {
+          "text": "called",
+          "startMs": 561,
+          "endMs": 907
+        },
+        {
+          "text": "Morph",
+          "startMs": 907,
+          "endMs": 1209
+        },
+        {
+          "text": "hid",
+          "startMs": 1209,
+          "endMs": 1425
+        },
+        {
+          "text": "a",
+          "startMs": 1425,
+          "endMs": 1555
+        },
+        {
+          "text": "color",
+          "startMs": 1555,
+          "endMs": 1858
+        },
+        {
+          "text": "screen",
+          "startMs": 1858,
+          "endMs": 2204
+        },
+        {
+          "text": "inside",
+          "startMs": 2204,
+          "endMs": 2550
+        },
+        {
+          "text": "a",
+          "startMs": 2550,
+          "endMs": 2680
+        },
+        {
+          "text": "Clearblue",
+          "startMs": 2680,
+          "endMs": 3155
+        },
+        {
+          "text": "test.",
+          "startMs": 3155,
+          "endMs": 3415
+        }
+      ],
+      "durationMs": 3675
+    },
+    {
+      "type": "art",
+      "narration": "One hundred sixty by eighty pixels. A four K TV has over six hundred times more.",
+      "emphasis": [
+        "six",
+        "hundred"
+      ],
+      "props": {
+        "art": "pixels"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|One hundred sixty by eighty pixels. A four K TV has over six hundred times more.",
+      "audio": "videos/gta6-pregnancy-test-screen/scene-05.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 37,
+          "endMs": 291
+        },
+        {
+          "text": "hundred",
+          "startMs": 291,
+          "endMs": 747
+        },
+        {
+          "text": "sixty",
+          "startMs": 747,
+          "endMs": 1102
+        },
+        {
+          "text": "by",
+          "startMs": 1102,
+          "endMs": 1305
+        },
+        {
+          "text": "eighty",
+          "startMs": 1305,
+          "endMs": 1711
+        },
+        {
+          "text": "pixels.",
+          "startMs": 1711,
+          "endMs": 2116
+        },
+        {
+          "text": "A",
+          "startMs": 2370,
+          "endMs": 2522
+        },
+        {
+          "text": "four",
+          "startMs": 2522,
+          "endMs": 2826
+        },
+        {
+          "text": "K",
+          "startMs": 2826,
+          "endMs": 2979
+        },
+        {
+          "text": "TV",
+          "startMs": 2979,
+          "endMs": 3181
+        },
+        {
+          "text": "has",
+          "startMs": 3181,
+          "endMs": 3435
+        },
+        {
+          "text": "over",
+          "startMs": 3435,
+          "endMs": 3739
+        },
+        {
+          "text": "six",
+          "startMs": 3739,
+          "endMs": 3993
+        },
+        {
+          "text": "hundred",
+          "startMs": 3993,
+          "endMs": 4449
+        },
+        {
+          "text": "times",
+          "startMs": 4449,
+          "endMs": 4804
+        },
+        {
+          "text": "more.",
+          "startMs": 4804,
+          "endMs": 5109
+        }
+      ],
+      "durationMs": 5369
+    },
+    {
+      "type": "art",
+      "narration": "Beside it, a tiny Wi-Fi chip.",
+      "emphasis": [
+        "Wi-Fi"
+      ],
+      "props": {
+        "art": "chip"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Beside it, a tiny Wi-Fi chip.",
+      "audio": "videos/gta6-pregnancy-test-screen/scene-06.mp3",
+      "words": [
+        {
+          "text": "Beside",
+          "startMs": 58,
+          "endMs": 414
+        },
+        {
+          "text": "it,",
+          "startMs": 414,
+          "endMs": 592
+        },
+        {
+          "text": "a",
+          "startMs": 726,
+          "endMs": 859
+        },
+        {
+          "text": "tiny",
+          "startMs": 859,
+          "endMs": 1126
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 1126,
+          "endMs": 1438
+        },
+        {
+          "text": "chip.",
+          "startMs": 1438,
+          "endMs": 1705
+        }
+      ],
+      "durationMs": 1965
+    },
+    {
+      "type": "art",
+      "narration": "A computer grabs the Xbox picture and shrinks each frame.",
+      "emphasis": [
+        "shrinks"
+      ],
+      "props": {
+        "art": "computer"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|A computer grabs the Xbox picture and shrinks each frame.",
+      "audio": "videos/gta6-pregnancy-test-screen/scene-07.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 40,
+          "endMs": 170
+        },
+        {
+          "text": "computer",
+          "startMs": 170,
+          "endMs": 603
+        },
+        {
+          "text": "grabs",
+          "startMs": 603,
+          "endMs": 906
+        },
+        {
+          "text": "the",
+          "startMs": 906,
+          "endMs": 1123
+        },
+        {
+          "text": "Xbox",
+          "startMs": 1123,
+          "endMs": 1383
+        },
+        {
+          "text": "picture",
+          "startMs": 1383,
+          "endMs": 1772
+        },
+        {
+          "text": "and",
+          "startMs": 1772,
+          "endMs": 1989
+        },
+        {
+          "text": "shrinks",
+          "startMs": 1989,
+          "endMs": 2379
+        },
+        {
+          "text": "each",
+          "startMs": 2379,
+          "endMs": 2639
+        },
+        {
+          "text": "frame.",
+          "startMs": 2639,
+          "endMs": 2942
+        }
+      ],
+      "durationMs": 3202
+    },
+    {
+      "type": "art",
+      "narration": "Then fires them over Wi-Fi into the test.",
+      "emphasis": [
+        "Wi-Fi"
+      ],
+      "props": {
+        "art": "wifi"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then fires them over Wi-Fi into the test.",
+      "audio": "videos/gta6-pregnancy-test-screen/scene-08.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 35,
+          "endMs": 296
+        },
+        {
+          "text": "fires",
+          "startMs": 296,
+          "endMs": 601
+        },
+        {
+          "text": "them",
+          "startMs": 601,
+          "endMs": 862
+        },
+        {
+          "text": "over",
+          "startMs": 862,
+          "endMs": 1123
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 1123,
+          "endMs": 1427
+        },
+        {
+          "text": "into",
+          "startMs": 1427,
+          "endMs": 1688
+        },
+        {
+          "text": "the",
+          "startMs": 1688,
+          "endMs": 1906
+        },
+        {
+          "text": "test.",
+          "startMs": 1906,
+          "endMs": 2167
+        }
+      ],
+      "durationMs": 2427
+    },
+    {
+      "type": "art",
+      "narration": "The first try? Half a frame per second.",
+      "emphasis": [
+        "Half"
+      ],
+      "props": {
+        "art": "slow"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The first try? Half a frame per second.",
+      "audio": "videos/gta6-pregnancy-test-screen/scene-09.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 69,
+          "endMs": 258
+        },
+        {
+          "text": "first",
+          "startMs": 258,
+          "endMs": 523
+        },
+        {
+          "text": "try?",
+          "startMs": 523,
+          "endMs": 713
+        },
+        {
+          "text": "Half",
+          "startMs": 902,
+          "endMs": 1129
+        },
+        {
+          "text": "a",
+          "startMs": 1129,
+          "endMs": 1243
+        },
+        {
+          "text": "frame",
+          "startMs": 1243,
+          "endMs": 1508
+        },
+        {
+          "text": "per",
+          "startMs": 1508,
+          "endMs": 1698
+        },
+        {
+          "text": "second.",
+          "startMs": 1698,
+          "endMs": 2001
+        }
+      ],
+      "durationMs": 2261
+    },
+    {
+      "type": "art",
+      "narration": "Two days later: over twelve, stutters and all.",
+      "emphasis": [
+        "twelve"
+      ],
+      "props": {
+        "art": "fast"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Two days later: over twelve, stutters and all.",
+      "audio": "videos/gta6-pregnancy-test-screen/scene-10.mp3",
+      "words": [
+        {
+          "text": "Two",
+          "startMs": 34,
+          "endMs": 232
+        },
+        {
+          "text": "days",
+          "startMs": 232,
+          "endMs": 470
+        },
+        {
+          "text": "later:",
+          "startMs": 470,
+          "endMs": 748
+        },
+        {
+          "text": "over",
+          "startMs": 866,
+          "endMs": 1104
+        },
+        {
+          "text": "twelve,",
+          "startMs": 1104,
+          "endMs": 1421
+        },
+        {
+          "text": "stutters",
+          "startMs": 1540,
+          "endMs": 1936
+        },
+        {
+          "text": "and",
+          "startMs": 1936,
+          "endMs": 2135
+        },
+        {
+          "text": "all.",
+          "startMs": 2135,
+          "endMs": 2333
+        }
+      ],
+      "durationMs": 2593
+    },
+    {
+      "type": "art",
+      "narration": "So the test is just a tiny Wi-Fi TV.",
+      "emphasis": [
+        "TV"
+      ],
+      "props": {
+        "art": "tinytv"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So the test is just a tiny Wi-Fi TV.",
+      "audio": "videos/gta6-pregnancy-test-screen/scene-11.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 41,
+          "endMs": 242
+        },
+        {
+          "text": "the",
+          "startMs": 242,
+          "endMs": 494
+        },
+        {
+          "text": "test",
+          "startMs": 494,
+          "endMs": 796
+        },
+        {
+          "text": "is",
+          "startMs": 796,
+          "endMs": 998
+        },
+        {
+          "text": "just",
+          "startMs": 998,
+          "endMs": 1300
+        },
+        {
+          "text": "a",
+          "startMs": 1300,
+          "endMs": 1451
+        },
+        {
+          "text": "tiny",
+          "startMs": 1451,
+          "endMs": 1754
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 1754,
+          "endMs": 2106
+        },
+        {
+          "text": "TV.",
+          "startMs": 2106,
+          "endMs": 2308
+        }
+      ],
+      "durationMs": 2568
+    },
+    {
+      "type": "art",
+      "narration": "Send this to the friend who'll still swear that",
+      "emphasis": [
+        "Send"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to the friend who'll still swear that",
+      "audio": "videos/gta6-pregnancy-test-screen/scene-12.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 48,
+          "endMs": 270
+        },
+        {
+          "text": "this",
+          "startMs": 270,
+          "endMs": 493
+        },
+        {
+          "text": "to",
+          "startMs": 493,
+          "endMs": 641
+        },
+        {
+          "text": "the",
+          "startMs": 641,
+          "endMs": 826
+        },
+        {
+          "text": "friend",
+          "startMs": 826,
+          "endMs": 1123
+        },
+        {
+          "text": "who'll",
+          "startMs": 1123,
+          "endMs": 1420
+        },
+        {
+          "text": "still",
+          "startMs": 1420,
+          "endMs": 1679
+        },
+        {
+          "text": "swear",
+          "startMs": 1679,
+          "endMs": 1939
+        },
+        {
+          "text": "that",
+          "startMs": 1939,
+          "endMs": 2162
+        }
+      ],
+      "durationMs": 2202
+    }
+  ]
+}
