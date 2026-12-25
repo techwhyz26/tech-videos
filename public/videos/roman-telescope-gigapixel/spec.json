@@ -3,7 +3,7 @@
   "title": "NASA's new telescope has Hubble's mirror and a giant camera",
   "theme": "violet",
   "caption": "NASA's Roman Space Telescope just sent back a 10-gigapixel picture of the center of our galaxy. Its mirror is the same size as Hubble's. The secret is the 300-megapixel camera behind it.\n\n#space #nasa #telescope #astronomy #tech",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1261,5 +1261,10 @@
       ],
       "durationMs": 4350
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-28T20:00:00-05:00"
 }
