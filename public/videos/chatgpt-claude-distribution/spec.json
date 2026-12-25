@@ -3,7 +3,7 @@
   "title": "ChatGPT vs Claude: pros pick Claude, phones pick ChatGPT",
   "theme": "violet",
   "caption": "ChatGPT was America's most downloaded iPhone app of 2026. Gemini was second. Claude was 13th.\n\nYet businesses send Anthropic an estimated 40% of their AI model spending, per Menlo Ventures, and Gemini climbed by being built into Android. Being first and being the default can beat being the favourite of the pros.\n\nDoes the best product usually win? Comment yes or no.\n\n#chatgpt #claude #gemini #anthropic #openai",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -993,5 +993,10 @@
       ],
       "durationMs": 3560
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-27T20:00:00-05:00"
 }
