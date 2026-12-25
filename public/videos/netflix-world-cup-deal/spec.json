@@ -3,7 +3,7 @@
   "title": "Netflix bought the World Cup. Its Tyson stream froze",
   "theme": "crimson",
   "style": "doc",
-  "status": "rendered",
+  "status": "published",
   "kind": "story",
   "brand": {
     "name": "TechWhyz"
@@ -1263,5 +1263,10 @@
       ],
       "durationMs": 2555
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-28T09:00:00-05:00"
 }
