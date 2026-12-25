@@ -3,7 +3,7 @@
   "title": "OpenAI's new AI guessed phone PINs it never saw",
   "theme": "crimson",
   "kind": "news",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -741,5 +741,10 @@
       ],
       "durationMs": 2663
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/xnRBQMxLq24"
+  },
+  "scheduled_for": "2026-12-25T23:00:00-05:00"
 }
