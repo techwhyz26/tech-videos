@@ -3,7 +3,7 @@
   "title": "SpaceX Starship catch: the idea engineers called crazy",
   "theme": "ocean",
   "style": "doc",
-  "status": "rendered",
+  "status": "published",
   "kind": "story",
   "brand": {
     "name": "TechWhyz"
@@ -876,5 +876,10 @@
       ],
       "durationMs": 2960
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/G5wI8yQ4O6E"
+  },
+  "scheduled_for": "2026-12-25T12:00:00-05:00"
 }
