@@ -1,0 +1,941 @@
+{
+  "slug": "anthropic-ai-escape-test",
+  "title": "Anthropic faced 861 staged AI attacks. Staff flagged zero",
+  "theme": "matrix",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Anthropic staff flagged none of 861 staged rogue AI attacks, METR finds",
+    "link": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks"
+  },
+  "caption": "Anthropic, the company behind Claude, faced 861 staged rogue AI attacks. Its staff flagged zero.\n\nThe safety lab METR spent two months inside Anthropic and ran fake attacks where an AI agent tries to launch another agent nobody is monitoring. Automatic filters blocked 15%, only 17 attacks ever reached human reviewers, and none were flagged. METR knew the weak spots in advance and no real AI escaped. Co-founder Sam McCandlish says their oversight \"isn't yet where it would need to be for a model that really tried hard at this.\"\n\nWould you still trust Claude? Yes or no in the comments.\n\n#anthropic #claude #darioamodei #ai #technews #shorts\n\nThe Dario Amodei clip is from his July 2023 Senate testimony. Data center shots are NVIDIA B-roll, not Anthropic's own servers.\nFootage: US Senate, Anthropic, NVIDIA, WebTV Brasil.",
+  "thumbnail": {
+    "text": "0 OF 861 AI ATTACKS FLAGGED",
+    "highlight": [
+      "0"
+    ],
+    "src": "videos/anthropic-ai-escape-test/media/dc-gold-still.jpg",
+    "focus": "50% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Anthropic's staff flagged zero of eight hundred sixty-one fake AI attacks.",
+      "emphasis": [
+        "Anthropic's",
+        "zero"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/dc-gold.mp4",
+            "start": 1.2,
+            "focus": "50% 50%",
+            "text": "0 OF 861",
+            "sub": "fake AI attacks Anthropic flagged"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/anthropic-ai-escape-test/media/nasdaq-b-still.jpg",
+            "focus": "47% 50%",
+            "move": "in",
+            "on": "eight"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/dc-cables.mp4",
+            "start": 1.7,
+            "focus": "8% 50%",
+            "on": "fake"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Anthropic's staff flagged zero of eight hundred sixty-one fake AI attacks.",
+      "audio": "videos/anthropic-ai-escape-test/scene-01.mp3",
+      "words": [
+        {
+          "text": "Anthropic's",
+          "startMs": 27,
+          "endMs": 695
+        },
+        {
+          "text": "staff",
+          "startMs": 695,
+          "endMs": 1054
+        },
+        {
+          "text": "flagged",
+          "startMs": 1054,
+          "endMs": 1516
+        },
+        {
+          "text": "zero",
+          "startMs": 1516,
+          "endMs": 1824
+        },
+        {
+          "text": "of",
+          "startMs": 1824,
+          "endMs": 2030
+        },
+        {
+          "text": "eight",
+          "startMs": 2030,
+          "endMs": 2389
+        },
+        {
+          "text": "hundred",
+          "startMs": 2389,
+          "endMs": 2851
+        },
+        {
+          "text": "sixty-one",
+          "startMs": 2851,
+          "endMs": 3416
+        },
+        {
+          "text": "fake",
+          "startMs": 3416,
+          "endMs": 3724
+        },
+        {
+          "text": "AI",
+          "startMs": 3724,
+          "endMs": 3929
+        },
+        {
+          "text": "attacks.",
+          "startMs": 3929,
+          "endMs": 4392
+        }
+      ],
+      "durationMs": 4652
+    },
+    {
+      "type": "doc",
+      "narration": "Anthropic makes Claude. So who attacked it?",
+      "emphasis": [
+        "Claude.",
+        "attacked"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/cl-logo.mp4",
+            "start": 1.6,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/anthropic-ai-escape-test/media/claude-dark-still.jpg",
+            "focus": "43% 50%",
+            "move": "in",
+            "on": "So"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Anthropic makes Claude. So who attacked it?",
+      "audio": "videos/anthropic-ai-escape-test/scene-02.mp3",
+      "words": [
+        {
+          "text": "Anthropic",
+          "startMs": 32,
+          "endMs": 435
+        },
+        {
+          "text": "makes",
+          "startMs": 435,
+          "endMs": 692
+        },
+        {
+          "text": "Claude.",
+          "startMs": 692,
+          "endMs": 985
+        },
+        {
+          "text": "So",
+          "startMs": 1168,
+          "endMs": 1314
+        },
+        {
+          "text": "who",
+          "startMs": 1314,
+          "endMs": 1497
+        },
+        {
+          "text": "attacked",
+          "startMs": 1497,
+          "endMs": 1864
+        },
+        {
+          "text": "it?",
+          "startMs": 1864,
+          "endMs": 2010
+        }
+      ],
+      "durationMs": 2270
+    },
+    {
+      "type": "doc",
+      "narration": "An outside safety lab, let inside for two months.",
+      "emphasis": [
+        "safety",
+        "lab,",
+        "inside"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "The Next Web",
+            "date": "Dec 23, 2026",
+            "text": "Anthropic staff flagged none of 861 staged rogue AI attacks, METR finds",
+            "highlight": "none of 861"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/dc-laptop.mp4",
+            "focus": "92% 50%",
+            "on": "two"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|An outside safety lab, let inside for two months.",
+      "audio": "videos/anthropic-ai-escape-test/scene-03.mp3",
+      "words": [
+        {
+          "text": "An",
+          "startMs": 47,
+          "endMs": 222
+        },
+        {
+          "text": "outside",
+          "startMs": 222,
+          "endMs": 616
+        },
+        {
+          "text": "safety",
+          "startMs": 616,
+          "endMs": 966
+        },
+        {
+          "text": "lab,",
+          "startMs": 966,
+          "endMs": 1185
+        },
+        {
+          "text": "let",
+          "startMs": 1316,
+          "endMs": 1535
+        },
+        {
+          "text": "inside",
+          "startMs": 1535,
+          "endMs": 1885
+        },
+        {
+          "text": "for",
+          "startMs": 1885,
+          "endMs": 2104
+        },
+        {
+          "text": "two",
+          "startMs": 2104,
+          "endMs": 2323
+        },
+        {
+          "text": "months.",
+          "startMs": 2323,
+          "endMs": 2673
+        }
+      ],
+      "durationMs": 2933
+    },
+    {
+      "type": "doc",
+      "narration": "Its fake agents tried to launch another AI nobody was watching.",
+      "emphasis": [
+        "another",
+        "nobody"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/cl-type.mp4",
+            "start": 1.2,
+            "focus": "0% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/cl-list.mp4",
+            "start": 0,
+            "focus": "0% 50%",
+            "on": "launch"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/dc-panel.mp4",
+            "focus": "50% 50%",
+            "on": "nobody",
+            "text": "NOBODY WATCHING"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Its fake agents tried to launch another AI nobody was watching.",
+      "audio": "videos/anthropic-ai-escape-test/scene-04.mp3",
+      "words": [
+        {
+          "text": "Its",
+          "startMs": 47,
+          "endMs": 271
+        },
+        {
+          "text": "fake",
+          "startMs": 271,
+          "endMs": 540
+        },
+        {
+          "text": "agents",
+          "startMs": 540,
+          "endMs": 899
+        },
+        {
+          "text": "tried",
+          "startMs": 899,
+          "endMs": 1214
+        },
+        {
+          "text": "to",
+          "startMs": 1214,
+          "endMs": 1393
+        },
+        {
+          "text": "launch",
+          "startMs": 1393,
+          "endMs": 1752
+        },
+        {
+          "text": "another",
+          "startMs": 1752,
+          "endMs": 2156
+        },
+        {
+          "text": "AI",
+          "startMs": 2156,
+          "endMs": 2335
+        },
+        {
+          "text": "nobody",
+          "startMs": 2335,
+          "endMs": 2694
+        },
+        {
+          "text": "was",
+          "startMs": 2694,
+          "endMs": 2919
+        },
+        {
+          "text": "watching.",
+          "startMs": 2919,
+          "endMs": 3367
+        }
+      ],
+      "durationMs": 3627
+    },
+    {
+      "type": "doc",
+      "narration": "Automatic filters blocked just fifteen percent.",
+      "emphasis": [
+        "fifteen",
+        "percent."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/dc-rack.mp4",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/dc-lights.mp4",
+            "focus": "50% 50%",
+            "on": "just",
+            "text": "15%",
+            "sub": "blocked"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Automatic filters blocked just fifteen percent.",
+      "audio": "videos/anthropic-ai-escape-test/scene-05.mp3",
+      "words": [
+        {
+          "text": "Automatic",
+          "startMs": 51,
+          "endMs": 505
+        },
+        {
+          "text": "filters",
+          "startMs": 505,
+          "endMs": 876
+        },
+        {
+          "text": "blocked",
+          "startMs": 876,
+          "endMs": 1247
+        },
+        {
+          "text": "just",
+          "startMs": 1247,
+          "endMs": 1494
+        },
+        {
+          "text": "fifteen",
+          "startMs": 1494,
+          "endMs": 1865
+        },
+        {
+          "text": "percent.",
+          "startMs": 1865,
+          "endMs": 2237
+        }
+      ],
+      "durationMs": 2497
+    },
+    {
+      "type": "doc",
+      "narration": "Only seventeen ever reached human reviewers. They flagged none.",
+      "emphasis": [
+        "seventeen",
+        "none."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/dc-laptop.mp4",
+            "start": 1.2,
+            "focus": "92% 50%",
+            "text": "17",
+            "sub": "reached humans"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/dc-techs.mp4",
+            "start": 0.5,
+            "focus": "50% 50%",
+            "on": "They",
+            "text": "0 FLAGGED"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Only seventeen ever reached human reviewers. They flagged none.",
+      "audio": "videos/anthropic-ai-escape-test/scene-06.mp3",
+      "words": [
+        {
+          "text": "Only",
+          "startMs": 31,
+          "endMs": 284
+        },
+        {
+          "text": "seventeen",
+          "startMs": 284,
+          "endMs": 746
+        },
+        {
+          "text": "ever",
+          "startMs": 746,
+          "endMs": 999
+        },
+        {
+          "text": "reached",
+          "startMs": 999,
+          "endMs": 1377
+        },
+        {
+          "text": "human",
+          "startMs": 1377,
+          "endMs": 1672
+        },
+        {
+          "text": "reviewers.",
+          "startMs": 1672,
+          "endMs": 2134
+        },
+        {
+          "text": "They",
+          "startMs": 2345,
+          "endMs": 2597
+        },
+        {
+          "text": "flagged",
+          "startMs": 2597,
+          "endMs": 2976
+        },
+        {
+          "text": "none.",
+          "startMs": 2976,
+          "endMs": 3228
+        }
+      ],
+      "durationMs": 3488
+    },
+    {
+      "type": "doc",
+      "narration": "In twenty twenty-three, its CEO told the Senate this.",
+      "emphasis": [
+        "CEO",
+        "Senate"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/sen-2442.mp4",
+            "start": 0.5,
+            "focus": "52% 50%",
+            "text": "JULY 2023"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/sen-2470.mp4",
+            "start": 0.5,
+            "focus": "48% 50%",
+            "on": "CEO"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|In twenty twenty-three, its CEO told the Senate this.",
+      "audio": "videos/anthropic-ai-escape-test/scene-07.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 31,
+          "endMs": 206
+        },
+        {
+          "text": "twenty",
+          "startMs": 206,
+          "endMs": 557
+        },
+        {
+          "text": "twenty-three,",
+          "startMs": 557,
+          "endMs": 1171
+        },
+        {
+          "text": "its",
+          "startMs": 1303,
+          "endMs": 1522
+        },
+        {
+          "text": "CEO",
+          "startMs": 1522,
+          "endMs": 1741
+        },
+        {
+          "text": "told",
+          "startMs": 1741,
+          "endMs": 2004
+        },
+        {
+          "text": "the",
+          "startMs": 2004,
+          "endMs": 2224
+        },
+        {
+          "text": "Senate",
+          "startMs": 2224,
+          "endMs": 2575
+        },
+        {
+          "text": "this.",
+          "startMs": 2575,
+          "endMs": 2838
+        }
+      ],
+      "durationMs": 3098
+    },
+    {
+      "type": "doc",
+      "bite": "videos/anthropic-ai-escape-test/media/bite-perfect.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/bite-perfect.mp4",
+            "focus": "48% 50%",
+            "who": "Dario Amodei",
+            "role": "Anthropic CEO, Senate, 2023"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/sen-1536.mp4",
+            "start": 1,
+            "focus": "46% 50%",
+            "on": "still"
+          }
+        ]
+      },
+      "audio": "videos/anthropic-ai-escape-test/media/bite-perfect.mp4",
+      "words": [
+        {
+          "text": "We're",
+          "startMs": 0,
+          "endMs": 0
+        },
+        {
+          "text": "the",
+          "startMs": 0,
+          "endMs": 140
+        },
+        {
+          "text": "first",
+          "startMs": 140,
+          "endMs": 400
+        },
+        {
+          "text": "to",
+          "startMs": 400,
+          "endMs": 640
+        },
+        {
+          "text": "admit",
+          "startMs": 640,
+          "endMs": 900
+        },
+        {
+          "text": "that",
+          "startMs": 900,
+          "endMs": 1200
+        },
+        {
+          "text": "our",
+          "startMs": 1200,
+          "endMs": 1320
+        },
+        {
+          "text": "measures",
+          "startMs": 1320,
+          "endMs": 1660
+        },
+        {
+          "text": "are",
+          "startMs": 1660,
+          "endMs": 1860
+        },
+        {
+          "text": "still",
+          "startMs": 1860,
+          "endMs": 2120
+        },
+        {
+          "text": "far",
+          "startMs": 2120,
+          "endMs": 2420
+        },
+        {
+          "text": "from",
+          "startMs": 2420,
+          "endMs": 2660
+        },
+        {
+          "text": "perfect.",
+          "startMs": 2660,
+          "endMs": 2980
+        }
+      ],
+      "durationMs": 3200,
+      "narration": "We're the first to admit that our measures are still far from perfect."
+    },
+    {
+      "type": "doc",
+      "narration": "The lab knew the weak spots, and no real AI escaped.",
+      "emphasis": [
+        "weak",
+        "no",
+        "real"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/dc-panel.mp4",
+            "start": 1,
+            "focus": "85% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/dc-cables.mp4",
+            "start": 1.5,
+            "focus": "90% 50%",
+            "on": "no",
+            "text": "NO REAL ESCAPE"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The lab knew the weak spots, and no real AI escaped.",
+      "audio": "videos/anthropic-ai-escape-test/scene-09.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 253
+        },
+        {
+          "text": "lab",
+          "startMs": 253,
+          "endMs": 479
+        },
+        {
+          "text": "knew",
+          "startMs": 479,
+          "endMs": 751
+        },
+        {
+          "text": "the",
+          "startMs": 751,
+          "endMs": 977
+        },
+        {
+          "text": "weak",
+          "startMs": 977,
+          "endMs": 1249
+        },
+        {
+          "text": "spots,",
+          "startMs": 1249,
+          "endMs": 1566
+        },
+        {
+          "text": "and",
+          "startMs": 1702,
+          "endMs": 1928
+        },
+        {
+          "text": "no",
+          "startMs": 1928,
+          "endMs": 2109
+        },
+        {
+          "text": "real",
+          "startMs": 2109,
+          "endMs": 2381
+        },
+        {
+          "text": "AI",
+          "startMs": 2381,
+          "endMs": 2562
+        },
+        {
+          "text": "escaped.",
+          "startMs": 2562,
+          "endMs": 2969
+        }
+      ],
+      "durationMs": 3229
+    },
+    {
+      "type": "doc",
+      "narration": "But a co-founder admits oversight isn't ready for a model that really tries.",
+      "emphasis": [
+        "co-founder",
+        "isn't",
+        "ready"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/cl-logo.mp4",
+            "start": 0.9,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/dc-rack.mp4",
+            "start": 1,
+            "focus": "20% 50%",
+            "on": "isn't",
+            "text": "NOT READY",
+            "sub": "Sam McCandlish, co-founder"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/cl-type.mp4",
+            "start": 2.2,
+            "focus": "100% 50%",
+            "on": "model"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But a co-founder admits oversight isn't ready for a model that really tries.",
+      "audio": "videos/anthropic-ai-escape-test/scene-10.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 44,
+          "endMs": 273
+        },
+        {
+          "text": "a",
+          "startMs": 273,
+          "endMs": 411
+        },
+        {
+          "text": "co-founder",
+          "startMs": 411,
+          "endMs": 962
+        },
+        {
+          "text": "admits",
+          "startMs": 962,
+          "endMs": 1329
+        },
+        {
+          "text": "oversight",
+          "startMs": 1329,
+          "endMs": 1833
+        },
+        {
+          "text": "isn't",
+          "startMs": 1833,
+          "endMs": 2155
+        },
+        {
+          "text": "ready",
+          "startMs": 2155,
+          "endMs": 2476
+        },
+        {
+          "text": "for",
+          "startMs": 2476,
+          "endMs": 2705
+        },
+        {
+          "text": "a",
+          "startMs": 2705,
+          "endMs": 2843
+        },
+        {
+          "text": "model",
+          "startMs": 2843,
+          "endMs": 3164
+        },
+        {
+          "text": "that",
+          "startMs": 3164,
+          "endMs": 3439
+        },
+        {
+          "text": "really",
+          "startMs": 3439,
+          "endMs": 3806
+        },
+        {
+          "text": "tries.",
+          "startMs": 3806,
+          "endMs": 4128
+        }
+      ],
+      "durationMs": 4388
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you still trust Claude, knowing",
+      "emphasis": [
+        "yes",
+        "no:",
+        "trust"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/sen-2726.mp4",
+            "start": 0.5,
+            "focus": "48% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/anthropic-ai-escape-test/media/claude-dark-still.jpg",
+            "focus": "43% 50%",
+            "move": "in",
+            "on": "still"
+          },
+          {
+            "kind": "video",
+            "src": "videos/anthropic-ai-escape-test/media/dc-gold.mp4",
+            "start": 0.5,
+            "focus": "50% 50%",
+            "on": "knowing"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you still trust Claude, knowing",
+      "audio": "videos/anthropic-ai-escape-test/scene-11.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 28,
+          "endMs": 372
+        },
+        {
+          "text": "yes",
+          "startMs": 372,
+          "endMs": 563
+        },
+        {
+          "text": "or",
+          "startMs": 563,
+          "endMs": 716
+        },
+        {
+          "text": "no:",
+          "startMs": 716,
+          "endMs": 869
+        },
+        {
+          "text": "would",
+          "startMs": 984,
+          "endMs": 1252
+        },
+        {
+          "text": "you",
+          "startMs": 1252,
+          "endMs": 1443
+        },
+        {
+          "text": "still",
+          "startMs": 1443,
+          "endMs": 1711
+        },
+        {
+          "text": "trust",
+          "startMs": 1711,
+          "endMs": 1978
+        },
+        {
+          "text": "Claude,",
+          "startMs": 1978,
+          "endMs": 2284
+        },
+        {
+          "text": "knowing",
+          "startMs": 2399,
+          "endMs": 2743
+        }
+      ],
+      "durationMs": 2783
+    }
+  ]
+}
