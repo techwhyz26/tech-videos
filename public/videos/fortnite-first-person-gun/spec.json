@@ -3,7 +3,7 @@
   "title": "Fortnite went first-person. Your gun is a tiny trick",
   "theme": "violet",
   "caption": "Fortnite Infinite just added a first-person battle royale. So why doesn't your gun poke through every wall? The arms and gun you see are a tiny model floating at your eyes, and your shadow comes from a body you can't see.\n\n#fortnite #gaming #gamedev #unrealengine #tech #technews",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1286,5 +1286,10 @@
       ],
       "durationMs": 4350
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-28T23:00:00-05:00"
 }
