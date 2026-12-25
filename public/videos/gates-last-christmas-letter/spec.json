@@ -1,0 +1,891 @@
+{
+  "slug": "gates-last-christmas-letter",
+  "title": "Bill Gates never wrote that viral 'last Christmas' letter",
+  "theme": "crimson",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "No, Bill Gates hasn't warned people to enjoy their last Christmas in a now-deleted blog post",
+    "link": "https://fullfact.org/culture-and-society/bill-gates-hasnt-warned-enjoy-your-last-christmas/"
+  },
+  "caption": "Bill Gates never wrote the viral \"Our last Christmas before everything changes\" letter.\n\nThe Gates Foundation says the claim is false. Snopes found the screenshot first appeared on 4chan, and Pangram's AI detector rated the text 100% AI-generated. One hoax video even cut in clips of his real 2015 TED talk on epidemics. What Gates really told CNBC on December 11: expect cyberattacks at a heightened level, with \"something happening every week\", as hackers use AI.\n\nDid this letter land in your group chat? Who sent it?\n\n#billgates #lastchristmas #ai #cybersecurity #technews #shorts\n\nFootage: TED, ITU, U.S. Army, NASA, European Parliament, Lead Stories (screenshots).\n\nPhotos & footage: Bogdan Hoyaux / European Union (CC BY 4.0); Cjp24 (CC BY-SA 4.0); ITU (CC BY 3.0); Missvain (CC BY 4.0); Philippe Buissin / European Union (European Parliament); Shixart1985 (CC BY 2.0); Steve Jurvetson (CC BY 2.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "HE NEVER WROTE IT",
+    "highlight": [
+      "NEVER"
+    ],
+    "src": "videos/gates-last-christmas-letter/media/gates-ep-a.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Bill Gates never wrote this Christmas letter.",
+      "emphasis": [
+        "never",
+        "Christmas"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/gates-last-christmas-letter/media/fake-post-video.png",
+            "focus": "50% 50%",
+            "text": "FAKE BILL GATES LETTER",
+            "color": "#ff3b3b"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/gates-last-christmas-letter/media/gates-ep-d.jpg",
+            "focus": "20% 50%",
+            "on": "Christmas"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Bill Gates never wrote this Christmas letter.",
+      "audio": "videos/gates-last-christmas-letter/scene-01.mp3",
+      "words": [
+        {
+          "text": "Bill",
+          "startMs": 48,
+          "endMs": 256
+        },
+        {
+          "text": "Gates",
+          "startMs": 256,
+          "endMs": 499
+        },
+        {
+          "text": "never",
+          "startMs": 499,
+          "endMs": 741
+        },
+        {
+          "text": "wrote",
+          "startMs": 741,
+          "endMs": 984
+        },
+        {
+          "text": "this",
+          "startMs": 984,
+          "endMs": 1192
+        },
+        {
+          "text": "Christmas",
+          "startMs": 1192,
+          "endMs": 1574
+        },
+        {
+          "text": "letter.",
+          "startMs": 1574,
+          "endMs": 1851
+        }
+      ],
+      "durationMs": 2111
+    },
+    {
+      "type": "doc",
+      "narration": "It claims six billion people will be gone within a year.",
+      "emphasis": [
+        "six",
+        "billion"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/gates-last-christmas-letter/media/fake-article.jpg",
+            "focus": "80% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gates-last-christmas-letter/media/house-decorated-for-christmas-dordogne-3.mp4",
+            "start": 4,
+            "focus": "28% 50%",
+            "text": "6 BILLION",
+            "sub": "the fake claim",
+            "on": "six"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It claims six billion people will be gone within a year.",
+      "audio": "videos/gates-last-christmas-letter/scene-02.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 40,
+          "endMs": 192
+        },
+        {
+          "text": "claims",
+          "startMs": 192,
+          "endMs": 495
+        },
+        {
+          "text": "six",
+          "startMs": 495,
+          "endMs": 684
+        },
+        {
+          "text": "billion",
+          "startMs": 684,
+          "endMs": 1025
+        },
+        {
+          "text": "people",
+          "startMs": 1025,
+          "endMs": 1328
+        },
+        {
+          "text": "will",
+          "startMs": 1328,
+          "endMs": 1555
+        },
+        {
+          "text": "be",
+          "startMs": 1555,
+          "endMs": 1707
+        },
+        {
+          "text": "gone",
+          "startMs": 1707,
+          "endMs": 1934
+        },
+        {
+          "text": "within",
+          "startMs": 1934,
+          "endMs": 2237
+        },
+        {
+          "text": "a",
+          "startMs": 2237,
+          "endMs": 2350
+        },
+        {
+          "text": "year.",
+          "startMs": 2350,
+          "endMs": 2578
+        }
+      ],
+      "durationMs": 2838
+    },
+    {
+      "type": "doc",
+      "narration": "One post about it was sent seventy-nine thousand times.",
+      "emphasis": [
+        "seventy-nine",
+        "thousand"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/gates-last-christmas-letter/media/middle-aged-woman-using-a-smartphone-wit.jpg",
+            "focus": "47% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gates-last-christmas-letter/media/nasa-nasa-sees-holiday-lights-from-space.mp4",
+            "start": 8,
+            "focus": "50% 50%",
+            "text": "79,000",
+            "sub": "sends, one post",
+            "on": "sent"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|One post about it was sent seventy-nine thousand times.",
+      "audio": "videos/gates-last-christmas-letter/scene-03.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 39,
+          "endMs": 258
+        },
+        {
+          "text": "post",
+          "startMs": 258,
+          "endMs": 521
+        },
+        {
+          "text": "about",
+          "startMs": 521,
+          "endMs": 828
+        },
+        {
+          "text": "it",
+          "startMs": 828,
+          "endMs": 1004
+        },
+        {
+          "text": "was",
+          "startMs": 1004,
+          "endMs": 1223
+        },
+        {
+          "text": "sent",
+          "startMs": 1223,
+          "endMs": 1486
+        },
+        {
+          "text": "seventy-nine",
+          "startMs": 1486,
+          "endMs": 2099
+        },
+        {
+          "text": "thousand",
+          "startMs": 2099,
+          "endMs": 2538
+        },
+        {
+          "text": "times.",
+          "startMs": 2538,
+          "endMs": 2845
+        }
+      ],
+      "durationMs": 3105
+    },
+    {
+      "type": "doc",
+      "narration": "Fact-checkers traced the screenshot back to 4chan.",
+      "emphasis": [
+        "4chan"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "Lead Stories",
+            "date": "Dec 17, 2026",
+            "text": "Bill Gates Did NOT Write Blog Post Titled 'Our Last Christmas Before Everything Changes'",
+            "highlight": "Did NOT Write"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/gates-last-christmas-letter/media/fake-article.jpg",
+            "focus": "30% 50%",
+            "on": "back"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Fact-checkers traced the screenshot back to 4chan.",
+      "audio": "videos/gates-last-christmas-letter/scene-04.mp3",
+      "words": [
+        {
+          "text": "Fact-checkers",
+          "startMs": 83,
+          "endMs": 680
+        },
+        {
+          "text": "traced",
+          "startMs": 680,
+          "endMs": 998
+        },
+        {
+          "text": "the",
+          "startMs": 998,
+          "endMs": 1197
+        },
+        {
+          "text": "screenshot",
+          "startMs": 1197,
+          "endMs": 1674
+        },
+        {
+          "text": "back",
+          "startMs": 1674,
+          "endMs": 1913
+        },
+        {
+          "text": "to",
+          "startMs": 1913,
+          "endMs": 2072
+        },
+        {
+          "text": "4chan.",
+          "startMs": 2072,
+          "endMs": 2351
+        }
+      ],
+      "durationMs": 2611
+    },
+    {
+      "type": "doc",
+      "narration": "And an AI detector was a hundred percent sure a machine wrote it.",
+      "emphasis": [
+        "hundred",
+        "percent",
+        "machine"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/gates-last-christmas-letter/media/gates-chm.jpg",
+            "focus": "24% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gates-last-christmas-letter/media/b-roll-us-tanzania-forces-hunt-for-cyber.mp4",
+            "start": 9.9,
+            "focus": "78% 50%",
+            "text": "100% AI",
+            "sub": "Pangram detector",
+            "on": "hundred"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And an AI detector was a hundred percent sure a machine wrote it.",
+      "audio": "videos/gates-last-christmas-letter/scene-05.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 44,
+          "endMs": 240
+        },
+        {
+          "text": "an",
+          "startMs": 240,
+          "endMs": 396
+        },
+        {
+          "text": "AI",
+          "startMs": 396,
+          "endMs": 553
+        },
+        {
+          "text": "detector",
+          "startMs": 553,
+          "endMs": 944
+        },
+        {
+          "text": "was",
+          "startMs": 944,
+          "endMs": 1139
+        },
+        {
+          "text": "a",
+          "startMs": 1139,
+          "endMs": 1257
+        },
+        {
+          "text": "hundred",
+          "startMs": 1257,
+          "endMs": 1609
+        },
+        {
+          "text": "percent",
+          "startMs": 1609,
+          "endMs": 1961
+        },
+        {
+          "text": "sure",
+          "startMs": 1961,
+          "endMs": 2195
+        },
+        {
+          "text": "a",
+          "startMs": 2195,
+          "endMs": 2313
+        },
+        {
+          "text": "machine",
+          "startMs": 2313,
+          "endMs": 2665
+        },
+        {
+          "text": "wrote",
+          "startMs": 2665,
+          "endMs": 2938
+        },
+        {
+          "text": "it.",
+          "startMs": 2938,
+          "endMs": 3095
+        }
+      ],
+      "durationMs": 3355
+    },
+    {
+      "type": "doc",
+      "narration": "One hoax video even used his real TED talk. In it, he actually says:",
+      "emphasis": [
+        "real",
+        "actually"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gates-last-christmas-letter/media/bill-gates-itu-150-video-webm.mp4",
+            "start": 13,
+            "focus": "51% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/gates-last-christmas-letter/media/gates-ep-c.jpg",
+            "focus": "25% 50%",
+            "on": "In"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|One hoax video even used his real TED talk. In it, he actually says:",
+      "audio": "videos/gates-last-christmas-letter/scene-06.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 45,
+          "endMs": 308
+        },
+        {
+          "text": "hoax",
+          "startMs": 308,
+          "endMs": 623
+        },
+        {
+          "text": "video",
+          "startMs": 623,
+          "endMs": 991
+        },
+        {
+          "text": "even",
+          "startMs": 991,
+          "endMs": 1306
+        },
+        {
+          "text": "used",
+          "startMs": 1306,
+          "endMs": 1622
+        },
+        {
+          "text": "his",
+          "startMs": 1622,
+          "endMs": 1884
+        },
+        {
+          "text": "real",
+          "startMs": 1884,
+          "endMs": 2200
+        },
+        {
+          "text": "TED",
+          "startMs": 2200,
+          "endMs": 2463
+        },
+        {
+          "text": "talk.",
+          "startMs": 2463,
+          "endMs": 2778
+        },
+        {
+          "text": "In",
+          "startMs": 3041,
+          "endMs": 3251
+        },
+        {
+          "text": "it,",
+          "startMs": 3251,
+          "endMs": 3461
+        },
+        {
+          "text": "he",
+          "startMs": 3619,
+          "endMs": 3829
+        },
+        {
+          "text": "actually",
+          "startMs": 3829,
+          "endMs": 4355
+        },
+        {
+          "text": "says:",
+          "startMs": 4355,
+          "endMs": 4670
+        }
+      ],
+      "durationMs": 4930
+    },
+    {
+      "type": "doc",
+      "bite": "videos/gates-last-christmas-letter/media/bite-panic.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gates-last-christmas-letter/media/gates-stage-hands.mp4",
+            "focus": "30% 50%",
+            "who": "Bill Gates",
+            "role": "Voice: TED talk on epidemics, 2015"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/gates-last-christmas-letter/media/market-stall-display-of-canned-mackerel-.jpg",
+            "focus": "60% 50%",
+            "on": "cans"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/gates-last-christmas-letter/media/gates-ep-b.jpg",
+            "focus": "67% 50%",
+            "on": "go"
+          }
+        ]
+      },
+      "audio": "videos/gates-last-christmas-letter/media/bite-panic.mp4",
+      "words": [
+        {
+          "text": "There's",
+          "startMs": 0,
+          "endMs": 360
+        },
+        {
+          "text": "no",
+          "startMs": 360,
+          "endMs": 480
+        },
+        {
+          "text": "need",
+          "startMs": 480,
+          "endMs": 640
+        },
+        {
+          "text": "to",
+          "startMs": 640,
+          "endMs": 780
+        },
+        {
+          "text": "panic.",
+          "startMs": 780,
+          "endMs": 1040
+        },
+        {
+          "text": "We",
+          "startMs": 1300,
+          "endMs": 1360
+        },
+        {
+          "text": "don't",
+          "startMs": 1360,
+          "endMs": 1540
+        },
+        {
+          "text": "have",
+          "startMs": 1540,
+          "endMs": 1760
+        },
+        {
+          "text": "to",
+          "startMs": 1760,
+          "endMs": 1980
+        },
+        {
+          "text": "hoard",
+          "startMs": 1980,
+          "endMs": 2320
+        },
+        {
+          "text": "cans",
+          "startMs": 2320,
+          "endMs": 2780
+        },
+        {
+          "text": "of",
+          "startMs": 2780,
+          "endMs": 3000
+        },
+        {
+          "text": "spaghetti",
+          "startMs": 3000,
+          "endMs": 3340
+        },
+        {
+          "text": "or",
+          "startMs": 3340,
+          "endMs": 3720
+        },
+        {
+          "text": "go",
+          "startMs": 3720,
+          "endMs": 4340
+        },
+        {
+          "text": "down",
+          "startMs": 4340,
+          "endMs": 4600
+        },
+        {
+          "text": "into",
+          "startMs": 4600,
+          "endMs": 4800
+        },
+        {
+          "text": "the",
+          "startMs": 4800,
+          "endMs": 4960
+        },
+        {
+          "text": "basement.",
+          "startMs": 4960,
+          "endMs": 5200
+        }
+      ],
+      "durationMs": 5600,
+      "narration": "There's no need to panic. We don't have to hoard cans of spaghetti or go down into the basement."
+    },
+    {
+      "type": "doc",
+      "narration": "So what does the real Bill Gates fear? Hackers with AI.",
+      "emphasis": [
+        "real",
+        "Hackers",
+        "AI"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/gates-last-christmas-letter/media/gates-ep-e.jpg",
+            "focus": "60% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gates-last-christmas-letter/media/cyber-control-2nd-mdtf-executes-joint-in.mp4",
+            "start": 10.8,
+            "focus": "50% 50%",
+            "on": "Hackers"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So what does the real Bill Gates fear? Hackers with AI.",
+      "audio": "videos/gates-last-christmas-letter/scene-08.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 45,
+          "endMs": 208
+        },
+        {
+          "text": "what",
+          "startMs": 208,
+          "endMs": 453
+        },
+        {
+          "text": "does",
+          "startMs": 453,
+          "endMs": 698
+        },
+        {
+          "text": "the",
+          "startMs": 698,
+          "endMs": 902
+        },
+        {
+          "text": "real",
+          "startMs": 902,
+          "endMs": 1147
+        },
+        {
+          "text": "Bill",
+          "startMs": 1147,
+          "endMs": 1391
+        },
+        {
+          "text": "Gates",
+          "startMs": 1391,
+          "endMs": 1677
+        },
+        {
+          "text": "fear?",
+          "startMs": 1677,
+          "endMs": 1922
+        },
+        {
+          "text": "Hackers",
+          "startMs": 2126,
+          "endMs": 2493
+        },
+        {
+          "text": "with",
+          "startMs": 2493,
+          "endMs": 2738
+        },
+        {
+          "text": "AI.",
+          "startMs": 2738,
+          "endMs": 2901
+        }
+      ],
+      "durationMs": 3161
+    },
+    {
+      "type": "doc",
+      "narration": "This month he told CNBC to expect cyberattacks every week.",
+      "emphasis": [
+        "CNBC",
+        "every",
+        "week"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/gates-last-christmas-letter/media/gates-ec-a.jpg",
+            "focus": "17% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gates-last-christmas-letter/media/b-roll-us-tanzania-forces-hunt-for-cyber.mp4",
+            "start": 1.5,
+            "focus": "12% 50%",
+            "text": "EVERY WEEK",
+            "sub": "Gates on CNBC, Dec 11",
+            "on": "expect"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This month he told CNBC to expect cyberattacks every week.",
+      "audio": "videos/gates-last-christmas-letter/scene-09.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 32,
+          "endMs": 355
+        },
+        {
+          "text": "month",
+          "startMs": 355,
+          "endMs": 731
+        },
+        {
+          "text": "he",
+          "startMs": 731,
+          "endMs": 947
+        },
+        {
+          "text": "told",
+          "startMs": 947,
+          "endMs": 1270
+        },
+        {
+          "text": "CNBC",
+          "startMs": 1270,
+          "endMs": 1593
+        },
+        {
+          "text": "to",
+          "startMs": 1593,
+          "endMs": 1808
+        },
+        {
+          "text": "expect",
+          "startMs": 1808,
+          "endMs": 2239
+        },
+        {
+          "text": "cyberattacks",
+          "startMs": 2239,
+          "endMs": 2993
+        },
+        {
+          "text": "every",
+          "startMs": 2993,
+          "endMs": 3369
+        },
+        {
+          "text": "week.",
+          "startMs": 3369,
+          "endMs": 3692
+        }
+      ],
+      "durationMs": 3952
+    },
+    {
+      "type": "doc",
+      "narration": "Send this to whoever forwarded you that letter, because",
+      "emphasis": [
+        "Send",
+        "forwarded"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gates-last-christmas-letter/media/christmas-lights-december-2023-sarah-sti.mp4",
+            "start": 3,
+            "focus": "32% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gates-last-christmas-letter/media/gates-stage-close.mp4",
+            "start": 2,
+            "focus": "48% 50%",
+            "on": "whoever"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/gates-last-christmas-letter/media/fake-post-video.png",
+            "focus": "50% 50%",
+            "text": "FAKE BILL GATES LETTER",
+            "color": "#ff3b3b",
+            "on": "letter"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to whoever forwarded you that letter, because",
+      "audio": "videos/gates-last-christmas-letter/scene-10.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 33,
+          "endMs": 258
+        },
+        {
+          "text": "this",
+          "startMs": 258,
+          "endMs": 484
+        },
+        {
+          "text": "to",
+          "startMs": 484,
+          "endMs": 634
+        },
+        {
+          "text": "whoever",
+          "startMs": 634,
+          "endMs": 972
+        },
+        {
+          "text": "forwarded",
+          "startMs": 972,
+          "endMs": 1386
+        },
+        {
+          "text": "you",
+          "startMs": 1386,
+          "endMs": 1573
+        },
+        {
+          "text": "that",
+          "startMs": 1573,
+          "endMs": 1799
+        },
+        {
+          "text": "letter,",
+          "startMs": 1799,
+          "endMs": 2099
+        },
+        {
+          "text": "because",
+          "startMs": 2212,
+          "endMs": 2550
+        }
+      ],
+      "durationMs": 2590
+    }
+  ]
+}
