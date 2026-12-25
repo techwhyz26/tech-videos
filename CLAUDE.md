@@ -38,6 +38,8 @@ Both styles share: the Heart voice, music and cut sounds (automatic), the **loop
     drawn: a big label in scene one);
   - when the most surprising moment is in the middle of the story, open on it and tell the rest after.
   No greeting, no "did you know", no "in this video".
+  - **The sound-off test**: look at the first frame alone, with no sound. A stranger must see what is
+    going on and why it is strange. If not, change the first shot or its text before finishing.
 - **Short**: 25-40 seconds (explainers and news: 9-12 scenes, 75-110 spoken words; tech stories: 8-11
   scenes, 70-100 words including sound bites). Shorter videos get finished and replayed, and that is
   what both apps reward. Cut every line that is not the twist, the proof or the payoff.
@@ -143,18 +145,23 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
    - Explainer: the technology behind something trending this week, found with WebSearch.
    - Check `public/videos/*/spec.json` titles so a subject is never repeated.
    - **What the channel's numbers show** (`data/stats.json`, refreshed daily; read it before choosing, and
-     when newer numbers change the picture, follow the numbers). As of 2026-12-19:
-     - **The winners have a twist you can say in one line that sounds impossible or funny**: "NASA's Mars
-       Odyssey died with no fuel gauge" (312 views, 88% watched) and "NASA fixed Voyager 1 by turning it
-       off and on again" (133 views, 179% watched: people watched it twice). A famous name plus an
-       everyday thing it should have nothing to do with wins. Space and science are fine when the twist
-       is that simple.
-     - **Next best: something in the viewer's own life with a hidden side**: a translator talking in your
-       ear (81), why a ripped QR code still scans (76), prisons jamming phones (73), Signal hiding chats
-       from your phone's AI (60 views, 66% watched).
+     when newer numbers change the picture, follow the numbers). As of 2026-12-25 the channel's normal
+     (the median of its public Shorts) is about 48 views, and a **hit** is 3 times normal or more:
+     - **The recipe behind the hits: a famous tech name + a real person or real event + a line that sounds
+       impossible or alarming, told in doc style.** "Google's AI mind-reader quit, warning of an AI
+       Chernobyl" (1,135), "Jack Clark says the AI singularity started this summer" (1,108) and "SpaceX
+       Starship catch: the idea engineers called crazy" (437 on day one). Doc median 773 views (only 4
+       videos so far), drawn median 28 (22 videos).
+     - **The only drawn hit is a famous name with an absurdly simple twist**: "NASA's Mars Odyssey died
+       with no fuel gauge" (314, 87% watched). Voyager 1 (134, 179% watched) came close.
+     - **Doc style alone is not enough**: "Google will pay $1B for switching Gemini on for kids" (50) was a
+       fine with no person and no alarming line.
      - **The losers had no twist, only a fact or a product feature**: cement made in a microwave (13 s
-       watched on average), earbuds whose case takes notes (6 s), RAM prices (13 s), a dwarf planet found
+       watched on average), earbuds whose case takes notes (5 s), RAM prices (11 s), a dwarf planet found
        by maths (11 s). People left in the first seconds.
+     - **Follow a hit**: after a hit, make the next 5 videos with the same recipe (same format and kind of
+       idea) but a new story, person and twist. Never the same script with swapped words.
+     - **After a row of 5 flops, change the kind of idea**, not the posting time, length or hashtags.
      - **Before picking a subject, write its title as the one-line twist.** If it would not surprise
        someone who has never heard of the subject, pick another subject.
    - Facts: read the articles with WebFetch and use only facts stated by at least one source, keeping

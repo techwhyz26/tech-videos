@@ -224,6 +224,23 @@ story is told **through characters, not by the narrator**:
 - 60-90 shots, 1,300-2,100 words, 8-13 minutes. Background drawings are new for each story, plus at least
   one home or everyday place for the main character.
 
+## Holding viewers for 8 minutes (structure learned from a data explainer the owner shared, 2026-12-26)
+
+Use the structure, never its words, drawings or look.
+
+- **Open on a contrast, not an introduction**: two things that look the same with wildly different results,
+  the numbers on screen, then "why?" within about 15 seconds.
+- **Promise a number, hide the answer**: show the key figure early with its cause covered up, and reveal it
+  in the first chapter. Tease one later chapter too, with a real reason to stay for it.
+- **3-6 numbered chapters**, each with a short title card and a thin progress bar that names all of them, so
+  viewers see how far they are and what is still coming.
+- **One idea on screen at a time**: the picture builds up piece by piece on the spoken word (a label, then a
+  number, then a stamp or a strike-through), so something changes every 2-3 seconds.
+- **Show the evidence as a picture**: one dot per item, bars against a "normal" line, before/after tables. Every
+  number comes from a source, and estimates stay estimates.
+- **Test common beliefs one by one** and visibly cross each one out.
+- **End with something to do or decide**, then one specific question for the comments.
+
 ## Packaging (every long video)
 
 In story.json:
