@@ -1,0 +1,794 @@
+{
+  "slug": "amazon-instinct-meta-ban",
+  "title": "Amazon blocked Meta's AI, then let in a 24-year-old's",
+  "theme": "ember",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Amazon strikes deal with AI agent Instinct for shopping suggestions, a shift after blocking Meta's Muse",
+    "link": "https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations/"
+  },
+  "caption": "Amazon blocked Meta's Muse AI shopping agent, then let in Instinct, the startup of 24-year-old Noah Shinn.\n\nAmazon shut Meta's Muse (over 10 million users) out of its store in September. On December 21 it made Instinct the first outside personal assistant with an official Amazon shopping integration, a week after Meta blocked Instinct from WhatsApp in most countries. Instinct hit a $10 billion valuation with 14 employees.\n\nWould you let an AI assistant do your shopping? Tell us in the comments.\n\n#amazon #instinct #meta #ai #technews #shorts\n\nFootage: Meta, WhatsApp, Amazon, CNBC, The Economic Club of New York, Sources with Alex Heath, David Senra.",
+  "thumbnail": {
+    "text": "AMAZON PICKED A 24-YEAR-OLD",
+    "highlight": [
+      "24-YEAR-OLD"
+    ],
+    "src": "videos/amazon-instinct-meta-ban/media/shinn-senra-a-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Amazon shut out Meta's AI, then let in a twenty-four-year-old's.",
+      "emphasis": [
+        "Amazon",
+        "twenty-four-year-old's"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/zuck-muse.mp4",
+            "text": "AMAZON SAID NO",
+            "sub": "to Meta's AI"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/jassy.mp4",
+            "focus": "84% 50%",
+            "on": "then"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/shinn-senra-a.mp4",
+            "on": "twenty-four-year-old's."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Amazon shut out Meta's AI, then let in a twenty-four-year-old's.",
+      "audio": "videos/amazon-instinct-meta-ban/scene-01.mp3",
+      "words": [
+        {
+          "text": "Amazon",
+          "startMs": 41,
+          "endMs": 421
+        },
+        {
+          "text": "shut",
+          "startMs": 421,
+          "endMs": 706
+        },
+        {
+          "text": "out",
+          "startMs": 706,
+          "endMs": 944
+        },
+        {
+          "text": "Meta's",
+          "startMs": 944,
+          "endMs": 1324
+        },
+        {
+          "text": "AI,",
+          "startMs": 1324,
+          "endMs": 1514
+        },
+        {
+          "text": "then",
+          "startMs": 1656,
+          "endMs": 1941
+        },
+        {
+          "text": "let",
+          "startMs": 1941,
+          "endMs": 2179
+        },
+        {
+          "text": "in",
+          "startMs": 2179,
+          "endMs": 2369
+        },
+        {
+          "text": "a",
+          "startMs": 2369,
+          "endMs": 2511
+        },
+        {
+          "text": "twenty-four-year-old's.",
+          "startMs": 2511,
+          "endMs": 3652
+        }
+      ],
+      "durationMs": 3912
+    },
+    {
+      "type": "doc",
+      "narration": "Meta's Muse has over ten million users. In September, Amazon blocked it.",
+      "emphasis": [
+        "ten",
+        "blocked"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/muse-app.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/wang-cart.mp4",
+            "focus": "30% 50%",
+            "on": "ten",
+            "text": "10M+ USERS"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/amz-door.mp4",
+            "on": "blocked",
+            "text": "BLOCKED",
+            "color": "#ff4d6d"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Meta's Muse has over ten million users. In September, Amazon blocked it.",
+      "audio": "videos/amazon-instinct-meta-ban/scene-02.mp3",
+      "words": [
+        {
+          "text": "Meta's",
+          "startMs": 46,
+          "endMs": 433
+        },
+        {
+          "text": "Muse",
+          "startMs": 433,
+          "endMs": 723
+        },
+        {
+          "text": "has",
+          "startMs": 723,
+          "endMs": 965
+        },
+        {
+          "text": "over",
+          "startMs": 965,
+          "endMs": 1256
+        },
+        {
+          "text": "ten",
+          "startMs": 1256,
+          "endMs": 1498
+        },
+        {
+          "text": "million",
+          "startMs": 1498,
+          "endMs": 1933
+        },
+        {
+          "text": "users.",
+          "startMs": 1933,
+          "endMs": 2272
+        },
+        {
+          "text": "In",
+          "startMs": 2514,
+          "endMs": 2708
+        },
+        {
+          "text": "September,",
+          "startMs": 2708,
+          "endMs": 3240
+        },
+        {
+          "text": "Amazon",
+          "startMs": 3385,
+          "endMs": 3773
+        },
+        {
+          "text": "blocked",
+          "startMs": 3773,
+          "endMs": 4208
+        },
+        {
+          "text": "it.",
+          "startMs": 4208,
+          "endMs": 4402
+        }
+      ],
+      "durationMs": 4662
+    },
+    {
+      "type": "doc",
+      "narration": "Then last week, Amazon let one outside assistant in: Instinct.",
+      "emphasis": [
+        "one",
+        "Instinct"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/amz-phone.mp4"
+          },
+          {
+            "kind": "headline",
+            "source": "Fortune",
+            "date": "Dec 21, 2026",
+            "text": "Amazon strikes deal with AI agent Instinct for shopping suggestions, a shift after blocking Meta's Muse",
+            "highlight": "a shift after blocking Meta's Muse",
+            "weight": 1.6,
+            "on": "let"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/shinn-src.mp4",
+            "on": "Instinct."
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then last week, Amazon let one outside assistant in: Instinct.",
+      "audio": "videos/amazon-instinct-meta-ban/scene-03.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 57,
+          "endMs": 327
+        },
+        {
+          "text": "last",
+          "startMs": 327,
+          "endMs": 597
+        },
+        {
+          "text": "week,",
+          "startMs": 597,
+          "endMs": 868
+        },
+        {
+          "text": "Amazon",
+          "startMs": 1003,
+          "endMs": 1363
+        },
+        {
+          "text": "let",
+          "startMs": 1363,
+          "endMs": 1588
+        },
+        {
+          "text": "one",
+          "startMs": 1588,
+          "endMs": 1814
+        },
+        {
+          "text": "outside",
+          "startMs": 1814,
+          "endMs": 2219
+        },
+        {
+          "text": "assistant",
+          "startMs": 2219,
+          "endMs": 2715
+        },
+        {
+          "text": "in:",
+          "startMs": 2715,
+          "endMs": 2895
+        },
+        {
+          "text": "Instinct.",
+          "startMs": 3030,
+          "endMs": 3480
+        }
+      ],
+      "durationMs": 3740
+    },
+    {
+      "type": "doc",
+      "narration": "Noah Shinn's startup hit a ten billion dollar valuation with fourteen employees.",
+      "emphasis": [
+        "ten",
+        "fourteen"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/shinn-senra-b.mp4"
+          },
+          {
+            "kind": "word",
+            "text": "$10 BILLION",
+            "sub": "14 employees",
+            "on": "ten"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Noah Shinn's startup hit a ten billion dollar valuation with fourteen employees.",
+      "audio": "videos/amazon-instinct-meta-ban/scene-04.mp3",
+      "words": [
+        {
+          "text": "Noah",
+          "startMs": 50,
+          "endMs": 327
+        },
+        {
+          "text": "Shinn's",
+          "startMs": 327,
+          "endMs": 743
+        },
+        {
+          "text": "startup",
+          "startMs": 743,
+          "endMs": 1158
+        },
+        {
+          "text": "hit",
+          "startMs": 1158,
+          "endMs": 1389
+        },
+        {
+          "text": "a",
+          "startMs": 1389,
+          "endMs": 1527
+        },
+        {
+          "text": "ten",
+          "startMs": 1527,
+          "endMs": 1758
+        },
+        {
+          "text": "billion",
+          "startMs": 1758,
+          "endMs": 2173
+        },
+        {
+          "text": "dollar",
+          "startMs": 2173,
+          "endMs": 2542
+        },
+        {
+          "text": "valuation",
+          "startMs": 2542,
+          "endMs": 3050
+        },
+        {
+          "text": "with",
+          "startMs": 3050,
+          "endMs": 3327
+        },
+        {
+          "text": "fourteen",
+          "startMs": 3327,
+          "endMs": 3788
+        },
+        {
+          "text": "employees.",
+          "startMs": 3788,
+          "endMs": 4296
+        }
+      ],
+      "durationMs": 4556
+    },
+    {
+      "type": "doc",
+      "bite": "videos/amazon-instinct-meta-ban/media/bite-shinn-users.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/bite-shinn-users.mp4",
+            "who": "Noah Shinn",
+            "role": "Instinct founder and CEO"
+          }
+        ]
+      },
+      "audio": "videos/amazon-instinct-meta-ban/media/bite-shinn-users.mp4",
+      "words": [
+        {
+          "text": "Users",
+          "startMs": 0,
+          "endMs": 560
+        },
+        {
+          "text": "are",
+          "startMs": 560,
+          "endMs": 840
+        },
+        {
+          "text": "going",
+          "startMs": 840,
+          "endMs": 1040
+        },
+        {
+          "text": "somewhere",
+          "startMs": 1040,
+          "endMs": 1360
+        },
+        {
+          "text": "else",
+          "startMs": 1360,
+          "endMs": 1580
+        },
+        {
+          "text": "now,",
+          "startMs": 1580,
+          "endMs": 1840
+        },
+        {
+          "text": "and",
+          "startMs": 2020,
+          "endMs": 2120
+        },
+        {
+          "text": "that",
+          "startMs": 2120,
+          "endMs": 2380
+        },
+        {
+          "text": "is",
+          "startMs": 2380,
+          "endMs": 2620
+        },
+        {
+          "text": "the",
+          "startMs": 2620,
+          "endMs": 2900
+        },
+        {
+          "text": "personal",
+          "startMs": 2900,
+          "endMs": 3200
+        },
+        {
+          "text": "assistant.",
+          "startMs": 3200,
+          "endMs": 3540
+        }
+      ],
+      "durationMs": 4838,
+      "narration": "Users are going somewhere else now, and that is the personal assistant."
+    },
+    {
+      "type": "doc",
+      "narration": "Now Instinct pulls Amazon picks into your texts, no Amazon account needed.",
+      "emphasis": [
+        "texts",
+        "no"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/alexa-app.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/amz-door.mp4",
+            "on": "texts,"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/amz-phone.mp4",
+            "on": "no",
+            "text": "NO ACCOUNT NEEDED"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Now Instinct pulls Amazon picks into your texts, no Amazon account needed.",
+      "audio": "videos/amazon-instinct-meta-ban/scene-06.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 47,
+          "endMs": 288
+        },
+        {
+          "text": "Instinct",
+          "startMs": 288,
+          "endMs": 771
+        },
+        {
+          "text": "pulls",
+          "startMs": 771,
+          "endMs": 1109
+        },
+        {
+          "text": "Amazon",
+          "startMs": 1109,
+          "endMs": 1495
+        },
+        {
+          "text": "picks",
+          "startMs": 1495,
+          "endMs": 1833
+        },
+        {
+          "text": "into",
+          "startMs": 1833,
+          "endMs": 2123
+        },
+        {
+          "text": "your",
+          "startMs": 2123,
+          "endMs": 2413
+        },
+        {
+          "text": "texts,",
+          "startMs": 2413,
+          "endMs": 2751
+        },
+        {
+          "text": "no",
+          "startMs": 2895,
+          "endMs": 3089
+        },
+        {
+          "text": "Amazon",
+          "startMs": 3089,
+          "endMs": 3475
+        },
+        {
+          "text": "account",
+          "startMs": 3475,
+          "endMs": 3909
+        },
+        {
+          "text": "needed.",
+          "startMs": 3909,
+          "endMs": 4296
+        }
+      ],
+      "durationMs": 4556
+    },
+    {
+      "type": "doc",
+      "narration": "The twist: a week earlier, Meta blocked Instinct from WhatsApp in most countries.",
+      "emphasis": [
+        "twist",
+        "WhatsApp"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/shinn-senra-a.mp4",
+            "start": 2
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/zuck-close.mp4",
+            "focus": "22% 50%",
+            "on": "Meta",
+            "text": "KICKED OFF",
+            "sub": "WhatsApp, Dec 14",
+            "color": "#ff4d6d"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/wa-logo.mp4",
+            "on": "WhatsApp"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The twist: a week earlier, Meta blocked Instinct from WhatsApp in most countries.",
+      "audio": "videos/amazon-instinct-meta-ban/scene-07.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 243
+        },
+        {
+          "text": "twist:",
+          "startMs": 243,
+          "endMs": 546
+        },
+        {
+          "text": "a",
+          "startMs": 676,
+          "endMs": 805
+        },
+        {
+          "text": "week",
+          "startMs": 805,
+          "endMs": 1065
+        },
+        {
+          "text": "earlier,",
+          "startMs": 1065,
+          "endMs": 1455
+        },
+        {
+          "text": "Meta",
+          "startMs": 1585,
+          "endMs": 1844
+        },
+        {
+          "text": "blocked",
+          "startMs": 1844,
+          "endMs": 2234
+        },
+        {
+          "text": "Instinct",
+          "startMs": 2234,
+          "endMs": 2667
+        },
+        {
+          "text": "from",
+          "startMs": 2667,
+          "endMs": 2926
+        },
+        {
+          "text": "WhatsApp",
+          "startMs": 2926,
+          "endMs": 3359
+        },
+        {
+          "text": "in",
+          "startMs": 3359,
+          "endMs": 3532
+        },
+        {
+          "text": "most",
+          "startMs": 3532,
+          "endMs": 3792
+        },
+        {
+          "text": "countries.",
+          "startMs": 3792,
+          "endMs": 4268
+        }
+      ],
+      "durationMs": 4528
+    },
+    {
+      "type": "doc",
+      "bite": "videos/amazon-instinct-meta-ban/media/bite-shinn-rivals.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/bite-shinn-rivals.mp4",
+            "who": "Noah Shinn",
+            "role": "Instinct CEO"
+          }
+        ]
+      },
+      "audio": "videos/amazon-instinct-meta-ban/media/bite-shinn-rivals.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 120
+        },
+        {
+          "text": "think",
+          "startMs": 120,
+          "endMs": 120
+        },
+        {
+          "text": "the",
+          "startMs": 120,
+          "endMs": 280
+        },
+        {
+          "text": "best",
+          "startMs": 280,
+          "endMs": 500
+        },
+        {
+          "text": "product",
+          "startMs": 500,
+          "endMs": 1000
+        },
+        {
+          "text": "will",
+          "startMs": 1000,
+          "endMs": 1780
+        },
+        {
+          "text": "win.",
+          "startMs": 1780,
+          "endMs": 2380
+        }
+      ],
+      "durationMs": 2628,
+      "narration": "I think the best product will win."
+    },
+    {
+      "type": "doc",
+      "narration": "Send this to the friend who thinks only giants win, because",
+      "emphasis": [
+        "Send",
+        "giants"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/muse-demo.mp4",
+            "focus": "86% 50%",
+            "text": "SEND THIS",
+            "sub": "to a friend"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/muse-feed.mp4",
+            "on": "giants"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-instinct-meta-ban/media/zuck-muse.mp4",
+            "on": "because"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to the friend who thinks only giants win, because",
+      "audio": "videos/amazon-instinct-meta-ban/scene-09.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 53,
+          "endMs": 316
+        },
+        {
+          "text": "this",
+          "startMs": 316,
+          "endMs": 579
+        },
+        {
+          "text": "to",
+          "startMs": 579,
+          "endMs": 755
+        },
+        {
+          "text": "the",
+          "startMs": 755,
+          "endMs": 974
+        },
+        {
+          "text": "friend",
+          "startMs": 974,
+          "endMs": 1324
+        },
+        {
+          "text": "who",
+          "startMs": 1324,
+          "endMs": 1543
+        },
+        {
+          "text": "thinks",
+          "startMs": 1543,
+          "endMs": 1894
+        },
+        {
+          "text": "only",
+          "startMs": 1894,
+          "endMs": 2157
+        },
+        {
+          "text": "giants",
+          "startMs": 2157,
+          "endMs": 2507
+        },
+        {
+          "text": "win,",
+          "startMs": 2507,
+          "endMs": 2726
+        },
+        {
+          "text": "because",
+          "startMs": 2858,
+          "endMs": 3252
+        }
+      ],
+      "durationMs": 3292
+    }
+  ]
+}
