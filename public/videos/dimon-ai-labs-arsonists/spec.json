@@ -3,7 +3,7 @@
   "title": "Jamie Dimon called AI labs arsonists. Nadella gets it",
   "theme": "ember",
   "style": "doc",
-  "status": "rendered",
+  "status": "published",
   "kind": "story",
   "brand": {
     "name": "TechWhyz"
@@ -930,5 +930,10 @@
       ],
       "durationMs": 3397
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/iR-KB3ev07M"
+  },
+  "scheduled_for": "2026-12-26T09:00:00-05:00"
 }
