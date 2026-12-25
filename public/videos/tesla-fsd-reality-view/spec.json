@@ -3,7 +3,7 @@
   "title": "Tesla's new GTA-style view is made up by AI",
   "theme": "violet",
   "caption": "Tesla's Full Self-Driving version fifteen shows the road like a video game. Musk says it's not a game engine or a camera feed, but real-time AI video generation.\n\n#tesla #fsd #ai #gta6 #tech #selfdriving",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1289,5 +1289,10 @@
       ],
       "durationMs": 3966
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-30T12:00:00-05:00"
 }
