@@ -4,7 +4,7 @@
   "theme": "gold",
   "kind": "explainer",
   "caption": "The Slate truck, the electric pickup backed by Jeff Bezos, just went into production with no paint, no radio and no touchscreen.\n\nThe gray color is molded right into its plastic body panels, so the factory needs no paint shop. The truck uses about 800 parts, can be turned into a five-seat SUV, and starts at $24,950 before the destination fee.\n\nWould you drive a truck with no paint and crank windows?\n\n#slatetruck #slateauto #jeffbezos #ev #technews #shorts",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -738,5 +738,10 @@
       ],
       "durationMs": 2740
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/80jEmNvceg8"
+  },
+  "scheduled_for": "2026-12-25T16:00:00-05:00"
 }
