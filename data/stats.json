@@ -1,7 +1,21 @@
 {
- "at": "2026-12-24T19:13+00:00",
+ "at": "2026-12-25T18:58+00:00",
  "instagram": {
   "videos": [
+   {
+    "when": "2026-12-25T17:51:51+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "SpaceX just caught a Starship booster with Elon Musk's giant \"chopsticks\" again,",
+    "link": "https://www.instagram.com/reel/DhYWv-ZhbVr/"
+   },
+   {
+    "when": "2026-12-25T14:02:08+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "This AI panda toy gave testers a 10-point list of where to find knives at home.",
+    "link": "https://www.instagram.com/reel/DhX8eQHoUcs/"
+   },
    {
     "when": "2026-12-20T23:28:17+0000",
     "likes": 1,
@@ -174,25 +188,115 @@
   "account": {
    "id": "17841454266463531",
    "followers_count": 1,
-   "media_count": 24,
+   "media_count": 26,
    "username": "tech.whyz"
   },
   "insights_missing": "Instagram 17968778402986057/insights: (#10) Application does not have permission for this action"
  },
  "youtube": {
   "channel": {
-   "viewCount": "3359",
-   "subscriberCount": "6",
+   "viewCount": "3368",
+   "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "25"
+   "videoCount": "27"
   },
   "videos": [
+   {
+    "id": "G5wI8yQ4O6E",
+    "status": "public",
+    "when": "2026-12-25T17:00:39Z",
+    "title": "SpaceX Starship catch: the idea engineers called crazy",
+    "views": 437,
+    "likes": 18,
+    "comments": 2
+   },
+   {
+    "id": "uyoBVO8us78",
+    "status": "public",
+    "when": "2026-12-25T14:00:20Z",
+    "title": "This AI panda toy told testers where to find knives",
+    "views": 1,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "k7hfBbrRMxQ",
+    "status": "private",
+    "when": "2026-12-25T13:59:23Z",
+    "title": "Elon Musk is giving American kids $18B in SpaceX stock",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "GSH9tka5PzQ",
+    "status": "private",
+    "when": "2026-12-25T13:57:21Z",
+    "title": "Apple Watch can rewind the last 15 seconds of talk",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "ulL-f34XhLM",
+    "status": "private",
+    "when": "2026-12-25T13:55:13Z",
+    "title": "OpenAI's AI agents threw themselves a wedding",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "1tANEAjqi7Q",
+    "status": "private",
+    "when": "2026-12-25T13:51:04Z",
+    "title": "Amazon's new drones never land. A robot rides a rope down",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "iR-KB3ev07M",
+    "status": "private",
+    "when": "2026-12-25T13:49:01Z",
+    "title": "Jamie Dimon called AI labs arsonists. Nadella gets it",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "xnRBQMxLq24",
+    "status": "private",
+    "when": "2026-12-25T13:02:18Z",
+    "title": "OpenAI's new AI guessed phone PINs it never saw",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "MFJHjx-E4IA",
+    "status": "private",
+    "when": "2026-12-25T13:00:25Z",
+    "title": "Jensen Huang quit Nvidia. 11 days later, he was back",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "80jEmNvceg8",
+    "status": "private",
+    "when": "2026-12-25T12:58:19Z",
+    "title": "Slate truck: the Bezos-backed pickup with no paint",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "rX15Ywr4M4o",
     "status": "public",
     "when": "2026-12-20T20:00:37Z",
     "title": "Google's AI mind-reader quit, warning of an AI Chernobyl",
-    "views": 1132,
+    "views": 1135,
     "likes": 20,
     "comments": 6
    },
@@ -210,7 +314,7 @@
     "status": "public",
     "when": "2026-12-19T21:00:27Z",
     "title": "ChatGPT now sees through your camera while it talks",
-    "views": 58,
+    "views": 59,
     "likes": 0,
     "comments": 0
    },
@@ -219,7 +323,7 @@
     "status": "public",
     "when": "2026-12-19T17:00:09Z",
     "title": "Jack Clark says the AI singularity started this summer",
-    "views": 1105,
+    "views": 1108,
     "likes": 14,
     "comments": 1
    },
@@ -255,7 +359,7 @@
     "status": "public",
     "when": "2026-12-15T01:00:00Z",
     "title": "Nothing's new earbuds take notes. The case does the listening",
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "comments": 0
    },
@@ -327,7 +431,7 @@
     "status": "public",
     "when": "2026-12-07T23:00:36Z",
     "title": "Google's new translator talks in your ear while they speak",
-    "views": 90,
+    "views": 92,
     "likes": 1,
     "comments": 0
    },
@@ -372,7 +476,7 @@
     "status": "public",
     "when": "2026-11-29T09:51:35Z",
     "title": "Signal is hiding your chats from your phone's AI",
-    "views": 64,
+    "views": 66,
     "likes": 0,
     "comments": 0
    },
@@ -433,13 +537,13 @@
   ],
   "retention": {
    "rX15Ywr4M4o": {
-    "views": 1142,
-    "avg_view_pct": 61.919999999999995,
-    "avg_view_sec": 26
+    "views": 1132,
+    "avg_view_pct": 60.64000000000001,
+    "avg_view_sec": 25
    },
    "WN6ZxuovwRA": {
-    "views": 1095,
-    "avg_view_pct": 58.09000000000001,
+    "views": 1102,
+    "avg_view_pct": 58.440000000000005,
     "avg_view_sec": 32
    },
    "qnRPwrMqlac": {
@@ -453,9 +557,9 @@
     "avg_view_sec": 123
    },
    "ir_rslIckOg": {
-    "views": 86,
-    "avg_view_pct": 43.33,
-    "avg_view_sec": 29
+    "views": 88,
+    "avg_view_pct": 40.32,
+    "avg_view_sec": 27
    },
    "Nh50c3XtfA0": {
     "views": 76,
