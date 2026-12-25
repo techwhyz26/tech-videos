@@ -3,7 +3,7 @@
   "title": "OpenAI's AI agents threw themselves a wedding",
   "theme": "ember",
   "style": "doc",
-  "status": "rendered",
+  "status": "published",
   "kind": "story",
   "brand": {
     "name": "TechWhyz"
@@ -817,5 +817,10 @@
       ],
       "durationMs": 3838
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/ulL-f34XhLM"
+  },
+  "scheduled_for": "2026-12-26T15:00:00-05:00"
 }
