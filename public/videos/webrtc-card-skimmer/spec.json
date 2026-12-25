@@ -3,7 +3,7 @@
   "title": "Black Friday card thieves hid inside a video call",
   "theme": "crimson",
   "caption": "In the week before Black Friday, a card skimmer hidden on five shopping sites smuggled card details out through WebRTC, the tech your browser uses for video calls, slipping past the stores' server lists.\n\n#blackfriday #cybersecurity #onlineshopping #tech #explained",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1291,5 +1291,10 @@
       ],
       "durationMs": 3835
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-29T16:00:00-05:00"
 }
