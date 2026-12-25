@@ -3,7 +3,7 @@
   "title": "Apple Watch can rewind the last 15 seconds of talk",
   "theme": "gold",
   "kind": "explainer",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1130,5 +1130,10 @@
       ],
       "durationMs": 3045
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "scheduled https://www.youtube.com/shorts/GSH9tka5PzQ"
+  },
+  "scheduled_for": "2026-12-26T20:00:00-05:00"
 }
