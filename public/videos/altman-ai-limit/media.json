@@ -1,0 +1,686 @@
+[
+ {
+  "title": "bite-agency",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/bite-agency.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-job",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/bite-job.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dis-a",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036779/commerce/commerce050825/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/dis-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dis-b",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036779/commerce/commerce050825/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/dis-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dis-c",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036779/commerce/commerce050825/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/dis-c.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "intro25",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036779/commerce/commerce050825/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/intro25.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "cruz-ask",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036779/commerce/commerce050825/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/cruz-ask.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "altman25-a",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036779/commerce/commerce050825/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman25-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "kennedy-ask",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/kennedy-ask.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "room23",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/room23.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "gpt5-open",
+  "source": "https://archive.org/download/youtube-0Uu_VJeVVfo/0Uu_VJeVVfo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/gpt5-open.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of dis-c",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/dis-c-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-agency",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/bite-agency-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of cruz-ask",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/cruz-ask-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of kennedy-ask",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/kennedy-ask-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of intro25",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/intro25-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of altman25-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman25-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of room23",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/room23-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "sg-long",
+  "source": "https://archive.org/download/gtvtx-Visiting_Stargate_the_Data_Center_in_Abilene/Visiting_Stargate_the_Data_Center_in_Abilene.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/sg-long.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-disaster",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036779/commerce/commerce050825/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/bite-disaster.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of bite-disaster",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/bite-disaster-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-job",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/bite-job-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "altman23-smile",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman23-smile.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of altman23-smile",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman23-smile-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "altman25-b",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036779/commerce/commerce050825/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman25-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of altman25-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman25-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "swear23",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/swear23.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of swear23",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/swear23-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "capitol-dome",
+  "source": "https://archive.org/download/02_14_Capitol_2/IMG_4461.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/capitol-dome.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "capitol-steps",
+  "source": "https://archive.org/download/02_14_Capitol_2/IMG_4461.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/capitol-steps.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of gpt5-open",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/gpt5-open-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of sg-long",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/sg-long-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "gpt5-a",
+  "source": "https://archive.org/download/youtube-0Uu_VJeVVfo/0Uu_VJeVVfo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/gpt5-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of gpt5-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/gpt5-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "altman23-c",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman23-c.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of altman23-c",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman23-c-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "altman23-d",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman23-d.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of altman23-d",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman23-d-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "altman23-e",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman23-e.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of altman23-e",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman23-e-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "altman25-c",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036779/commerce/commerce050825/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman25-c.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of altman25-c",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman25-c-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "gpt5-b",
+  "source": "https://archive.org/download/youtube-0Uu_VJeVVfo/0Uu_VJeVVfo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/gpt5-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of gpt5-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/gpt5-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "gpt5-c",
+  "source": "https://archive.org/download/youtube-0Uu_VJeVVfo/0Uu_VJeVVfo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/gpt5-c.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of gpt5-c",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/gpt5-c-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "chatgpt-phone",
+  "source": "https://archive.org/download/youtube-DLV3XRdJAog/DLV3XRdJAog.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/chatgpt-phone.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "chatgpt-table",
+  "source": "https://archive.org/download/youtube-DLV3XRdJAog/DLV3XRdJAog.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/chatgpt-table.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "opening23",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/opening23.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of opening23",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/opening23-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "oath23",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/oath23.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of oath23",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/oath23-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "gpt5-d",
+  "source": "https://archive.org/download/youtube-0Uu_VJeVVfo/0Uu_VJeVVfo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/gpt5-d.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of gpt5-d",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/gpt5-d-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "gpt5-e",
+  "source": "https://archive.org/download/youtube-0Uu_VJeVVfo/0Uu_VJeVVfo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/gpt5-e.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of gpt5-e",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/gpt5-e-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "nv-a",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/nv-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of nv-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/nv-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "nv-b",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/nv-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of nv-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/nv-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of chatgpt-phone",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/chatgpt-phone-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of chatgpt-table",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/chatgpt-table-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of capitol-dome",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/capitol-dome-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of capitol-steps",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/capitol-steps-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "racks-a",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/racks-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of racks-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/racks-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "racks-b",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/racks-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of racks-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/racks-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Sam Altman CropEdit James Tamim.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sam_Altman_CropEdit_James_Tamim.jpg",
+  "author": "TechCrunch",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/altman-ai-limit/media/sam-altman-cropedit-james-tamim-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Ilya Sutskever and Sam Altman in TAU.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ilya_Sutskever_and_Sam_Altman_in_TAU.jpg",
+  "author": "Eladkarmel",
+  "license": "CC BY-SA 4.0",
+  "credit_needed": true,
+  "file": "videos/altman-ai-limit/media/ilya-sutskever-and-sam-altman-in-tau-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "“Sam Altman” by Village Global (Cropped).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E2%80%9CSam_Altman%E2%80%9D_by_Village_Global_(Cropped).jpg",
+  "author": "Village Global",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/altman-ai-limit/media/sam-altman-by-village-global-cropped-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "“Sam Altman” by Village Global.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E2%80%9CSam_Altman%E2%80%9D_by_Village_Global.jpg",
+  "author": "Village Global",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/altman-ai-limit/media/sam-altman-by-village-global-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Sam Altman TechCrunch SF 2019 Day 2 Oct 3 (cropped).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_(cropped).jpg",
+  "author": "TechCrunch",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/altman-ai-limit/media/sam-altman-techcrunch-sf-2019-day-2-oct-.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Sam Altman speaking at TED (cropped).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/altman-ai-limit/media/sam-altman-speaking-at-ted-cropped-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Sam Altman November 2022.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sam_Altman_November_2022.jpg",
+  "author": "Village Global",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/altman-ai-limit/media/sam-altman-november-2022-jpg.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of altman-ai-limit",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/altman-ai-limit/media/altman-ai-limit-still.jpg",
+  "kind": "photo"
+ }
+]

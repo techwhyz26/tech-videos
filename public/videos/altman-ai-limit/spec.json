@@ -1,0 +1,893 @@
+{
+  "slug": "altman-ai-limit",
+  "title": "Sam Altman wants a limit on how smart AI can get",
+  "theme": "violet",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
+  "caption": "Sam Altman, the OpenAI CEO behind ChatGPT, wants a US agency that can limit how smart AI gets.\n\nIn May 2023 he told the Senate he would form a new agency to license powerful AI. In May 2025, asked by Senator Ted Cruz about a \"heavy-handed prior approval\" process for AI, he said \"I think that would be disastrous.\" On December 23, 2026 he called for a federal agency again, this time only for the few labs whose systems could cause catastrophic harm.\n\nWould you trust that agency? Yes or no in the comments.\n\n#samaltman #openai #chatgpt #ai #technews #shorts\n\nHearing clips are from May 2023 and May 2025. Stage clips are from OpenAI's GPT-5 launch in 2025.\nFootage: US Senate, OpenAI, NVIDIA, Archive.org.\n\nPhotos & footage: Village Global (CC BY 2.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "LIMIT HOW SMART AI GETS",
+    "highlight": [
+      "LIMIT"
+    ],
+    "src": "videos/altman-ai-limit/media/sam-altman-november-2022-jpg.jpg",
+    "focus": "50% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Sam Altman wants a legal limit on AI's intelligence.",
+      "emphasis": [
+        "Altman",
+        "limit"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/gpt5-a.mp4",
+            "start": 1.6,
+            "focus": "48% 50%",
+            "text": "LIMIT AI",
+            "sub": "Sam Altman's new plan"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/capitol-dome.mp4",
+            "focus": "51% 50%",
+            "on": "legal"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/racks-a.mp4",
+            "on": "AI's"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Sam Altman wants a legal limit on AI's intelligence.",
+      "audio": "videos/altman-ai-limit/scene-01.mp3",
+      "words": [
+        {
+          "text": "Sam",
+          "startMs": 41,
+          "endMs": 287
+        },
+        {
+          "text": "Altman",
+          "startMs": 287,
+          "endMs": 681
+        },
+        {
+          "text": "wants",
+          "startMs": 681,
+          "endMs": 1025
+        },
+        {
+          "text": "a",
+          "startMs": 1025,
+          "endMs": 1173
+        },
+        {
+          "text": "legal",
+          "startMs": 1173,
+          "endMs": 1517
+        },
+        {
+          "text": "limit",
+          "startMs": 1517,
+          "endMs": 1862
+        },
+        {
+          "text": "on",
+          "startMs": 1862,
+          "endMs": 2059
+        },
+        {
+          "text": "AI's",
+          "startMs": 2059,
+          "endMs": 2354
+        },
+        {
+          "text": "intelligence.",
+          "startMs": 2354,
+          "endMs": 3043
+        }
+      ],
+      "durationMs": 3303
+    },
+    {
+      "type": "doc",
+      "narration": "This week, ChatGPT's boss called for a new federal agency.",
+      "emphasis": [
+        "ChatGPT's",
+        "agency"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/chatgpt-phone.mp4",
+            "focus": "78% 50%"
+          },
+          {
+            "kind": "headline",
+            "source": "TechCrunch",
+            "date": "Dec 23, 2026",
+            "text": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+            "highlight": "a new federal agency",
+            "on": "called"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This week, ChatGPT's boss called for a new federal agency.",
+      "audio": "videos/altman-ai-limit/scene-02.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 51,
+          "endMs": 332
+        },
+        {
+          "text": "week,",
+          "startMs": 332,
+          "endMs": 614
+        },
+        {
+          "text": "ChatGPT's",
+          "startMs": 754,
+          "endMs": 1270
+        },
+        {
+          "text": "boss",
+          "startMs": 1270,
+          "endMs": 1551
+        },
+        {
+          "text": "called",
+          "startMs": 1551,
+          "endMs": 1926
+        },
+        {
+          "text": "for",
+          "startMs": 1926,
+          "endMs": 2160
+        },
+        {
+          "text": "a",
+          "startMs": 2160,
+          "endMs": 2301
+        },
+        {
+          "text": "new",
+          "startMs": 2301,
+          "endMs": 2535
+        },
+        {
+          "text": "federal",
+          "startMs": 2535,
+          "endMs": 2957
+        },
+        {
+          "text": "agency.",
+          "startMs": 2957,
+          "endMs": 3332
+        }
+      ],
+      "durationMs": 3592
+    },
+    {
+      "type": "doc",
+      "narration": "But asked about government approval last year?",
+      "emphasis": [
+        "approval"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/capitol-steps.mp4",
+            "focus": "60% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/cruz-ask.mp4",
+            "focus": "50% 50%",
+            "on": "government",
+            "who": "Ted Cruz",
+            "role": "US Senator, May 2025"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But asked about government approval last year?",
+      "audio": "videos/altman-ai-limit/scene-03.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 39,
+          "endMs": 224
+        },
+        {
+          "text": "asked",
+          "startMs": 224,
+          "endMs": 483
+        },
+        {
+          "text": "about",
+          "startMs": 483,
+          "endMs": 742
+        },
+        {
+          "text": "government",
+          "startMs": 742,
+          "endMs": 1186
+        },
+        {
+          "text": "approval",
+          "startMs": 1186,
+          "endMs": 1556
+        },
+        {
+          "text": "last",
+          "startMs": 1556,
+          "endMs": 1779
+        },
+        {
+          "text": "year?",
+          "startMs": 1779,
+          "endMs": 2001
+        }
+      ],
+      "durationMs": 2261
+    },
+    {
+      "type": "doc",
+      "bite": "videos/altman-ai-limit/media/bite-disaster.mp4",
+      "emphasis": [
+        "disastrous."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/altman25-b.mp4",
+            "start": 1.6,
+            "focus": "43% 50%",
+            "who": "Sam Altman",
+            "role": "OpenAI CEO, May 2025"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/bite-disaster.mp4",
+            "start": 0.6,
+            "focus": "50% 50%",
+            "on": "disastrous."
+          }
+        ]
+      },
+      "audio": "videos/altman-ai-limit/media/bite-disaster.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 120
+        },
+        {
+          "text": "think",
+          "startMs": 120,
+          "endMs": 120
+        },
+        {
+          "text": "that",
+          "startMs": 120,
+          "endMs": 260
+        },
+        {
+          "text": "would",
+          "startMs": 260,
+          "endMs": 340
+        },
+        {
+          "text": "be",
+          "startMs": 340,
+          "endMs": 440
+        },
+        {
+          "text": "disastrous.",
+          "startMs": 440,
+          "endMs": 900
+        }
+      ],
+      "durationMs": 1984,
+      "narration": "I think that would be disastrous."
+    },
+    {
+      "type": "doc",
+      "narration": "Two years earlier, he'd told the Senate this.",
+      "emphasis": [
+        "earlier"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/oath23.mp4",
+            "start": 2,
+            "focus": "42% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/altman23-e.mp4",
+            "start": 1,
+            "focus": "49% 50%",
+            "on": "told",
+            "who": "Sam Altman",
+            "role": "US Senate, May 2023"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Two years earlier, he'd told the Senate this.",
+      "audio": "videos/altman-ai-limit/scene-05.mp3",
+      "words": [
+        {
+          "text": "Two",
+          "startMs": 25,
+          "endMs": 190
+        },
+        {
+          "text": "years",
+          "startMs": 190,
+          "endMs": 422
+        },
+        {
+          "text": "earlier,",
+          "startMs": 422,
+          "endMs": 719
+        },
+        {
+          "text": "he'd",
+          "startMs": 818,
+          "endMs": 1016
+        },
+        {
+          "text": "told",
+          "startMs": 1016,
+          "endMs": 1214
+        },
+        {
+          "text": "the",
+          "startMs": 1214,
+          "endMs": 1380
+        },
+        {
+          "text": "Senate",
+          "startMs": 1380,
+          "endMs": 1644
+        },
+        {
+          "text": "this.",
+          "startMs": 1644,
+          "endMs": 1842
+        }
+      ],
+      "durationMs": 2102
+    },
+    {
+      "type": "doc",
+      "bite": "videos/altman-ai-limit/media/bite-agency.mp4",
+      "emphasis": [
+        "agency",
+        "licenses"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/bite-agency.mp4",
+            "focus": "50% 50%",
+            "who": "Sam Altman",
+            "role": "OpenAI CEO, May 2023"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/bite-job.mp4",
+            "start": 0.2,
+            "focus": "53% 50%",
+            "on": "above"
+          }
+        ]
+      },
+      "audio": "videos/altman-ai-limit/media/bite-agency.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 40
+        },
+        {
+          "text": "would",
+          "startMs": 40,
+          "endMs": 140
+        },
+        {
+          "text": "form",
+          "startMs": 140,
+          "endMs": 380
+        },
+        {
+          "text": "a",
+          "startMs": 380,
+          "endMs": 520
+        },
+        {
+          "text": "new",
+          "startMs": 520,
+          "endMs": 640
+        },
+        {
+          "text": "agency",
+          "startMs": 640,
+          "endMs": 1000
+        },
+        {
+          "text": "that",
+          "startMs": 1000,
+          "endMs": 1300
+        },
+        {
+          "text": "licenses",
+          "startMs": 1300,
+          "endMs": 1740
+        },
+        {
+          "text": "any",
+          "startMs": 1740,
+          "endMs": 2120
+        },
+        {
+          "text": "effort",
+          "startMs": 2120,
+          "endMs": 2440
+        },
+        {
+          "text": "above",
+          "startMs": 2440,
+          "endMs": 2720
+        },
+        {
+          "text": "a",
+          "startMs": 2720,
+          "endMs": 2880
+        },
+        {
+          "text": "certain",
+          "startMs": 2880,
+          "endMs": 3080
+        },
+        {
+          "text": "scale",
+          "startMs": 3080,
+          "endMs": 3420
+        },
+        {
+          "text": "of",
+          "startMs": 3420,
+          "endMs": 3600
+        },
+        {
+          "text": "capabilities.",
+          "startMs": 3600,
+          "endMs": 3920
+        }
+      ],
+      "durationMs": 4400,
+      "narration": "I would form a new agency that licenses any effort above a certain scale of capabilities."
+    },
+    {
+      "type": "doc",
+      "narration": "Yes, then no, then yes again. So what changed?",
+      "emphasis": [
+        "no",
+        "changed"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/altman23-d.mp4",
+            "start": 1.5,
+            "focus": "46% 50%",
+            "who": "2023: Yes",
+            "role": "to a new AI agency"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/altman25-c.mp4",
+            "start": 1,
+            "focus": "48% 50%",
+            "on": "no",
+            "who": "2025: No",
+            "role": "to government approval"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/gpt5-c.mp4",
+            "start": 1.5,
+            "focus": "48% 50%",
+            "on": "yes",
+            "who": "Now: Yes",
+            "role": "to a new AI agency"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Yes, then no, then yes again. So what changed?",
+      "audio": "videos/altman-ai-limit/scene-07.mp3",
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 41,
+          "endMs": 230
+        },
+        {
+          "text": "then",
+          "startMs": 343,
+          "endMs": 569
+        },
+        {
+          "text": "no,",
+          "startMs": 569,
+          "endMs": 720
+        },
+        {
+          "text": "then",
+          "startMs": 833,
+          "endMs": 1060
+        },
+        {
+          "text": "yes",
+          "startMs": 1060,
+          "endMs": 1248
+        },
+        {
+          "text": "again.",
+          "startMs": 1248,
+          "endMs": 1512
+        },
+        {
+          "text": "So",
+          "startMs": 1701,
+          "endMs": 1852
+        },
+        {
+          "text": "what",
+          "startMs": 1852,
+          "endMs": 2078
+        },
+        {
+          "text": "changed?",
+          "startMs": 2078,
+          "endMs": 2418
+        }
+      ],
+      "durationMs": 2678
+    },
+    {
+      "type": "doc",
+      "narration": "He says AI now outsmarts people in some ways.",
+      "emphasis": [
+        "outsmarts"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/gpt5-b.mp4",
+            "start": 1,
+            "focus": "32% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/racks-b.mp4",
+            "start": 0.9,
+            "on": "outsmarts"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/chatgpt-phone.mp4",
+            "start": 1.5,
+            "focus": "78% 50%",
+            "on": "some"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|He says AI now outsmarts people in some ways.",
+      "audio": "videos/altman-ai-limit/scene-08.mp3",
+      "words": [
+        {
+          "text": "He",
+          "startMs": 80,
+          "endMs": 264
+        },
+        {
+          "text": "says",
+          "startMs": 264,
+          "endMs": 541
+        },
+        {
+          "text": "AI",
+          "startMs": 541,
+          "endMs": 725
+        },
+        {
+          "text": "now",
+          "startMs": 725,
+          "endMs": 955
+        },
+        {
+          "text": "outsmarts",
+          "startMs": 955,
+          "endMs": 1462
+        },
+        {
+          "text": "people",
+          "startMs": 1462,
+          "endMs": 1831
+        },
+        {
+          "text": "in",
+          "startMs": 1831,
+          "endMs": 2015
+        },
+        {
+          "text": "some",
+          "startMs": 2015,
+          "endMs": 2292
+        },
+        {
+          "text": "ways.",
+          "startMs": 2292,
+          "endMs": 2569
+        }
+      ],
+      "durationMs": 2829
+    },
+    {
+      "type": "doc",
+      "narration": "And who runs it? A senator once asked if he'd qualify.",
+      "emphasis": [
+        "who",
+        "qualify."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/capitol-dome.mp4",
+            "start": 1.5,
+            "focus": "51% 50%",
+            "text": "WHO RUNS IT?"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/kennedy-ask.mp4",
+            "start": 1,
+            "focus": "52% 50%",
+            "on": "senator",
+            "who": "John Kennedy",
+            "role": "US Senator, May 2023"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And who runs it? A senator once asked if he'd qualify.",
+      "audio": "videos/altman-ai-limit/scene-09.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 43,
+          "endMs": 245
+        },
+        {
+          "text": "who",
+          "startMs": 245,
+          "endMs": 447
+        },
+        {
+          "text": "runs",
+          "startMs": 447,
+          "endMs": 689
+        },
+        {
+          "text": "it?",
+          "startMs": 689,
+          "endMs": 851
+        },
+        {
+          "text": "A",
+          "startMs": 1053,
+          "endMs": 1174
+        },
+        {
+          "text": "senator",
+          "startMs": 1174,
+          "endMs": 1537
+        },
+        {
+          "text": "once",
+          "startMs": 1537,
+          "endMs": 1780
+        },
+        {
+          "text": "asked",
+          "startMs": 1780,
+          "endMs": 2062
+        },
+        {
+          "text": "if",
+          "startMs": 2062,
+          "endMs": 2224
+        },
+        {
+          "text": "he'd",
+          "startMs": 2224,
+          "endMs": 2466
+        },
+        {
+          "text": "qualify.",
+          "startMs": 2466,
+          "endMs": 2830
+        }
+      ],
+      "durationMs": 3090
+    },
+    {
+      "type": "doc",
+      "bite": "videos/altman-ai-limit/media/bite-job.mp4",
+      "emphasis": [
+        "love",
+        "job."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/altman23-d.mp4",
+            "start": 3.5,
+            "focus": "46% 50%",
+            "who": "Sam Altman",
+            "role": "OpenAI CEO"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/altman23-c.mp4",
+            "start": 1.5,
+            "focus": "56% 50%",
+            "on": "job."
+          }
+        ]
+      },
+      "audio": "videos/altman-ai-limit/media/bite-job.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 200
+        },
+        {
+          "text": "love",
+          "startMs": 200,
+          "endMs": 380
+        },
+        {
+          "text": "my",
+          "startMs": 380,
+          "endMs": 560
+        },
+        {
+          "text": "current",
+          "startMs": 560,
+          "endMs": 780
+        },
+        {
+          "text": "job.",
+          "startMs": 780,
+          "endMs": 1100
+        }
+      ],
+      "durationMs": 2901,
+      "narration": "I love my current job."
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you trust that agency, now that",
+      "emphasis": [
+        "trust"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/gpt5-b.mp4",
+            "start": 3,
+            "focus": "32% 50%",
+            "text": "YES OR NO?"
+          },
+          {
+            "kind": "video",
+            "src": "videos/altman-ai-limit/media/gpt5-a.mp4",
+            "start": 0.6,
+            "focus": "48% 50%",
+            "on": "agency,"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you trust that agency, now that",
+      "audio": "videos/altman-ai-limit/scene-11.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 26,
+          "endMs": 399
+        },
+        {
+          "text": "yes",
+          "startMs": 399,
+          "endMs": 607
+        },
+        {
+          "text": "or",
+          "startMs": 607,
+          "endMs": 773
+        },
+        {
+          "text": "no:",
+          "startMs": 773,
+          "endMs": 939
+        },
+        {
+          "text": "would",
+          "startMs": 1064,
+          "endMs": 1354
+        },
+        {
+          "text": "you",
+          "startMs": 1354,
+          "endMs": 1562
+        },
+        {
+          "text": "trust",
+          "startMs": 1562,
+          "endMs": 1852
+        },
+        {
+          "text": "that",
+          "startMs": 1852,
+          "endMs": 2101
+        },
+        {
+          "text": "agency,",
+          "startMs": 2101,
+          "endMs": 2434
+        },
+        {
+          "text": "now",
+          "startMs": 2558,
+          "endMs": 2766
+        },
+        {
+          "text": "that",
+          "startMs": 2766,
+          "endMs": 3015
+        }
+      ],
+      "durationMs": 3055
+    }
+  ]
+}
