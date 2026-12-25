@@ -3,7 +3,7 @@
   "title": "Anduril co-founder won Mafia. Finding people was his job",
   "theme": "crimson",
   "caption": "Anduril co-founder Trae Stephens won Founders Fund's Mafia game as the secret mafia, at a table with Sam Altman, Palmer Luckey and Moxie Marlinspike.\n\nBefore Anduril, he built tools in US intelligence to match Arabic and Persian names, then worked on defense at Palantir. Anduril is now valued at sixty-one billion dollars.\n\nDoes winning at Mafia make you a better founder? Comment yes or no.\n\n#anduril #traestephens #foundersfund #mafiagame #defensetech",
-  "status": "rendered",
+  "status": "published",
   "brand": {
     "name": "TechWhyz"
   },
@@ -1018,5 +1018,10 @@
       ],
       "durationMs": 4185
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-27T13:00:00-05:00"
 }
