@@ -3,7 +3,7 @@
   "title": "Amazon blocked Meta's AI, then let in a 24-year-old's",
   "theme": "ember",
   "style": "doc",
-  "status": "rendered",
+  "status": "published",
   "kind": "story",
   "brand": {
     "name": "TechWhyz"
@@ -790,5 +790,10 @@
       ],
       "durationMs": 3292
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-31T09:00:00-05:00"
 }

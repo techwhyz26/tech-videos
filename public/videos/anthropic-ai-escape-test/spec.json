@@ -3,7 +3,7 @@
   "title": "Anthropic faced 861 staged AI attacks. Staff flagged zero",
   "theme": "matrix",
   "style": "doc",
-  "status": "rendered",
+  "status": "published",
   "kind": "story",
   "brand": {
     "name": "TechWhyz"
@@ -937,5 +937,10 @@
       ],
       "durationMs": 2783
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-30T23:00:00-05:00"
 }

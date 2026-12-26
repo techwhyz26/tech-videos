@@ -3,7 +3,7 @@
   "title": "Sam Altman wants a limit on how smart AI can get",
   "theme": "violet",
   "style": "doc",
-  "status": "rendered",
+  "status": "published",
   "kind": "story",
   "brand": {
     "name": "TechWhyz"
@@ -889,5 +889,10 @@
       ],
       "durationMs": 3055
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-31T12:00:00-05:00"
 }

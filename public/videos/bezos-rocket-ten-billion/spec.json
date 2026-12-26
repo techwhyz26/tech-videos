@@ -3,7 +3,7 @@
   "title": "Jeff Bezos' rocket blew up. Then investors gave him $10B",
   "theme": "ocean",
   "style": "doc",
-  "status": "rendered",
+  "status": "published",
   "kind": "story",
   "brand": {
     "name": "TechWhyz"
@@ -961,5 +961,10 @@
       ],
       "durationMs": 3797
     }
-  ]
+  ],
+  "posts": {
+    "instagram": "queued",
+    "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
+  },
+  "scheduled_for": "2026-12-30T20:00:00-05:00"
 }
