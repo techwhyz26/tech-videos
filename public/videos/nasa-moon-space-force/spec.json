@@ -1,0 +1,886 @@
+{
+  "slug": "nasa-moon-space-force",
+  "title": "NASA's chief wants the Space Force guarding the Moon",
+  "theme": "crimson",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "NASA chief says Space Force will need to guard lunar base as space grows less peaceful",
+    "link": "https://www.foxnews.com/us/nasa-chief-says-space-force-guard-lunar-base-space-grows-less-peaceful"
+  },
+  "caption": "NASA chief Jared Isaacman says the US Space Force will have to protect astronauts at NASA's Moon base.\n\nHe said space \"is not the peaceful domain that it once was\". In September the US confirmed for the first time that it has weapons in orbit. But the 1967 Outer Space Treaty bans military bases on the Moon, and NASA has not said what the protection would look like.\n\nShould soldiers guard the Moon, yes or no?\n\n#nasa #spaceforce #moonbase #space #technews #shorts\n\nFootage: NASA, U.S. Space Force, Lunar Outpost (animation).",
+  "thumbnail": {
+    "text": "WHO GUARDS THE MOON?",
+    "highlight": [
+      "GUARDS"
+    ],
+    "src": "videos/nasa-moon-space-force/media/base-people-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "NASA's chief wants the Space Force guarding the Moon.",
+      "emphasis": [
+        "Space",
+        "Force",
+        "Moon"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/loop-moon.mp4",
+            "start": 1.6,
+            "focus": "69% 50%",
+            "text": "GUARD THE MOON",
+            "sub": "NASA asks Space Force"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-moon-space-force/media/combined-space-operations-center-cspoc-s.jpg",
+            "focus": "53% 50%",
+            "on": "Force"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|NASA's chief wants the Space Force guarding the Moon.",
+      "audio": "videos/nasa-moon-space-force/scene-01.mp3",
+      "words": [
+        {
+          "text": "NASA's",
+          "startMs": 53,
+          "endMs": 345
+        },
+        {
+          "text": "chief",
+          "startMs": 345,
+          "endMs": 601
+        },
+        {
+          "text": "wants",
+          "startMs": 601,
+          "endMs": 857
+        },
+        {
+          "text": "the",
+          "startMs": 857,
+          "endMs": 1040
+        },
+        {
+          "text": "Space",
+          "startMs": 1040,
+          "endMs": 1296
+        },
+        {
+          "text": "Force",
+          "startMs": 1296,
+          "endMs": 1552
+        },
+        {
+          "text": "guarding",
+          "startMs": 1552,
+          "endMs": 1918
+        },
+        {
+          "text": "the",
+          "startMs": 1918,
+          "endMs": 2101
+        },
+        {
+          "text": "Moon.",
+          "startMs": 2101,
+          "endMs": 2320
+        }
+      ],
+      "durationMs": 2580
+    },
+    {
+      "type": "doc",
+      "narration": "Jared Isaacman plans a twenty billion dollar Moon base.",
+      "emphasis": [
+        "twenty",
+        "billion"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/isaacman-stage.mp4",
+            "focus": "43% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/base-modules.mp4",
+            "start": 0.6,
+            "focus": "36% 50%",
+            "on": "twenty",
+            "text": "$20 BILLION",
+            "sub": "Over seven years"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/base-wide.mp4",
+            "start": 1,
+            "focus": "45% 50%",
+            "on": "Moon"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Jared Isaacman plans a twenty billion dollar Moon base.",
+      "audio": "videos/nasa-moon-space-force/scene-02.mp3",
+      "words": [
+        {
+          "text": "Jared",
+          "startMs": 39,
+          "endMs": 357
+        },
+        {
+          "text": "Isaacman",
+          "startMs": 357,
+          "endMs": 812
+        },
+        {
+          "text": "plans",
+          "startMs": 812,
+          "endMs": 1130
+        },
+        {
+          "text": "a",
+          "startMs": 1130,
+          "endMs": 1266
+        },
+        {
+          "text": "twenty",
+          "startMs": 1266,
+          "endMs": 1630
+        },
+        {
+          "text": "billion",
+          "startMs": 1630,
+          "endMs": 2039
+        },
+        {
+          "text": "dollar",
+          "startMs": 2039,
+          "endMs": 2403
+        },
+        {
+          "text": "Moon",
+          "startMs": 2403,
+          "endMs": 2675
+        },
+        {
+          "text": "base.",
+          "startMs": 2675,
+          "endMs": 2948
+        }
+      ],
+      "durationMs": 3208
+    },
+    {
+      "type": "doc",
+      "narration": "This week, he said why:",
+      "emphasis": [
+        "why"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "Fox News",
+            "date": "Dec 23, 2026",
+            "text": "NASA chief says Space Force will need to guard lunar base as space grows less peaceful",
+            "highlight": "guard lunar base"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This week, he said why:",
+      "audio": "videos/nasa-moon-space-force/scene-03.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 56,
+          "endMs": 267
+        },
+        {
+          "text": "week,",
+          "startMs": 267,
+          "endMs": 477
+        },
+        {
+          "text": "he",
+          "startMs": 583,
+          "endMs": 723
+        },
+        {
+          "text": "said",
+          "startMs": 723,
+          "endMs": 934
+        },
+        {
+          "text": "why:",
+          "startMs": 934,
+          "endMs": 1109
+        }
+      ],
+      "durationMs": 1369
+    },
+    {
+      "type": "doc",
+      "bite": "videos/nasa-moon-space-force/media/bite-peaceful.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/bite-peaceful.mp4",
+            "focus": "60% 50%",
+            "who": "Jared Isaacman",
+            "role": "NASA chief, Dec 21"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/sat-moon.mp4",
+            "start": 1.6,
+            "focus": "58% 50%",
+            "on": "once"
+          }
+        ]
+      },
+      "audio": "videos/nasa-moon-space-force/media/bite-peaceful.mp4",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 0,
+          "endMs": 240
+        },
+        {
+          "text": "is",
+          "startMs": 240,
+          "endMs": 400
+        },
+        {
+          "text": "not",
+          "startMs": 400,
+          "endMs": 680
+        },
+        {
+          "text": "the",
+          "startMs": 680,
+          "endMs": 880
+        },
+        {
+          "text": "peaceful",
+          "startMs": 880,
+          "endMs": 1160
+        },
+        {
+          "text": "domain",
+          "startMs": 1160,
+          "endMs": 1560
+        },
+        {
+          "text": "that",
+          "startMs": 1560,
+          "endMs": 1820
+        },
+        {
+          "text": "it",
+          "startMs": 1820,
+          "endMs": 2100
+        },
+        {
+          "text": "once",
+          "startMs": 2100,
+          "endMs": 2620
+        },
+        {
+          "text": "was.",
+          "startMs": 2620,
+          "endMs": 3020
+        }
+      ],
+      "durationMs": 3100,
+      "narration": "This is not the peaceful domain that it once was."
+    },
+    {
+      "type": "doc",
+      "narration": "China blew up a satellite in two thousand seven.",
+      "emphasis": [
+        "China",
+        "satellite"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/the-threat-is-real-china-1026478-webm.mp4",
+            "start": 7.6,
+            "focus": "88% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-moon-space-force/media/the-threat-is-real-china-1026478-webm-still.jpg",
+            "fit": "contain",
+            "focus": "50% 50%",
+            "on": "satellite"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|China blew up a satellite in two thousand seven.",
+      "audio": "videos/nasa-moon-space-force/scene-05.mp3",
+      "words": [
+        {
+          "text": "China",
+          "startMs": 37,
+          "endMs": 320
+        },
+        {
+          "text": "blew",
+          "startMs": 320,
+          "endMs": 562
+        },
+        {
+          "text": "up",
+          "startMs": 562,
+          "endMs": 724
+        },
+        {
+          "text": "a",
+          "startMs": 724,
+          "endMs": 845
+        },
+        {
+          "text": "satellite",
+          "startMs": 845,
+          "endMs": 1290
+        },
+        {
+          "text": "in",
+          "startMs": 1290,
+          "endMs": 1452
+        },
+        {
+          "text": "two",
+          "startMs": 1452,
+          "endMs": 1654
+        },
+        {
+          "text": "thousand",
+          "startMs": 1654,
+          "endMs": 2058
+        },
+        {
+          "text": "seven.",
+          "startMs": 2058,
+          "endMs": 2341
+        }
+      ],
+      "durationMs": 2601
+    },
+    {
+      "type": "doc",
+      "narration": "In September, America admitted having weapons in orbit.",
+      "emphasis": [
+        "weapons",
+        "orbit"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/ussf-36-launches-from-kennedy-space-cent.mp4",
+            "start": 5.5,
+            "focus": "36% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-moon-space-force/media/u-s-space-force-guardian-monitors-space-.jpg",
+            "focus": "78% 50%",
+            "on": "America"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-moon-space-force/media/space-force-guardian-assigned-to-the-com.jpg",
+            "focus": "33% 50%",
+            "on": "weapons",
+            "text": "WEAPONS IN ORBIT",
+            "sub": "Confirmed Sept 14"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|In September, America admitted having weapons in orbit.",
+      "audio": "videos/nasa-moon-space-force/scene-06.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 42,
+          "endMs": 223
+        },
+        {
+          "text": "September,",
+          "startMs": 223,
+          "endMs": 718
+        },
+        {
+          "text": "America",
+          "startMs": 854,
+          "endMs": 1259
+        },
+        {
+          "text": "admitted",
+          "startMs": 1259,
+          "endMs": 1710
+        },
+        {
+          "text": "having",
+          "startMs": 1710,
+          "endMs": 2070
+        },
+        {
+          "text": "weapons",
+          "startMs": 2070,
+          "endMs": 2476
+        },
+        {
+          "text": "in",
+          "startMs": 2476,
+          "endMs": 2656
+        },
+        {
+          "text": "orbit.",
+          "startMs": 2656,
+          "endMs": 2972
+        }
+      ],
+      "durationMs": 3232
+    },
+    {
+      "type": "doc",
+      "bite": "videos/nasa-moon-space-force/media/bite-protect.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/bite-protect.mp4",
+            "focus": "60% 50%",
+            "who": "Jared Isaacman",
+            "role": "NASA chief"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/isaacman-podium.mp4",
+            "focus": "22% 50%",
+            "on": "colleagues"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/bite-protect.mp4",
+            "start": 4.02,
+            "focus": "60% 50%",
+            "on": "us"
+          }
+        ]
+      },
+      "audio": "videos/nasa-moon-space-force/media/bite-protect.mp4",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 0,
+          "endMs": 80
+        },
+        {
+          "text": "we're",
+          "startMs": 80,
+          "endMs": 240
+        },
+        {
+          "text": "going",
+          "startMs": 240,
+          "endMs": 300
+        },
+        {
+          "text": "to",
+          "startMs": 300,
+          "endMs": 380
+        },
+        {
+          "text": "be",
+          "startMs": 380,
+          "endMs": 500
+        },
+        {
+          "text": "looking",
+          "startMs": 500,
+          "endMs": 780
+        },
+        {
+          "text": "towards",
+          "startMs": 780,
+          "endMs": 1260
+        },
+        {
+          "text": "our",
+          "startMs": 1260,
+          "endMs": 1460
+        },
+        {
+          "text": "Space",
+          "startMs": 1460,
+          "endMs": 1720
+        },
+        {
+          "text": "Force",
+          "startMs": 1720,
+          "endMs": 2120
+        },
+        {
+          "text": "colleagues",
+          "startMs": 2800,
+          "endMs": 3180
+        },
+        {
+          "text": "to",
+          "startMs": 3180,
+          "endMs": 3480
+        },
+        {
+          "text": "look",
+          "startMs": 3480,
+          "endMs": 3660
+        },
+        {
+          "text": "out",
+          "startMs": 3660,
+          "endMs": 3840
+        },
+        {
+          "text": "for",
+          "startMs": 3840,
+          "endMs": 4020
+        },
+        {
+          "text": "us",
+          "startMs": 4020,
+          "endMs": 4180
+        },
+        {
+          "text": "and",
+          "startMs": 4180,
+          "endMs": 4320
+        },
+        {
+          "text": "protect",
+          "startMs": 4320,
+          "endMs": 4600
+        },
+        {
+          "text": "us.",
+          "startMs": 4600,
+          "endMs": 4860
+        }
+      ],
+      "durationMs": 5200,
+      "narration": "And we're going to be looking towards our Space Force colleagues to look out for us and protect us."
+    },
+    {
+      "type": "doc",
+      "narration": "How exactly? NASA hasn't said.",
+      "emphasis": [
+        "How",
+        "hasn't"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/nasa-moon-space-force/media/combined-space-operations-center-cspoc-s.jpg",
+            "focus": "20% 50%",
+            "move": "right"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/panel-wide.mp4",
+            "start": 0.5,
+            "focus": "50% 50%",
+            "on": "NASA"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|How exactly? NASA hasn't said.",
+      "audio": "videos/nasa-moon-space-force/scene-08.mp3",
+      "words": [
+        {
+          "text": "How",
+          "startMs": 65,
+          "endMs": 277
+        },
+        {
+          "text": "exactly?",
+          "startMs": 277,
+          "endMs": 660
+        },
+        {
+          "text": "NASA",
+          "startMs": 873,
+          "endMs": 1128
+        },
+        {
+          "text": "hasn't",
+          "startMs": 1128,
+          "endMs": 1468
+        },
+        {
+          "text": "said.",
+          "startMs": 1468,
+          "endMs": 1723
+        }
+      ],
+      "durationMs": 1983
+    },
+    {
+      "type": "doc",
+      "narration": "But a treaty bans military bases on the Moon.",
+      "emphasis": [
+        "treaty",
+        "bans"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/apollo-lm.mp4",
+            "focus": "38% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/base-night.mp4",
+            "focus": "52% 50%",
+            "on": "bans",
+            "text": "NO MILITARY BASES",
+            "sub": "1967 Outer Space Treaty"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But a treaty bans military bases on the Moon.",
+      "audio": "videos/nasa-moon-space-force/scene-09.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 46,
+          "endMs": 264
+        },
+        {
+          "text": "a",
+          "startMs": 264,
+          "endMs": 394
+        },
+        {
+          "text": "treaty",
+          "startMs": 394,
+          "endMs": 742
+        },
+        {
+          "text": "bans",
+          "startMs": 742,
+          "endMs": 1003
+        },
+        {
+          "text": "military",
+          "startMs": 1003,
+          "endMs": 1438
+        },
+        {
+          "text": "bases",
+          "startMs": 1438,
+          "endMs": 1743
+        },
+        {
+          "text": "on",
+          "startMs": 1743,
+          "endMs": 1917
+        },
+        {
+          "text": "the",
+          "startMs": 1917,
+          "endMs": 2135
+        },
+        {
+          "text": "Moon.",
+          "startMs": 2135,
+          "endMs": 2396
+        }
+      ],
+      "durationMs": 2656
+    },
+    {
+      "type": "doc",
+      "narration": "Apollo Eleven's plaque says: we came in peace.",
+      "emphasis": [
+        "peace"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/moonwalk-step.mp4",
+            "start": 1.5,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-moon-space-force/media/apollo-11-plaque-closeup-on-moon-jpg.jpg",
+            "fit": "contain",
+            "focus": "50% 50%",
+            "on": "says"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/flag-plant.mp4",
+            "start": 1,
+            "focus": "66% 50%",
+            "on": "peace"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Apollo Eleven's plaque says: we came in peace.",
+      "audio": "videos/nasa-moon-space-force/scene-10.mp3",
+      "words": [
+        {
+          "text": "Apollo",
+          "startMs": 48,
+          "endMs": 379
+        },
+        {
+          "text": "Eleven's",
+          "startMs": 379,
+          "endMs": 793
+        },
+        {
+          "text": "plaque",
+          "startMs": 793,
+          "endMs": 1125
+        },
+        {
+          "text": "says:",
+          "startMs": 1125,
+          "endMs": 1373
+        },
+        {
+          "text": "we",
+          "startMs": 1497,
+          "endMs": 1663
+        },
+        {
+          "text": "came",
+          "startMs": 1663,
+          "endMs": 1912
+        },
+        {
+          "text": "in",
+          "startMs": 1912,
+          "endMs": 2077
+        },
+        {
+          "text": "peace.",
+          "startMs": 2077,
+          "endMs": 2367
+        }
+      ],
+      "durationMs": 2627
+    },
+    {
+      "type": "doc",
+      "narration": "Send this to whoever laughed at the Space Force, because",
+      "emphasis": [
+        "laughed",
+        "Space",
+        "Force"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/nasa-moon-space-force/media/u-s-space-force-guardian-monitors-space-.jpg",
+            "focus": "78% 50%",
+            "move": "out"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-moon-space-force/media/space-force-guardian-assigned-to-the-com.jpg",
+            "focus": "33% 50%",
+            "on": "laughed"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-moon-space-force/media/loop-moon.mp4",
+            "start": 0.6,
+            "focus": "69% 50%",
+            "on": "Space"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to whoever laughed at the Space Force, because",
+      "audio": "videos/nasa-moon-space-force/scene-11.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 54,
+          "endMs": 271
+        },
+        {
+          "text": "this",
+          "startMs": 271,
+          "endMs": 488
+        },
+        {
+          "text": "to",
+          "startMs": 488,
+          "endMs": 632
+        },
+        {
+          "text": "whoever",
+          "startMs": 632,
+          "endMs": 958
+        },
+        {
+          "text": "laughed",
+          "startMs": 958,
+          "endMs": 1283
+        },
+        {
+          "text": "at",
+          "startMs": 1283,
+          "endMs": 1428
+        },
+        {
+          "text": "the",
+          "startMs": 1428,
+          "endMs": 1609
+        },
+        {
+          "text": "Space",
+          "startMs": 1609,
+          "endMs": 1862
+        },
+        {
+          "text": "Force,",
+          "startMs": 1862,
+          "endMs": 2115
+        },
+        {
+          "text": "because",
+          "startMs": 2223,
+          "endMs": 2549
+        }
+      ],
+      "durationMs": 2589
+    }
+  ]
+}
