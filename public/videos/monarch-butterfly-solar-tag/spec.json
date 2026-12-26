@@ -1,0 +1,867 @@
+{
+  "slug": "monarch-butterfly-solar-tag",
+  "title": "Monarch butterflies wear solar tags your phone can track",
+  "theme": "ocean",
+  "caption": "Monarch butterflies are wearing solar-powered trackers, and your phone can pick them up with a free app, a bit like an AirTag.\nThe BlūMorpho tag has no battery: just a tiny solar cell, a radio and an antenna, stuck on with eyelash glue and lighter than a grain of rice. Nearly 1,750 monarchs carried one this year, and the tags showed that some skip Mexico and spend the winter in Florida.\nWould you run the app to help track one?\n\n#monarchbutterfly #airtag #bluetooth #nature #technews #shorts",
+  "status": "rendered",
+  "kind": "explainer",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Tiny trackers are unlocking the lives of insects",
+    "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+  },
+  "thumbnail": {
+    "text": "IT WEARS A SOLAR PANEL",
+    "highlight": [
+      "SOLAR",
+      "PANEL"
+    ],
+    "art": "loop",
+    "at": 15.4
+  },
+  "scenes": [
+    {
+      "type": "art",
+      "narration": "This monarch butterfly wears a solar panel. And your phone can track it.",
+      "emphasis": [
+        "solar panel",
+        "phone"
+      ],
+      "props": {
+        "art": "hook"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|This monarch butterfly wears a solar panel. And your phone can track it.",
+      "audio": "videos/monarch-butterfly-solar-tag/scene-01.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 32,
+          "endMs": 276
+        },
+        {
+          "text": "monarch",
+          "startMs": 276,
+          "endMs": 641
+        },
+        {
+          "text": "butterfly",
+          "startMs": 641,
+          "endMs": 1089
+        },
+        {
+          "text": "wears",
+          "startMs": 1089,
+          "endMs": 1373
+        },
+        {
+          "text": "a",
+          "startMs": 1373,
+          "endMs": 1495
+        },
+        {
+          "text": "solar",
+          "startMs": 1495,
+          "endMs": 1780
+        },
+        {
+          "text": "panel.",
+          "startMs": 1780,
+          "endMs": 2064
+        },
+        {
+          "text": "And",
+          "startMs": 2268,
+          "endMs": 2471
+        },
+        {
+          "text": "your",
+          "startMs": 2471,
+          "endMs": 2715
+        },
+        {
+          "text": "phone",
+          "startMs": 2715,
+          "endMs": 2999
+        },
+        {
+          "text": "can",
+          "startMs": 2999,
+          "endMs": 3203
+        },
+        {
+          "text": "track",
+          "startMs": 3203,
+          "endMs": 3487
+        },
+        {
+          "text": "it.",
+          "startMs": 3487,
+          "endMs": 3650
+        }
+      ],
+      "durationMs": 3910
+    },
+    {
+      "type": "art",
+      "narration": "An AirTag weighs eleven grams. The butterfly, about half of one.",
+      "emphasis": [
+        "eleven grams",
+        "half"
+      ],
+      "props": {
+        "art": "weight"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|An AirTag weighs eleven grams. The butterfly, about half of one.",
+      "audio": "videos/monarch-butterfly-solar-tag/scene-02.mp3",
+      "words": [
+        {
+          "text": "An",
+          "startMs": 48,
+          "endMs": 225
+        },
+        {
+          "text": "AirTag",
+          "startMs": 225,
+          "endMs": 579
+        },
+        {
+          "text": "weighs",
+          "startMs": 579,
+          "endMs": 932
+        },
+        {
+          "text": "eleven",
+          "startMs": 932,
+          "endMs": 1286
+        },
+        {
+          "text": "grams.",
+          "startMs": 1286,
+          "endMs": 1596
+        },
+        {
+          "text": "The",
+          "startMs": 1817,
+          "endMs": 2039
+        },
+        {
+          "text": "butterfly,",
+          "startMs": 2039,
+          "endMs": 2525
+        },
+        {
+          "text": "about",
+          "startMs": 2658,
+          "endMs": 2968
+        },
+        {
+          "text": "half",
+          "startMs": 2968,
+          "endMs": 3233
+        },
+        {
+          "text": "of",
+          "startMs": 3233,
+          "endMs": 3410
+        },
+        {
+          "text": "one.",
+          "startMs": 3410,
+          "endMs": 3632
+        }
+      ],
+      "durationMs": 3892
+    },
+    {
+      "type": "art",
+      "narration": "So how do you track it? You throw away the battery.",
+      "emphasis": [
+        "battery"
+      ],
+      "props": {
+        "art": "battery"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So how do you track it? You throw away the battery.",
+      "audio": "videos/monarch-butterfly-solar-tag/scene-03.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 28,
+          "endMs": 167
+        },
+        {
+          "text": "how",
+          "startMs": 167,
+          "endMs": 341
+        },
+        {
+          "text": "do",
+          "startMs": 341,
+          "endMs": 480
+        },
+        {
+          "text": "you",
+          "startMs": 480,
+          "endMs": 653
+        },
+        {
+          "text": "track",
+          "startMs": 653,
+          "endMs": 896
+        },
+        {
+          "text": "it?",
+          "startMs": 896,
+          "endMs": 1035
+        },
+        {
+          "text": "You",
+          "startMs": 1209,
+          "endMs": 1382
+        },
+        {
+          "text": "throw",
+          "startMs": 1382,
+          "endMs": 1625
+        },
+        {
+          "text": "away",
+          "startMs": 1625,
+          "endMs": 1834
+        },
+        {
+          "text": "the",
+          "startMs": 1834,
+          "endMs": 2007
+        },
+        {
+          "text": "battery.",
+          "startMs": 2007,
+          "endMs": 2320
+        }
+      ],
+      "durationMs": 2580
+    },
+    {
+      "type": "art",
+      "narration": "What's left is a solar cell, a radio and an antenna, lighter than a grain of rice.",
+      "emphasis": [
+        "grain of rice"
+      ],
+      "props": {
+        "art": "rice"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|What's left is a solar cell, a radio and an antenna, lighter than a grain of rice.",
+      "audio": "videos/monarch-butterfly-solar-tag/scene-04.mp3",
+      "words": [
+        {
+          "text": "What's",
+          "startMs": 37,
+          "endMs": 390
+        },
+        {
+          "text": "left",
+          "startMs": 390,
+          "endMs": 654
+        },
+        {
+          "text": "is",
+          "startMs": 654,
+          "endMs": 831
+        },
+        {
+          "text": "a",
+          "startMs": 831,
+          "endMs": 963
+        },
+        {
+          "text": "solar",
+          "startMs": 963,
+          "endMs": 1272
+        },
+        {
+          "text": "cell,",
+          "startMs": 1272,
+          "endMs": 1536
+        },
+        {
+          "text": "a",
+          "startMs": 1669,
+          "endMs": 1801
+        },
+        {
+          "text": "radio",
+          "startMs": 1801,
+          "endMs": 2110
+        },
+        {
+          "text": "and",
+          "startMs": 2110,
+          "endMs": 2330
+        },
+        {
+          "text": "an",
+          "startMs": 2330,
+          "endMs": 2506
+        },
+        {
+          "text": "antenna,",
+          "startMs": 2506,
+          "endMs": 2903
+        },
+        {
+          "text": "lighter",
+          "startMs": 3036,
+          "endMs": 3432
+        },
+        {
+          "text": "than",
+          "startMs": 3432,
+          "endMs": 3697
+        },
+        {
+          "text": "a",
+          "startMs": 3697,
+          "endMs": 3829
+        },
+        {
+          "text": "grain",
+          "startMs": 3829,
+          "endMs": 4138
+        },
+        {
+          "text": "of",
+          "startMs": 4138,
+          "endMs": 4314
+        },
+        {
+          "text": "rice.",
+          "startMs": 4314,
+          "endMs": 4579
+        }
+      ],
+      "durationMs": 4839
+    },
+    {
+      "type": "art",
+      "narration": "It goes on with eyelash glue.",
+      "emphasis": [
+        "eyelash glue"
+      ],
+      "props": {
+        "art": "glue"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It goes on with eyelash glue.",
+      "audio": "videos/monarch-butterfly-solar-tag/scene-05.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 29,
+          "endMs": 166
+        },
+        {
+          "text": "goes",
+          "startMs": 166,
+          "endMs": 372
+        },
+        {
+          "text": "on",
+          "startMs": 372,
+          "endMs": 510
+        },
+        {
+          "text": "with",
+          "startMs": 510,
+          "endMs": 716
+        },
+        {
+          "text": "eyelash",
+          "startMs": 716,
+          "endMs": 1025
+        },
+        {
+          "text": "glue.",
+          "startMs": 1025,
+          "endMs": 1231
+        }
+      ],
+      "durationMs": 1491
+    },
+    {
+      "type": "art",
+      "narration": "In full sun, it calls out once a second. With no light, it goes quiet.",
+      "emphasis": [
+        "once a second",
+        "quiet"
+      ],
+      "props": {
+        "art": "daynight"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|In full sun, it calls out once a second. With no light, it goes quiet.",
+      "audio": "videos/monarch-butterfly-solar-tag/scene-06.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 31,
+          "endMs": 188
+        },
+        {
+          "text": "full",
+          "startMs": 188,
+          "endMs": 425
+        },
+        {
+          "text": "sun,",
+          "startMs": 425,
+          "endMs": 621
+        },
+        {
+          "text": "it",
+          "startMs": 739,
+          "endMs": 897
+        },
+        {
+          "text": "calls",
+          "startMs": 897,
+          "endMs": 1172
+        },
+        {
+          "text": "out",
+          "startMs": 1172,
+          "endMs": 1369
+        },
+        {
+          "text": "once",
+          "startMs": 1369,
+          "endMs": 1605
+        },
+        {
+          "text": "a",
+          "startMs": 1605,
+          "endMs": 1723
+        },
+        {
+          "text": "second.",
+          "startMs": 1723,
+          "endMs": 2038
+        },
+        {
+          "text": "With",
+          "startMs": 2235,
+          "endMs": 2471
+        },
+        {
+          "text": "no",
+          "startMs": 2471,
+          "endMs": 2628
+        },
+        {
+          "text": "light,",
+          "startMs": 2628,
+          "endMs": 2904
+        },
+        {
+          "text": "it",
+          "startMs": 3022,
+          "endMs": 3179
+        },
+        {
+          "text": "goes",
+          "startMs": 3179,
+          "endMs": 3415
+        },
+        {
+          "text": "quiet.",
+          "startMs": 3415,
+          "endMs": 3691
+        }
+      ],
+      "durationMs": 3951
+    },
+    {
+      "type": "art",
+      "narration": "But who's listening? It talks on the same frequency as your Bluetooth.",
+      "emphasis": [
+        "Bluetooth"
+      ],
+      "props": {
+        "art": "bluetooth"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But who's listening? It talks on the same frequency as your Bluetooth.",
+      "audio": "videos/monarch-butterfly-solar-tag/scene-07.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 38,
+          "endMs": 224
+        },
+        {
+          "text": "who's",
+          "startMs": 224,
+          "endMs": 485
+        },
+        {
+          "text": "listening?",
+          "startMs": 485,
+          "endMs": 894
+        },
+        {
+          "text": "It",
+          "startMs": 1080,
+          "endMs": 1229
+        },
+        {
+          "text": "talks",
+          "startMs": 1229,
+          "endMs": 1489
+        },
+        {
+          "text": "on",
+          "startMs": 1489,
+          "endMs": 1638
+        },
+        {
+          "text": "the",
+          "startMs": 1638,
+          "endMs": 1824
+        },
+        {
+          "text": "same",
+          "startMs": 1824,
+          "endMs": 2047
+        },
+        {
+          "text": "frequency",
+          "startMs": 2047,
+          "endMs": 2456
+        },
+        {
+          "text": "as",
+          "startMs": 2456,
+          "endMs": 2605
+        },
+        {
+          "text": "your",
+          "startMs": 2605,
+          "endMs": 2828
+        },
+        {
+          "text": "Bluetooth.",
+          "startMs": 2828,
+          "endMs": 3238
+        }
+      ],
+      "durationMs": 3498
+    },
+    {
+      "type": "art",
+      "narration": "So any phone running a free app, within about a hundred yards, can spot it flying past.",
+      "emphasis": [
+        "free app",
+        "hundred yards"
+      ],
+      "props": {
+        "art": "phones"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So any phone running a free app, within about a hundred yards, can spot it flying past.",
+      "audio": "videos/monarch-butterfly-solar-tag/scene-08.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 32,
+          "endMs": 202
+        },
+        {
+          "text": "any",
+          "startMs": 202,
+          "endMs": 415
+        },
+        {
+          "text": "phone",
+          "startMs": 415,
+          "endMs": 713
+        },
+        {
+          "text": "running",
+          "startMs": 713,
+          "endMs": 1095
+        },
+        {
+          "text": "a",
+          "startMs": 1095,
+          "endMs": 1223
+        },
+        {
+          "text": "free",
+          "startMs": 1223,
+          "endMs": 1478
+        },
+        {
+          "text": "app,",
+          "startMs": 1478,
+          "endMs": 1691
+        },
+        {
+          "text": "within",
+          "startMs": 1818,
+          "endMs": 2159
+        },
+        {
+          "text": "about",
+          "startMs": 2159,
+          "endMs": 2456
+        },
+        {
+          "text": "a",
+          "startMs": 2456,
+          "endMs": 2584
+        },
+        {
+          "text": "hundred",
+          "startMs": 2584,
+          "endMs": 2967
+        },
+        {
+          "text": "yards,",
+          "startMs": 2967,
+          "endMs": 3264
+        },
+        {
+          "text": "can",
+          "startMs": 3392,
+          "endMs": 3605
+        },
+        {
+          "text": "spot",
+          "startMs": 3605,
+          "endMs": 3860
+        },
+        {
+          "text": "it",
+          "startMs": 3860,
+          "endMs": 4030
+        },
+        {
+          "text": "flying",
+          "startMs": 4030,
+          "endMs": 4370
+        },
+        {
+          "text": "past.",
+          "startMs": 4370,
+          "endMs": 4625
+        }
+      ],
+      "durationMs": 4885
+    },
+    {
+      "type": "art",
+      "narration": "Nearly seventeen hundred fifty monarchs wore one this year.",
+      "emphasis": [
+        "seventeen hundred fifty"
+      ],
+      "props": {
+        "art": "flock"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Nearly seventeen hundred fifty monarchs wore one this year.",
+      "audio": "videos/monarch-butterfly-solar-tag/scene-09.mp3",
+      "words": [
+        {
+          "text": "Nearly",
+          "startMs": 47,
+          "endMs": 358
+        },
+        {
+          "text": "seventeen",
+          "startMs": 358,
+          "endMs": 784
+        },
+        {
+          "text": "hundred",
+          "startMs": 784,
+          "endMs": 1134
+        },
+        {
+          "text": "fifty",
+          "startMs": 1134,
+          "endMs": 1405
+        },
+        {
+          "text": "monarchs",
+          "startMs": 1405,
+          "endMs": 1793
+        },
+        {
+          "text": "wore",
+          "startMs": 1793,
+          "endMs": 2026
+        },
+        {
+          "text": "one",
+          "startMs": 2026,
+          "endMs": 2220
+        },
+        {
+          "text": "this",
+          "startMs": 2220,
+          "endMs": 2453
+        },
+        {
+          "text": "year.",
+          "startMs": 2453,
+          "endMs": 2685
+        }
+      ],
+      "durationMs": 2945
+    },
+    {
+      "type": "art",
+      "narration": "And the tags caught a secret: some skip Mexico, and winter in Florida.",
+      "emphasis": [
+        "skip Mexico",
+        "Florida"
+      ],
+      "props": {
+        "art": "map"
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And the tags caught a secret: some skip Mexico, and winter in Florida.",
+      "audio": "videos/monarch-butterfly-solar-tag/scene-10.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 44,
+          "endMs": 266
+        },
+        {
+          "text": "the",
+          "startMs": 266,
+          "endMs": 489
+        },
+        {
+          "text": "tags",
+          "startMs": 489,
+          "endMs": 755
+        },
+        {
+          "text": "caught",
+          "startMs": 755,
+          "endMs": 1111
+        },
+        {
+          "text": "a",
+          "startMs": 1111,
+          "endMs": 1245
+        },
+        {
+          "text": "secret:",
+          "startMs": 1245,
+          "endMs": 1600
+        },
+        {
+          "text": "some",
+          "startMs": 1734,
+          "endMs": 2001
+        },
+        {
+          "text": "skip",
+          "startMs": 2001,
+          "endMs": 2267
+        },
+        {
+          "text": "Mexico,",
+          "startMs": 2267,
+          "endMs": 2623
+        },
+        {
+          "text": "and",
+          "startMs": 2756,
+          "endMs": 2979
+        },
+        {
+          "text": "winter",
+          "startMs": 2979,
+          "endMs": 3334
+        },
+        {
+          "text": "in",
+          "startMs": 3334,
+          "endMs": 3512
+        },
+        {
+          "text": "Florida.",
+          "startMs": 3512,
+          "endMs": 3913
+        }
+      ],
+      "durationMs": 4173
+    },
+    {
+      "type": "art",
+      "narration": "Send this to the friend who would never believe that",
+      "emphasis": [
+        "friend"
+      ],
+      "props": {
+        "art": "loop"
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Send this to the friend who would never believe that",
+      "audio": "videos/monarch-butterfly-solar-tag/scene-11.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 39,
+          "endMs": 264
+        },
+        {
+          "text": "this",
+          "startMs": 264,
+          "endMs": 490
+        },
+        {
+          "text": "to",
+          "startMs": 490,
+          "endMs": 640
+        },
+        {
+          "text": "the",
+          "startMs": 640,
+          "endMs": 828
+        },
+        {
+          "text": "friend",
+          "startMs": 828,
+          "endMs": 1129
+        },
+        {
+          "text": "who",
+          "startMs": 1129,
+          "endMs": 1317
+        },
+        {
+          "text": "would",
+          "startMs": 1317,
+          "endMs": 1580
+        },
+        {
+          "text": "never",
+          "startMs": 1580,
+          "endMs": 1843
+        },
+        {
+          "text": "believe",
+          "startMs": 1843,
+          "endMs": 2181
+        },
+        {
+          "text": "that",
+          "startMs": 2181,
+          "endMs": 2407
+        }
+      ],
+      "durationMs": 2447
+    }
+  ]
+}
