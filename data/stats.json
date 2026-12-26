@@ -1,7 +1,35 @@
 {
- "at": "2026-12-25T18:58+00:00",
+ "at": "2026-12-26T17:52+00:00",
  "instagram": {
   "videos": [
+   {
+    "when": "2026-12-26T16:39:21+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "JPMorgan CEO Jamie Dimon compared AI labs to arsonists, and Microsoft CEO Satya ",
+    "link": "https://www.instagram.com/reel/DhazND3AdGz/"
+   },
+   {
+    "when": "2026-12-26T09:48:07+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "OpenAI's new AI, GPT-6.3 Astra, guessed phone PINs from videos where the screen ",
+    "link": "https://www.instagram.com/reel/DhaEMeYP6Cg/"
+   },
+   {
+    "when": "2026-12-26T02:57:38+0000",
+    "likes": 0,
+    "comments": 0,
+    "caption": "Jensen Huang resigned as Nvidia CEO on November 12. Eleven days later, he had th",
+    "link": "https://www.instagram.com/reel/DhZVN_5RolR/"
+   },
+   {
+    "when": "2026-12-25T23:06:41+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "The Slate truck, the electric pickup backed by Jeff Bezos, just went into produc",
+    "link": "https://www.instagram.com/reel/DhY6wo3Cta6/"
+   },
    {
     "when": "2026-12-25T17:51:51+0000",
     "likes": 1,
@@ -188,34 +216,79 @@
   "account": {
    "id": "17841454266463531",
    "followers_count": 1,
-   "media_count": 26,
+   "media_count": 30,
    "username": "tech.whyz"
   },
   "insights_missing": "Instagram 17968778402986057/insights: (#10) Application does not have permission for this action"
  },
  "youtube": {
   "channel": {
-   "viewCount": "3368",
-   "subscriberCount": "9",
+   "viewCount": "4715",
+   "subscriberCount": "10",
    "hiddenSubscriberCount": false,
-   "videoCount": "27"
+   "videoCount": "32"
   },
   "videos": [
+   {
+    "id": "1tANEAjqi7Q",
+    "status": "public",
+    "when": "2026-12-26T17:00:25Z",
+    "title": "Amazon's new drones never land. A robot rides a rope down",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "iR-KB3ev07M",
+    "status": "public",
+    "when": "2026-12-26T14:00:37Z",
+    "title": "Jamie Dimon called AI labs arsonists. Nadella gets it",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "xnRBQMxLq24",
+    "status": "public",
+    "when": "2026-12-26T04:00:19Z",
+    "title": "OpenAI's new AI guessed phone PINs it never saw",
+    "views": 136,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "MFJHjx-E4IA",
+    "status": "public",
+    "when": "2026-12-26T01:00:03Z",
+    "title": "Jensen Huang quit Nvidia. 11 days later, he was back",
+    "views": 732,
+    "likes": 5,
+    "comments": 0
+   },
+   {
+    "id": "80jEmNvceg8",
+    "status": "public",
+    "when": "2026-12-25T21:00:09Z",
+    "title": "Slate truck: the Bezos-backed pickup with no paint",
+    "views": 97,
+    "likes": 1,
+    "comments": 0
+   },
    {
     "id": "G5wI8yQ4O6E",
     "status": "public",
     "when": "2026-12-25T17:00:39Z",
     "title": "SpaceX Starship catch: the idea engineers called crazy",
-    "views": 437,
-    "likes": 18,
-    "comments": 2
+    "views": 1345,
+    "likes": 33,
+    "comments": 4
    },
    {
     "id": "uyoBVO8us78",
     "status": "public",
     "when": "2026-12-25T14:00:20Z",
     "title": "This AI panda toy told testers where to find knives",
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0
    },
@@ -247,58 +320,13 @@
     "comments": 0
    },
    {
-    "id": "1tANEAjqi7Q",
-    "status": "private",
-    "when": "2026-12-25T13:51:04Z",
-    "title": "Amazon's new drones never land. A robot rides a rope down",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "iR-KB3ev07M",
-    "status": "private",
-    "when": "2026-12-25T13:49:01Z",
-    "title": "Jamie Dimon called AI labs arsonists. Nadella gets it",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "xnRBQMxLq24",
-    "status": "private",
-    "when": "2026-12-25T13:02:18Z",
-    "title": "OpenAI's new AI guessed phone PINs it never saw",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "MFJHjx-E4IA",
-    "status": "private",
-    "when": "2026-12-25T13:00:25Z",
-    "title": "Jensen Huang quit Nvidia. 11 days later, he was back",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "80jEmNvceg8",
-    "status": "private",
-    "when": "2026-12-25T12:58:19Z",
-    "title": "Slate truck: the Bezos-backed pickup with no paint",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
     "id": "rX15Ywr4M4o",
     "status": "public",
     "when": "2026-12-20T20:00:37Z",
     "title": "Google's AI mind-reader quit, warning of an AI Chernobyl",
-    "views": 1135,
+    "views": 1139,
     "likes": 20,
-    "comments": 6
+    "comments": 10
    },
    {
     "id": "6Jj1J5nAQtw",
@@ -323,9 +351,9 @@
     "status": "public",
     "when": "2026-12-19T17:00:09Z",
     "title": "Jack Clark says the AI singularity started this summer",
-    "views": 1108,
+    "views": 1113,
     "likes": 14,
-    "comments": 1
+    "comments": 2
    },
    {
     "id": "KMFJGPy_K50",
@@ -440,7 +468,7 @@
     "status": "public",
     "when": "2026-12-06T23:00:11Z",
     "title": "Scientists made cement in 20 seconds in a microwave",
-    "views": 18,
+    "views": 20,
     "likes": 0,
     "comments": 0
    },
@@ -494,7 +522,7 @@
     "status": "public",
     "when": "2026-11-28T23:00:20Z",
     "title": "Prisons can now jam phones. Your phone might notice",
-    "views": 75,
+    "views": 76,
     "likes": 4,
     "comments": 2
    },
@@ -542,8 +570,8 @@
     "avg_view_sec": 25
    },
    "WN6ZxuovwRA": {
-    "views": 1102,
-    "avg_view_pct": 58.440000000000005,
+    "views": 1106,
+    "avg_view_pct": 58.34,
     "avg_view_sec": 32
    },
    "qnRPwrMqlac": {
@@ -557,8 +585,8 @@
     "avg_view_sec": 123
    },
    "ir_rslIckOg": {
-    "views": 88,
-    "avg_view_pct": 40.32,
+    "views": 90,
+    "avg_view_pct": 39.74,
     "avg_view_sec": 27
    },
    "Nh50c3XtfA0": {
@@ -572,24 +600,24 @@
     "avg_view_sec": 29
    },
    "LzFSFBf0qv8": {
-    "views": 62,
-    "avg_view_pct": 64.07,
-    "avg_view_sec": 41
+    "views": 64,
+    "avg_view_pct": 62.970000000000006,
+    "avg_view_sec": 40
    },
    "rF03_ldl7kU": {
     "views": 58,
     "avg_view_pct": 39.59,
     "avg_view_sec": 20
    },
+   "i6Kx0FG0MLA": {
+    "views": 50,
+    "avg_view_pct": 32.11,
+    "avg_view_sec": 18
+   },
    "ZWZOFjOQgXU": {
     "views": 49,
     "avg_view_pct": 59.599999999999994,
     "avg_view_sec": 41
-   },
-   "i6Kx0FG0MLA": {
-    "views": 49,
-    "avg_view_pct": 32.11,
-    "avg_view_sec": 18
    },
    "KMFJGPy_K50": {
     "views": 48,
@@ -601,20 +629,20 @@
     "avg_view_pct": 52.14,
     "avg_view_sec": 38
    },
+   "sHG3AqJSQEg": {
+    "views": 28,
+    "avg_view_pct": 58.97,
+    "avg_view_sec": 41
+   },
    "1B2hZ7_ZvzY": {
     "views": 27,
     "avg_view_pct": 51.04,
     "avg_view_sec": 35
    },
-   "sHG3AqJSQEg": {
-    "views": 27,
-    "avg_view_pct": 58.97,
-    "avg_view_sec": 41
-   },
    "tfU7NU5PvnA": {
-    "views": 17,
-    "avg_view_pct": 20.05,
-    "avg_view_sec": 13
+    "views": 18,
+    "avg_view_pct": 22.96,
+    "avg_view_sec": 15
    },
    "-rN0IvgPs_g": {
     "views": 10,
