@@ -1,0 +1,967 @@
+{
+  "slug": "artemis-3-no-moon",
+  "title": "Artemis III: NASA's Moon mission that skips the Moon",
+  "theme": "gold",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+    "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage"
+  },
+  "caption": "Artemis III, NASA's next Moon mission, won't go to the Moon. Its rocket is due to roll out on December 28.\n\nFour astronauts will stay in Earth orbit and practice docking with lunar landers from Elon Musk's SpaceX and Jeff Bezos' Blue Origin, about 273 miles up. It was meant to be the first Moon landing since Apollo 17 in 1972, until a safety panel called the plan high risk and NASA chief Jared Isaacman changed it. The landing moves to Artemis IV, planned for 2028.\n\nSmart move or a letdown? Tell us in the comments.\n\n#artemis3 #nasa #moon #space #technews #shorts\n\nFootage: NASA.",
+  "thumbnail": {
+    "text": "NOT GOING TO THE MOON",
+    "highlight": [
+      "NOT"
+    ],
+    "src": "videos/artemis-3-no-moon/media/rocket-moon-cover.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "NASA's Artemis Three Moon mission won't go to the Moon.",
+      "emphasis": [
+        "won't",
+        "Moon."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/rocket-moon.mp4",
+            "text": "NOT GOING THERE",
+            "sub": "Artemis III"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/crew-orange.mp4",
+            "on": "won't",
+            "focus": "50% 50%"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|NASA's Artemis Three Moon mission won't go to the Moon.",
+      "audio": "videos/artemis-3-no-moon/scene-01.mp3",
+      "words": [
+        {
+          "text": "NASA's",
+          "startMs": 45,
+          "endMs": 360
+        },
+        {
+          "text": "Artemis",
+          "startMs": 360,
+          "endMs": 715
+        },
+        {
+          "text": "Three",
+          "startMs": 715,
+          "endMs": 991
+        },
+        {
+          "text": "Moon",
+          "startMs": 991,
+          "endMs": 1227
+        },
+        {
+          "text": "mission",
+          "startMs": 1227,
+          "endMs": 1582
+        },
+        {
+          "text": "won't",
+          "startMs": 1582,
+          "endMs": 1858
+        },
+        {
+          "text": "go",
+          "startMs": 1858,
+          "endMs": 2015
+        },
+        {
+          "text": "to",
+          "startMs": 2015,
+          "endMs": 2173
+        },
+        {
+          "text": "the",
+          "startMs": 2173,
+          "endMs": 2370
+        },
+        {
+          "text": "Moon.",
+          "startMs": 2370,
+          "endMs": 2606
+        }
+      ],
+      "durationMs": 2866
+    },
+    {
+      "type": "doc",
+      "narration": "The Moon? Two hundred thirty-nine thousand miles. Their docking? Two hundred seventy-three.",
+      "emphasis": [
+        "thousand",
+        "seventy-three."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/moon-big.mp4",
+            "focus": "45% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/moon-craters.mp4",
+            "on": "hundred",
+            "text": "239,000",
+            "sub": "miles"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/blue-docked.mp4",
+            "on": "Their",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/orion-nasa.mp4",
+            "start": 0.9,
+            "on": "seventy-three.",
+            "text": "273",
+            "sub": "miles"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The Moon? Two hundred thirty-nine thousand miles. Their docking? Two hundred seventy-three.",
+      "audio": "videos/artemis-3-no-moon/scene-02.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 29,
+          "endMs": 234
+        },
+        {
+          "text": "Moon?",
+          "startMs": 234,
+          "endMs": 480
+        },
+        {
+          "text": "Two",
+          "startMs": 685,
+          "endMs": 890
+        },
+        {
+          "text": "hundred",
+          "startMs": 890,
+          "endMs": 1259
+        },
+        {
+          "text": "thirty-nine",
+          "startMs": 1259,
+          "endMs": 1792
+        },
+        {
+          "text": "thousand",
+          "startMs": 1792,
+          "endMs": 2202
+        },
+        {
+          "text": "miles.",
+          "startMs": 2202,
+          "endMs": 2489
+        },
+        {
+          "text": "Their",
+          "startMs": 2694,
+          "endMs": 2980
+        },
+        {
+          "text": "docking?",
+          "startMs": 2980,
+          "endMs": 3349
+        },
+        {
+          "text": "Two",
+          "startMs": 3554,
+          "endMs": 3759
+        },
+        {
+          "text": "hundred",
+          "startMs": 3759,
+          "endMs": 4128
+        },
+        {
+          "text": "seventy-three.",
+          "startMs": 4128,
+          "endMs": 4743
+        }
+      ],
+      "durationMs": 5003
+    },
+    {
+      "type": "doc",
+      "narration": "Artemis Two gave us Moon joy, says NASA's Nicky Fox. This one?",
+      "emphasis": [
+        "joy,"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/a2-crew.mp4",
+            "focus": "60% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/moon-eclipse.mp4",
+            "on": "Moon",
+            "focus": "85% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/earth-face.mp4",
+            "on": "says",
+            "focus": "45% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/crew-wave.mp4",
+            "on": "This",
+            "focus": "45% 50%"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Artemis Two gave us Moon joy, says NASA's Nicky Fox. This one?",
+      "audio": "videos/artemis-3-no-moon/scene-03.mp3",
+      "words": [
+        {
+          "text": "Artemis",
+          "startMs": 47,
+          "endMs": 453
+        },
+        {
+          "text": "Two",
+          "startMs": 453,
+          "endMs": 679
+        },
+        {
+          "text": "gave",
+          "startMs": 679,
+          "endMs": 949
+        },
+        {
+          "text": "us",
+          "startMs": 949,
+          "endMs": 1130
+        },
+        {
+          "text": "Moon",
+          "startMs": 1130,
+          "endMs": 1400
+        },
+        {
+          "text": "joy,",
+          "startMs": 1400,
+          "endMs": 1626
+        },
+        {
+          "text": "says",
+          "startMs": 1761,
+          "endMs": 2032
+        },
+        {
+          "text": "NASA's",
+          "startMs": 2032,
+          "endMs": 2393
+        },
+        {
+          "text": "Nicky",
+          "startMs": 2393,
+          "endMs": 2709
+        },
+        {
+          "text": "Fox.",
+          "startMs": 2709,
+          "endMs": 2935
+        },
+        {
+          "text": "This",
+          "startMs": 3160,
+          "endMs": 3431
+        },
+        {
+          "text": "one?",
+          "startMs": 3431,
+          "endMs": 3657
+        }
+      ],
+      "durationMs": 3917
+    },
+    {
+      "type": "doc",
+      "bite": "videos/artemis-3-no-moon/media/bite-fox.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/bite-fox.mp4",
+            "who": "Nicky Fox",
+            "role": "NASA science chief",
+            "focus": "50% 50%"
+          }
+        ]
+      },
+      "audio": "videos/artemis-3-no-moon/media/bite-fox.mp4",
+      "words": [
+        {
+          "text": "Artemis",
+          "startMs": 0,
+          "endMs": 480
+        },
+        {
+          "text": "3",
+          "startMs": 480,
+          "endMs": 940
+        },
+        {
+          "text": "will",
+          "startMs": 940,
+          "endMs": 1640
+        },
+        {
+          "text": "be",
+          "startMs": 1640,
+          "endMs": 1800
+        },
+        {
+          "text": "all",
+          "startMs": 1800,
+          "endMs": 2000
+        },
+        {
+          "text": "about",
+          "startMs": 2000,
+          "endMs": 2300
+        },
+        {
+          "text": "Earth",
+          "startMs": 2300,
+          "endMs": 2750
+        },
+        {
+          "text": "joy.",
+          "startMs": 2750,
+          "endMs": 3160
+        }
+      ],
+      "durationMs": 3400,
+      "narration": "Artemis 3 will be all about Earth joy."
+    },
+    {
+      "type": "doc",
+      "narration": "It was meant to land. But NASA's own safety panel called that high risk.",
+      "emphasis": [
+        "land.",
+        "risk."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/artemis-3-no-moon/media/close-up-view-of-u-s-flag-deployed-on-mo.jpg",
+            "move": "in",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/starship-lunar.mp4",
+            "on": "land.",
+            "focus": "72% 50%"
+          },
+          {
+            "kind": "headline",
+            "source": "SpacePolicyOnline",
+            "date": "Feb 26, 2026",
+            "text": "NASA Safety Panel Warns of \"High Risk\" for Artemis III",
+            "highlight": "\"High Risk\"",
+            "on": "NASA's"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It was meant to land. But NASA's own safety panel called that high risk.",
+      "audio": "videos/artemis-3-no-moon/scene-05.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 47,
+          "endMs": 212
+        },
+        {
+          "text": "was",
+          "startMs": 212,
+          "endMs": 417
+        },
+        {
+          "text": "meant",
+          "startMs": 417,
+          "endMs": 705
+        },
+        {
+          "text": "to",
+          "startMs": 705,
+          "endMs": 869
+        },
+        {
+          "text": "land.",
+          "startMs": 869,
+          "endMs": 1116
+        },
+        {
+          "text": "But",
+          "startMs": 1321,
+          "endMs": 1527
+        },
+        {
+          "text": "NASA's",
+          "startMs": 1527,
+          "endMs": 1855
+        },
+        {
+          "text": "own",
+          "startMs": 1855,
+          "endMs": 2061
+        },
+        {
+          "text": "safety",
+          "startMs": 2061,
+          "endMs": 2390
+        },
+        {
+          "text": "panel",
+          "startMs": 2390,
+          "endMs": 2677
+        },
+        {
+          "text": "called",
+          "startMs": 2677,
+          "endMs": 3006
+        },
+        {
+          "text": "that",
+          "startMs": 3006,
+          "endMs": 3252
+        },
+        {
+          "text": "high",
+          "startMs": 3252,
+          "endMs": 3499
+        },
+        {
+          "text": "risk.",
+          "startMs": 3499,
+          "endMs": 3745
+        }
+      ],
+      "durationMs": 4005
+    },
+    {
+      "type": "doc",
+      "narration": "So NASA boss Jared Isaacman changed the plan.",
+      "emphasis": [
+        "changed"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/isaacman-podium.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/stack-lift.mp4",
+            "on": "changed",
+            "focus": "32% 50%"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So NASA boss Jared Isaacman changed the plan.",
+      "audio": "videos/artemis-3-no-moon/scene-06.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 38,
+          "endMs": 215
+        },
+        {
+          "text": "NASA",
+          "startMs": 215,
+          "endMs": 482
+        },
+        {
+          "text": "boss",
+          "startMs": 482,
+          "endMs": 749
+        },
+        {
+          "text": "Jared",
+          "startMs": 749,
+          "endMs": 1060
+        },
+        {
+          "text": "Isaacman",
+          "startMs": 1060,
+          "endMs": 1505
+        },
+        {
+          "text": "changed",
+          "startMs": 1505,
+          "endMs": 1905
+        },
+        {
+          "text": "the",
+          "startMs": 1905,
+          "endMs": 2127
+        },
+        {
+          "text": "plan.",
+          "startMs": 2127,
+          "endMs": 2394
+        }
+      ],
+      "durationMs": 2654
+    },
+    {
+      "type": "doc",
+      "bite": "videos/artemis-3-no-moon/media/bite-isaacman.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/bite-isaacman.mp4",
+            "who": "Jared Isaacman",
+            "role": "NASA administrator",
+            "focus": "52% 50%"
+          }
+        ]
+      },
+      "audio": "videos/artemis-3-no-moon/media/bite-isaacman.mp4",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 0,
+          "endMs": 180
+        },
+        {
+          "text": "we",
+          "startMs": 180,
+          "endMs": 1200
+        },
+        {
+          "text": "didn't",
+          "startMs": 1200,
+          "endMs": 1380
+        },
+        {
+          "text": "go",
+          "startMs": 1380,
+          "endMs": 1520
+        },
+        {
+          "text": "right",
+          "startMs": 1520,
+          "endMs": 1760
+        },
+        {
+          "text": "to",
+          "startMs": 1760,
+          "endMs": 1940
+        },
+        {
+          "text": "Apollo",
+          "startMs": 1940,
+          "endMs": 2260
+        },
+        {
+          "text": "11,",
+          "startMs": 2260,
+          "endMs": 2640
+        },
+        {
+          "text": "right?",
+          "startMs": 2940,
+          "endMs": 3200
+        }
+      ],
+      "durationMs": 3600,
+      "narration": "So we didn't go right to Apollo 11, right?"
+    },
+    {
+      "type": "doc",
+      "narration": "True. Apollo Nine stayed near Earth, and four months later, Armstrong walked on the Moon.",
+      "emphasis": [
+        "Nine",
+        "walked"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/apollo9-earth.mp4",
+            "focus": "35% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/apollo9-lander.mp4",
+            "on": "Nine",
+            "focus": "80% 50%",
+            "text": "APOLLO 9",
+            "sub": "1969"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/apollo9-spider.mp4",
+            "on": "four",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/apollo11-ladder.mp4",
+            "on": "Armstrong",
+            "focus": "55% 50%"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|True. Apollo Nine stayed near Earth, and four months later, Armstrong walked on the Moon.",
+      "audio": "videos/artemis-3-no-moon/scene-08.mp3",
+      "words": [
+        {
+          "text": "True.",
+          "startMs": 40,
+          "endMs": 281
+        },
+        {
+          "text": "Apollo",
+          "startMs": 481,
+          "endMs": 803
+        },
+        {
+          "text": "Nine",
+          "startMs": 803,
+          "endMs": 1044
+        },
+        {
+          "text": "stayed",
+          "startMs": 1044,
+          "endMs": 1365
+        },
+        {
+          "text": "near",
+          "startMs": 1365,
+          "endMs": 1606
+        },
+        {
+          "text": "Earth,",
+          "startMs": 1606,
+          "endMs": 1887
+        },
+        {
+          "text": "and",
+          "startMs": 2007,
+          "endMs": 2208
+        },
+        {
+          "text": "four",
+          "startMs": 2208,
+          "endMs": 2449
+        },
+        {
+          "text": "months",
+          "startMs": 2449,
+          "endMs": 2770
+        },
+        {
+          "text": "later,",
+          "startMs": 2770,
+          "endMs": 3051
+        },
+        {
+          "text": "Armstrong",
+          "startMs": 3172,
+          "endMs": 3613
+        },
+        {
+          "text": "walked",
+          "startMs": 3613,
+          "endMs": 3935
+        },
+        {
+          "text": "on",
+          "startMs": 3935,
+          "endMs": 4095
+        },
+        {
+          "text": "the",
+          "startMs": 4095,
+          "endMs": 4296
+        },
+        {
+          "text": "Moon.",
+          "startMs": 4296,
+          "endMs": 4537
+        }
+      ],
+      "durationMs": 4797
+    },
+    {
+      "type": "doc",
+      "narration": "So this crew rehearses with Elon Musk's and Jeff Bezos' landers.",
+      "emphasis": [
+        "Musk's",
+        "Bezos'"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/crew-under-rocket.mp4",
+            "start": 2.2,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/starship-rise.mp4",
+            "on": "Elon",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/docking-side.mp4",
+            "on": "Jeff",
+            "focus": "50% 50%"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So this crew rehearses with Elon Musk's and Jeff Bezos' landers.",
+      "audio": "videos/artemis-3-no-moon/scene-09.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 44,
+          "endMs": 227
+        },
+        {
+          "text": "this",
+          "startMs": 227,
+          "endMs": 502
+        },
+        {
+          "text": "crew",
+          "startMs": 502,
+          "endMs": 777
+        },
+        {
+          "text": "rehearses",
+          "startMs": 777,
+          "endMs": 1280
+        },
+        {
+          "text": "with",
+          "startMs": 1280,
+          "endMs": 1555
+        },
+        {
+          "text": "Elon",
+          "startMs": 1555,
+          "endMs": 1830
+        },
+        {
+          "text": "Musk's",
+          "startMs": 1830,
+          "endMs": 2196
+        },
+        {
+          "text": "and",
+          "startMs": 2196,
+          "endMs": 2425
+        },
+        {
+          "text": "Jeff",
+          "startMs": 2425,
+          "endMs": 2700
+        },
+        {
+          "text": "Bezos'",
+          "startMs": 2700,
+          "endMs": 3066
+        },
+        {
+          "text": "landers.",
+          "startMs": 3066,
+          "endMs": 3478
+        }
+      ],
+      "durationMs": 3738
+    },
+    {
+      "type": "doc",
+      "narration": "The real landing waits until twenty twenty-eight.",
+      "emphasis": [
+        "waits"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/roll-door.mp4",
+            "start": 1,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/moon-craters.mp4",
+            "on": "twenty",
+            "text": "2028",
+            "sub": "Artemis IV"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The real landing waits until twenty twenty-eight.",
+      "audio": "videos/artemis-3-no-moon/scene-10.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 223
+        },
+        {
+          "text": "real",
+          "startMs": 223,
+          "endMs": 459
+        },
+        {
+          "text": "landing",
+          "startMs": 459,
+          "endMs": 814
+        },
+        {
+          "text": "waits",
+          "startMs": 814,
+          "endMs": 1089
+        },
+        {
+          "text": "until",
+          "startMs": 1089,
+          "endMs": 1365
+        },
+        {
+          "text": "twenty",
+          "startMs": 1365,
+          "endMs": 1680
+        },
+        {
+          "text": "twenty-eight.",
+          "startMs": 1680,
+          "endMs": 2231
+        }
+      ],
+      "durationMs": 2491
+    },
+    {
+      "type": "doc",
+      "narration": "Smart move, or a letdown? Comment, and tell a friend that",
+      "emphasis": [
+        "letdown?",
+        "Comment,"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/crew-portrait.mp4",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/rocket-road.mp4",
+            "start": 1.05,
+            "on": "letdown?",
+            "focus": "45% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-3-no-moon/media/rocket-moon.mp4",
+            "on": "tell"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Smart move, or a letdown? Comment, and tell a friend that",
+      "audio": "videos/artemis-3-no-moon/scene-11.mp3",
+      "words": [
+        {
+          "text": "Smart",
+          "startMs": 39,
+          "endMs": 333
+        },
+        {
+          "text": "move,",
+          "startMs": 333,
+          "endMs": 584
+        },
+        {
+          "text": "or",
+          "startMs": 710,
+          "endMs": 878
+        },
+        {
+          "text": "a",
+          "startMs": 878,
+          "endMs": 1004
+        },
+        {
+          "text": "letdown?",
+          "startMs": 1004,
+          "endMs": 1382
+        },
+        {
+          "text": "Comment,",
+          "startMs": 1592,
+          "endMs": 1969
+        },
+        {
+          "text": "and",
+          "startMs": 2095,
+          "endMs": 2305
+        },
+        {
+          "text": "tell",
+          "startMs": 2305,
+          "endMs": 2557
+        },
+        {
+          "text": "a",
+          "startMs": 2557,
+          "endMs": 2683
+        },
+        {
+          "text": "friend",
+          "startMs": 2683,
+          "endMs": 3019
+        },
+        {
+          "text": "that",
+          "startMs": 3019,
+          "endMs": 3270
+        }
+      ],
+      "durationMs": 3310
+    }
+  ]
+}
