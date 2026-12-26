@@ -1,0 +1,894 @@
+{
+  "slug": "apollo-8-bomb-photo",
+  "title": "Apollo 8 may have photographed an H-bomb. No one noticed",
+  "theme": "gold",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+    "link": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+  },
+  "caption": "Apollo 8 likely photographed a Chinese hydrogen bomb test in 1968, and nobody noticed for 58 years.\n\nAnthropic researcher Nitarshan Rajkumar asked the AI model Claude to find nuclear tests photographed from space. It pointed to three NASA frames from December 27, 1968, the day China set off a three-megaton bomb at Lop Nur. On watch: Bill Anders, the nuclear engineer who had just taken Earthrise. NASA has not confirmed it, and some people still suspect a reflection.\n\nBomb or reflection? Tell us what you see.\n\n#apollo8 #nasa #earthrise #space #technews #shorts\n\nFootage: NASA, Lawrence Livermore National Laboratory, Archive.org. Photo AS08-16-2650: NASA, processed by Rupert Deese.",
+  "thumbnail": {
+    "text": "APOLLO 8 SAW A NUKE?",
+    "highlight": [
+      "NUKE?"
+    ],
+    "src": "videos/apollo-8-bomb-photo/media/cover.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Apollo Eight likely photographed a hydrogen bomb exploding.",
+      "emphasis": [
+        "hydrogen",
+        "bomb"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/flash-push.mp4",
+            "text": "APOLLO 8 NUKE?",
+            "sub": "Real photo, 1968"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/apollo-8-bomb-photo/media/flash-2650.jpg",
+            "focus": "51% 50%",
+            "on": "bomb"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Apollo Eight likely photographed a hydrogen bomb exploding.",
+      "audio": "videos/apollo-8-bomb-photo/scene-01.mp3",
+      "words": [
+        {
+          "text": "Apollo",
+          "startMs": 33,
+          "endMs": 411
+        },
+        {
+          "text": "Eight",
+          "startMs": 411,
+          "endMs": 742
+        },
+        {
+          "text": "likely",
+          "startMs": 742,
+          "endMs": 1120
+        },
+        {
+          "text": "photographed",
+          "startMs": 1120,
+          "endMs": 1782
+        },
+        {
+          "text": "a",
+          "startMs": 1782,
+          "endMs": 1924
+        },
+        {
+          "text": "hydrogen",
+          "startMs": 1924,
+          "endMs": 2397
+        },
+        {
+          "text": "bomb",
+          "startMs": 2397,
+          "endMs": 2681
+        },
+        {
+          "text": "exploding.",
+          "startMs": 2681,
+          "endMs": 3201
+        }
+      ],
+      "durationMs": 3461
+    },
+    {
+      "type": "doc",
+      "narration": "The flash sat unnoticed for fifty-eight years.",
+      "emphasis": [
+        "unnoticed"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/earth-push.mp4",
+            "start": 0.5
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/control-wide.mp4",
+            "on": "fifty-eight",
+            "text": "58 YEARS"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The flash sat unnoticed for fifty-eight years.",
+      "audio": "videos/apollo-8-bomb-photo/scene-02.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 29,
+          "endMs": 226
+        },
+        {
+          "text": "flash",
+          "startMs": 226,
+          "endMs": 501
+        },
+        {
+          "text": "sat",
+          "startMs": 501,
+          "endMs": 698
+        },
+        {
+          "text": "unnoticed",
+          "startMs": 698,
+          "endMs": 1131
+        },
+        {
+          "text": "for",
+          "startMs": 1131,
+          "endMs": 1327
+        },
+        {
+          "text": "fifty-eight",
+          "startMs": 1327,
+          "endMs": 1839
+        },
+        {
+          "text": "years.",
+          "startMs": 1839,
+          "endMs": 2114
+        }
+      ],
+      "durationMs": 2374
+    },
+    {
+      "type": "doc",
+      "narration": "Then an Anthropic researcher asked AI to find nuclear tests seen from space.",
+      "emphasis": [
+        "AI",
+        "nuclear"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "The New York Times",
+            "date": "Dec 24, 2026",
+            "text": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+            "highlight": "The Flash of a Nuclear Test"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/earth-full.mp4",
+            "on": "asked"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/harlem-flash.mp4",
+            "start": 2,
+            "on": "nuclear"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/earth-window.mp4",
+            "focus": "70% 50%",
+            "on": "from"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then an Anthropic researcher asked AI to find nuclear tests seen from space.",
+      "audio": "videos/apollo-8-bomb-photo/scene-03.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 40,
+          "endMs": 340
+        },
+        {
+          "text": "an",
+          "startMs": 340,
+          "endMs": 540
+        },
+        {
+          "text": "Anthropic",
+          "startMs": 540,
+          "endMs": 1089
+        },
+        {
+          "text": "researcher",
+          "startMs": 1089,
+          "endMs": 1688
+        },
+        {
+          "text": "asked",
+          "startMs": 1688,
+          "endMs": 2037
+        },
+        {
+          "text": "AI",
+          "startMs": 2037,
+          "endMs": 2237
+        },
+        {
+          "text": "to",
+          "startMs": 2237,
+          "endMs": 2436
+        },
+        {
+          "text": "find",
+          "startMs": 2436,
+          "endMs": 2736
+        },
+        {
+          "text": "nuclear",
+          "startMs": 2736,
+          "endMs": 3185
+        },
+        {
+          "text": "tests",
+          "startMs": 3185,
+          "endMs": 3534
+        },
+        {
+          "text": "seen",
+          "startMs": 3534,
+          "endMs": 3834
+        },
+        {
+          "text": "from",
+          "startMs": 3834,
+          "endMs": 4133
+        },
+        {
+          "text": "space.",
+          "startMs": 4133,
+          "endMs": 4482
+        }
+      ],
+      "durationMs": 4742
+    },
+    {
+      "type": "doc",
+      "narration": "It matched a three-megaton Chinese test, the day the crew flew home.",
+      "emphasis": [
+        "three-megaton"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/lop-nur-zoom.mp4",
+            "text": "LOP NUR",
+            "sub": "Western China"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/apollo-8-bomb-photo/media/chinese-test.jpg",
+            "fit": "contain",
+            "focus": "50% 50%",
+            "on": "three-megaton",
+            "text": "3 MEGATONS",
+            "sub": "Archive: another test"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/reentry.mp4",
+            "start": 1,
+            "on": "day"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/crew-deck.mp4",
+            "on": "flew"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It matched a three-megaton Chinese test, the day the crew flew home.",
+      "audio": "videos/apollo-8-bomb-photo/scene-04.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 33,
+          "endMs": 202
+        },
+        {
+          "text": "matched",
+          "startMs": 202,
+          "endMs": 582
+        },
+        {
+          "text": "a",
+          "startMs": 582,
+          "endMs": 709
+        },
+        {
+          "text": "three-megaton",
+          "startMs": 709,
+          "endMs": 1342
+        },
+        {
+          "text": "Chinese",
+          "startMs": 1342,
+          "endMs": 1722
+        },
+        {
+          "text": "test,",
+          "startMs": 1722,
+          "endMs": 1976
+        },
+        {
+          "text": "the",
+          "startMs": 2102,
+          "endMs": 2314
+        },
+        {
+          "text": "day",
+          "startMs": 2314,
+          "endMs": 2525
+        },
+        {
+          "text": "the",
+          "startMs": 2525,
+          "endMs": 2736
+        },
+        {
+          "text": "crew",
+          "startMs": 2736,
+          "endMs": 2989
+        },
+        {
+          "text": "flew",
+          "startMs": 2989,
+          "endMs": 3243
+        },
+        {
+          "text": "home.",
+          "startMs": 3243,
+          "endMs": 3496
+        }
+      ],
+      "durationMs": 3756
+    },
+    {
+      "type": "doc",
+      "narration": "Three frames: a flash, fading, almost gone.",
+      "emphasis": [
+        "flash",
+        "gone"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/apollo-8-bomb-photo/media/frames-1.jpg",
+            "focus": "50% 0%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/apollo-8-bomb-photo/media/frames-2.jpg",
+            "focus": "50% 0%",
+            "on": "fading",
+            "transition": "cut"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/apollo-8-bomb-photo/media/frames-3.jpg",
+            "focus": "50% 0%",
+            "on": "almost",
+            "transition": "cut"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Three frames: a flash, fading, almost gone.",
+      "audio": "videos/apollo-8-bomb-photo/scene-05.mp3",
+      "words": [
+        {
+          "text": "Three",
+          "startMs": 66,
+          "endMs": 355
+        },
+        {
+          "text": "frames:",
+          "startMs": 355,
+          "endMs": 685
+        },
+        {
+          "text": "a",
+          "startMs": 808,
+          "endMs": 932
+        },
+        {
+          "text": "flash,",
+          "startMs": 932,
+          "endMs": 1221
+        },
+        {
+          "text": "fading,",
+          "startMs": 1344,
+          "endMs": 1674
+        },
+        {
+          "text": "almost",
+          "startMs": 1798,
+          "endMs": 2128
+        },
+        {
+          "text": "gone.",
+          "startMs": 2128,
+          "endMs": 2375
+        }
+      ],
+      "durationMs": 2635
+    },
+    {
+      "type": "doc",
+      "narration": "On watch was Bill Anders, who had just shot Earthrise.",
+      "emphasis": [
+        "Anders",
+        "Earthrise"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/anders-suitup.mp4",
+            "start": 2.4,
+            "focus": "34% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/anders-helmet.mp4",
+            "focus": "38% 50%",
+            "on": "Anders"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/earthrise-photo.mp4",
+            "focus": "62% 50%",
+            "on": "shot"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|On watch was Bill Anders, who had just shot Earthrise.",
+      "audio": "videos/apollo-8-bomb-photo/scene-06.mp3",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 31,
+          "endMs": 198
+        },
+        {
+          "text": "watch",
+          "startMs": 198,
+          "endMs": 491
+        },
+        {
+          "text": "was",
+          "startMs": 491,
+          "endMs": 700
+        },
+        {
+          "text": "Bill",
+          "startMs": 700,
+          "endMs": 951
+        },
+        {
+          "text": "Anders,",
+          "startMs": 951,
+          "endMs": 1285
+        },
+        {
+          "text": "who",
+          "startMs": 1411,
+          "endMs": 1620
+        },
+        {
+          "text": "had",
+          "startMs": 1620,
+          "endMs": 1829
+        },
+        {
+          "text": "just",
+          "startMs": 1829,
+          "endMs": 2080
+        },
+        {
+          "text": "shot",
+          "startMs": 2080,
+          "endMs": 2330
+        },
+        {
+          "text": "Earthrise.",
+          "startMs": 2330,
+          "endMs": 2790
+        }
+      ],
+      "durationMs": 3050
+    },
+    {
+      "type": "doc",
+      "bite": "videos/apollo-8-bomb-photo/media/anders-oh-my-god.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/anders-oh-my-god.mp4",
+            "focus": "49% 50%",
+            "who": "Bill Anders",
+            "role": "Seeing Earthrise, 1968"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/anders-cabin.mp4",
+            "on": "picture"
+          }
+        ]
+      },
+      "audio": "videos/apollo-8-bomb-photo/media/anders-oh-my-god.mp4",
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 0,
+          "endMs": 360
+        },
+        {
+          "text": "my",
+          "startMs": 360,
+          "endMs": 480
+        },
+        {
+          "text": "god",
+          "startMs": 480,
+          "endMs": 700
+        },
+        {
+          "text": "look",
+          "startMs": 700,
+          "endMs": 840
+        },
+        {
+          "text": "at",
+          "startMs": 840,
+          "endMs": 940
+        },
+        {
+          "text": "that",
+          "startMs": 940,
+          "endMs": 1060
+        },
+        {
+          "text": "picture",
+          "startMs": 1060,
+          "endMs": 1360
+        },
+        {
+          "text": "over",
+          "startMs": 1360,
+          "endMs": 1580
+        },
+        {
+          "text": "there",
+          "startMs": 1580,
+          "endMs": 1780
+        }
+      ],
+      "durationMs": 2418,
+      "narration": "Oh my god look at that picture over there"
+    },
+    {
+      "type": "doc",
+      "narration": "He was also a nuclear engineer.",
+      "emphasis": [
+        "nuclear"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/crew-patch.mp4",
+            "start": 0.5
+          },
+          {
+            "kind": "photo",
+            "src": "videos/apollo-8-bomb-photo/media/anders-nrc-still.jpg",
+            "focus": "72% 30%",
+            "on": "nuclear",
+            "text": "NUCLEAR ENGINEER"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|He was also a nuclear engineer.",
+      "audio": "videos/apollo-8-bomb-photo/scene-08.mp3",
+      "words": [
+        {
+          "text": "He",
+          "startMs": 97,
+          "endMs": 240
+        },
+        {
+          "text": "was",
+          "startMs": 240,
+          "endMs": 420
+        },
+        {
+          "text": "also",
+          "startMs": 420,
+          "endMs": 635
+        },
+        {
+          "text": "a",
+          "startMs": 635,
+          "endMs": 743
+        },
+        {
+          "text": "nuclear",
+          "startMs": 743,
+          "endMs": 1065
+        },
+        {
+          "text": "engineer.",
+          "startMs": 1065,
+          "endMs": 1424
+        }
+      ],
+      "durationMs": 1684
+    },
+    {
+      "type": "doc",
+      "bite": "videos/apollo-8-bomb-photo/media/anders-missiles.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/anders-missiles.mp4",
+            "focus": "92% 50%",
+            "who": "Bill Anders",
+            "role": "On Earth, seen from space"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/harlem-late.mp4",
+            "on": "rockets"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/earth-window.mp4",
+            "focus": "70% 50%",
+            "on": "at"
+          }
+        ]
+      },
+      "audio": "videos/apollo-8-bomb-photo/media/anders-missiles.mp4",
+      "words": [
+        {
+          "text": "We're",
+          "startMs": 0,
+          "endMs": 260
+        },
+        {
+          "text": "shooting",
+          "startMs": 260,
+          "endMs": 700
+        },
+        {
+          "text": "missiles",
+          "startMs": 700,
+          "endMs": 1200
+        },
+        {
+          "text": "and",
+          "startMs": 1200,
+          "endMs": 2100
+        },
+        {
+          "text": "rockets",
+          "startMs": 2100,
+          "endMs": 3040
+        },
+        {
+          "text": "and",
+          "startMs": 3040,
+          "endMs": 3360
+        },
+        {
+          "text": "whatnot",
+          "startMs": 3360,
+          "endMs": 3800
+        },
+        {
+          "text": "at",
+          "startMs": 3800,
+          "endMs": 4320
+        },
+        {
+          "text": "each",
+          "startMs": 4320,
+          "endMs": 4520
+        },
+        {
+          "text": "other.",
+          "startMs": 4520,
+          "endMs": 4740
+        }
+      ],
+      "durationMs": 4900,
+      "narration": "We're shooting missiles and rockets and whatnot at each other."
+    },
+    {
+      "type": "doc",
+      "narration": "NASA hasn't confirmed it. Astronomer Jonathan McDowell says: I believe it.",
+      "emphasis": [
+        "confirmed",
+        "believe"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/launch-pad.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/earth-push.mp4",
+            "start": 1.5,
+            "on": "Astronomer"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/apollo-8-bomb-photo/media/flash-2650.jpg",
+            "focus": "51% 50%",
+            "on": "I",
+            "text": "I BELIEVE IT",
+            "sub": "Jonathan McDowell"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|NASA hasn't confirmed it. Astronomer Jonathan McDowell says: I believe it.",
+      "audio": "videos/apollo-8-bomb-photo/scene-10.mp3",
+      "words": [
+        {
+          "text": "NASA",
+          "startMs": 41,
+          "endMs": 336
+        },
+        {
+          "text": "hasn't",
+          "startMs": 336,
+          "endMs": 729
+        },
+        {
+          "text": "confirmed",
+          "startMs": 729,
+          "endMs": 1269
+        },
+        {
+          "text": "it.",
+          "startMs": 1269,
+          "endMs": 1466
+        },
+        {
+          "text": "Astronomer",
+          "startMs": 1711,
+          "endMs": 2301
+        },
+        {
+          "text": "Jonathan",
+          "startMs": 2301,
+          "endMs": 2792
+        },
+        {
+          "text": "McDowell",
+          "startMs": 2792,
+          "endMs": 3283
+        },
+        {
+          "text": "says:",
+          "startMs": 3283,
+          "endMs": 3578
+        },
+        {
+          "text": "I",
+          "startMs": 3725,
+          "endMs": 3872
+        },
+        {
+          "text": "believe",
+          "startMs": 3872,
+          "endMs": 4314
+        },
+        {
+          "text": "it.",
+          "startMs": 4314,
+          "endMs": 4511
+        }
+      ],
+      "durationMs": 4771
+    },
+    {
+      "type": "doc",
+      "narration": "So comment yes or no: are you convinced that",
+      "emphasis": [
+        "yes",
+        "no"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/cabin-hose.mp4",
+            "start": 1.5
+          },
+          {
+            "kind": "video",
+            "src": "videos/apollo-8-bomb-photo/media/flash-push.mp4",
+            "on": "are"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So comment yes or no: are you convinced that",
+      "audio": "videos/apollo-8-bomb-photo/scene-11.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 39,
+          "endMs": 214
+        },
+        {
+          "text": "comment",
+          "startMs": 214,
+          "endMs": 608
+        },
+        {
+          "text": "yes",
+          "startMs": 608,
+          "endMs": 827
+        },
+        {
+          "text": "or",
+          "startMs": 827,
+          "endMs": 1002
+        },
+        {
+          "text": "no:",
+          "startMs": 1002,
+          "endMs": 1177
+        },
+        {
+          "text": "are",
+          "startMs": 1308,
+          "endMs": 1527
+        },
+        {
+          "text": "you",
+          "startMs": 1527,
+          "endMs": 1746
+        },
+        {
+          "text": "convinced",
+          "startMs": 1746,
+          "endMs": 2227
+        },
+        {
+          "text": "that",
+          "startMs": 2227,
+          "endMs": 2490
+        }
+      ],
+      "durationMs": 2530
+    }
+  ]
+}
