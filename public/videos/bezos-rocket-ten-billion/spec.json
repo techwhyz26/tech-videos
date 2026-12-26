@@ -1,0 +1,965 @@
+{
+  "slug": "bezos-rocket-ten-billion",
+  "title": "Jeff Bezos' rocket blew up. Then investors gave him $10B",
+  "theme": "ocean",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Bezos' Blue Origin raises $10B from a who's who of Silicon Valley and Wall Street",
+    "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+  },
+  "caption": "Jeff Bezos' New Glenn rocket exploded in May. In December, investors put more than $10 billion into Blue Origin.\n\nIt is Blue Origin's first outside money since 2000, with Nvidia, OpenAI and Amazon joining Bezos at a $140 billion valuation. New Glenn has flown three times and is still grounded, with the next launch planned for January. Nobody was hurt in the explosion.\n\nWould you have invested after that fireball?\n\n#jeffbezos #blueorigin #newglenn #space #technews #shorts\n\nFootage: Blue Origin, NASA, NASASpaceflight, CNN, Reuters, NOS, MSNBC, KIRO 7, NVIDIA, US Senate. Launch and control room shots are from New Glenn's first flight in January 2025.",
+  "thumbnail": {
+    "text": "BEZOS GOT $10 BILLION ANYWAY",
+    "highlight": [
+      "$10"
+    ],
+    "src": "videos/bezos-rocket-ten-billion/media/ng1-fire-still.jpg",
+    "focus": "50% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Jeff Bezos' rocket exploded. Investors gave him ten billion dollars.",
+      "emphasis": [
+        "exploded",
+        "billion"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/boom.mp4",
+            "start": 1.7,
+            "focus": "50% 50%",
+            "text": "BEZOS' ROCKET",
+            "sub": "blew up. Then came $10 billion"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/bezos-stage-econ.mp4",
+            "start": 6.3,
+            "focus": "48% 50%",
+            "on": "Investors"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/ng1-control.mp4",
+            "focus": "57% 50%",
+            "on": "ten",
+            "text": "$10 BILLION"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Jeff Bezos' rocket exploded. Investors gave him ten billion dollars.",
+      "audio": "videos/bezos-rocket-ten-billion/scene-01.mp3",
+      "words": [
+        {
+          "text": "Jeff",
+          "startMs": 35,
+          "endMs": 331
+        },
+        {
+          "text": "Bezos'",
+          "startMs": 331,
+          "endMs": 727
+        },
+        {
+          "text": "rocket",
+          "startMs": 727,
+          "endMs": 1122
+        },
+        {
+          "text": "exploded.",
+          "startMs": 1122,
+          "endMs": 1616
+        },
+        {
+          "text": "Investors",
+          "startMs": 1863,
+          "endMs": 2407
+        },
+        {
+          "text": "gave",
+          "startMs": 2407,
+          "endMs": 2703
+        },
+        {
+          "text": "him",
+          "startMs": 2703,
+          "endMs": 2951
+        },
+        {
+          "text": "ten",
+          "startMs": 2951,
+          "endMs": 3198
+        },
+        {
+          "text": "billion",
+          "startMs": 3198,
+          "endMs": 3643
+        },
+        {
+          "text": "dollars.",
+          "startMs": 3643,
+          "endMs": 4087
+        }
+      ],
+      "durationMs": 4347
+    },
+    {
+      "type": "doc",
+      "narration": "It was New Glenn, in May, during an engine test. Nobody was hurt.",
+      "emphasis": [
+        "Glenn",
+        "Nobody"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/ng1-pad.mp4",
+            "focus": "55% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/engine-test.mp4",
+            "start": 0.3,
+            "focus": "50% 50%",
+            "on": "during"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/ng1-room.mp4",
+            "start": 0.5,
+            "focus": "42% 50%",
+            "on": "Nobody"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It was New Glenn, in May, during an engine test. Nobody was hurt.",
+      "audio": "videos/bezos-rocket-ten-billion/scene-02.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 48,
+          "endMs": 204
+        },
+        {
+          "text": "was",
+          "startMs": 204,
+          "endMs": 400
+        },
+        {
+          "text": "New",
+          "startMs": 400,
+          "endMs": 596
+        },
+        {
+          "text": "Glenn,",
+          "startMs": 596,
+          "endMs": 870
+        },
+        {
+          "text": "in",
+          "startMs": 987,
+          "endMs": 1144
+        },
+        {
+          "text": "May,",
+          "startMs": 1144,
+          "endMs": 1339
+        },
+        {
+          "text": "during",
+          "startMs": 1457,
+          "endMs": 1770
+        },
+        {
+          "text": "an",
+          "startMs": 1770,
+          "endMs": 1927
+        },
+        {
+          "text": "engine",
+          "startMs": 1927,
+          "endMs": 2240
+        },
+        {
+          "text": "test.",
+          "startMs": 2240,
+          "endMs": 2475
+        },
+        {
+          "text": "Nobody",
+          "startMs": 2671,
+          "endMs": 2984
+        },
+        {
+          "text": "was",
+          "startMs": 2984,
+          "endMs": 3180
+        },
+        {
+          "text": "hurt.",
+          "startMs": 3180,
+          "endMs": 3414
+        }
+      ],
+      "durationMs": 3674
+    },
+    {
+      "type": "doc",
+      "narration": "But the blast wrecked parts of its only launch pad.",
+      "emphasis": [
+        "wrecked",
+        "only"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/pad-wreck.mp4",
+            "focus": "73% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/pad-tower.mp4",
+            "start": 0.6,
+            "focus": "71% 50%",
+            "on": "only"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But the blast wrecked parts of its only launch pad.",
+      "audio": "videos/bezos-rocket-ten-billion/scene-03.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 40,
+          "endMs": 218
+        },
+        {
+          "text": "the",
+          "startMs": 218,
+          "endMs": 395
+        },
+        {
+          "text": "blast",
+          "startMs": 395,
+          "endMs": 643
+        },
+        {
+          "text": "wrecked",
+          "startMs": 643,
+          "endMs": 962
+        },
+        {
+          "text": "parts",
+          "startMs": 962,
+          "endMs": 1211
+        },
+        {
+          "text": "of",
+          "startMs": 1211,
+          "endMs": 1353
+        },
+        {
+          "text": "its",
+          "startMs": 1353,
+          "endMs": 1530
+        },
+        {
+          "text": "only",
+          "startMs": 1530,
+          "endMs": 1743
+        },
+        {
+          "text": "launch",
+          "startMs": 1743,
+          "endMs": 2027
+        },
+        {
+          "text": "pad.",
+          "startMs": 2027,
+          "endMs": 2204
+        }
+      ],
+      "durationMs": 2464
+    },
+    {
+      "type": "doc",
+      "narration": "Bezos used to fund all this himself, selling about a billion dollars of Amazon stock a year.",
+      "emphasis": [
+        "himself",
+        "billion"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/bezos-stage-econ.mp4",
+            "start": 0.3,
+            "focus": "71% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/amazon-warehouse.mp4",
+            "on": "selling"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/amazon-boxes.mp4",
+            "on": "billion",
+            "text": "$1B A YEAR"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Bezos used to fund all this himself, selling about a billion dollars of Amazon stock a year.",
+      "audio": "videos/bezos-rocket-ten-billion/scene-04.mp3",
+      "words": [
+        {
+          "text": "Bezos",
+          "startMs": 26,
+          "endMs": 356
+        },
+        {
+          "text": "used",
+          "startMs": 356,
+          "endMs": 638
+        },
+        {
+          "text": "to",
+          "startMs": 638,
+          "endMs": 826
+        },
+        {
+          "text": "fund",
+          "startMs": 826,
+          "endMs": 1108
+        },
+        {
+          "text": "all",
+          "startMs": 1108,
+          "endMs": 1343
+        },
+        {
+          "text": "this",
+          "startMs": 1343,
+          "endMs": 1626
+        },
+        {
+          "text": "himself,",
+          "startMs": 1626,
+          "endMs": 2049
+        },
+        {
+          "text": "selling",
+          "startMs": 2190,
+          "endMs": 2613
+        },
+        {
+          "text": "about",
+          "startMs": 2613,
+          "endMs": 2943
+        },
+        {
+          "text": "a",
+          "startMs": 2943,
+          "endMs": 3084
+        },
+        {
+          "text": "billion",
+          "startMs": 3084,
+          "endMs": 3507
+        },
+        {
+          "text": "dollars",
+          "startMs": 3507,
+          "endMs": 3931
+        },
+        {
+          "text": "of",
+          "startMs": 3931,
+          "endMs": 4119
+        },
+        {
+          "text": "Amazon",
+          "startMs": 4119,
+          "endMs": 4495
+        },
+        {
+          "text": "stock",
+          "startMs": 4495,
+          "endMs": 4824
+        },
+        {
+          "text": "a",
+          "startMs": 4824,
+          "endMs": 4965
+        },
+        {
+          "text": "year.",
+          "startMs": 4965,
+          "endMs": 5248
+        }
+      ],
+      "durationMs": 5508
+    },
+    {
+      "type": "doc",
+      "narration": "Back from space in twenty twenty-one, he even thanked",
+      "emphasis": [
+        "space",
+        "thanked"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/capsule-touchdown.mp4",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/capsule-window.mp4",
+            "start": 0.4,
+            "focus": "48% 50%",
+            "on": "twenty"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Back from space in twenty twenty-one, he even thanked",
+      "audio": "videos/bezos-rocket-ten-billion/scene-05.mp3",
+      "words": [
+        {
+          "text": "Back",
+          "startMs": 37,
+          "endMs": 284
+        },
+        {
+          "text": "from",
+          "startMs": 284,
+          "endMs": 530
+        },
+        {
+          "text": "space",
+          "startMs": 530,
+          "endMs": 818
+        },
+        {
+          "text": "in",
+          "startMs": 818,
+          "endMs": 982
+        },
+        {
+          "text": "twenty",
+          "startMs": 982,
+          "endMs": 1311
+        },
+        {
+          "text": "twenty-one,",
+          "startMs": 1311,
+          "endMs": 1804
+        },
+        {
+          "text": "he",
+          "startMs": 1927,
+          "endMs": 2092
+        },
+        {
+          "text": "even",
+          "startMs": 2092,
+          "endMs": 2338
+        },
+        {
+          "text": "thanked",
+          "startMs": 2338,
+          "endMs": 2708
+        }
+      ],
+      "durationMs": 2968
+    },
+    {
+      "type": "doc",
+      "bite": "videos/bezos-rocket-ten-billion/media/bite-paid.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/bezos-capsule-hat.mp4",
+            "start": 0.6,
+            "focus": "48% 50%",
+            "who": "Jeff Bezos",
+            "role": "Blue Origin founder, 2021"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/amazon-smile-boxes.mp4",
+            "on": "because"
+          }
+        ]
+      },
+      "audio": "videos/bezos-rocket-ten-billion/media/bite-paid.mp4",
+      "words": [
+        {
+          "text": "every",
+          "startMs": 0,
+          "endMs": 460
+        },
+        {
+          "text": "Amazon",
+          "startMs": 460,
+          "endMs": 1020
+        },
+        {
+          "text": "customer",
+          "startMs": 1020,
+          "endMs": 1580
+        },
+        {
+          "text": "because",
+          "startMs": 1580,
+          "endMs": 2180
+        },
+        {
+          "text": "you",
+          "startMs": 2180,
+          "endMs": 2580
+        },
+        {
+          "text": "guys",
+          "startMs": 2580,
+          "endMs": 2740
+        },
+        {
+          "text": "paid",
+          "startMs": 2740,
+          "endMs": 3060
+        },
+        {
+          "text": "for",
+          "startMs": 3060,
+          "endMs": 3320
+        },
+        {
+          "text": "all",
+          "startMs": 3320,
+          "endMs": 3420
+        },
+        {
+          "text": "of",
+          "startMs": 3420,
+          "endMs": 3520
+        },
+        {
+          "text": "this.",
+          "startMs": 3520,
+          "endMs": 3760
+        }
+      ],
+      "durationMs": 4200,
+      "narration": "every Amazon customer because you guys paid for all of this."
+    },
+    {
+      "type": "doc",
+      "narration": "So who pays now? This month, Nvidia, OpenAI and Amazon itself joined in.",
+      "emphasis": [
+        "Nvidia",
+        "OpenAI",
+        "Amazon"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "TechCrunch",
+            "date": "Dec 7, 2026",
+            "text": "Bezos' Blue Origin raises $10B from a who's who of Silicon Valley and Wall Street",
+            "highlight": "raises $10B"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/jensen-stage.mp4",
+            "start": 0.5,
+            "focus": "51% 50%",
+            "on": "Nvidia"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/altman-a.mp4",
+            "focus": "45% 50%",
+            "on": "OpenAI"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/amazon-boxes.mp4",
+            "start": 2.4,
+            "on": "Amazon"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So who pays now? This month, Nvidia, OpenAI and Amazon itself joined in.",
+      "audio": "videos/bezos-rocket-ten-billion/scene-07.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 45,
+          "endMs": 253
+        },
+        {
+          "text": "who",
+          "startMs": 253,
+          "endMs": 514
+        },
+        {
+          "text": "pays",
+          "startMs": 514,
+          "endMs": 826
+        },
+        {
+          "text": "now?",
+          "startMs": 826,
+          "endMs": 1087
+        },
+        {
+          "text": "This",
+          "startMs": 1347,
+          "endMs": 1660
+        },
+        {
+          "text": "month,",
+          "startMs": 1660,
+          "endMs": 2024
+        },
+        {
+          "text": "Nvidia,",
+          "startMs": 2181,
+          "endMs": 2597
+        },
+        {
+          "text": "OpenAI",
+          "startMs": 2754,
+          "endMs": 3170
+        },
+        {
+          "text": "and",
+          "startMs": 3170,
+          "endMs": 3431
+        },
+        {
+          "text": "Amazon",
+          "startMs": 3431,
+          "endMs": 3847
+        },
+        {
+          "text": "itself",
+          "startMs": 3847,
+          "endMs": 4264
+        },
+        {
+          "text": "joined",
+          "startMs": 4264,
+          "endMs": 4681
+        },
+        {
+          "text": "in.",
+          "startMs": 4681,
+          "endMs": 4889
+        }
+      ],
+      "durationMs": 5149
+    },
+    {
+      "type": "doc",
+      "narration": "They value Blue Origin at a hundred and forty billion dollars.",
+      "emphasis": [
+        "hundred",
+        "forty"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/blue-crowd.mp4",
+            "focus": "45% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/ng1-nose.mp4",
+            "start": 0.3,
+            "focus": "49% 50%",
+            "on": "hundred",
+            "text": "$140 BILLION"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|They value Blue Origin at a hundred and forty billion dollars.",
+      "audio": "videos/bezos-rocket-ten-billion/scene-08.mp3",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 23,
+          "endMs": 292
+        },
+        {
+          "text": "value",
+          "startMs": 292,
+          "endMs": 606
+        },
+        {
+          "text": "Blue",
+          "startMs": 606,
+          "endMs": 876
+        },
+        {
+          "text": "Origin",
+          "startMs": 876,
+          "endMs": 1235
+        },
+        {
+          "text": "at",
+          "startMs": 1235,
+          "endMs": 1414
+        },
+        {
+          "text": "a",
+          "startMs": 1414,
+          "endMs": 1549
+        },
+        {
+          "text": "hundred",
+          "startMs": 1549,
+          "endMs": 1953
+        },
+        {
+          "text": "and",
+          "startMs": 1953,
+          "endMs": 2177
+        },
+        {
+          "text": "forty",
+          "startMs": 2177,
+          "endMs": 2491
+        },
+        {
+          "text": "billion",
+          "startMs": 2491,
+          "endMs": 2895
+        },
+        {
+          "text": "dollars.",
+          "startMs": 2895,
+          "endMs": 3299
+        }
+      ],
+      "durationMs": 3559
+    },
+    {
+      "type": "doc",
+      "narration": "But New Glenn has flown just three times, and it's still grounded.",
+      "emphasis": [
+        "three",
+        "grounded"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/ng1-pad.mp4",
+            "start": 0.5,
+            "focus": "55% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/ng1-rise.mp4",
+            "start": 4.6,
+            "focus": "48% 50%",
+            "on": "just",
+            "text": "3 FLIGHTS"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/pad-tower.mp4",
+            "start": 0.2,
+            "focus": "71% 50%",
+            "on": "still"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|But New Glenn has flown just three times, and it's still grounded.",
+      "audio": "videos/bezos-rocket-ten-billion/scene-09.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 38,
+          "endMs": 226
+        },
+        {
+          "text": "New",
+          "startMs": 226,
+          "endMs": 414
+        },
+        {
+          "text": "Glenn",
+          "startMs": 414,
+          "endMs": 677
+        },
+        {
+          "text": "has",
+          "startMs": 677,
+          "endMs": 865
+        },
+        {
+          "text": "flown",
+          "startMs": 865,
+          "endMs": 1128
+        },
+        {
+          "text": "just",
+          "startMs": 1128,
+          "endMs": 1354
+        },
+        {
+          "text": "three",
+          "startMs": 1354,
+          "endMs": 1617
+        },
+        {
+          "text": "times,",
+          "startMs": 1617,
+          "endMs": 1880
+        },
+        {
+          "text": "and",
+          "startMs": 1992,
+          "endMs": 2180
+        },
+        {
+          "text": "it's",
+          "startMs": 2180,
+          "endMs": 2406
+        },
+        {
+          "text": "still",
+          "startMs": 2406,
+          "endMs": 2669
+        },
+        {
+          "text": "grounded.",
+          "startMs": 2669,
+          "endMs": 3045
+        }
+      ],
+      "durationMs": 3305
+    },
+    {
+      "type": "doc",
+      "narration": "Be honest in the comments: would you have invested just six months after",
+      "emphasis": [
+        "honest",
+        "invested"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/ng1-control.mp4",
+            "start": 2,
+            "focus": "57% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/ng1-fire.mp4",
+            "start": 0.5,
+            "focus": "50% 50%",
+            "on": "would"
+          },
+          {
+            "kind": "video",
+            "src": "videos/bezos-rocket-ten-billion/media/boom.mp4",
+            "start": 0.7,
+            "focus": "50% 50%",
+            "on": "six"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Be honest in the comments: would you have invested just six months after",
+      "audio": "videos/bezos-rocket-ten-billion/scene-10.mp3",
+      "words": [
+        {
+          "text": "Be",
+          "startMs": 40,
+          "endMs": 209
+        },
+        {
+          "text": "honest",
+          "startMs": 209,
+          "endMs": 547
+        },
+        {
+          "text": "in",
+          "startMs": 547,
+          "endMs": 716
+        },
+        {
+          "text": "the",
+          "startMs": 716,
+          "endMs": 927
+        },
+        {
+          "text": "comments:",
+          "startMs": 927,
+          "endMs": 1350
+        },
+        {
+          "text": "would",
+          "startMs": 1477,
+          "endMs": 1772
+        },
+        {
+          "text": "you",
+          "startMs": 1772,
+          "endMs": 1983
+        },
+        {
+          "text": "have",
+          "startMs": 1983,
+          "endMs": 2237
+        },
+        {
+          "text": "invested",
+          "startMs": 2237,
+          "endMs": 2659
+        },
+        {
+          "text": "just",
+          "startMs": 2659,
+          "endMs": 2913
+        },
+        {
+          "text": "six",
+          "startMs": 2913,
+          "endMs": 3124
+        },
+        {
+          "text": "months",
+          "startMs": 3124,
+          "endMs": 3462
+        },
+        {
+          "text": "after",
+          "startMs": 3462,
+          "endMs": 3757
+        }
+      ],
+      "durationMs": 3797
+    }
+  ]
+}

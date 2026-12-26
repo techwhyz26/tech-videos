@@ -1,0 +1,641 @@
+[
+ {
+  "title": "New Glenn launches from Space Launch Complex 36 (949823).webm",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Glenn_launches_from_Space_Launch_Complex_36_(949823).webm",
+  "author": "U.S. Space Force video by Robert Mason",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/new-glenn-launches-from-space-launch-com.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "Blue Origin’s New Glenn Rocket Launch From Florida (CIRA 2025-01-16 - nolabels portrait).webm",
+  "source": "https://commons.wikimedia.org/wiki/File:Blue_Origin%E2%80%99s_New_Glenn_Rocket_Launch_From_Florida_(CIRA_2025-01-16_-_nolabels_portrait).webm",
+  "author": "GOES imagery: CSU/CIRA &amp; NOAA",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/blue-origin-s-new-glenn-rocket-launch-fr.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "IETF and Internet Hall of Fame 2013- Glenn Ricart.webm",
+  "source": "https://commons.wikimedia.org/wiki/File:IETF_and_Internet_Hall_of_Fame_2013-_Glenn_Ricart.webm",
+  "author": "ImaginingtheInternet",
+  "license": "CC BY 3.0",
+  "credit_needed": true,
+  "file": "videos/bezos-rocket-ten-billion/media/ietf-and-internet-hall-of-fame-2013-glen.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "Launching the Future of Flight- Engines (20250220-AAV3553-NACA-Series-Engines-Glenn-v1).webm",
+  "source": "https://commons.wikimedia.org/wiki/File:Launching_the_Future_of_Flight-_Engines_(20250220-AAV3553-NACA-Series-Engines-Glenn-v1).webm",
+  "author": "NASA Ames Research Center",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/launching-the-future-of-flight-engines-2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "expl-raw",
+  "source": "https://archive.org/download/blue-origin-rocket-explodes-during-ground-test-.-june-1-2026/Blue%20Origin%20rocket%20explodes%20during%20ground%20test%20.%20JUNE%201,%202026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/expl-raw.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "boom-src",
+  "source": "https://archive.org/download/massive-explosion-at-cape-canaveral-as-jeff-bezos-blue-origin-rocket-turns-into-/MASSIVE%20EXPLOSION%20At%20Cape%20Canaveral%20As%20Jeff%20Bezos'%20Blue%20Origin%20Rocket%20Turns%20Into%20A%20Humongous%20Fireball%20During%20Launch.ia.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/boom-src.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "paid-src",
+  "source": "https://archive.org/download/youtube-F6wz2_9qc-c/F6wz2_9qc-c.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/paid-src.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of paid-src",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/paid-src-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "amazon-boxes",
+  "source": "https://archive.org/download/twitter-1305577051957723136/1305577051957723136.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/amazon-boxes.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "amazon-smile-boxes",
+  "source": "https://archive.org/download/twitter-1305577051957723136/1305577051957723136.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/amazon-smile-boxes.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bezos-crowd",
+  "source": "https://archive.org/download/twitter-1360850009248337920/1360850009248337920.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/bezos-crowd.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bezos-stage-econ",
+  "source": "https://archive.org/download/twitter-1360850009248337920/1360850009248337920.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/bezos-stage-econ.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bezos-capsule-hat",
+  "source": "https://archive.org/download/2390089-crew-blue-origin-stapt-na-ruimtereis-uit-capsule-new-shepard/2390089-crew-blue-origin-stapt-na-ruimtereis-uit-capsule-new-shepard.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/bezos-capsule-hat.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "ng1-control",
+  "source": "https://archive.org/download/new-glenn-mission-ng-1-webcast-kxys-nxb-gd-cg/New%20Glenn%20Mission%20NG-1%20Webcast-KXysNxbGdCg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-control.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "pad-rebuild",
+  "source": "https://images-assets.nasa.gov/video/Updated%20Blue%20Origin%20Acceleration%20video/Updated%20Blue%20Origin%20Acceleration%20video~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/pad-rebuild.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "moon-lander",
+  "source": "https://images-assets.nasa.gov/video/Updated%20Blue%20Origin%20Acceleration%20video/Updated%20Blue%20Origin%20Acceleration%20video~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/moon-lander.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of bezos-capsule-hat",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/bezos-capsule-hat-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "ng1-pad",
+  "source": "https://archive.org/download/new-glenn-mission-ng-1-webcast-kxys-nxb-gd-cg/New%20Glenn%20Mission%20NG-1%20Webcast-KXysNxbGdCg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-pad.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "ng1-engines-fire",
+  "source": "https://archive.org/download/new-glenn-mission-ng-1-webcast-kxys-nxb-gd-cg/New%20Glenn%20Mission%20NG-1%20Webcast-KXysNxbGdCg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-engines-fire.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "ng1-ignite",
+  "source": "https://archive.org/download/new-glenn-mission-ng-1-webcast-kxys-nxb-gd-cg/New%20Glenn%20Mission%20NG-1%20Webcast-KXysNxbGdCg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-ignite.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "ng1-liftoff",
+  "source": "https://archive.org/download/new-glenn-mission-ng-1-webcast-kxys-nxb-gd-cg/New%20Glenn%20Mission%20NG-1%20Webcast-KXysNxbGdCg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-liftoff.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "ng1-climb",
+  "source": "https://archive.org/download/new-glenn-mission-ng-1-webcast-kxys-nxb-gd-cg/New%20Glenn%20Mission%20NG-1%20Webcast-KXysNxbGdCg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-climb.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-paid",
+  "source": "https://archive.org/download/youtube-F6wz2_9qc-c/F6wz2_9qc-c.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/bite-paid.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "blue-crowd",
+  "source": "https://archive.org/download/youtube-ztn6Iyg38-8/ztn6Iyg38-8.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/blue-crowd.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "blue-moon-sphere",
+  "source": "https://archive.org/download/youtube-ztn6Iyg38-8/ztn6Iyg38-8.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/blue-moon-sphere.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "be7-fire",
+  "source": "https://images-assets.nasa.gov/video/Updated%20Blue%20Origin%20Acceleration%20video/Updated%20Blue%20Origin%20Acceleration%20video~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/be7-fire.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of pad-rebuild",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/pad-rebuild-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of ng1-engines-fire",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-engines-fire-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of moon-lander",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/moon-lander-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "altman-a",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/altman-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "altman-b",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/altman-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "altman-c",
+  "source": "https://www-senate-gov-media-srs.akamaized.net/hls/live/2036788/judiciary/judiciary051623/master.m3u8",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/altman-c.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of altman-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/altman-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of altman-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/altman-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of altman-c",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/altman-c-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of ng1-pad",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-pad-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of be7-fire",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/be7-fire-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of ng1-control",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-control-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "openai-stage",
+  "source": "https://archive.org/download/youtube-SXCfs7mitPo/SXCfs7mitPo.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/openai-stage.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "ng1-replay",
+  "source": "https://archive.org/download/new-glenn-mission-ng-1-webcast-kxys-nxb-gd-cg/New%20Glenn%20Mission%20NG-1%20Webcast-KXysNxbGdCg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-replay.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "nvidia-hq",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/nvidia-hq.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "boom",
+  "source": "https://archive.org/download/blue-origin-rocket-explodes-during-ground-test-.-june-1-2026/Blue%20Origin%20rocket%20explodes%20during%20ground%20test%20.%20JUNE%201,%202026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/boom.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "engine-test",
+  "source": "https://archive.org/download/blue-origin-rocket-explodes-during-ground-test-.-june-1-2026/Blue%20Origin%20rocket%20explodes%20during%20ground%20test%20.%20JUNE%201,%202026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/engine-test.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "capsule-touchdown",
+  "source": "https://archive.org/download/2390087-ruimtecapsule-van-jeff-bezos-na-korte-vlucht-veilig-geland/2390087-ruimtecapsule-van-jeff-bezos-na-korte-vlucht-veilig-geland.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/capsule-touchdown.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "capsule-window",
+  "source": "https://archive.org/download/2390089-crew-blue-origin-stapt-na-ruimtereis-uit-capsule-new-shepard/2390089-crew-blue-origin-stapt-na-ruimtereis-uit-capsule-new-shepard.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/capsule-window.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "amazon-warehouse",
+  "source": "https://archive.org/download/twitter-1305577051957723136/1305577051957723136.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/amazon-warehouse.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "pad-tower",
+  "source": "https://images-assets.nasa.gov/video/Updated%20Blue%20Origin%20Acceleration%20video/Updated%20Blue%20Origin%20Acceleration%20video~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/pad-tower.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "pad-wreck",
+  "source": "https://images-assets.nasa.gov/video/Updated%20Blue%20Origin%20Acceleration%20video/Updated%20Blue%20Origin%20Acceleration%20video~large.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/pad-wreck.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of expl-raw",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/expl-raw-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of pad-tower",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/pad-tower-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of ng1-climb",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-climb-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of capsule-window",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/capsule-window-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bezos-crowd",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/bezos-crowd-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of blue-moon-sphere",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/blue-moon-sphere-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "jensen-stage",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/jensen-stage.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of jensen-stage",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/jensen-stage-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "ng1-nose",
+  "source": "https://archive.org/download/new-glenn-mission-ng-1-webcast-kxys-nxb-gd-cg/New%20Glenn%20Mission%20NG-1%20Webcast-KXysNxbGdCg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-nose.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of ng1-nose",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-nose-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "ng1-room",
+  "source": "https://archive.org/download/new-glenn-mission-ng-1-webcast-kxys-nxb-gd-cg/New%20Glenn%20Mission%20NG-1%20Webcast-KXysNxbGdCg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-room.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of ng1-room",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-room-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "ng1-fire",
+  "source": "https://archive.org/download/new-glenn-mission-ng-1-webcast-kxys-nxb-gd-cg/New%20Glenn%20Mission%20NG-1%20Webcast-KXysNxbGdCg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-fire.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of ng1-fire",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-fire-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bezos-stage-econ",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/bezos-stage-econ-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of blue-crowd",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/blue-crowd-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of boom",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/boom-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of boom-src",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/boom-src-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "ng1-rise",
+  "source": "https://archive.org/download/new-glenn-mission-ng-1-webcast-kxys-nxb-gd-cg/New%20Glenn%20Mission%20NG-1%20Webcast-KXysNxbGdCg.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-rise.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of ng1-replay",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-replay-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of ng1-liftoff",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-liftoff-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of ng1-rise",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/ng1-rise-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bezos-rocket-ten-billion",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/bezos-rocket-ten-billion/media/bezos-rocket-ten-billion-still.jpg",
+  "kind": "photo"
+ }
+]
