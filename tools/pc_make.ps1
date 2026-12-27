@@ -21,7 +21,9 @@ try {
     git pull --rebase --autostash -q
     $cfg = Get-Content config.json -Raw | ConvertFrom-Json
     $boosted = [bool]$cfg.automation.schedule.boosted_since
-    if (-not $Force -and -not $boosted -and -not $inSlot) { Write-Host "Not a slot now (2 a day: 11:00 and 19:00)."; return }
+    # Three a day once boosted (11:00, 15:00 and 19:00); the task's 07:00 and 23:00 triggers do nothing.
+    if ($boosted) { $inSlot = $hour -ge 11 -and $hour -le 22 }
+    if (-not $Force -and -not $inSlot) { Write-Host "Not a slot now (11:00, 15:00 when boosted, and 19:00)."; return }
     # Skip if this slot's video was already started (by an earlier trigger of this task).
     if (-not $Force -and (Test-Path data\pc_run.json)) {
         $last = [datetime]::Parse((Get-Content data\pc_run.json -Raw | ConvertFrom-Json).started).ToUniversalTime()

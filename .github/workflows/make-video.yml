@@ -1,16 +1,14 @@
-# Makes videos in the cloud: 2 a day, or 5 a day once a video has reached schedule.boost_at_views views
+# Makes videos in the cloud: 2 a day, or 3 a day once a video has reached schedule.boost_at_views views
 # (config.json -> automation.schedule.boosted_since, set by the Channel stats workflow). with Claude Code (logged in with your Claude subscription) and
 # sends it to Telegram for you to approve. Run it by hand: Actions -> "Make a video" -> Run workflow.
 name: Make a video
 
 on:
   schedule:
-    # Five times a day (UTC). Until the channel is boosted only the 06 and 14 o'clock runs make a video.
-    - cron: "0 2 * * *"
+    # Three times a day (UTC). Until the channel is boosted only the 06 and 14 o'clock runs make a video.
     - cron: "0 6 * * *"
     - cron: "0 10 * * *"
     - cron: "0 14 * * *"
-    - cron: "0 18 * * *"
   workflow_dispatch:
     inputs:
       kind:
