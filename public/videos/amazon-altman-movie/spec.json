@@ -1,0 +1,983 @@
+{
+  "slug": "amazon-altman-movie",
+  "title": "Amazon dumped its Sam Altman movie after its CEO watched it",
+  "theme": "ember",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Amazon Dropped Artificial Movie after CEO Andy Jassy Watched It",
+    "link": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/"
+  },
+  "caption": "Amazon paid for Artificial, the Sam Altman movie starring Andrew Garfield, then dropped it after CEO Andy Jassy watched it, the Wall Street Journal reports.\n\nThe film about OpenAI and ChatGPT cost a reported $45 million. In February 2026 Amazon agreed to invest up to $50 billion in OpenAI; in June it dropped the film. Amazon's studio chief says it \"just didn't quite match our expectations\", and Altman says he had nothing to do with it. He also disputes the trailer's gun bunker scene. Neon released the film in select US cinemas on Christmas Day.\n\nWould you watch it? Yes or no in the comments.\n\n#samaltman #openai #andrewgarfield #amazon #technews #shorts\n\nFootage: Neon (Artificial trailers), Associated Press, US Senate (May 2023), Amazon, Voice of America, Archive.org.\n\nPhotos & footage: Lisi Mezistrano Wolf (CC BY-SA 4.0); Steve Jurvetson (CC BY 2.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "AMAZON DUMPED HIS BIOPIC",
+    "highlight": [
+      "DUMPED"
+    ],
+    "src": "videos/amazon-altman-movie/media/cover.jpg",
+    "focus": "52% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Amazon made a Sam Altman movie, then dumped it.",
+      "emphasis": [
+        "Altman",
+        "dumped"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/guns.mp4",
+            "start": 0.8,
+            "focus": "58% 50%",
+            "text": "AMAZON DUMPED THIS",
+            "sub": "the Sam Altman movie",
+            "pos": "top",
+            "hit": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/film-argue.mp4",
+            "start": 0.9,
+            "focus": "28% 50%",
+            "on": "movie"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Amazon made a Sam Altman movie, then dumped it.",
+      "audio": "videos/amazon-altman-movie/scene-01.mp3",
+      "words": [
+        {
+          "text": "Amazon",
+          "startMs": 33,
+          "endMs": 358
+        },
+        {
+          "text": "made",
+          "startMs": 358,
+          "endMs": 602
+        },
+        {
+          "text": "a",
+          "startMs": 602,
+          "endMs": 724
+        },
+        {
+          "text": "Sam",
+          "startMs": 724,
+          "endMs": 927
+        },
+        {
+          "text": "Altman",
+          "startMs": 927,
+          "endMs": 1252
+        },
+        {
+          "text": "movie,",
+          "startMs": 1252,
+          "endMs": 1536
+        },
+        {
+          "text": "then",
+          "startMs": 1658,
+          "endMs": 1902
+        },
+        {
+          "text": "dumped",
+          "startMs": 1902,
+          "endMs": 2227
+        },
+        {
+          "text": "it.",
+          "startMs": 2227,
+          "endMs": 2389
+        }
+      ],
+      "durationMs": 2649
+    },
+    {
+      "type": "doc",
+      "narration": "It cost a reported forty-five million dollars.",
+      "emphasis": [
+        "forty-five",
+        "million"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/film-cheer.mp4",
+            "start": 0.9,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/film-car.mp4",
+            "start": 0.6,
+            "focus": "36% 50%",
+            "on": "forty-five",
+            "text": "$45 MILLION",
+            "sub": "reported budget",
+            "pos": "top"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It cost a reported forty-five million dollars.",
+      "audio": "videos/amazon-altman-movie/scene-02.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 42,
+          "endMs": 213
+        },
+        {
+          "text": "cost",
+          "startMs": 213,
+          "endMs": 470
+        },
+        {
+          "text": "a",
+          "startMs": 470,
+          "endMs": 598
+        },
+        {
+          "text": "reported",
+          "startMs": 598,
+          "endMs": 1026
+        },
+        {
+          "text": "forty-five",
+          "startMs": 1026,
+          "endMs": 1539
+        },
+        {
+          "text": "million",
+          "startMs": 1539,
+          "endMs": 1924
+        },
+        {
+          "text": "dollars.",
+          "startMs": 1924,
+          "endMs": 2309
+        }
+      ],
+      "durationMs": 2569
+    },
+    {
+      "type": "doc",
+      "narration": "Then, the Wall Street Journal says, CEO Andy Jassy watched it.",
+      "emphasis": [
+        "Jassy",
+        "watched"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/voa-tour-of-amazon-4b587f83-6aef-4829-a1.mp4",
+            "start": 3.7,
+            "focus": "48% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/amazon-altman-movie/media/jassy-2016.jpg",
+            "focus": "44% 50%",
+            "move": "in",
+            "on": "CEO"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Then, the Wall Street Journal says, CEO Andy Jassy watched it.",
+      "audio": "videos/amazon-altman-movie/scene-03.mp3",
+      "words": [
+        {
+          "text": "Then,",
+          "startMs": 54,
+          "endMs": 315
+        },
+        {
+          "text": "the",
+          "startMs": 445,
+          "endMs": 662
+        },
+        {
+          "text": "Wall",
+          "startMs": 662,
+          "endMs": 923
+        },
+        {
+          "text": "Street",
+          "startMs": 923,
+          "endMs": 1271
+        },
+        {
+          "text": "Journal",
+          "startMs": 1271,
+          "endMs": 1662
+        },
+        {
+          "text": "says,",
+          "startMs": 1662,
+          "endMs": 1922
+        },
+        {
+          "text": "CEO",
+          "startMs": 2053,
+          "endMs": 2270
+        },
+        {
+          "text": "Andy",
+          "startMs": 2270,
+          "endMs": 2531
+        },
+        {
+          "text": "Jassy",
+          "startMs": 2531,
+          "endMs": 2835
+        },
+        {
+          "text": "watched",
+          "startMs": 2835,
+          "endMs": 3226
+        },
+        {
+          "text": "it.",
+          "startMs": 3226,
+          "endMs": 3400
+        }
+      ],
+      "durationMs": 3660
+    },
+    {
+      "type": "doc",
+      "narration": "Months earlier, Amazon had promised OpenAI up to fifty billion.",
+      "emphasis": [
+        "OpenAI",
+        "fifty",
+        "billion"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/boxes-belt.mp4",
+            "start": 1.6,
+            "focus": "25% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/senate-altman.mp4",
+            "focus": "50% 50%",
+            "on": "promised"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/boxes-warehouse.mp4",
+            "start": 2.0,
+            "focus": "50% 50%",
+            "on": "fifty",
+            "text": "$50 BILLION",
+            "sub": "up to",
+            "pos": "top"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Months earlier, Amazon had promised OpenAI up to fifty billion.",
+      "audio": "videos/amazon-altman-movie/scene-04.mp3",
+      "words": [
+        {
+          "text": "Months",
+          "startMs": 40,
+          "endMs": 443
+        },
+        {
+          "text": "earlier,",
+          "startMs": 443,
+          "endMs": 897
+        },
+        {
+          "text": "Amazon",
+          "startMs": 1049,
+          "endMs": 1452
+        },
+        {
+          "text": "had",
+          "startMs": 1452,
+          "endMs": 1704
+        },
+        {
+          "text": "promised",
+          "startMs": 1704,
+          "endMs": 2209
+        },
+        {
+          "text": "OpenAI",
+          "startMs": 2209,
+          "endMs": 2612
+        },
+        {
+          "text": "up",
+          "startMs": 2612,
+          "endMs": 2814
+        },
+        {
+          "text": "to",
+          "startMs": 2814,
+          "endMs": 3016
+        },
+        {
+          "text": "fifty",
+          "startMs": 3016,
+          "endMs": 3369
+        },
+        {
+          "text": "billion.",
+          "startMs": 3369,
+          "endMs": 3823
+        }
+      ],
+      "durationMs": 4083
+    },
+    {
+      "type": "doc",
+      "narration": "And in the film, Altman sounds like this:",
+      "emphasis": [
+        "Altman"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/film-walk.mp4",
+            "start": 0.9,
+            "focus": "20% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/film-dinner.mp4",
+            "start": 0.2,
+            "focus": "45% 50%",
+            "on": "Altman"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And in the film, Altman sounds like this:",
+      "audio": "videos/amazon-altman-movie/scene-05.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 75,
+          "endMs": 258
+        },
+        {
+          "text": "in",
+          "startMs": 258,
+          "endMs": 404
+        },
+        {
+          "text": "the",
+          "startMs": 404,
+          "endMs": 587
+        },
+        {
+          "text": "film,",
+          "startMs": 587,
+          "endMs": 806
+        },
+        {
+          "text": "Altman",
+          "startMs": 916,
+          "endMs": 1209
+        },
+        {
+          "text": "sounds",
+          "startMs": 1209,
+          "endMs": 1501
+        },
+        {
+          "text": "like",
+          "startMs": 1501,
+          "endMs": 1721
+        },
+        {
+          "text": "this:",
+          "startMs": 1721,
+          "endMs": 1940
+        }
+      ],
+      "durationMs": 2200
+    },
+    {
+      "type": "doc",
+      "bite": "videos/amazon-altman-movie/media/bite-bunker.mp4",
+      "emphasis": [
+        "bunker?",
+        "structures."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/bunker-ask.mp4",
+            "focus": "78% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/bite-bunker.mp4",
+            "start": 1.12,
+            "focus": "46% 50%",
+            "on": "I",
+            "who": "Artificial",
+            "role": "The movie, not the real Altman"
+          }
+        ]
+      },
+      "audio": "videos/amazon-altman-movie/media/bite-bunker.mp4",
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 0,
+          "endMs": 140
+        },
+        {
+          "text": "you",
+          "startMs": 140,
+          "endMs": 260
+        },
+        {
+          "text": "have",
+          "startMs": 260,
+          "endMs": 400
+        },
+        {
+          "text": "a",
+          "startMs": 400,
+          "endMs": 520
+        },
+        {
+          "text": "bunker?",
+          "startMs": 520,
+          "endMs": 780
+        },
+        {
+          "text": "I",
+          "startMs": 1120,
+          "endMs": 1200
+        },
+        {
+          "text": "have,",
+          "startMs": 1200,
+          "endMs": 1380
+        },
+        {
+          "text": "like,",
+          "startMs": 1420,
+          "endMs": 1560
+        },
+        {
+          "text": "structures.",
+          "startMs": 2200,
+          "endMs": 2320
+        }
+      ],
+      "durationMs": 2752,
+      "narration": "Do you have a bunker? I have, like, structures."
+    },
+    {
+      "type": "doc",
+      "narration": "The real Altman disputes that scene. So did he get it killed?",
+      "emphasis": [
+        "real",
+        "killed?"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/senate-altman.mp4",
+            "start": 0.3,
+            "focus": "50% 50%",
+            "who": "Sam Altman",
+            "role": "OpenAI CEO"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/film-laptop.mp4",
+            "start": 0.7,
+            "focus": "60% 50%",
+            "on": "So"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|The real Altman disputes that scene. So did he get it killed?",
+      "audio": "videos/amazon-altman-movie/scene-07.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 211
+        },
+        {
+          "text": "real",
+          "startMs": 211,
+          "endMs": 432
+        },
+        {
+          "text": "Altman",
+          "startMs": 432,
+          "endMs": 727
+        },
+        {
+          "text": "disputes",
+          "startMs": 727,
+          "endMs": 1097
+        },
+        {
+          "text": "that",
+          "startMs": 1097,
+          "endMs": 1318
+        },
+        {
+          "text": "scene.",
+          "startMs": 1318,
+          "endMs": 1576
+        },
+        {
+          "text": "So",
+          "startMs": 1761,
+          "endMs": 1909
+        },
+        {
+          "text": "did",
+          "startMs": 1909,
+          "endMs": 2093
+        },
+        {
+          "text": "he",
+          "startMs": 2093,
+          "endMs": 2241
+        },
+        {
+          "text": "get",
+          "startMs": 2241,
+          "endMs": 2425
+        },
+        {
+          "text": "it",
+          "startMs": 2425,
+          "endMs": 2573
+        },
+        {
+          "text": "killed?",
+          "startMs": 2573,
+          "endMs": 2868
+        }
+      ],
+      "durationMs": 3128
+    },
+    {
+      "type": "doc",
+      "narration": "He says no, and no link is proven.",
+      "emphasis": [
+        "no",
+        "proven."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "TheWrap",
+            "date": "Oct 5, 2026",
+            "text": "Sam Altman Insists He Had Nothing to Do With Amazon's Decision to Drop 'Artificial'",
+            "highlight": "He Had Nothing to Do With"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/film-grin.mp4",
+            "focus": "55% 50%",
+            "on": "link"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|He says no, and no link is proven.",
+      "audio": "videos/amazon-altman-movie/scene-08.mp3",
+      "words": [
+        {
+          "text": "He",
+          "startMs": 71,
+          "endMs": 232
+        },
+        {
+          "text": "says",
+          "startMs": 232,
+          "endMs": 475
+        },
+        {
+          "text": "no,",
+          "startMs": 475,
+          "endMs": 636
+        },
+        {
+          "text": "and",
+          "startMs": 757,
+          "endMs": 959
+        },
+        {
+          "text": "no",
+          "startMs": 959,
+          "endMs": 1121
+        },
+        {
+          "text": "link",
+          "startMs": 1121,
+          "endMs": 1363
+        },
+        {
+          "text": "is",
+          "startMs": 1363,
+          "endMs": 1525
+        },
+        {
+          "text": "proven.",
+          "startMs": 1525,
+          "endMs": 1848
+        }
+      ],
+      "durationMs": 2108
+    },
+    {
+      "type": "doc",
+      "narration": "And the actor who played him?",
+      "emphasis": [
+        "actor"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/ap-group.mp4",
+            "start": 0.5,
+            "focus": "55% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/ap-garfield.mp4",
+            "focus": "42% 50%",
+            "on": "played"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|And the actor who played him?",
+      "audio": "videos/amazon-altman-movie/scene-09.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 52,
+          "endMs": 213
+        },
+        {
+          "text": "the",
+          "startMs": 213,
+          "endMs": 374
+        },
+        {
+          "text": "actor",
+          "startMs": 374,
+          "endMs": 601
+        },
+        {
+          "text": "who",
+          "startMs": 601,
+          "endMs": 762
+        },
+        {
+          "text": "played",
+          "startMs": 762,
+          "endMs": 1020
+        },
+        {
+          "text": "him?",
+          "startMs": 1020,
+          "endMs": 1182
+        }
+      ],
+      "durationMs": 1442
+    },
+    {
+      "type": "doc",
+      "bite": "videos/amazon-altman-movie/media/bite-garfield-fear.mp4",
+      "emphasis": [
+        "healthy",
+        "fear"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/bite-garfield-fear.mp4",
+            "focus": "54% 50%",
+            "who": "Andrew Garfield",
+            "role": "Plays Sam Altman"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/ap-garfield-down.mp4",
+            "start": 0.6,
+            "focus": "42% 50%",
+            "on": "where"
+          }
+        ]
+      },
+      "audio": "videos/amazon-altman-movie/media/bite-garfield-fear.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 400
+        },
+        {
+          "text": "feel",
+          "startMs": 400,
+          "endMs": 1000
+        },
+        {
+          "text": "a",
+          "startMs": 1000,
+          "endMs": 2320
+        },
+        {
+          "text": "healthy",
+          "startMs": 2320,
+          "endMs": 2580
+        },
+        {
+          "text": "fear",
+          "startMs": 2580,
+          "endMs": 3120
+        },
+        {
+          "text": "of",
+          "startMs": 3120,
+          "endMs": 3980
+        },
+        {
+          "text": "where",
+          "startMs": 3980,
+          "endMs": 4820
+        },
+        {
+          "text": "we",
+          "startMs": 4820,
+          "endMs": 4980
+        },
+        {
+          "text": "might",
+          "startMs": 4980,
+          "endMs": 5140
+        },
+        {
+          "text": "be",
+          "startMs": 5140,
+          "endMs": 5280
+        },
+        {
+          "text": "headed.",
+          "startMs": 5280,
+          "endMs": 5420
+        }
+      ],
+      "durationMs": 5600,
+      "narration": "I feel a healthy fear of where we might be headed."
+    },
+    {
+      "type": "doc",
+      "narration": "So when a movie vanishes, ask who its owner does business with.",
+      "emphasis": [
+        "vanishes,",
+        "business"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/film-house.mp4",
+            "start": 0.9,
+            "focus": "18% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/voa-tour-of-amazon-4b587f83-6aef-4829-a1.mp4",
+            "start": 10.2,
+            "focus": "45% 50%",
+            "on": "ask"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/amazon-altman-movie/media/jassy-main.jpg",
+            "focus": "50% 50%",
+            "move": "out",
+            "on": "owner"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So when a movie vanishes, ask who its owner does business with.",
+      "audio": "videos/amazon-altman-movie/scene-11.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 43,
+          "endMs": 193
+        },
+        {
+          "text": "when",
+          "startMs": 193,
+          "endMs": 418
+        },
+        {
+          "text": "a",
+          "startMs": 418,
+          "endMs": 530
+        },
+        {
+          "text": "movie",
+          "startMs": 530,
+          "endMs": 792
+        },
+        {
+          "text": "vanishes,",
+          "startMs": 792,
+          "endMs": 1166
+        },
+        {
+          "text": "ask",
+          "startMs": 1278,
+          "endMs": 1465
+        },
+        {
+          "text": "who",
+          "startMs": 1465,
+          "endMs": 1652
+        },
+        {
+          "text": "its",
+          "startMs": 1652,
+          "endMs": 1840
+        },
+        {
+          "text": "owner",
+          "startMs": 1840,
+          "endMs": 2101
+        },
+        {
+          "text": "does",
+          "startMs": 2101,
+          "endMs": 2326
+        },
+        {
+          "text": "business",
+          "startMs": 2326,
+          "endMs": 2700
+        },
+        {
+          "text": "with.",
+          "startMs": 2700,
+          "endMs": 2925
+        }
+      ],
+      "durationMs": 3185
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you buy a ticket, knowing",
+      "emphasis": [
+        "yes",
+        "no:"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/film-hands.mp4",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/film-hike.mp4",
+            "start": 0.6,
+            "focus": "50% 50%",
+            "on": "would"
+          },
+          {
+            "kind": "video",
+            "src": "videos/amazon-altman-movie/media/guns.mp4",
+            "start": 0,
+            "focus": "58% 50%",
+            "on": "ticket"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you buy a ticket, knowing",
+      "audio": "videos/amazon-altman-movie/scene-12.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 26,
+          "endMs": 374
+        },
+        {
+          "text": "yes",
+          "startMs": 374,
+          "endMs": 567
+        },
+        {
+          "text": "or",
+          "startMs": 567,
+          "endMs": 722
+        },
+        {
+          "text": "no:",
+          "startMs": 722,
+          "endMs": 876
+        },
+        {
+          "text": "would",
+          "startMs": 992,
+          "endMs": 1263
+        },
+        {
+          "text": "you",
+          "startMs": 1263,
+          "endMs": 1456
+        },
+        {
+          "text": "buy",
+          "startMs": 1456,
+          "endMs": 1649
+        },
+        {
+          "text": "a",
+          "startMs": 1649,
+          "endMs": 1765
+        },
+        {
+          "text": "ticket,",
+          "startMs": 1765,
+          "endMs": 2074
+        },
+        {
+          "text": "knowing",
+          "startMs": 2190,
+          "endMs": 2538
+        }
+      ],
+      "durationMs": 2578
+    }
+  ]
+}
