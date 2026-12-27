@@ -1,0 +1,1055 @@
+{
+  "slug": "asml-euv",
+  "title": "Nvidia's AI chips began with an idea experts laughed at",
+  "theme": "violet",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Making EUV: from lab to fab",
+    "link": "https://www.asml.com/en/news/stories/2022/making-euv-lab-to-fab"
+  },
+  "caption": "Nvidia's AI chips are printed with light from exploding metal, and one of the men who pitched that light was laughed off the stage.\n\nInside ASML's EUV machines, lasers hit drops of molten tin 50,000 times a second. Andy Hawryluk of Lawrence Livermore lab wrote his plan to print chips with this kind of light over Christmas 1987. In Japan, Hiroo Kinoshita had shown it a year earlier, and he was not believed either. In December 2026, Congress voted to keep more ASML machines out of China.\n\nWhat idea of yours did people laugh at?\n\n#nvidia #asml #euv #aichips #technews #shorts\n\nFootage: CNBC, ASML, Veritasium, US Department of Energy, archive film via Archive.org.\n\nPhotos & footage: derivative work: MBisanz talk\nBell_Labs_ (CC BY-SA 2.0); nvidia.corporation (CC BY-SA 2.0); 首相官邸 (CC BY 4.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "NVIDIA'S EXPLODING METAL",
+    "highlight": [
+      "EXPLODING"
+    ],
+    "src": "videos/asml-euv/media/boom-still.jpg",
+    "focus": "57% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Nvidia's AI chips are made with exploding metal.",
+      "emphasis": [
+        "exploding"
+      ],
+      "tone": "hook",
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/boom.mp4",
+            "start": 0.8,
+            "focus": "57% 50%",
+            "text": "EXPLODING METAL",
+            "sub": "makes Nvidia's AI chips",
+            "pos": "top",
+            "hit": true,
+            "steady": true,
+            "sfx": "boom"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/asml-euv/media/jen-hsun-huang-meets-shigeru-ishiba-jpg.jpg",
+            "focus": "46% 40%",
+            "on": "made"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/chamber.mp4",
+            "start": 0.5,
+            "on": "exploding",
+            "transition": "flash"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|hook|True|None|Nvidia's AI chips are made with exploding metal.",
+      "audio": "videos/asml-euv/scene-01.mp3",
+      "words": [
+        {
+          "text": "Nvidia's",
+          "startMs": 30,
+          "endMs": 566
+        },
+        {
+          "text": "AI",
+          "startMs": 577,
+          "endMs": 800
+        },
+        {
+          "text": "chips",
+          "startMs": 812,
+          "endMs": 1180
+        },
+        {
+          "text": "are",
+          "startMs": 1191,
+          "endMs": 1291
+        },
+        {
+          "text": "made",
+          "startMs": 1303,
+          "endMs": 1526
+        },
+        {
+          "text": "with",
+          "startMs": 1537,
+          "endMs": 1671
+        },
+        {
+          "text": "exploding",
+          "startMs": 1682,
+          "endMs": 2240
+        },
+        {
+          "text": "metal.",
+          "startMs": 2251,
+          "endMs": 2631
+        }
+      ],
+      "durationMs": 2761
+    },
+    {
+      "type": "doc",
+      "narration": "Lasers blast tin fifty thousand times a second. And the man who pitched this light? Humiliated.",
+      "emphasis": [
+        "fifty",
+        "Humiliated"
+      ],
+      "tone": [
+        "hype",
+        "question",
+        "punch"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/nozzle-work.mp4",
+            "start": 2.2,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/light-path.mp4",
+            "start": 0,
+            "focus": "52% 50%",
+            "on": "fifty",
+            "text": "50,000",
+            "sub": "blasts a second",
+            "pos": "top"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/mirror.mp4",
+            "start": 0.2,
+            "focus": "58% 50%",
+            "on": "And"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/andy-1987.mp4",
+            "start": 0,
+            "focus": "51% 50%",
+            "on": "Humiliated"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['hype', 'question', 'punch']|False|None|Lasers blast tin fifty thousand times a second. And the man who pitched this light? Humiliated.",
+      "audio": "videos/asml-euv/scene-02.mp3",
+      "words": [
+        {
+          "text": "Lasers",
+          "startMs": 70,
+          "endMs": 458
+        },
+        {
+          "text": "blast",
+          "startMs": 469,
+          "endMs": 792
+        },
+        {
+          "text": "tin",
+          "startMs": 803,
+          "endMs": 976
+        },
+        {
+          "text": "fifty",
+          "startMs": 986,
+          "endMs": 1277
+        },
+        {
+          "text": "thousand",
+          "startMs": 1288,
+          "endMs": 1676
+        },
+        {
+          "text": "times",
+          "startMs": 1687,
+          "endMs": 1956
+        },
+        {
+          "text": "a",
+          "startMs": 1967,
+          "endMs": 2010
+        },
+        {
+          "text": "second.",
+          "startMs": 2021,
+          "endMs": 2538
+        },
+        {
+          "text": "And",
+          "startMs": 2738,
+          "endMs": 2834
+        },
+        {
+          "text": "the",
+          "startMs": 2846,
+          "endMs": 2942
+        },
+        {
+          "text": "man",
+          "startMs": 2954,
+          "endMs": 3183
+        },
+        {
+          "text": "who",
+          "startMs": 3195,
+          "endMs": 3327
+        },
+        {
+          "text": "pitched",
+          "startMs": 3339,
+          "endMs": 3640
+        },
+        {
+          "text": "this",
+          "startMs": 3652,
+          "endMs": 3856
+        },
+        {
+          "text": "light?",
+          "startMs": 3868,
+          "endMs": 4277
+        },
+        {
+          "text": "Humiliated.",
+          "startMs": 4597,
+          "endMs": 5466
+        }
+      ],
+      "durationMs": 5596
+    },
+    {
+      "type": "doc",
+      "narration": "Christmas, 1987. Weapons lab scientist Andy Hawryluk writes the plan.",
+      "emphasis": [
+        "Christmas",
+        "Weapons"
+      ],
+      "tone": [
+        "low",
+        "plain"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/lab-sign.mp4",
+            "start": 0,
+            "focus": "36% 50%",
+            "text": "1987",
+            "pos": "top"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/operation-teapot-tesla-28601-webm.mp4",
+            "start": 3,
+            "on": "Weapons",
+            "transition": "flash"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/andy-talk.mp4",
+            "start": 0,
+            "focus": "50% 50%",
+            "zoom": "50% 100%",
+            "on": "Andy",
+            "who": "Andy Hawryluk",
+            "role": "Lawrence Livermore lab"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['low', 'plain']|False|None|Christmas, 1987. Weapons lab scientist Andy Hawryluk writes the plan.",
+      "audio": "videos/asml-euv/scene-03.mp3",
+      "words": [
+        {
+          "text": "Christmas,",
+          "startMs": 150,
+          "endMs": 762
+        },
+        {
+          "text": "1987.",
+          "startMs": 802,
+          "endMs": 2132
+        },
+        {
+          "text": "Weapons",
+          "startMs": 2312,
+          "endMs": 2676
+        },
+        {
+          "text": "lab",
+          "startMs": 2687,
+          "endMs": 2926
+        },
+        {
+          "text": "scientist",
+          "startMs": 2937,
+          "endMs": 3528
+        },
+        {
+          "text": "Andy",
+          "startMs": 3539,
+          "endMs": 3778
+        },
+        {
+          "text": "Hawryluk",
+          "startMs": 3789,
+          "endMs": 4301
+        },
+        {
+          "text": "writes",
+          "startMs": 4312,
+          "endMs": 4573
+        },
+        {
+          "text": "the",
+          "startMs": 4585,
+          "endMs": 4676
+        },
+        {
+          "text": "plan.",
+          "startMs": 4687,
+          "endMs": 5119
+        }
+      ],
+      "durationMs": 5249
+    },
+    {
+      "type": "doc",
+      "narration": "Then he shows it to the experts.",
+      "emphasis": [
+        "experts"
+      ],
+      "tone": "serious",
+      "heartbeat": true,
+      "props": {
+        "shots": [
+          {
+            "kind": "quote",
+            "text": "...stupid idea, crazy idea, no, it'll never happen.",
+            "highlight": "it'll never happen",
+            "source": "Andy Hawryluk to NPR, 2024"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|serious|False|None|Then he shows it to the experts.",
+      "audio": "videos/asml-euv/scene-04.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 120,
+          "endMs": 267
+        },
+        {
+          "text": "he",
+          "startMs": 279,
+          "endMs": 389
+        },
+        {
+          "text": "shows",
+          "startMs": 402,
+          "endMs": 708
+        },
+        {
+          "text": "it",
+          "startMs": 720,
+          "endMs": 818
+        },
+        {
+          "text": "to",
+          "startMs": 831,
+          "endMs": 929
+        },
+        {
+          "text": "the",
+          "startMs": 941,
+          "endMs": 1076
+        },
+        {
+          "text": "experts.",
+          "startMs": 1088,
+          "endMs": 1823
+        }
+      ],
+      "durationMs": 1953
+    },
+    {
+      "type": "doc",
+      "bite": "videos/asml-euv/media/bite-laughed.mp4",
+      "emphasis": [
+        "laughed"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/andy-1987.mp4",
+            "start": 0,
+            "focus": "51% 50%",
+            "zoom": "50% 100%",
+            "who": "Andy Hawryluk",
+            "role": "in his own words"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/asml-euv/media/andy-1987-still.jpg",
+            "focus": "51% 40%",
+            "move": "out",
+            "on": "off"
+          }
+        ]
+      },
+      "audio": "videos/asml-euv/media/bite-laughed.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 580
+        },
+        {
+          "text": "was",
+          "startMs": 580,
+          "endMs": 800
+        },
+        {
+          "text": "literally",
+          "startMs": 800,
+          "endMs": 1240
+        },
+        {
+          "text": "laughed",
+          "startMs": 1240,
+          "endMs": 1860
+        },
+        {
+          "text": "off",
+          "startMs": 1860,
+          "endMs": 2200
+        },
+        {
+          "text": "the",
+          "startMs": 2200,
+          "endMs": 2400
+        },
+        {
+          "text": "stage",
+          "startMs": 2400,
+          "endMs": 2720
+        },
+        {
+          "text": "and",
+          "startMs": 2720,
+          "endMs": 2900
+        },
+        {
+          "text": "I",
+          "startMs": 2900,
+          "endMs": 2980
+        },
+        {
+          "text": "kid",
+          "startMs": 2980,
+          "endMs": 3160
+        },
+        {
+          "text": "you",
+          "startMs": 3160,
+          "endMs": 3360
+        },
+        {
+          "text": "not.",
+          "startMs": 3360,
+          "endMs": 3600
+        }
+      ],
+      "durationMs": 3800,
+      "narration": "I was literally laughed off the stage and I kid you not."
+    },
+    {
+      "type": "doc",
+      "narration": "So he tells his boss...",
+      "emphasis": [
+        "boss"
+      ],
+      "tone": "low",
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/lab-sign.mp4",
+            "start": 1,
+            "focus": "36% 50%"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|low|False|None|So he tells his boss...",
+      "audio": "videos/asml-euv/scene-06.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 150,
+          "endMs": 309
+        },
+        {
+          "text": "he",
+          "startMs": 323,
+          "endMs": 469
+        },
+        {
+          "text": "tells",
+          "startMs": 482,
+          "endMs": 801
+        },
+        {
+          "text": "his",
+          "startMs": 815,
+          "endMs": 1001
+        },
+        {
+          "text": "boss...",
+          "startMs": 1014,
+          "endMs": 1599
+        }
+      ],
+      "durationMs": 1729
+    },
+    {
+      "type": "doc",
+      "bite": "videos/asml-euv/media/bite-never.mp4",
+      "emphasis": [
+        "never"
+      ],
+      "quiet": true,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/bite-never.mp4",
+            "focus": "49% 50%",
+            "steady": true
+          }
+        ]
+      },
+      "audio": "videos/asml-euv/media/bite-never.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 140
+        },
+        {
+          "text": "will",
+          "startMs": 140,
+          "endMs": 300
+        },
+        {
+          "text": "never",
+          "startMs": 300,
+          "endMs": 560
+        },
+        {
+          "text": "speak",
+          "startMs": 560,
+          "endMs": 840
+        },
+        {
+          "text": "of",
+          "startMs": 840,
+          "endMs": 1040
+        },
+        {
+          "text": "it",
+          "startMs": 1040,
+          "endMs": 1160
+        },
+        {
+          "text": "again.",
+          "startMs": 1160,
+          "endMs": 1440
+        }
+      ],
+      "durationMs": 1672,
+      "narration": "I will never speak of it again."
+    },
+    {
+      "type": "doc",
+      "narration": "So how did it reach Nvidia? Days later... Bell Labs called.",
+      "emphasis": [
+        "Nvidia",
+        "called"
+      ],
+      "tone": [
+        "question",
+        "punch",
+        "hype"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/machine-guts.mp4",
+            "start": 0.3
+          },
+          {
+            "kind": "photo",
+            "src": "videos/asml-euv/media/jen-hsun-huang-headshot-15313247387-jpg.jpg",
+            "focus": "31% 40%",
+            "on": "Nvidia"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/mirror.mp4",
+            "start": 1,
+            "focus": "58% 50%",
+            "on": "Days"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/asml-euv/media/bell-labs-holmdel-jpg.jpg",
+            "focus": "48% 50%",
+            "on": "Bell",
+            "text": "BELL LABS CALLED",
+            "pos": "top",
+            "transition": "zoom"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['question', 'punch', 'hype']|False|None|So how did it reach Nvidia? Days later... Bell Labs called.",
+      "audio": "videos/asml-euv/scene-08.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 110,
+          "endMs": 278
+        },
+        {
+          "text": "how",
+          "startMs": 290,
+          "endMs": 459
+        },
+        {
+          "text": "did",
+          "startMs": 471,
+          "endMs": 627
+        },
+        {
+          "text": "it",
+          "startMs": 639,
+          "endMs": 771
+        },
+        {
+          "text": "reach",
+          "startMs": 783,
+          "endMs": 1012
+        },
+        {
+          "text": "Nvidia?",
+          "startMs": 1024,
+          "endMs": 1649
+        },
+        {
+          "text": "Days",
+          "startMs": 1969,
+          "endMs": 2241
+        },
+        {
+          "text": "later...",
+          "startMs": 2254,
+          "endMs": 2771
+        },
+        {
+          "text": "Bell",
+          "startMs": 2931,
+          "endMs": 3071
+        },
+        {
+          "text": "Labs",
+          "startMs": 3082,
+          "endMs": 3362
+        },
+        {
+          "text": "called.",
+          "startMs": 3373,
+          "endMs": 3761
+        }
+      ],
+      "durationMs": 3891
+    },
+    {
+      "type": "doc",
+      "narration": "Only ASML builds the machine. Up to four hundred million dollars each!",
+      "emphasis": [
+        "Only",
+        "million"
+      ],
+      "tone": [
+        "plain",
+        "hype"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/asml-hq.mp4",
+            "start": 0.6,
+            "focus": "46% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/factory.mp4",
+            "start": 0.3,
+            "focus": "62% 50%",
+            "on": "builds"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/machine-wide.mp4",
+            "start": 0.3,
+            "on": "Up"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/white-machine.mp4",
+            "start": 0.3,
+            "focus": "32% 50%",
+            "on": "million",
+            "text": "UP TO $400 MILLION",
+            "pos": "top"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['plain', 'hype']|False|None|Only ASML builds the machine. Up to four hundred million dollars each!",
+      "audio": "videos/asml-euv/scene-09.mp3",
+      "words": [
+        {
+          "text": "Only",
+          "startMs": 90,
+          "endMs": 362
+        },
+        {
+          "text": "ASML",
+          "startMs": 374,
+          "endMs": 930
+        },
+        {
+          "text": "builds",
+          "startMs": 942,
+          "endMs": 1237
+        },
+        {
+          "text": "the",
+          "startMs": 1249,
+          "endMs": 1328
+        },
+        {
+          "text": "machine.",
+          "startMs": 1340,
+          "endMs": 1851
+        },
+        {
+          "text": "Up",
+          "startMs": 2011,
+          "endMs": 2130
+        },
+        {
+          "text": "to",
+          "startMs": 2141,
+          "endMs": 2238
+        },
+        {
+          "text": "four",
+          "startMs": 2248,
+          "endMs": 2475
+        },
+        {
+          "text": "hundred",
+          "startMs": 2486,
+          "endMs": 2798
+        },
+        {
+          "text": "million",
+          "startMs": 2809,
+          "endMs": 3143
+        },
+        {
+          "text": "dollars",
+          "startMs": 3154,
+          "endMs": 3531
+        },
+        {
+          "text": "each!",
+          "startMs": 3542,
+          "endMs": 3919
+        }
+      ],
+      "durationMs": 4049
+    },
+    {
+      "type": "doc",
+      "narration": "This month, Congress voted to keep more ASML machines from China.",
+      "emphasis": [
+        "Congress",
+        "China"
+      ],
+      "tone": "serious",
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/asml-euv/media/u-s-captiol-building.jpg",
+            "focus": "43% 50%"
+          },
+          {
+            "kind": "headline",
+            "source": "Latin Times",
+            "date": "Dec 24, 2026",
+            "text": "EU and Netherlands Push Back as Trump Says He Will Sign U.S. Chip Bill Targeting ASML's China Sales",
+            "highlight": "Targeting ASML's China Sales",
+            "on": "voted"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/plane.mp4",
+            "start": 3.4,
+            "focus": "50% 50%",
+            "on": "from"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|serious|False|None|This month, Congress voted to keep more ASML machines from China.",
+      "audio": "videos/asml-euv/scene-10.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 120,
+          "endMs": 341
+        },
+        {
+          "text": "month,",
+          "startMs": 353,
+          "endMs": 733
+        },
+        {
+          "text": "Congress",
+          "startMs": 770,
+          "endMs": 1223
+        },
+        {
+          "text": "voted",
+          "startMs": 1235,
+          "endMs": 1554
+        },
+        {
+          "text": "to",
+          "startMs": 1566,
+          "endMs": 1664
+        },
+        {
+          "text": "keep",
+          "startMs": 1676,
+          "endMs": 1909
+        },
+        {
+          "text": "more",
+          "startMs": 1922,
+          "endMs": 2167
+        },
+        {
+          "text": "ASML",
+          "startMs": 2179,
+          "endMs": 2681
+        },
+        {
+          "text": "machines",
+          "startMs": 2694,
+          "endMs": 3147
+        },
+        {
+          "text": "from",
+          "startMs": 3159,
+          "endMs": 3343
+        },
+        {
+          "text": "China.",
+          "startMs": 3355,
+          "endMs": 3846
+        }
+      ],
+      "durationMs": 3976
+    },
+    {
+      "type": "doc",
+      "narration": "A whole room of experts can be wrong.",
+      "emphasis": [
+        "wrong"
+      ],
+      "tone": "low",
+      "quiet": true,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/andy-talk.mp4",
+            "start": 0.6,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/machine-open.mp4",
+            "start": 0.6,
+            "focus": "50% 50%",
+            "on": "can"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|low|False|None|A whole room of experts can be wrong.",
+      "audio": "videos/asml-euv/scene-11.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 150,
+          "endMs": 203
+        },
+        {
+          "text": "whole",
+          "startMs": 217,
+          "endMs": 536
+        },
+        {
+          "text": "room",
+          "startMs": 549,
+          "endMs": 762
+        },
+        {
+          "text": "of",
+          "startMs": 775,
+          "endMs": 908
+        },
+        {
+          "text": "experts",
+          "startMs": 921,
+          "endMs": 1520
+        },
+        {
+          "text": "can",
+          "startMs": 1533,
+          "endMs": 1706
+        },
+        {
+          "text": "be",
+          "startMs": 1719,
+          "endMs": 1852
+        },
+        {
+          "text": "wrong.",
+          "startMs": 1865,
+          "endMs": 2371
+        }
+      ],
+      "durationMs": 2501
+    },
+    {
+      "type": "doc",
+      "narration": "Send this to someone with a crazy idea, because",
+      "emphasis": [
+        "Send",
+        "crazy"
+      ],
+      "tone": "hype",
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/nozzle-close.mp4",
+            "start": 0.2,
+            "focus": "62% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/light-path.mp4",
+            "start": 2.4,
+            "focus": "42% 50%",
+            "on": "someone"
+          },
+          {
+            "kind": "video",
+            "src": "videos/asml-euv/media/boom.mp4",
+            "start": 0,
+            "focus": "57% 50%",
+            "steady": true,
+            "on": "idea"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|hype|False|40|Send this to someone with a crazy idea, because",
+      "audio": "videos/asml-euv/scene-12.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 70,
+          "endMs": 329
+        },
+        {
+          "text": "this",
+          "startMs": 340,
+          "endMs": 501
+        },
+        {
+          "text": "to",
+          "startMs": 512,
+          "endMs": 609
+        },
+        {
+          "text": "someone",
+          "startMs": 620,
+          "endMs": 976
+        },
+        {
+          "text": "with",
+          "startMs": 986,
+          "endMs": 1116
+        },
+        {
+          "text": "a",
+          "startMs": 1126,
+          "endMs": 1180
+        },
+        {
+          "text": "crazy",
+          "startMs": 1191,
+          "endMs": 1568
+        },
+        {
+          "text": "idea,",
+          "startMs": 1579,
+          "endMs": 1989
+        },
+        {
+          "text": "because",
+          "startMs": 2236,
+          "endMs": 2657
+        }
+      ],
+      "durationMs": 2697
+    }
+  ]
+}
