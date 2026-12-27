@@ -1,0 +1,29 @@
+<defs><linearGradient id="gbWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfb7a6"/><stop offset="1" stop-color="#a99f8c"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#gbWall)"/>
+<!-- stone blocks -->
+<g stroke="#9a907e" stroke-width="4" fill="none"><path d="M0 200 H1920 M0 400 H1920 M0 600 H1920"/><path d="M300 0 V200 M800 0 V200 M1400 0 V200 M550 200 V400 M1100 200 V400 M1700 200 V400 M250 400 V600 M1500 400 V600 M650 600 V870 M1250 600 V870"/></g>
+<!-- the big door to the mail building -->
+<g stroke="#2a2622" stroke-width="8" stroke-linejoin="round">
+<path d="M1060 870 V330 a240 240 0 0 1 480 0 V870 Z" fill="#6f655a"/>
+<path d="M1100 870 V340 a200 200 0 0 1 400 0 V870 Z" fill="#4a3b30"/>
+<line x1="1300" y1="150" x2="1300" y2="870"/>
+</g>
+<g fill="#f2c230" stroke="#2a2622" stroke-width="4"><circle cx="1270" cy="600" r="12"/><circle cx="1330" cy="600" r="12"/></g>
+<rect x="1080" y="40" width="440" height="80" rx="12" fill="#2c4c70" stroke="#2a2622" stroke-width="6"/>
+<text x="1300" y="98" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="46" fill="#fff">EXCHANGE ONLINE</text>
+<!-- now serving board -->
+<rect x="640" y="130" width="300" height="150" rx="10" fill="#22252b" stroke="#2a2622" stroke-width="6"/>
+<text x="790" y="180" text-anchor="middle" font-family="Kalam, cursive" font-size="32" fill="#c9cdd2">NOW SERVING</text>
+<text x="790" y="255" text-anchor="middle" font-family="monospace" font-weight="700" font-size="48" fill="#ff8a4e">
+<tspan>4,812,330<animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></tspan></text>
+<!-- sign -->
+<g transform="rotate(-3 300 300)"><rect x="140" y="210" width="330" height="170" rx="10" fill="#ece6d6" stroke="#2a2622" stroke-width="6"/>
+<text x="305" y="275" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="38" fill="#2a2622">FRONT DOOR</text>
+<text x="305" y="325" text-anchor="middle" font-family="Kalam, cursive" font-size="30" fill="#55606e">check in, get a</text>
+<text x="305" y="360" text-anchor="middle" font-family="Kalam, cursive" font-size="30" fill="#55606e">secure line</text></g>
+<!-- queue rope -->
+<g stroke="#2a2622" stroke-width="6"><rect x="150" y="700" width="20" height="170" fill="#c9a640"/><rect x="420" y="700" width="20" height="170" fill="#c9a640"/><circle cx="160" cy="695" r="16" fill="#c9a640"/><circle cx="430" cy="695" r="16" fill="#c9a640"/></g>
+<path d="M170 715 Q300 790 420 715" fill="none" stroke="#9b2f2a" stroke-width="12"/>
+<!-- floor -->
+<rect y="870" width="1920" height="210" fill="#6e6658" stroke="#2a2622" stroke-width="6"/>
+<g fill="#000" opacity="0.08"><rect x="0" y="870" width="240" height="210"/><rect x="480" y="870" width="240" height="210"/><rect x="960" y="870" width="240" height="210"/><rect x="1440" y="870" width="240" height="210"/></g>

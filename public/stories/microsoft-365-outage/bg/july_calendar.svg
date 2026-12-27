@@ -1,0 +1,37 @@
+<rect width="1920" height="1080" fill="#cfc8b8"/>
+<rect y="900" width="1920" height="180" fill="#8c6340" stroke="#2a2622" stroke-width="6"/>
+<rect y="900" width="1920" height="40" fill="#a57a52" stroke="#2a2622" stroke-width="6"/>
+<circle cx="960" cy="90" r="16" fill="#2a2622"/>
+<path d="M960 90 L760 180 M960 90 L1160 180" stroke="#2a2622" stroke-width="5"/>
+<g stroke="#2a2622" stroke-width="8" stroke-linejoin="round"><rect x="560" y="170" width="800" height="690" rx="14" fill="#fbfaf2"/><rect x="560" y="170" width="800" height="150" rx="14" fill="#c8372d"/></g>
+<g font-family="Kalam, cursive" font-weight="700" font-size="92" fill="#fff" text-anchor="middle">
+<text x="960" y="282">JULY 2026<animate attributeName="opacity" values="1;1;0" keyTimes="0;0.99;1" dur="1.2s" fill="freeze"/></text>
+<text x="960" y="282" opacity="0">AUGUST<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.01;0.99;1" dur="0.7s" begin="1.2s" fill="freeze"/></text>
+<text x="960" y="282" opacity="0">SEPTEMBER<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.01;0.99;1" dur="0.7s" begin="1.9s" fill="freeze"/></text>
+<text x="960" y="282" opacity="0">OCTOBER<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.01;0.99;1" dur="0.7s" begin="2.6s" fill="freeze"/></text>
+<text x="960" y="282" opacity="0">NOVEMBER<animate attributeName="opacity" values="0;1" keyTimes="0;1" dur="0.01s" begin="3.3s" fill="freeze"/></text>
+</g>
+<!-- day grid -->
+<g stroke="#c9c1b0" stroke-width="3" fill="none">
+<path d="M600 360 H1320 M600 460 H1320 M600 560 H1320 M600 660 H1320 M600 760 H1320"/>
+<path d="M703 340 V820 M806 340 V820 M909 340 V820 M1012 340 V820 M1115 340 V820 M1218 340 V820"/>
+</g>
+<!-- green ticks appear across the months -->
+<g stroke="#3c8a52" stroke-width="9" fill="none" stroke-linecap="round">
+<path d="M630 410 l18 18 l34 -38" opacity="0"><set attributeName="opacity" to="1" begin="0.3s" fill="freeze"/></path>
+<path d="M836 410 l18 18 l34 -38" opacity="0"><set attributeName="opacity" to="1" begin="0.8s" fill="freeze"/></path>
+<path d="M1042 510 l18 18 l34 -38" opacity="0"><set attributeName="opacity" to="1" begin="1.4s" fill="freeze"/></path>
+<path d="M733 610 l18 18 l34 -38" opacity="0"><set attributeName="opacity" to="1" begin="2s" fill="freeze"/></path>
+<path d="M1145 610 l18 18 l34 -38" opacity="0"><set attributeName="opacity" to="1" begin="2.6s" fill="freeze"/></path>
+<path d="M939 710 l18 18 l34 -38" opacity="0"><set attributeName="opacity" to="1" begin="3.1s" fill="freeze"/></path>
+</g>
+<!-- November 12 circled -->
+<g opacity="0"><set attributeName="opacity" to="1" begin="3.6s" fill="freeze"/>
+<text x="1063" y="535" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="56" fill="#2a2622">12</text>
+<ellipse cx="1063" cy="515" rx="56" ry="44" fill="none" stroke="#c8372d" stroke-width="8"/></g>
+<!-- sticky note -->
+<g transform="rotate(5 1560 420)"><rect x="1440" y="320" width="250" height="220" fill="#f2e08a" stroke="#2a2622" stroke-width="6"/>
+<text x="1565" y="395" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="36" fill="#2a2622">gateway</text>
+<text x="1565" y="440" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="36" fill="#2a2622">update:</text>
+<text x="1565" y="490" text-anchor="middle" font-family="Kalam, cursive" font-size="34" fill="#3c8a52">small fix :)</text></g>
+<g stroke="#2a2622" stroke-width="5"><rect x="240" y="820" width="70" height="80" rx="8" fill="#7c94b8"/><path d="M310 840 q26 0 26 20 q0 20 -26 20" fill="none"/></g>

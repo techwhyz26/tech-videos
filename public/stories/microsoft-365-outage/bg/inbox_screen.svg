@@ -1,0 +1,15 @@
+<rect width="1920" height="1080" fill="#3a3d45"/>
+<rect x="120" y="60" width="1680" height="900" rx="26" fill="#22252b" stroke="#2a2622" stroke-width="10"/>
+<rect x="160" y="100" width="1600" height="820" fill="#f3f5f7"/>
+<rect x="160" y="100" width="1600" height="80" fill="#2c6ec4"/>
+<text x="200" y="155" font-family="Arial" font-size="40" font-weight="700" fill="#fff">Outlook</text>
+<rect x="160" y="180" width="380" height="740" fill="#e3e8ee"/>
+<g font-family="Arial" font-size="30" fill="#55606e"><text x="200" y="250">Inbox</text><text x="200" y="310">Sent</text><text x="200" y="370">Drafts</text><text x="200" y="430" fill="#c8372d">Outbox (1)</text></g>
+<g fill="#d6dce3"><rect x="590" y="220" width="1110" height="70" rx="8"/><rect x="590" y="310" width="1110" height="70" rx="8"/><rect x="590" y="400" width="1110" height="70" rx="8"/></g>
+<rect x="160" y="100" width="1600" height="820" fill="#fff" opacity="0.55"/>
+<g transform="translate(1145 600)"><circle r="80" fill="none" stroke="#c9d2dc" stroke-width="20"/>
+<path d="M0 -80 A80 80 0 0 1 80 0" fill="none" stroke="#2c6ec4" stroke-width="20" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="1.2s" repeatCount="indefinite"/></path></g>
+<text x="1145" y="760" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="64" fill="#2a2622">Trying to connect...</text>
+<text x="1145" y="830" text-anchor="middle" font-family="Kalam, cursive" font-size="40" fill="#6b6b6b">Contract_FINAL_v7.pdf  -  waiting to send</text>
+<rect x="860" y="960" width="200" height="60" fill="#22252b" stroke="#2a2622" stroke-width="8"/>
+<rect x="700" y="1015" width="520" height="30" rx="10" fill="#2b2e35" stroke="#2a2622" stroke-width="8"/>

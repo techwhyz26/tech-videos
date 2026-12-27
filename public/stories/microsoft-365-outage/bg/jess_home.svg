@@ -1,0 +1,27 @@
+<defs><linearGradient id="jhSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2440"/><stop offset="1" stop-color="#3b4a72"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#b9a68e"/>
+<rect x="1280" y="0" width="640" height="870" fill="#000" opacity="0.08"/>
+<path d="M1280 0 V870" stroke="#2a2622" stroke-width="6"/>
+<!-- night window with the city -->
+<rect x="120" y="120" width="520" height="400" rx="8" fill="url(#jhSky)" stroke="#2a2622" stroke-width="8"/>
+<g fill="#28324f"><rect x="140" y="330" width="80" height="190"/><rect x="230" y="270" width="70" height="250"/><rect x="310" y="350" width="100" height="170"/><rect x="420" y="300" width="80" height="220"/><rect x="510" y="380" width="110" height="140"/></g>
+<g fill="#f6d77a"><rect x="160" y="360" width="10" height="14"/><rect x="250" y="300" width="10" height="14"><animate attributeName="opacity" values="1;0.2;1" dur="4s" repeatCount="indefinite"/></rect><rect x="440" y="330" width="10" height="14"/><rect x="530" y="400" width="10" height="14"/></g>
+<circle cx="560" cy="190" r="34" fill="#f3ecd0"/>
+<line x1="380" y1="120" x2="380" y2="520" stroke="#2a2622" stroke-width="8"/>
+<!-- kitchen cabinets and fridge -->
+<g stroke="#2a2622" stroke-width="7" stroke-linejoin="round">
+<rect x="1320" y="120" width="520" height="220" fill="#8c7a62"/><line x1="1580" y1="120" x2="1580" y2="340"/>
+<rect x="1320" y="560" width="520" height="310" fill="#8c7a62"/><rect x="1300" y="540" width="560" height="30" fill="#d9d3c3"/>
+<rect x="760" y="200" width="260" height="670" rx="14" fill="#d9dde0"/><line x1="760" y1="460" x2="1020" y2="460"/>
+<rect x="980" y="260" width="16" height="140" rx="6" fill="#9ea6ab"/><rect x="980" y="500" width="16" height="140" rx="6" fill="#9ea6ab"/>
+</g>
+<g stroke="#2a2622" stroke-width="4"><rect x="800" y="240" width="90" height="70" fill="#f2e08a" transform="rotate(-6 845 275)"/><rect x="880" y="320" width="80" height="60" fill="#fbfaf2" transform="rotate(5 920 350)"/></g>
+<text x="845" y="285" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="22" fill="#2a2622" transform="rotate(-6 845 275)">buy fax?</text>
+<!-- kettle steam -->
+<g stroke="#2a2622" stroke-width="5"><path d="M1420 540 q0 -70 60 -70 q60 0 60 70 Z" fill="#c8372d"/><path d="M1540 500 l40 -20" /></g>
+<g stroke="#fff" stroke-width="5" fill="none" opacity="0.5" stroke-linecap="round"><path d="M1585 470 q-10 -20 0 -40 q10 -20 0 -40"><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="2.4s" repeatCount="indefinite"/></path></g>
+<!-- lamp -->
+<path d="M960 0 V80" stroke="#2a2622" stroke-width="6"/><path d="M900 80 h120 l-20 40 h-80 Z" fill="#e6c27a" stroke="#2a2622" stroke-width="6"/>
+<path d="M920 120 L700 870 L1220 870 L1000 120 Z" fill="#ffe9a8" opacity="0.08"/>
+<rect y="870" width="1920" height="210" fill="#7a5d44" stroke="#2a2622" stroke-width="6"/>
+<g stroke="#6b5039" stroke-width="4"><line x1="0" y1="950" x2="1920" y2="950"/><line x1="0" y1="1030" x2="1920" y2="1030"/></g>

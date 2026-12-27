@@ -1,0 +1,27 @@
+<rect width="1920" height="1080" fill="#d3dde0"/>
+<rect y="0" width="1920" height="60" fill="#b7c4c8" stroke="#2a2622" stroke-width="6"/>
+<g fill="#f4f6e8" stroke="#2a2622" stroke-width="4"><rect x="300" y="15" width="320" height="30" rx="6"/><rect x="1300" y="15" width="320" height="30" rx="6"><animate attributeName="opacity" values="1;0.8;1;1" dur="2.3s" repeatCount="indefinite"/></rect></g>
+<!-- wall stripe and sign board (logo goes on the white plate) -->
+<rect y="560" width="1920" height="40" fill="#5b8fb9" stroke="#2a2622" stroke-width="5"/>
+<rect x="1460" y="120" width="380" height="200" rx="12" fill="#fbfbf8" stroke="#2a2622" stroke-width="6"/>
+<!-- beds with curtains -->
+<g stroke="#2a2622" stroke-width="6" stroke-linejoin="round">
+<path d="M80 100 H520" stroke-width="8"/>
+<path d="M90 100 q30 200 0 460 h140 q-30 -260 0 -460 Z" fill="#9fc4d8"><animateTransform attributeName="transform" type="skewX" values="0;1.5;0" dur="4s" repeatCount="indefinite"/></path>
+<rect x="250" y="620" width="300" height="70" rx="12" fill="#f4f1ea"/><rect x="250" y="690" width="300" height="120" fill="#7c94b8"/>
+<rect x="250" y="560" width="26" height="250" fill="#9ea6ab"/><rect x="250" y="810" width="20" height="60" fill="#2a2622"/><rect x="530" y="810" width="20" height="60" fill="#2a2622"/>
+<ellipse cx="320" cy="620" rx="56" ry="26" fill="#fbfaf2"/>
+</g>
+<!-- monitor on the wall: email down -->
+<rect x="640" y="160" width="360" height="240" rx="12" fill="#2b2e35" stroke="#2a2622" stroke-width="7"/>
+<rect x="660" y="180" width="320" height="200" fill="#eef1f4"/>
+<rect x="660" y="180" width="320" height="34" fill="#2c6ec4"/>
+<text x="820" y="275" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="36" fill="#c8372d">EMAIL</text>
+<text x="820" y="320" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="36" fill="#c8372d">UNAVAILABLE<animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/></text>
+<!-- paper records -->
+<g transform="rotate(-2 1180 260)"><rect x="1080" y="140" width="220" height="260" fill="#ece6d6" stroke="#2a2622" stroke-width="6"/>
+<text x="1190" y="200" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="34" fill="#2a2622">PAPER</text>
+<text x="1190" y="245" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="34" fill="#2a2622">RECORDS</text>
+<text x="1190" y="300" text-anchor="middle" font-family="Kalam, cursive" font-size="28" fill="#55606e">(for today)</text></g>
+<rect y="870" width="1920" height="210" fill="#a8b5b2" stroke="#2a2622" stroke-width="6"/>
+<g fill="#000" opacity="0.06"><rect x="0" y="870" width="200" height="210"/><rect x="400" y="870" width="200" height="210"/><rect x="800" y="870" width="200" height="210"/><rect x="1200" y="870" width="200" height="210"/><rect x="1600" y="870" width="200" height="210"/></g>

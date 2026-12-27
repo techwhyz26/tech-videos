@@ -1,0 +1,21 @@
+<rect width="1920" height="1080" fill="#d8cdb6"/>
+<!-- wood panelling -->
+<rect y="500" width="1920" height="380" fill="#8c6340" stroke="#2a2622" stroke-width="6"/>
+<g stroke="#2a2622" stroke-width="4" fill="#7a5536"><rect x="40" y="540" width="260" height="300"/><rect x="340" y="540" width="260" height="300"/><rect x="1320" y="540" width="260" height="300"/><rect x="1620" y="540" width="260" height="300"/></g>
+<!-- columns -->
+<g stroke="#2a2622" stroke-width="6" fill="#ece6d6"><rect x="120" y="60" width="90" height="440"/><rect x="1710" y="60" width="90" height="440"/><rect x="100" y="40" width="130" height="30"/><rect x="1690" y="40" width="130" height="30"/></g>
+<!-- the bench -->
+<g stroke="#2a2622" stroke-width="8" stroke-linejoin="round">
+<rect x="560" y="520" width="800" height="360" fill="#6b4a33"/><rect x="540" y="500" width="840" height="40" fill="#8c6340"/>
+</g>
+<rect x="560" y="520" width="800" height="360" fill="#000" opacity="0.1"/>
+<!-- plate for the court's emblem (logo placed by the scene) -->
+<circle cx="960" cy="250" r="150" fill="#fbfbf8" stroke="#2a2622" stroke-width="8"/>
+<text x="960" y="460" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#2a2622">SUPREMO TRIBUNAL FEDERAL</text>
+<!-- the order on the bench -->
+<g transform="rotate(-3 960 680)"><rect x="770" y="590" width="380" height="200" fill="#fbfaf2" stroke="#2a2622" stroke-width="6"/>
+<text x="960" y="655" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#2a2622">DEADLINES</text>
+<text x="960" y="710" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#c8372d">SUSPENDED</text>
+<text x="960" y="760" text-anchor="middle" font-family="Kalam, cursive" font-size="30" fill="#55606e">Nov 12 and 13</text></g>
+<g transform="translate(1250 600)"><rect x="-10" y="-60" width="20" height="70" fill="#5d3a22" stroke="#2a2622" stroke-width="4"><animateTransform attributeName="transform" type="rotate" values="0;-30;0;0" dur="2.5s" repeatCount="indefinite"/></rect><rect x="-40" y="-90" width="80" height="40" rx="8" fill="#6b4a33" stroke="#2a2622" stroke-width="4"><animateTransform attributeName="transform" type="rotate" values="0;-30;0;0" dur="2.5s" repeatCount="indefinite"/></rect></g>
+<rect y="880" width="1920" height="200" fill="#5d4a3a" stroke="#2a2622" stroke-width="6"/>

@@ -1,0 +1,32 @@
+<defs><linearGradient id="hpWater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc2c6"/><stop offset="1" stop-color="#5f98a0"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="#d9cfc0"/>
+<!-- tiled wall and arched windows -->
+<g stroke="#c4b9a8" stroke-width="3"><path d="M0 120 H1920 M0 240 H1920 M0 360 H1920 M0 480 H1920"/></g>
+<g stroke="#2a2622" stroke-width="7" fill="#a9c2d4"><path d="M200 560 V260 a110 110 0 0 1 220 0 V560 Z"/><path d="M560 560 V260 a110 110 0 0 1 220 0 V560 Z"/><path d="M1140 560 V260 a110 110 0 0 1 220 0 V560 Z"/><path d="M1500 560 V260 a110 110 0 0 1 220 0 V560 Z"/></g>
+<g stroke="#9b2f2a" stroke-width="10" fill="none"><path d="M190 260 a120 120 0 0 1 240 0 M550 260 a120 120 0 0 1 240 0 M1130 260 a120 120 0 0 1 240 0 M1490 260 a120 120 0 0 1 240 0"/></g>
+<!-- the pool -->
+<path d="M0 640 H1920 V900 H0 Z" fill="url(#hpWater)" stroke="#2a2622" stroke-width="7"/>
+<g stroke="#e6f3f2" stroke-width="5" fill="none" opacity="0.7" stroke-linecap="round">
+<path d="M100 700 q40 -14 80 0 t80 0"><animateTransform attributeName="transform" type="translate" values="0 0;40 0;0 0" dur="4s" repeatCount="indefinite"/></path>
+<path d="M700 760 q40 -14 80 0 t80 0"><animateTransform attributeName="transform" type="translate" values="0 0;-40 0;0 0" dur="5s" repeatCount="indefinite"/></path>
+<path d="M1300 720 q40 -14 80 0 t80 0"><animateTransform attributeName="transform" type="translate" values="0 0;30 0;0 0" dur="4.5s" repeatCount="indefinite"/></path>
+</g>
+<rect y="580" width="1920" height="60" fill="#e9e2d2" stroke="#2a2622" stroke-width="6"/>
+<!-- the dosing unit, alarm flashing -->
+<g stroke="#2a2622" stroke-width="7" stroke-linejoin="round">
+<rect x="840" y="300" width="240" height="280" rx="12" fill="#9ea6ab"/>
+<rect x="870" y="330" width="180" height="90" rx="6" fill="#1d2027"/>
+<rect x="890" y="450" width="60" height="100" rx="8" fill="#f4f1ea"/><rect x="970" y="450" width="60" height="100" rx="8" fill="#f4f1ea"/>
+</g>
+<text x="960" y="390" text-anchor="middle" font-family="monospace" font-weight="700" font-size="34" fill="#ff5a4e">Cl HIGH<animate attributeName="opacity" values="1;0.2;1" dur="0.6s" repeatCount="indefinite"/></text>
+<circle cx="960" cy="270" r="22" fill="#ff5a4e" stroke="#2a2622" stroke-width="5"><animate attributeName="opacity" values="1;0.25;1" dur="0.6s" repeatCount="indefinite"/></circle>
+<!-- the warning email, stuck -->
+<g transform="translate(1210 200)"><rect width="300" height="170" rx="12" fill="#fbfaf2" stroke="#2a2622" stroke-width="6"/>
+<rect width="300" height="40" rx="12" fill="#2c6ec4"/>
+<text x="150" y="85" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="30" fill="#2a2622">To: staff</text>
+<text x="150" y="125" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="30" fill="#c8372d">WARNING: chlorine</text>
+<text x="150" y="160" text-anchor="middle" font-family="Kalam, cursive" font-size="26" fill="#55606e">sending...<animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/></text></g>
+<path d="M1090 380 Q1150 340 1200 300" fill="none" stroke="#2a2622" stroke-width="5" stroke-dasharray="12 10"/>
+<!-- haze over the water -->
+<g fill="#e8f0c8" opacity="0.25"><ellipse cx="600" cy="640" rx="300" ry="40"><animate attributeName="cx" values="560;700;560" dur="7s" repeatCount="indefinite"/></ellipse><ellipse cx="1400" cy="650" rx="260" ry="34"><animate attributeName="cx" values="1440;1320;1440" dur="8s" repeatCount="indefinite"/></ellipse></g>
+<rect y="900" width="1920" height="180" fill="#cbbfa9" stroke="#2a2622" stroke-width="6"/>

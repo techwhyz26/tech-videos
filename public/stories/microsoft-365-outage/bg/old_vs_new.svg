@@ -1,0 +1,50 @@
+<rect width="1920" height="1080" fill="#3f4552"/>
+<rect y="880" width="1920" height="200" fill="#545b69" stroke="#2a2622" stroke-width="6"/>
+<text x="960" y="110" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="72" fill="#f4f1ea">SAME CODE. SAME DAY.</text>
+<!-- older server -->
+<g stroke="#2a2622" stroke-width="8" stroke-linejoin="round">
+<rect x="250" y="220" width="560" height="660" rx="18" fill="#b9b19f"/>
+<rect x="250" y="220" width="120" height="660" rx="18" fill="#000" opacity="0.1"/>
+<rect x="320" y="290" width="420" height="300" rx="10" fill="#2f3440"/>
+</g>
+<g stroke="#2a2622" stroke-width="5">
+<rect x="380" y="340" width="130" height="90" rx="8" fill="#7fd8a0"/><rect x="550" y="340" width="130" height="90" rx="8" fill="#7fd8a0"/>
+<rect x="380" y="460" width="130" height="90" rx="8" fill="#7fd8a0"/><rect x="550" y="460" width="130" height="90" rx="8" fill="#7fd8a0"/>
+</g>
+<g fill="#2a2622" font-family="Kalam, cursive" font-weight="700" font-size="40" text-anchor="middle"><text x="445" y="400">1</text><text x="615" y="400">2</text><text x="445" y="520">3</text><text x="615" y="520">4</text></g>
+<g stroke="#2a2622" stroke-width="4" fill="#8a826f"><rect x="320" y="640" width="420" height="30" rx="6"/><rect x="320" y="700" width="420" height="30" rx="6"/><rect x="320" y="760" width="420" height="30" rx="6"/></g>
+<circle cx="700" cy="830" r="14" fill="#7fd8a0" stroke="#2a2622" stroke-width="4"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="530" y="200" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="48" fill="#f4f1ea">OLDER SERVER</text>
+<rect x="380" y="920" width="300" height="90" rx="16" fill="#3c8a52" stroke="#2a2622" stroke-width="6"/>
+<text x="530" y="982" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="54" fill="#fff">FINE</text>
+<!-- newer server -->
+<g stroke="#2a2622" stroke-width="8" stroke-linejoin="round">
+<rect x="1110" y="220" width="560" height="660" rx="18" fill="#3a3f4a"/>
+<rect x="1110" y="220" width="120" height="660" rx="18" fill="#000" opacity="0.15"/>
+<rect x="1170" y="280" width="440" height="430" rx="10" fill="#1d2027"/>
+</g>
+<g stroke="#2a2622" stroke-width="3">
+<g fill="#ff6a5e"><animate attributeName="opacity" values="1;0.4;1" dur="0.5s" repeatCount="indefinite"/>
+<rect x="1190" y="300" width="42" height="42" rx="4"/><rect x="1244" y="300" width="42" height="42" rx="4"/><rect x="1298" y="300" width="42" height="42" rx="4"/><rect x="1352" y="300" width="42" height="42" rx="4"/><rect x="1406" y="300" width="42" height="42" rx="4"/><rect x="1460" y="300" width="42" height="42" rx="4"/><rect x="1514" y="300" width="42" height="42" rx="4"/>
+<rect x="1190" y="354" width="42" height="42" rx="4"/><rect x="1244" y="354" width="42" height="42" rx="4"/><rect x="1298" y="354" width="42" height="42" rx="4"/><rect x="1352" y="354" width="42" height="42" rx="4"/><rect x="1406" y="354" width="42" height="42" rx="4"/><rect x="1460" y="354" width="42" height="42" rx="4"/><rect x="1514" y="354" width="42" height="42" rx="4"/>
+<rect x="1190" y="408" width="42" height="42" rx="4"/><rect x="1244" y="408" width="42" height="42" rx="4"/><rect x="1298" y="408" width="42" height="42" rx="4"/><rect x="1352" y="408" width="42" height="42" rx="4"/><rect x="1406" y="408" width="42" height="42" rx="4"/><rect x="1460" y="408" width="42" height="42" rx="4"/><rect x="1514" y="408" width="42" height="42" rx="4"/>
+</g>
+<g fill="#f2c230"><animate attributeName="opacity" values="0.4;1;0.4" dur="0.6s" repeatCount="indefinite"/>
+<rect x="1190" y="462" width="42" height="42" rx="4"/><rect x="1244" y="462" width="42" height="42" rx="4"/><rect x="1298" y="462" width="42" height="42" rx="4"/><rect x="1352" y="462" width="42" height="42" rx="4"/><rect x="1406" y="462" width="42" height="42" rx="4"/><rect x="1460" y="462" width="42" height="42" rx="4"/><rect x="1514" y="462" width="42" height="42" rx="4"/>
+<rect x="1190" y="516" width="42" height="42" rx="4"/><rect x="1244" y="516" width="42" height="42" rx="4"/><rect x="1298" y="516" width="42" height="42" rx="4"/><rect x="1352" y="516" width="42" height="42" rx="4"/><rect x="1406" y="516" width="42" height="42" rx="4"/><rect x="1460" y="516" width="42" height="42" rx="4"/><rect x="1514" y="516" width="42" height="42" rx="4"/>
+</g>
+<g fill="#ff6a5e"><animate attributeName="opacity" values="1;0.4;1" dur="0.7s" repeatCount="indefinite"/>
+<rect x="1190" y="570" width="42" height="42" rx="4"/><rect x="1244" y="570" width="42" height="42" rx="4"/><rect x="1298" y="570" width="42" height="42" rx="4"/><rect x="1352" y="570" width="42" height="42" rx="4"/><rect x="1406" y="570" width="42" height="42" rx="4"/><rect x="1460" y="570" width="42" height="42" rx="4"/><rect x="1514" y="570" width="42" height="42" rx="4"/>
+<rect x="1190" y="624" width="42" height="42" rx="4"/><rect x="1244" y="624" width="42" height="42" rx="4"/><rect x="1298" y="624" width="42" height="42" rx="4"/><rect x="1352" y="624" width="42" height="42" rx="4"/><rect x="1406" y="624" width="42" height="42" rx="4"/><rect x="1460" y="624" width="42" height="42" rx="4"/><rect x="1514" y="624" width="42" height="42" rx="4"/>
+</g></g>
+<g stroke="#2a2622" stroke-width="4" fill="#2b2e35"><rect x="1170" y="740" width="440" height="26" rx="6"/><rect x="1170" y="790" width="440" height="26" rx="6"/></g>
+<circle cx="1570" cy="845" r="14" fill="#ff5a4e" stroke="#2a2622" stroke-width="4"><animate attributeName="opacity" values="1;0.2;1" dur="0.4s" repeatCount="indefinite"/></circle>
+<!-- smoke -->
+<g fill="#c9cdd2" opacity="0.55">
+<circle cx="1390" cy="200" r="30"><animate attributeName="cy" values="210;110" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="1460" cy="190" r="24"><animate attributeName="cy" values="210;120" dur="2s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0" dur="2s" begin="0.8s" repeatCount="indefinite"/></circle>
+</g>
+<text x="1390" y="200" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="48" fill="#f4f1ea">NEWER SERVER</text>
+<rect x="1190" y="920" width="400" height="90" rx="16" fill="#c8372d" stroke="#2a2622" stroke-width="6"/>
+<text x="1390" y="982" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="50" fill="#fff">NOT RESPONDING</text>
+<text x="960" y="560" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="110" fill="#f2c230">VS</text>

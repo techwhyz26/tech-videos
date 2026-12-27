@@ -1,0 +1,26 @@
+<defs>
+<g id="loW"><circle r="46" fill="#e0b48c" stroke="#2a2622" stroke-width="6"/><circle cx="-14" cy="-6" r="6" fill="#2a2622"/><circle cx="14" cy="-6" r="6" fill="#2a2622"/><path d="M-12 16 q12 10 24 0" fill="none" stroke="#2a2622" stroke-width="5" stroke-linecap="round"/></g>
+<g id="loEnv"><rect x="-30" y="-20" width="60" height="40" rx="4" fill="#fbfaf2" stroke="#2a2622" stroke-width="4"/><path d="M-30 -20 L0 4 L30 -20" fill="none" stroke="#2a2622" stroke-width="4"/></g>
+</defs>
+<rect width="1920" height="1080" fill="#dfe3e1"/>
+<text x="960" y="100" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="64" fill="#2a2622">INSIDE AN OLDER SERVER</text>
+<text x="960" y="160" text-anchor="middle" font-family="Kalam, cursive" font-size="42" fill="#55606e">4 workers (cores)  -  1 stamp (the lock)</text>
+<!-- table -->
+<ellipse cx="960" cy="560" rx="420" ry="250" fill="#a57a52" stroke="#2a2622" stroke-width="8"/>
+<ellipse cx="960" cy="545" rx="420" ry="250" fill="#b98c62" stroke="#2a2622" stroke-width="8"/>
+<!-- the stamp travels to each worker in turn -->
+<g>
+<animateTransform attributeName="transform" type="translate" values="-180 -60;-180 -60;180 -60;180 -60;180 120;180 120;-180 120;-180 120;-180 -60" keyTimes="0;0.2;0.25;0.45;0.5;0.7;0.75;0.95;1" dur="4s" repeatCount="indefinite"/>
+<g transform="translate(960 560)" stroke="#2a2622" stroke-width="6"><rect x="-50" y="10" width="100" height="40" rx="6" fill="#c8372d"/><rect x="-18" y="-50" width="36" height="60" fill="#6b4a33"/><circle cx="0" cy="-60" r="26" fill="#6b4a33"/></g>
+</g>
+<text x="960" y="560" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="34" fill="#5d3a22">THE LOCK</text>
+<!-- four workers -->
+<use href="#loW" x="640" y="400"/><use href="#loW" x="1280" y="400"/><use href="#loW" x="1280" y="760"/><use href="#loW" x="640" y="760"/>
+<g font-family="Kalam, cursive" font-weight="700" font-size="34" fill="#2a2622" text-anchor="middle"><text x="640" y="330">core 1</text><text x="1280" y="330">core 2</text><text x="1280" y="850">core 3</text><text x="640" y="850">core 4</text></g>
+<!-- finished connections leave smoothly -->
+<use href="#loEnv"><animateMotion path="M1420 560 L1820 560" dur="1s" repeatCount="indefinite"/></use>
+<use href="#loEnv"><animateMotion path="M100 560 L500 560" dur="1s" begin="0.5s" repeatCount="indefinite"/></use>
+<!-- processor meter -->
+<g transform="translate(560 940)"><rect width="800" height="60" rx="30" fill="#f4f1ea" stroke="#2a2622" stroke-width="6"/>
+<rect x="6" y="6" width="230" height="48" rx="24" fill="#3c8a52"><animate attributeName="width" values="200;260;200" dur="2s" repeatCount="indefinite"/></rect>
+<text x="400" y="45" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="38" fill="#2a2622">processor: calm</text></g>

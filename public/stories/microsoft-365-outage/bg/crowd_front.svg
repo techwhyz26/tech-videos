@@ -1,0 +1,5 @@
+<g stroke="#2a2622" stroke-width="6">
+<g fill="#1f2230"><circle cx="80" cy="1040" r="70"/><circle cx="260" cy="1060" r="76"/><circle cx="430" cy="1030" r="66"/><circle cx="1490" cy="1035" r="68"/><circle cx="1660" cy="1060" r="76"/><circle cx="1840" cy="1040" r="70"/></g>
+<g fill="#2a2e3e"><rect x="10" y="1080" width="1900" height="10"/></g>
+</g>
+<g fill="#f4f1ea" opacity="0.8"><rect x="300" y="960" width="26" height="40" rx="5"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="1.5s" repeatCount="indefinite"/></rect><rect x="1620" y="965" width="26" height="40" rx="5"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="1.8s" repeatCount="indefinite"/></rect></g>

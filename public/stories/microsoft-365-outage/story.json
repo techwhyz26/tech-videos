@@ -1,0 +1,2534 @@
+{
+  "title": "The Microsoft 365 Outage Explained: Why the Newest Servers Broke First",
+  "narrator": "en-US-BrianMultilingualNeural|-25Hz",
+  "cast": {
+    "jess": {
+      "name": "Jess",
+      "voice": "en-US-JennyNeural|-3Hz",
+      "look": {
+        "hair": "long",
+        "hairColor": "#3a2c22",
+        "outfit": "shirt",
+        "color": "#b86d5c",
+        "skin": "#d9a57c"
+      }
+    },
+    "frank": {
+      "name": "Frank",
+      "voice": "en-US-GuyNeural|-10Hz",
+      "look": {
+        "hair": "bald",
+        "beard": "moustache",
+        "beardColor": "#6b6b6b",
+        "outfit": "suit",
+        "tie": "#c8372d",
+        "skin": "#efcfa6",
+        "width": 1.15
+      }
+    },
+    "gate": {
+      "name": "Gate (a gateway server)",
+      "voice": "en-US-RogerNeural|-10Hz",
+      "look": {
+        "hair": "buzz",
+        "hairColor": "#2b2420",
+        "hat": "cap",
+        "hatColor": "#2c4c70",
+        "outfit": "shirt",
+        "color": "#2c4c70",
+        "skin": "#e0b48c",
+        "width": 1.2
+      }
+    },
+    "gus": {
+      "name": "Gus (an older server)",
+      "voice": "en-GB-OliverNeural|-14Hz",
+      "look": {
+        "hair": "short",
+        "hairColor": "#d2cfc9",
+        "glasses": true,
+        "beard": "moustache",
+        "beardColor": "#d2cfc9",
+        "outfit": "shirt",
+        "color": "#b9b19f",
+        "skin": "#efcfa6",
+        "width": 1.1
+      }
+    },
+    "tim": {
+      "name": "Tim (Teams traffic)",
+      "voice": "en-US-ChristopherNeural|-6Hz",
+      "look": {
+        "hair": "swoop",
+        "hairColor": "#6b4a33",
+        "outfit": "hoodie",
+        "color": "#6d6488",
+        "skin": "#efcfa6"
+      }
+    },
+    "raj": {
+      "name": "Raj (Microsoft engineer)",
+      "voice": "en-US-AndrewNeural|-10Hz",
+      "look": {
+        "hair": "curly",
+        "hairColor": "#2b2420",
+        "glasses": true,
+        "outfit": "hoodie",
+        "color": "#3a4150",
+        "skin": "#b88a64"
+      }
+    },
+    "mei": {
+      "name": "Mei (Microsoft engineer)",
+      "voice": "en-US-AriaNeural|-4Hz",
+      "look": {
+        "hair": "bun",
+        "hairColor": "#1f1a17",
+        "outfit": "shirt",
+        "color": "#5f7d6e",
+        "skin": "#e8c39e"
+      }
+    },
+    "nurse": {
+      "name": "Bea (NHS nurse)",
+      "voice": "en-GB-SoniaNeural",
+      "look": {
+        "hair": "bun",
+        "hairColor": "#6b4a33",
+        "outfit": "shirt",
+        "color": "#5b8fb9",
+        "skin": "#f0d2b4"
+      }
+    },
+    "kenji": {
+      "name": "Kenji (trader)",
+      "voice": "en-US-EricNeural|-10Hz",
+      "look": {
+        "hair": "side",
+        "hairColor": "#1f1a17",
+        "outfit": "suit",
+        "tie": "#2c4c70",
+        "skin": "#e8c39e"
+      }
+    },
+    "haru": {
+      "name": "Haru (trader)",
+      "voice": "en-CA-LiamNeural|-8Hz",
+      "look": {
+        "hair": "spiky",
+        "hairColor": "#1f1a17",
+        "outfit": "suit",
+        "tie": "#c9a640",
+        "skin": "#e8c39e"
+      }
+    },
+    "satya": {
+      "name": "Satya Nadella",
+      "voice": "en-US-SteffanNeural|-8Hz",
+      "look": {
+        "hair": "short",
+        "hairColor": "#4a4440",
+        "glasses": true,
+        "beard": "stubble",
+        "beardColor": "#6b6b6b",
+        "outfit": "shirt",
+        "color": "#2f3440",
+        "skin": "#a8754f"
+      }
+    }
+  },
+  "shots": [
+    {
+      "kind": "card",
+      "text": "Thursday, November 12, 2026",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Eleven twenty in the morning, New York. An office worker named Jess is about to send the most important email of her week."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "jess_office",
+      "overlay": "jess_desk",
+      "chars": [
+        {
+          "id": "jess",
+          "x": 680,
+          "y": 960,
+          "action": "type",
+          "face": "neutral"
+        },
+        {
+          "id": "frank",
+          "x": 1480,
+          "y": 960,
+          "flip": true,
+          "face": "neutral",
+          "pose": "cross"
+        }
+      ],
+      "lines": [
+        {
+          "who": "frank",
+          "text": "Jess. Did the client get the contract yet?",
+          "set": {
+            "frank": {
+              "pose": "point"
+            }
+          }
+        },
+        {
+          "who": "jess",
+          "text": "Sending it right now. Aaand... send.",
+          "set": {
+            "jess": {
+              "action": "none",
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "jess",
+          "text": "It says trying to connect.",
+          "set": {
+            "jess": {
+              "pose": "think",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "frank",
+          "text": "Well, tell it to try harder.",
+          "set": {
+            "frank": {
+              "pose": "hips",
+              "face": "smug"
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "typing",
+          "line": 0,
+          "volume": 0.22
+        },
+        {
+          "name": "pop",
+          "line": 1,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "inbox_screen",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.15,
+          1100,
+          640
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Her laptop was fine. Her Wi-Fi was fine. All over the world, Microsoft's email had simply stopped answering."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "glitch",
+          "line": 0,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "odometer",
+      "color": "red",
+      "value": 3950000,
+      "label": "DOWNDETECTOR REPORTS IN ONE DAY",
+      "prefix": "",
+      "suffix": "",
+      "sub": "on the worst day (Ookla)",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "On the worst day, people filed three point nine five million outage reports."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "line": 0,
+          "volume": 0.28
+        }
+      ]
+    },
+    {
+      "kind": "logos",
+      "logos": [
+        "microsoft",
+        "outlook",
+        "teams",
+        "copilot",
+        "exchange"
+      ],
+      "text": "Down in more than 70 countries",
+      "sub": "for almost a whole day",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Microsoft's Outlook. Teams. Copilot. Exchange. In more than seventy countries, for almost a whole day."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "line": 0,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "old_vs_new",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.05,
+          960,
+          540
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "And here's the strange part. The servers that broke weren't the old ones. They were the newest, most powerful machines."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "old_vs_new",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.6,
+          1390,
+          560
+        ],
+        "to": [
+          1.7,
+          1390,
+          540
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Same code. Same day. The old servers coped. The new ones choked."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "gauge",
+      "color": "coral",
+      "value": 80,
+      "max": 100,
+      "label": "FRONT-DOOR SERVERS NOT RESPONDING",
+      "prefix": "more than ",
+      "suffix": "%",
+      "sub": "at the lowest point (Microsoft's report)",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "At the lowest point, more than eighty percent of the servers at Microsoft's front door had stopped responding. Not because of hackers. Because of a waiting line."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "riser",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Why would a better computer break first?",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "So why would a better computer break first? To find out, we need to meet the guy at the front door. And stay for chapter four, because that day one alarm was trying to warn a hotel about its swimming pool. By email."
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter One of Six",
+      "sub": "The Front Door",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "gateway_diagram",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.06,
+          800,
+          540
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "When you open Outlook, your laptop doesn't walk straight into your mailbox. First it knocks on a front door: a gateway server."
+        }
+      ],
+      "logos": [
+        {
+          "name": "outlook",
+          "x": 250,
+          "y": 232,
+          "w": 150
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "gateway_diagram",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.15,
+          1200,
+          540
+        ],
+        "to": [
+          1.2,
+          1400,
+          540
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The gateway checks who you are and sets up a secure, scrambled connection. Then it passes you through to Exchange Online, the giant building where Microsoft keeps the mail."
+        }
+      ],
+      "logos": [
+        {
+          "name": "exchange",
+          "x": 1640,
+          "y": 790,
+          "w": 200
+        }
+      ],
+      "sfx": [
+        {
+          "name": "swish1",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "gate_booth",
+      "overlay": "gate_desk",
+      "chars": [
+        {
+          "id": "jess",
+          "x": 640,
+          "y": 960,
+          "face": "neutral"
+        },
+        {
+          "id": "gate",
+          "x": 1280,
+          "y": 960,
+          "flip": true,
+          "face": "happy",
+          "action": "count"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Picture each gateway as a very busy doorman. Let's call him Gate."
+        },
+        {
+          "who": "gate",
+          "text": "Next! Name? Password? Lovely. Here's your secure line. Next!",
+          "set": {
+            "gate": {
+              "action": "none",
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "jess",
+          "text": "Do you ever take a break?",
+          "set": {
+            "jess": {
+              "pose": "think"
+            }
+          }
+        },
+        {
+          "who": "gate",
+          "text": "Breaks are for servers with problems.",
+          "set": {
+            "gate": {
+              "pose": "cross",
+              "face": "smug"
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "paper",
+          "line": 1,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "july_calendar",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.08,
+          960,
+          520
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "In July twenty twenty six, Microsoft started rolling out an update to its gateway servers, with a small fix inside. Over several weeks, it reached the whole world."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "paper",
+          "line": 0,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "war_room",
+      "overlay": "war_desk_green",
+      "chars": [
+        {
+          "id": "raj",
+          "x": 760,
+          "y": 960,
+          "action": "type",
+          "face": "happy"
+        },
+        {
+          "id": "mei",
+          "x": 1520,
+          "y": 960,
+          "flip": true,
+          "face": "neutral",
+          "action": "drink",
+          "prop": "mug"
+        }
+      ],
+      "lines": [
+        {
+          "who": "raj",
+          "text": "Gateway fix is out. Lab tests passed. All green.",
+          "set": {
+            "raj": {
+              "action": "none",
+              "pose": "present"
+            }
+          }
+        },
+        {
+          "who": "mei",
+          "text": "Anything exciting in it?",
+          "set": {
+            "mei": {
+              "action": "none",
+              "prop": "none",
+              "pose": "think"
+            }
+          }
+        },
+        {
+          "who": "raj",
+          "text": "Honestly? The most boring update of my career.",
+          "set": {
+            "raj": {
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "typing",
+          "line": 0,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "clock",
+      "color": "teal",
+      "value": 3,
+      "max": 12,
+      "label": "MONTHS IT RAN WITHOUT A PROBLEM",
+      "prefix": "",
+      "suffix": "+ months",
+      "sub": "July to November 2026",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "And it was boring. For more than three months, it ran worldwide without a single problem. But inside it, a bug was waiting for the right day."
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Two of Six",
+      "sub": "One Stamp, Too Many Hands",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "lock_old",
+      "chars": [],
+      "min": 6,
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.05,
+          960,
+          560
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Explained like you're five. Inside every server, several workers handle connections at the same time. Those workers are the processor's cores."
+        },
+        {
+          "who": "narrator",
+          "text": "But some jobs use one shared rubber stamp, and only one worker may hold it at a time. That stamp is called a lock. Everyone else waits their turn."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "line": 1,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "stamp_room",
+      "overlay": "stamp_table",
+      "chars": [
+        {
+          "id": "gus",
+          "x": 740,
+          "y": 960,
+          "face": "happy",
+          "pose": "hold",
+          "prop": "paper"
+        },
+        {
+          "id": "gate",
+          "x": 1200,
+          "y": 960,
+          "flip": true,
+          "face": "smug",
+          "pose": "cross"
+        }
+      ],
+      "lines": [
+        {
+          "who": "gus",
+          "text": "Four of us. One stamp. We take turns. Works lovely.",
+          "set": {
+            "gus": {
+              "pose": "present",
+              "prop": "none"
+            }
+          }
+        },
+        {
+          "who": "gate",
+          "text": "I've got way more workers than you, grandpa.",
+          "set": {
+            "gate": {
+              "pose": "point",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "gus",
+          "text": "Then you've got way more people waiting.",
+          "set": {
+            "gus": {
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "lock_new",
+      "chars": [],
+      "min": 6,
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.08,
+          960,
+          560
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Microsoft says the July fix had a defect. Under certain load, workers piled up fighting over one lock inside an internal Windows process. Engineers call that lock contention."
+        },
+        {
+          "who": "narrator",
+          "text": "All that waiting ate the processor and the memory, until the server stopped answering anyone. And the more cores a machine had, the worse the pile-up got."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "glitch",
+          "line": 1,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "stamp_room",
+      "overlay": "stamp_table",
+      "chars": [
+        {
+          "id": "gus",
+          "x": 740,
+          "y": 960,
+          "face": "neutral",
+          "pose": "cross"
+        },
+        {
+          "id": "gate",
+          "x": 1200,
+          "y": 960,
+          "flip": true,
+          "face": "shock",
+          "pose": "up",
+          "stress": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "gate",
+          "text": "Who has the stamp? Who has the stamp?!",
+          "set": {
+            "gate": {
+              "pose": "up",
+              "face": "shock",
+              "stress": true
+            }
+          }
+        },
+        {
+          "who": "gus",
+          "text": "Told you. More hands, more shoving.",
+          "set": {
+            "gus": {
+              "pose": "cross",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "gate",
+          "text": "I'm the most powerful server in the building!",
+          "set": {
+            "gate": {
+              "pose": "point",
+              "face": "angry"
+            }
+          }
+        },
+        {
+          "who": "gus",
+          "text": "And the most powerful queue.",
+          "set": {
+            "gus": {
+              "pose": "shrug"
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "clang",
+          "line": 0,
+          "volume": 0.18
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "test_lab",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.08,
+          1100,
+          560
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "So why didn't testing catch it? Microsoft's report says its load tests focused on weaker hardware with fewer cores. The kind of machine that handles a crowd by taking turns."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "war_room",
+      "overlay": "war_desk_green",
+      "chars": [
+        {
+          "id": "raj",
+          "x": 760,
+          "y": 960,
+          "face": "worried",
+          "pose": "think"
+        },
+        {
+          "id": "mei",
+          "x": 1520,
+          "y": 960,
+          "flip": true,
+          "face": "neutral",
+          "pose": "cross"
+        }
+      ],
+      "lines": [
+        {
+          "who": "mei",
+          "text": "So the lab tested the bug...",
+          "set": {
+            "mei": {
+              "pose": "think"
+            }
+          }
+        },
+        {
+          "who": "raj",
+          "text": "...on the computers that don't get the bug.",
+          "set": {
+            "raj": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        },
+        {
+          "who": "mei",
+          "text": "We aced the exam. On the wrong computer.",
+          "set": {
+            "mei": {
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Three of Six",
+      "sub": "The Perfect Storm",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "gateway_row",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.04,
+          960,
+          540
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "A bug like this needs a crowd. On November twelfth, three things handed it one."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "teams_move",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.06,
+          1100,
+          560
+        ]
+      },
+      "logos": [
+        {
+          "name": "teams",
+          "x": 450,
+          "y": 362,
+          "w": 150
+        },
+        {
+          "name": "exchange",
+          "x": 1490,
+          "y": 352,
+          "w": 150
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "One. At seven minutes past one in the morning, UTC, a routing problem hit the Teams gateway in the US East region. Teams traffic automatically moved onto the gateway that also serves Exchange Online."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "gate_booth",
+      "overlay": "gate_desk",
+      "chars": [
+        {
+          "id": "tim",
+          "x": 640,
+          "y": 960,
+          "face": "happy",
+          "pose": "wave"
+        },
+        {
+          "id": "gate",
+          "x": 1280,
+          "y": 960,
+          "flip": true,
+          "face": "neutral",
+          "pose": "idle"
+        }
+      ],
+      "lines": [
+        {
+          "who": "tim",
+          "text": "Hi! Our door's broken. Mind if we all come in through yours?",
+          "set": {
+            "tim": {
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "gate",
+          "text": "How many is all?",
+          "set": {
+            "gate": {
+              "pose": "think",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "tim",
+          "text": "...All.",
+          "set": {
+            "tim": {
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "dots",
+      "color": "amber",
+      "value": 14,
+      "of": 100,
+      "label": "GATEWAY CAPACITY OUT FOR MAINTENANCE",
+      "prefix": "",
+      "suffix": "%",
+      "sub": "nearly 14%, a routine deployment",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Two. Nearly fourteen percent of the gateway's server capacity was out of service for a routine deployment."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "jess_office",
+      "overlay": "jess_desk",
+      "chars": [
+        {
+          "id": "jess",
+          "x": 680,
+          "y": 960,
+          "action": "type",
+          "face": "neutral"
+        },
+        {
+          "id": "frank",
+          "x": 1480,
+          "y": 960,
+          "flip": true,
+          "face": "happy",
+          "pose": "present"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Three. North America was heading into its busiest hours, and everyone was opening their email at once."
+        },
+        {
+          "who": "frank",
+          "text": "Jess, reply all to the whole company, please.",
+          "set": {
+            "frank": {
+              "pose": "point"
+            }
+          }
+        },
+        {
+          "who": "jess",
+          "text": "All eight hundred people?",
+          "set": {
+            "jess": {
+              "action": "none",
+              "pose": "shrug",
+              "face": "shock"
+            }
+          }
+        },
+        {
+          "who": "frank",
+          "text": "They love an update.",
+          "set": {
+            "frank": {
+              "pose": "hips",
+              "face": "smug"
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "typing",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "gateway_cascade",
+      "chars": [],
+      "min": 6.5,
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.04,
+          960,
+          540
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "When one server stopped answering, the system did exactly what it was built to do. It sent that traffic to the healthy servers. And the extra load tripped the same bug in them."
+        },
+        {
+          "who": "narrator",
+          "text": "Like dominoes. The safety net was spreading the fire."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "line": 0,
+          "volume": 0.18
+        },
+        {
+          "name": "impact",
+          "line": 1,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "world_map",
+      "chars": [],
+      "min": 5,
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.05,
+          960,
+          520
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Traffic was pushed to other regions too. Within about two hours of the North American failures, servers in every region were hit."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "sub",
+          "line": 0,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "gate_booth",
+      "overlay": "gate_desk",
+      "chars": [
+        {
+          "id": "tim",
+          "x": 640,
+          "y": 960,
+          "face": "neutral",
+          "pose": "cross"
+        },
+        {
+          "id": "gate",
+          "x": 1280,
+          "y": 960,
+          "flip": true,
+          "face": "shock",
+          "pose": "up",
+          "stress": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "gate",
+          "text": "The more I fall over, the more people they send me!",
+          "set": {
+            "gate": {
+              "pose": "up",
+              "face": "shock",
+              "stress": true
+            }
+          }
+        },
+        {
+          "who": "tim",
+          "text": "Sounds like a you problem.",
+          "set": {
+            "tim": {
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "gate",
+          "text": "You are the problem!",
+          "set": {
+            "gate": {
+              "pose": "point",
+              "face": "angry"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "logos",
+      "logos": [
+        "teams",
+        "onedrive",
+        "sharepoint"
+      ],
+      "join": "+",
+      "text": "Could escape through a backup route",
+      "sub": "Exchange Online could not",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Teams, OneDrive and SharePoint could slip out through a backup route. Exchange Online, because of its sheer size, couldn't. The world's mail was stuck at the front door."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "swish1",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "jess_office",
+      "overlay": "jess_desk",
+      "chars": [
+        {
+          "id": "jess",
+          "x": 680,
+          "y": 960,
+          "action": "type",
+          "face": "angry"
+        },
+        {
+          "id": "frank",
+          "x": 1480,
+          "y": 960,
+          "flip": true,
+          "face": "neutral",
+          "pose": "cross"
+        }
+      ],
+      "lines": [
+        {
+          "who": "jess",
+          "text": "Send. Send. Send. Is there one button in this building that works?",
+          "set": {
+            "jess": {
+              "action": "none",
+              "pose": "up",
+              "face": "angry",
+              "stress": true
+            }
+          }
+        },
+        {
+          "who": "frank",
+          "text": "The subscribe button. Under this video. Works every time.",
+          "set": {
+            "frank": {
+              "pose": "point",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "jess",
+          "text": "Frank, who are you talking to?",
+          "set": {
+            "jess": {
+              "pose": "hips",
+              "face": "worried",
+              "stress": false
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "typing",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Four of Six",
+      "sub": "A World Without Email",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "nhs_ward",
+      "overlay": "nurse_counter",
+      "logos": [
+        {
+          "name": "nhs",
+          "x": 1650,
+          "y": 205,
+          "w": 300
+        }
+      ],
+      "chars": [
+        {
+          "id": "nurse",
+          "x": 1170,
+          "y": 960,
+          "action": "write",
+          "prop": "pen",
+          "face": "determined"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "In Britain, hundreds of NHS hospitals, GP practices and community services were disrupted. Some operations were cancelled. Some staff went back to paper patient records."
+        },
+        {
+          "who": "nurse",
+          "text": "Paper. No password. No updates. No waiting line.",
+          "set": {
+            "nurse": {
+              "action": "none",
+              "prop": "paper",
+              "pose": "hold",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "nurse",
+          "text": "Only crashes if you spill tea on it.",
+          "set": {
+            "nurse": {
+              "pose": "shrug",
+              "face": "happy"
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "paper",
+          "line": 1,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "trading_floor",
+      "overlay": "trade_desk",
+      "logos": [
+        {
+          "name": "bloomberg",
+          "x": 1700,
+          "y": 470,
+          "w": 260
+        }
+      ],
+      "chars": [
+        {
+          "id": "kenji",
+          "x": 820,
+          "y": 960,
+          "face": "determined",
+          "pose": "hold",
+          "prop": "paper"
+        },
+        {
+          "id": "haru",
+          "x": 1740,
+          "y": 960,
+          "flip": true,
+          "face": "worried",
+          "pose": "think"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Bloomberg reported traders going back to phone calls and even fax machines. In Japan, some confirmed their trades by fax."
+        },
+        {
+          "who": "kenji",
+          "text": "Today, this fax machine is the fastest computer in the building.",
+          "set": {
+            "kenji": {
+              "pose": "present",
+              "prop": "none",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "haru",
+          "text": "How do I add an attachment?",
+          "set": {
+            "haru": {
+              "pose": "shrug"
+            }
+          }
+        },
+        {
+          "who": "kenji",
+          "text": "You... put the paper in the machine.",
+          "set": {
+            "kenji": {
+              "pose": "facepalm",
+              "face": "neutral"
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "paper",
+          "line": 1,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "courtroom",
+      "chars": [],
+      "logos": [
+        {
+          "name": "stf",
+          "x": 960,
+          "y": 250,
+          "w": 300
+        }
+      ],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.08,
+          960,
+          560
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "In Brazil, the president of the Supreme Federal Court suspended legal deadlines for both days."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "clang",
+          "line": 0,
+          "volume": 0.18
+        }
+      ]
+    },
+    {
+      "kind": "headline",
+      "paper": "The Register",
+      "date": "November 16, 2026",
+      "text": "Microsoft Outlook outage blamed after 15 injured in hotel pool chlorine incident",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "And then, the hotel. At a theme park hotel in Brühl, Germany, a faulty dosing system pumped far too much chlorine into the swimming pool."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "paper",
+          "line": 0,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "hotel_pool",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.12,
+          1150,
+          420
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The hotel's monitoring system spotted it, and sent a warning to staff. By email. The warning never arrived."
+        },
+        {
+          "who": "narrator",
+          "text": "Paramedics checked fifteen people, and five were taken to hospital."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "riser",
+          "line": 0,
+          "volume": 0.18
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "The alarm worked. The email didn't.",
+      "lines": []
+    },
+    {
+      "kind": "logos",
+      "logos": [
+        "ookla",
+        "downdetector"
+      ],
+      "join": "+",
+      "text": "The outage ranking of 2026",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Ookla, the company behind Downdetector, ranked it the biggest outage of twenty twenty six."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "logos",
+      "logos": [
+        "microsoft",
+        "youtube",
+        "meta"
+      ],
+      "join": "vs",
+      "text": "Biggest outages of 2026",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Bigger than YouTube going down in February. Bigger than Meta in June."
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "compare",
+      "color": "blue",
+      "value": 3950000,
+      "label": "PEAK-DAY REPORTS, 2026",
+      "min": 4.5,
+      "compare": [
+        {
+          "label": "Microsoft",
+          "value": 3950000
+        },
+        {
+          "label": "YouTube",
+          "value": 2770000
+        },
+        {
+          "label": "Meta",
+          "value": 1560000
+        }
+      ],
+      "sub": "Downdetector data, Ookla",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Not even close."
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "coins",
+      "color": "amber",
+      "value": 7000000000,
+      "label": "LOST WORK, ONE ESTIMATE",
+      "prefix": "$",
+      "suffix": "",
+      "sub": "an economics firm's estimate",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "One economics firm estimated the lost work at about seven billion dollars."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "clink",
+          "line": 0,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "jess_office",
+      "overlay": "jess_desk",
+      "chars": [
+        {
+          "id": "jess",
+          "x": 680,
+          "y": 960,
+          "face": "determined",
+          "pose": "hold",
+          "prop": "paper"
+        },
+        {
+          "id": "frank",
+          "x": 1480,
+          "y": 960,
+          "flip": true,
+          "face": "worried",
+          "pose": "think"
+        }
+      ],
+      "lines": [
+        {
+          "who": "jess",
+          "text": "I printed the contract. Should I drive it over?",
+          "set": {
+            "jess": {
+              "pose": "present"
+            }
+          }
+        },
+        {
+          "who": "frank",
+          "text": "Can't we fax it?",
+          "set": {
+            "frank": {
+              "pose": "shrug"
+            }
+          }
+        },
+        {
+          "who": "jess",
+          "text": "You threw the fax machine out in twenty nineteen. You called it a dinosaur.",
+          "set": {
+            "jess": {
+              "prop": "none",
+              "pose": "point",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "frank",
+          "text": "Today, the dinosaur would be our best employee.",
+          "set": {
+            "frank": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Five of Six",
+      "sub": "Off and On Again Doesn't Work",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "war_room",
+      "overlay": "war_desk",
+      "chars": [
+        {
+          "id": "raj",
+          "x": 760,
+          "y": 960,
+          "action": "type",
+          "face": "worried"
+        },
+        {
+          "id": "mei",
+          "x": 1520,
+          "y": 960,
+          "flip": true,
+          "face": "worried",
+          "pose": "cross"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Inside Microsoft, engineers paused every deployment, and started restarting servers."
+        },
+        {
+          "who": "raj",
+          "text": "Restart done. Server's healthy!",
+          "set": {
+            "raj": {
+              "action": "none",
+              "pose": "present",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "mei",
+          "text": "And now?",
+          "set": {
+            "mei": {
+              "pose": "think"
+            }
+          }
+        },
+        {
+          "who": "raj",
+          "text": "...And now it's gone again.",
+          "set": {
+            "raj": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "typing",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "stampede",
+      "chars": [],
+      "min": 5,
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.05,
+          1100,
+          540
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Every server that came back was instantly flattened by the crowd of connections waiting outside. Microsoft called them stampeding requests."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "line": 0,
+          "volume": 0.22
+        },
+        {
+          "name": "impact",
+          "at": 2.6,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "gate_booth",
+      "overlay": "gate_desk",
+      "chars": [
+        {
+          "id": "gate",
+          "x": 1280,
+          "y": 960,
+          "flip": true,
+          "face": "happy",
+          "action": "drink",
+          "prop": "mug"
+        }
+      ],
+      "lines": [
+        {
+          "who": "gate",
+          "text": "I'm back! I'm refreshed! I'm ready for anything!",
+          "set": {
+            "gate": {
+              "action": "none",
+              "prop": "none",
+              "pose": "up",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "gate",
+          "text": "...Nope. Not anything. Not that.",
+          "set": {
+            "gate": {
+              "pose": "facepalm",
+              "face": "shock",
+              "stress": true
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "line": 1,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "july_calendar",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.3,
+          960,
+          500
+        ],
+        "to": [
+          1.4,
+          1000,
+          480
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Normally, you'd just undo the last change. But the guilty change was from July. Microsoft's automatic rollback couldn't reach back that far."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "paper",
+          "line": 0,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "war_room",
+      "overlay": "war_desk",
+      "chars": [
+        {
+          "id": "raj",
+          "x": 760,
+          "y": 960,
+          "face": "worried",
+          "pose": "think"
+        },
+        {
+          "id": "mei",
+          "x": 1520,
+          "y": 960,
+          "flip": true,
+          "face": "neutral",
+          "pose": "cross"
+        }
+      ],
+      "lines": [
+        {
+          "who": "raj",
+          "text": "The undo button only goes back a little way.",
+          "set": {
+            "raj": {
+              "pose": "shrug"
+            }
+          }
+        },
+        {
+          "who": "mei",
+          "text": "And this bug has been living here since summer.",
+          "set": {
+            "mei": {
+              "pose": "point"
+            }
+          }
+        },
+        {
+          "who": "raj",
+          "text": "It's practically paying rent.",
+          "set": {
+            "raj": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "war_room",
+      "overlay": "war_desk",
+      "chars": [
+        {
+          "id": "raj",
+          "x": 760,
+          "y": 960,
+          "action": "type",
+          "face": "determined"
+        },
+        {
+          "id": "mei",
+          "x": 1520,
+          "y": 960,
+          "flip": true,
+          "face": "determined",
+          "action": "count"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "So they built an update that put that code back the way it was before. Then they took groups of servers out, patched them, restarted them, and let them back in."
+        },
+        {
+          "who": "mei",
+          "text": "Out. Patch. Restart. Back in. Next group.",
+          "set": {
+            "mei": {
+              "action": "none",
+              "pose": "present"
+            }
+          }
+        },
+        {
+          "who": "raj",
+          "text": "And we switched off some of the automatic traffic shuffling. It was helping. Way too much.",
+          "set": {
+            "raj": {
+              "action": "none",
+              "pose": "shrug",
+              "face": "smug"
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "typing",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "bars",
+      "color": "green",
+      "value": 23,
+      "label": "HOURS OF IMPACT",
+      "prefix": "",
+      "suffix": " h 50 min",
+      "sub": "11:20 a.m. Thursday to 11:10 a.m. Friday, New York time",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The fix reached the first servers early on Friday. By ten past eleven that morning, New York time, Microsoft said customers were no longer affected. Twenty three hours and fifty minutes. Ending on Friday the thirteenth."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "line": 0,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "inbox_flood",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.1,
+          1100,
+          560
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Microsoft had stretched its email retry window from twenty four to forty eight hours, so waiting mail wasn't bounced back. It says the queued messages were delivered."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "jess_home",
+      "overlay": "home_table",
+      "chars": [
+        {
+          "id": "jess",
+          "x": 960,
+          "y": 960,
+          "face": "sad",
+          "action": "drink",
+          "prop": "mug"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "That evening, Jess's inbox came back to life."
+        },
+        {
+          "who": "jess",
+          "text": "Four hundred new emails.",
+          "set": {
+            "jess": {
+              "action": "none",
+              "prop": "none",
+              "pose": "think",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "jess",
+          "text": "And half of them just say: is email down?",
+          "set": {
+            "jess": {
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "clink",
+          "line": 0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Chapter Six of Six",
+      "sub": "Who Did It?",
+      "lines": []
+    },
+    {
+      "kind": "scene",
+      "bg": "suspects",
+      "min": 4,
+      "chars": [
+        {
+          "id": "raj",
+          "x": 180,
+          "y": 975,
+          "scale": 0.8,
+          "face": "determined",
+          "pose": "point"
+        }
+      ],
+      "camera": {
+        "from": [
+          1.0,
+          960,
+          540
+        ],
+        "to": [
+          1.03,
+          960,
+          540
+        ],
+        "fixed": true
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "So who did it? The internet had theories."
+        },
+        {
+          "who": "raj",
+          "text": "Suspect one: hackers.",
+          "set": {
+            "raj": {
+              "pose": "point"
+            }
+          }
+        },
+        {
+          "who": "narrator",
+          "text": "Microsoft found no sign of a cyberattack."
+        },
+        {
+          "who": "raj",
+          "text": "Suspect two: rogue AI.",
+          "set": {
+            "raj": {
+              "pose": "think"
+            }
+          }
+        },
+        {
+          "who": "narrator",
+          "text": "Microsoft said AI agents weren't the cause either."
+        },
+        {
+          "who": "raj",
+          "text": "Suspect three: a brand new update.",
+          "set": {
+            "raj": {
+              "pose": "point",
+              "face": "smug"
+            }
+          }
+        },
+        {
+          "who": "narrator",
+          "text": "Nope. It was four months old. The real culprit was a waiting line, plus a very busy Thursday."
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "line": 2,
+          "volume": 0.2
+        },
+        {
+          "name": "impact",
+          "line": 4,
+          "volume": 0.2
+        },
+        {
+          "name": "impact",
+          "line": 6,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "ignite_stage",
+      "overlay": "crowd_front",
+      "chars": [
+        {
+          "id": "satya",
+          "x": 960,
+          "y": 900,
+          "face": "sad",
+          "pose": "idle"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Days later, Microsoft's chief executive, Satya Nadella, opened the company's Ignite conference in San Francisco with an apology."
+        },
+        {
+          "who": "satya",
+          "text": "We know the trust you place in our services, and take that responsibility extremely seriously.",
+          "set": {
+            "satya": {
+              "pose": "present",
+              "face": "sad"
+            }
+          }
+        }
+      ],
+      "amb": "crowd"
+    },
+    {
+      "kind": "quote",
+      "logo": "microsoft",
+      "who": "Satya Nadella, Microsoft CEO",
+      "text": "I know we have work to do to provide that resilience that you can count on, the world can count on.",
+      "source": "Microsoft Ignite keynote, November 17, 2026 (reported by ITPro)",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "He told the audience: I know we have work to do, to provide that resilience that you can count on, the world can count on."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "war_room",
+      "overlay": "war_desk_green",
+      "chars": [
+        {
+          "id": "raj",
+          "x": 760,
+          "y": 960,
+          "face": "neutral",
+          "pose": "think"
+        },
+        {
+          "id": "mei",
+          "x": 1520,
+          "y": 960,
+          "flip": true,
+          "face": "happy",
+          "pose": "present"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Microsoft says it added capacity, new monitoring, and guardrails, so redirected traffic can't start a chain reaction again."
+        },
+        {
+          "who": "mei",
+          "text": "So next time one server falls over...",
+          "set": {
+            "mei": {
+              "pose": "think"
+            }
+          }
+        },
+        {
+          "who": "raj",
+          "text": "...it falls over alone. Quietly. Like a gentleman.",
+          "set": {
+            "raj": {
+              "pose": "present",
+              "face": "smug"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "old_vs_new",
+      "chars": [],
+      "camera": {
+        "from": [
+          1.05,
+          960,
+          540
+        ],
+        "to": [
+          1.0,
+          960,
+          540
+        ]
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "The lesson isn't really about one bug. A faster machine can fail faster. A safety net can spread a fire. And a huge share of the world's office work squeezes through the same front door."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "stamp_room",
+      "overlay": "stamp_table",
+      "chars": [
+        {
+          "id": "gus",
+          "x": 740,
+          "y": 960,
+          "face": "smug",
+          "pose": "cross"
+        },
+        {
+          "id": "gate",
+          "x": 1200,
+          "y": 960,
+          "flip": true,
+          "face": "sad",
+          "pose": "idle",
+          "action": "drink",
+          "prop": "mug"
+        }
+      ],
+      "lines": [
+        {
+          "who": "gus",
+          "text": "Still think more hands always wins?",
+          "set": {
+            "gus": {
+              "pose": "point"
+            }
+          }
+        },
+        {
+          "who": "gate",
+          "text": "Remember when I said breaks are for servers with problems?",
+          "set": {
+            "gate": {
+              "action": "none",
+              "prop": "none",
+              "pose": "think"
+            }
+          }
+        },
+        {
+          "who": "gus",
+          "text": "I do.",
+          "set": {
+            "gus": {
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "gate",
+          "text": "I'd like a break.",
+          "set": {
+            "gate": {
+              "pose": "shrug",
+              "face": "sad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "number",
+      "style": "stamp",
+      "color": "violet",
+      "value": 430000000,
+      "label": "PEOPLE WHO USE MICROSOFT 365",
+      "prefix": "about ",
+      "suffix": "",
+      "sub": "all through the same kind of front door",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Today, about four hundred and thirty million people use Microsoft 365. Every one of them knocks on that front door."
+        }
+      ]
+    },
+    {
+      "kind": "scene",
+      "bg": "jess_office",
+      "overlay": "jess_desk",
+      "chars": [
+        {
+          "id": "jess",
+          "x": 680,
+          "y": 960,
+          "action": "type",
+          "face": "worried"
+        },
+        {
+          "id": "frank",
+          "x": 1480,
+          "y": 960,
+          "flip": true,
+          "face": "neutral",
+          "pose": "cross"
+        }
+      ],
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "And Jess? A few weeks later, eleven twenty on a Thursday morning, she sends another contract."
+        },
+        {
+          "who": "jess",
+          "text": "Aaand... send.",
+          "set": {
+            "jess": {
+              "action": "none",
+              "pose": "present",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "who": "jess",
+          "text": "It sent! It actually sent!",
+          "set": {
+            "jess": {
+              "action": "cheer",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "who": "frank",
+          "text": "Great. I bought a fax machine anyway.",
+          "set": {
+            "frank": {
+              "pose": "present",
+              "face": "smug"
+            }
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "line": 2,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "One stamp. Too many hands.",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "One stamp. Too many hands. This isn't the end of the story."
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "Your turn",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "If your email vanished for a day, what would your fax machine be? Tell us in the comments: what's the most old school thing you did when Microsoft went down?"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "text": "TechWhyz",
+      "sub": "Subscribe for the next story",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Thanks for watching TechWhyz."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://office-watch.com/2026/microsoft-365-outage-explained/",
+    "https://blog.incidenthub.cloud/microsoft-365-outage-nov-12-2026",
+    "https://www.epifive.com/blog/microsoft-365-outage-november-2026-root-cause-it-admin-lessons",
+    "https://en.wikipedia.org/wiki/2026_Microsoft_outage",
+    "https://www.theregister.com/saas/2026/11/16/microsoft-outlook-outage-blamed-after-15-injured-in-hotel-pool-chlorine-incident/5310087",
+    "https://www.itpro.com/software/microsoft/satya-nadella-issues-apology-to-customers-in-wake-of-microsoft-365-outage",
+    "https://news.bgov.com/capital-markets/microsoft-outage-gums-up-markets-forces-traders-to-use-phones",
+    "https://www.ookla.com/articles/largest-outages-of-2026"
+  ],
+  "caption": "Microsoft's newest, most powerful servers broke first, and took Outlook, Teams and Copilot down for almost a day.\n\nOn November 12, 2026, a hidden lock-contention bug from a July update to Microsoft 365's gateway servers hit a perfect storm: Teams traffic moved onto Exchange Online's front door, 14% of capacity was offline, and failover spread the crash to more than 80% of servers. Downdetector logged 3.95 million reports on the worst day.\n\nWhat was the most old-school thing you did when Microsoft went down?\n\n#microsoft #outlook #microsoft365 #outage #technews #explained",
+  "thumbnail": {
+    "image": "../../../output/stories/microsoft-365-outage/thumb-1.5.png"
+  },
+  "description": "Microsoft's newest, most powerful servers broke first, and took Outlook, Teams and Copilot down for almost a day.\n\nOn November 12, 2026, a hidden lock-contention bug from a July update to Microsoft 365's gateway servers hit a perfect storm: Teams traffic moved onto Exchange Online's front door, 14% of capacity was offline, and failover spread the crash to more than 80% of servers. Downdetector logged 3.95 million reports on the worst day.\n\nWhat was the most old-school thing you did when Microsoft went down?\n\nChapters\n0:00 Intro\n1:13 The Front Door\n2:16 One Stamp, Too Many Hands\n3:35 The Perfect Storm\n5:14 A World Without Email\n6:52 Off and On Again Doesn't Work\n8:28 Who Did It?\n\nSources\n- https://office-watch.com/2026/microsoft-365-outage-explained/\n- https://blog.incidenthub.cloud/microsoft-365-outage-nov-12-2026\n- https://www.epifive.com/blog/microsoft-365-outage-november-2026-root-cause-it-admin-lessons\n- https://en.wikipedia.org/wiki/2026_Microsoft_outage\n- https://www.theregister.com/saas/2026/11/16/microsoft-outlook-outage-blamed-after-15-injured-in-hotel-pool-chlorine-incident/5310087\n- https://www.itpro.com/software/microsoft/satya-nadella-issues-apology-to-customers-in-wake-of-microsoft-365-outage\n- https://news.bgov.com/capital-markets/microsoft-outage-gums-up-markets-forces-traders-to-use-phones\n- https://www.ookla.com/articles/largest-outages-of-2026\n\nCharacters are cartoons. Real people's lines are dramatised from their public statements.\n\n#microsoft #outlook #microsoft365 #outage #technews #explained",
+  "minutes": 10.4
+}

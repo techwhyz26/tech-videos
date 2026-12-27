@@ -1,0 +1,26 @@
+{
+  "title": "thumbnail",
+  "fps": 30,
+  "frames": 60,
+  "shots": [
+    {
+      "kind": "scene",
+      "start": 0,
+      "dur": 60,
+      "camera": {"from": [1, 960, 540], "to": [1, 960, 540], "fixed": true},
+      "bg": "<defs><radialGradient id='thGlow' cx='0.5' cy='0.62' r='0.55'><stop offset='0' stop-color='#ff9a4a'/><stop offset='0.35' stop-color='#a2412b'/><stop offset='1' stop-color='#0d1020'/></radialGradient><linearGradient id='thPanel' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#3a6fd8'/><stop offset='1' stop-color='#1b2c6b'/></linearGradient></defs><rect width='1920' height='1080' fill='url(#thGlow)'/><g fill='#f3ecd0'><circle cx='120' cy='80' r='3'/><circle cx='520' cy='140' r='2'/><circle cx='1420' cy='90' r='3'/><circle cx='1800' cy='160' r='2'/></g><g stroke='#2a2622' stroke-width='8' stroke-linejoin='round'><rect x='90' y='190' width='340' height='300' rx='18' fill='url(#thPanel)'/><rect x='90' y='560' width='340' height='300' rx='18' fill='url(#thPanel)'/><rect x='1490' y='190' width='340' height='300' rx='18' fill='url(#thPanel)'/><rect x='1490' y='560' width='340' height='300' rx='18' fill='url(#thPanel)'/></g><g fill='none' stroke='#7ec8ff' stroke-width='10' stroke-dasharray='26 18' stroke-linecap='round' opacity='0.85'><path d='M430 340 Q640 380 760 560'/><path d='M430 710 Q600 700 760 700'/><path d='M1490 340 Q1280 380 1160 560'/><path d='M1490 710 Q1320 700 1160 700'/></g><g stroke='#2a2622' stroke-width='10' stroke-linejoin='round'><rect x='700' y='300' width='520' height='780' rx='22' fill='#3a3f4a'/></g><g fill='#2b2e35' stroke='#2a2622' stroke-width='5'><rect x='750' y='350' width='420' height='60' rx='8'/><rect x='750' y='440' width='420' height='60' rx='8'/><rect x='750' y='530' width='420' height='60' rx='8'/><rect x='750' y='620' width='420' height='60' rx='8'/></g><g fill='#ff5a4e'><circle cx='800' cy='380' r='12'/><circle cx='845' cy='380' r='12'/><circle cx='890' cy='380' r='12'/><circle cx='800' cy='470' r='12'/><circle cx='845' cy='470' r='12'/><circle cx='800' cy='560' r='12'/><circle cx='845' cy='560' r='12'/><circle cx='890' cy='560' r='12'/><circle cx='800' cy='650' r='12'/></g><g fill='#cfd3d8' opacity='0.6'><circle cx='860' cy='270' r='60'/><circle cx='980' cy='230' r='80'/><circle cx='1100' cy='265' r='56'/></g><path d='M720 320 L1200 1060 M1200 320 L720 1060' stroke='#ff3b2f' stroke-width='28' stroke-linecap='round' opacity='0.75'/><g font-family='Impact, Haettenschweiler, sans-serif' font-size='180' text-anchor='middle' stroke='#000' stroke-width='22' stroke-linejoin='round' paint-order='stroke'><text x='960' y='190' fill='#ffffff'>MICROSOFT 365</text><text x='960' y='380' fill='#ffe14a'>WENT DARK</text></g>",
+      "chars": [
+        {"id": "gate", "x": 960, "y": 1110, "scale": 1.35, "pose": "up", "face": "shock", "stress": true,
+         "look": {"hair": "buzz", "hairColor": "#2b2420", "hat": "cap", "hatColor": "#2c4c70", "outfit": "shirt", "color": "#2c4c70", "skin": "#e0b48c", "width": 1.2}}
+      ],
+      "logos": [
+        {"name": "microsoft", "src": "logos/microsoft.svg", "x": 260, "y": 340, "w": 300},
+        {"name": "teams", "src": "logos/teams.svg", "x": 260, "y": 710, "w": 300},
+        {"name": "exchange", "src": "logos/exchange.svg", "x": 1660, "y": 340, "w": 300},
+        {"name": "copilot", "src": "logos/copilot.svg", "x": 1660, "y": 710, "w": 300},
+        {"name": "outlook", "src": "logos/outlook.svg", "x": 1380, "y": 900, "w": 420, "plate": false}
+      ],
+      "lines": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<rect width="1920" height="1080" fill="#d7dcd9"/>
+<rect x="0" y="0" width="1920" height="70" fill="#b9c0bd" stroke="#2a2622" stroke-width="6"/>
+<g fill="#f4f6e8" stroke="#2a2622" stroke-width="4"><rect x="300" y="20" width="300" height="30" rx="6"><animate attributeName="opacity" values="1;0.85;1" dur="0.3s" repeatCount="indefinite"/></rect><rect x="1300" y="20" width="300" height="30" rx="6"/></g>
+<rect x="560" y="110" width="800" height="110" rx="12" fill="#2c4c70" stroke="#2a2622" stroke-width="6"/>
+<text x="960" y="185" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="62" fill="#fff">LOAD TEST LAB</text>
+<!-- bench with older servers -->
+<rect x="120" y="620" width="1060" height="30" fill="#9ea6ab" stroke="#2a2622" stroke-width="6"/>
+<rect x="150" y="650" width="24" height="220" fill="#2a2622"/><rect x="1126" y="650" width="24" height="220" fill="#2a2622"/>
+<g stroke="#2a2622" stroke-width="6">
+<rect x="170" y="400" width="220" height="220" rx="10" fill="#c4bba6"/><rect x="430" y="400" width="220" height="220" rx="10" fill="#c4bba6"/><rect x="690" y="400" width="220" height="220" rx="10" fill="#c4bba6"/><rect x="950" y="400" width="200" height="220" rx="10" fill="#c4bba6"/>
+</g>
+<g stroke="#2a2622" stroke-width="4" fill="#8a826f"><rect x="200" y="440" width="160" height="22" rx="5"/><rect x="200" y="480" width="160" height="22" rx="5"/><rect x="460" y="440" width="160" height="22" rx="5"/><rect x="460" y="480" width="160" height="22" rx="5"/><rect x="720" y="440" width="160" height="22" rx="5"/><rect x="720" y="480" width="160" height="22" rx="5"/><rect x="980" y="440" width="140" height="22" rx="5"/><rect x="980" y="480" width="140" height="22" rx="5"/></g>
+<g fill="#7fd8a0" stroke="#2a2622" stroke-width="3"><circle cx="350" cy="580" r="12"><animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/></circle><circle cx="610" cy="580" r="12"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/></circle><circle cx="870" cy="580" r="12"><animate attributeName="opacity" values="1;0.3;1" dur="1s" repeatCount="indefinite"/></circle><circle cx="1110" cy="580" r="12"><animate attributeName="opacity" values="1;0.3;1" dur="1.3s" repeatCount="indefinite"/></circle></g>
+<g stroke="#3c8a52" stroke-width="12" fill="none" stroke-linecap="round"><path d="M240 330 l26 26 l50 -56"/><path d="M500 330 l26 26 l50 -56"/><path d="M760 330 l26 26 l50 -56"/><path d="M1010 330 l26 26 l50 -56"/></g>
+<text x="650" y="720" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#2a2622">mostly older, fewer cores</text>
+<!-- newer server, still in its box in the corner -->
+<g stroke="#2a2622" stroke-width="7" stroke-linejoin="round">
+<path d="M1420 870 V420 L1500 360 H1820 V810 L1760 870 Z" fill="#b08a5c"/>
+<path d="M1420 420 L1500 360 H1820 L1760 420 Z" fill="#c9a06c"/><rect x="1420" y="420" width="340" height="450" fill="#b08a5c"/>
+</g>
+<text x="1590" y="560" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#2a2622">NEWER</text>
+<text x="1590" y="610" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#2a2622">SERVER</text>
+<text x="1590" y="680" text-anchor="middle" font-family="Kalam, cursive" font-size="32" fill="#5d3a22">this side up</text>
+<g fill="#000" opacity="0.06"><circle cx="1500" cy="470" r="30"><animate attributeName="opacity" values="0.06;0.12;0.06" dur="3s" repeatCount="indefinite"/></circle></g>
+<rect y="870" width="1920" height="210" fill="#9aa19d" stroke="#2a2622" stroke-width="6"/>
+<g stroke="#8b928e" stroke-width="4"><line x1="0" y1="950" x2="1920" y2="950"/><line x1="0" y1="1030" x2="1920" y2="1030"/></g>

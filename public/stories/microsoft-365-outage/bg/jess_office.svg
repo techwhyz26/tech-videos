@@ -1,0 +1,43 @@
+<defs><linearGradient id="joWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9c4b8"/><stop offset="1" stop-color="#b5ae9f"/></linearGradient>
+<linearGradient id="joSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9c2d4"/><stop offset="1" stop-color="#dfe6e6"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#joWall)"/>
+<!-- corner of the room -->
+<path d="M1560 0 L1560 870" stroke="#2a2622" stroke-width="6"/>
+<rect x="1560" y="0" width="360" height="870" fill="#000" opacity="0.1"/>
+<!-- big window with the New York skyline -->
+<rect x="80" y="110" width="700" height="470" rx="8" fill="url(#joSky)" stroke="#2a2622" stroke-width="8"/>
+<g fill="#e9eef0" opacity="0.9"><ellipse cx="260" cy="190" rx="70" ry="22"><animateTransform attributeName="transform" type="translate" values="0 0;120 0;0 0" dur="40s" repeatCount="indefinite"/></ellipse><ellipse cx="560" cy="160" rx="50" ry="16"><animateTransform attributeName="transform" type="translate" values="0 0;-90 0;0 0" dur="34s" repeatCount="indefinite"/></ellipse></g>
+<g fill="#7d8b97" stroke="#2a2622" stroke-width="4">
+<rect x="100" y="380" width="90" height="200"/><rect x="200" y="320" width="70" height="260"/>
+<path d="M340 580 V300 h20 V250 h14 V200 h6 V250 h14 V300 h20 V580 Z"/>
+<rect x="430" y="360" width="100" height="220"/><rect x="540" y="300" width="80" height="280"/><rect x="630" y="400" width="130" height="180"/>
+</g>
+<g fill="#f2e3a8"><rect x="120" y="410" width="12" height="16"/><rect x="225" y="350" width="12" height="16"/><rect x="455" y="400" width="12" height="16"/><rect x="565" y="330" width="12" height="16"><animate attributeName="opacity" values="1;0.3;1" dur="5s" repeatCount="indefinite"/></rect><rect x="660" y="430" width="12" height="16"/></g>
+<line x1="430" y1="110" x2="430" y2="580" stroke="#2a2622" stroke-width="8"/>
+<rect x="60" y="580" width="740" height="26" fill="#9b8a73" stroke="#2a2622" stroke-width="6"/>
+<!-- wall clock at 11:20 -->
+<g transform="translate(1000 190)"><circle r="76" fill="#f4f1ea" stroke="#2a2622" stroke-width="8"/>
+<g stroke="#2a2622" stroke-width="5" stroke-linecap="round"><line x1="0" y1="-62" x2="0" y2="-52"/><line x1="62" y1="0" x2="52" y2="0"/><line x1="0" y1="62" x2="0" y2="52"/><line x1="-62" y1="0" x2="-52" y2="0"/></g>
+<line x1="0" y1="0" x2="10" y2="-40" stroke="#2a2622" stroke-width="9" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="52" y2="30" stroke="#2a2622" stroke-width="5" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0;6" dur="60s" fill="freeze"/></line>
+<line x1="0" y1="0" x2="0" y2="-60" stroke="#c8372d" stroke-width="3"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="60s" repeatCount="indefinite"/></line>
+<circle r="8" fill="#2a2622"/></g>
+<!-- poster -->
+<g transform="rotate(2 1300 250)"><rect x="1180" y="130" width="250" height="230" fill="#ece6d6" stroke="#2a2622" stroke-width="6"/>
+<text x="1305" y="190" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#2a2622">Q4 GOALS</text>
+<path d="M1210 330 L1260 290 L1310 305 L1360 250 L1400 230" fill="none" stroke="#3c8a52" stroke-width="8" stroke-linecap="round"/>
+<text x="1305" y="235" text-anchor="middle" font-family="Kalam, cursive" font-size="26" fill="#6b6b6b">reply faster!</text></g>
+<!-- where the fax used to be -->
+<rect x="1640" y="520" width="200" height="140" fill="none" stroke="#8a8274" stroke-width="5" stroke-dasharray="14 10"/>
+<rect x="1620" y="660" width="240" height="210" fill="#8c7a62" stroke="#2a2622" stroke-width="6"/>
+<rect x="1620" y="660" width="240" height="210" fill="#000" opacity="0.1"/>
+<text x="1740" y="600" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="30" fill="#5d564b">FAX</text>
+<text x="1740" y="635" text-anchor="middle" font-family="Kalam, cursive" font-size="24" fill="#5d564b">(gone 2019)</text>
+<!-- filing cabinet and plant -->
+<g stroke="#2a2622" stroke-width="6"><rect x="1360" y="560" width="170" height="310" fill="#8796a5"/><line x1="1360" y1="663" x2="1530" y2="663"/><line x1="1360" y1="766" x2="1530" y2="766"/>
+<rect x="1420" y="600" width="50" height="14" rx="4" fill="#d9dde0"/><rect x="1420" y="703" width="50" height="14" rx="4" fill="#d9dde0"/><rect x="1420" y="806" width="50" height="14" rx="4" fill="#d9dde0"/></g>
+<g stroke="#2a2622" stroke-width="5"><path d="M1400 560 l18 -80 h50 l18 80 Z" fill="#b86d5c"/>
+<path d="M1443 480 q-40 -60 -20 -120 M1443 480 q10 -70 50 -110 M1443 480 q-60 -20 -80 -60" fill="none" stroke="#4f7a52" stroke-width="12" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="-2 1443 480;2 1443 480;-2 1443 480" dur="5s" repeatCount="indefinite"/></path></g>
+<!-- floor -->
+<rect y="870" width="1920" height="210" fill="#7a6a58" stroke="#2a2622" stroke-width="6"/>
+<g stroke="#6b5c4b" stroke-width="4"><line x1="0" y1="940" x2="1920" y2="940"/><line x1="0" y1="1020" x2="1920" y2="1020"/></g>

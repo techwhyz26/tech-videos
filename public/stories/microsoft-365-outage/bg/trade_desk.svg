@@ -1,0 +1,18 @@
+<g stroke="#2a2622" stroke-width="7" stroke-linejoin="round">
+<rect x="300" y="830" width="1320" height="40" fill="#5d626b"/>
+<rect x="320" y="870" width="1280" height="210" fill="#454a53"/>
+<rect x="420" y="640" width="260" height="180" rx="10" fill="#2b2e35"/><rect x="436" y="656" width="228" height="140" fill="#101a2e"/>
+<rect x="525" y="818" width="50" height="16" fill="#4a4e57"/>
+</g>
+<path d="M450 760 L500 720 L540 740 L590 690 L640 700" fill="none" stroke="#7fd8a0" stroke-width="6"/>
+<!-- the fax machine -->
+<g stroke="#2a2622" stroke-width="6" stroke-linejoin="round">
+<path d="M1120 830 L1150 720 H1420 L1450 830 Z" fill="#d9d3c3"/>
+<rect x="1180" y="740" width="110" height="40" rx="6" fill="#3a3f4a"/>
+<path d="M1310 720 L1330 650 H1420 L1410 720 Z" fill="#fbfaf2"/>
+</g>
+<g fill="#2a2622"><circle cx="1330" cy="770" r="7"/><circle cx="1355" cy="770" r="7"/><circle cx="1380" cy="770" r="7"/><circle cx="1330" cy="795" r="7"/><circle cx="1355" cy="795" r="7"/><circle cx="1380" cy="795" r="7"/></g>
+<circle cx="1205" cy="805" r="8" fill="#7fd8a0"><animate attributeName="opacity" values="1;0.2;1" dur="0.8s" repeatCount="indefinite"/></circle>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -40" dur="3s" repeatCount="indefinite"/>
+<rect x="1340" y="660" width="70" height="50" fill="#fbfaf2" stroke="#2a2622" stroke-width="3"/><path d="M1350 675 h50 M1350 690 h40" stroke="#55606e" stroke-width="3"/></g>
+<text x="1285" y="955" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#d9d3c3">FAX</text>

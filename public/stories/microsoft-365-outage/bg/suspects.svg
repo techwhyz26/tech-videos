@@ -1,0 +1,36 @@
+<rect width="1920" height="1080" fill="#3d4658"/>
+<!-- cork board -->
+<rect x="360" y="70" width="1460" height="700" rx="12" fill="#b88a5c" stroke="#2a2622" stroke-width="10"/>
+<rect x="360" y="70" width="1460" height="700" rx="12" fill="#000" opacity="0.06"/>
+<text x="1090" y="150" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="64" fill="#2a2622">WHO DID IT?</text>
+<!-- three suspect cards -->
+<g stroke="#2a2622" stroke-width="6">
+<rect x="430" y="200" width="380" height="420" fill="#f4f1ea" transform="rotate(-2 620 410)"/>
+<rect x="900" y="200" width="380" height="420" fill="#f4f1ea" transform="rotate(1.5 1090 410)"/>
+<rect x="1370" y="200" width="380" height="420" fill="#f4f1ea" transform="rotate(-1 1560 410)"/>
+</g>
+<g fill="#c8372d" stroke="#2a2622" stroke-width="4"><circle cx="620" cy="210" r="14"/><circle cx="1090" cy="210" r="14"/><circle cx="1560" cy="210" r="14"/></g>
+<!-- suspect 1: hackers -->
+<g stroke="#2a2622" stroke-width="6"><path d="M540 470 q80 -200 160 0 Z" fill="#2f3440"/><circle cx="620" cy="400" r="48" fill="#1d2027"/></g>
+<g fill="#7fd8a0"><circle cx="602" cy="398" r="8"/><circle cx="638" cy="398" r="8"/></g>
+<text x="620" y="560" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="50" fill="#2a2622">HACKERS</text>
+<!-- suspect 2: AI agents -->
+<g stroke="#2a2622" stroke-width="6"><rect x="1020" y="320" width="140" height="130" rx="20" fill="#9ea6ab"/><line x1="1090" y1="320" x2="1090" y2="285"/><circle cx="1090" cy="278" r="10" fill="#f2c230"><animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/></circle></g>
+<g fill="#2c6ec4"><circle cx="1060" cy="380" r="14"/><circle cx="1120" cy="380" r="14"/></g>
+<text x="1090" y="560" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="50" fill="#2a2622">AI AGENTS</text>
+<!-- suspect 3: a brand new update -->
+<g stroke="#2a2622" stroke-width="6"><rect x="1490" y="300" width="140" height="170" fill="#fbfaf2"/><path d="M1590 300 v40 h40" fill="#e3e8ee"/></g>
+<g stroke="#55606e" stroke-width="5"><line x1="1510" y1="370" x2="1610" y2="370"/><line x1="1510" y1="400" x2="1610" y2="400"/><line x1="1510" y1="430" x2="1580" y2="430"/></g>
+<text x="1560" y="540" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="44" fill="#2a2622">A BRAND NEW</text>
+<text x="1560" y="590" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="44" fill="#2a2622">UPDATE</text>
+<!-- strike-throughs, timed to the narration -->
+<g stroke="#c8372d" stroke-width="18" stroke-linecap="round" fill="none">
+<path d="M450 240 L790 600" stroke-dasharray="500" stroke-dashoffset="500"><animate attributeName="stroke-dashoffset" values="500;0" dur="0.4s" begin="4.5s" fill="freeze"/></path>
+<path d="M920 240 L1260 600" stroke-dasharray="500" stroke-dashoffset="500"><animate attributeName="stroke-dashoffset" values="500;0" dur="0.4s" begin="9.2s" fill="freeze"/></path>
+<path d="M1390 240 L1730 600" stroke-dasharray="500" stroke-dashoffset="500"><animate attributeName="stroke-dashoffset" values="500;0" dur="0.4s" begin="14.5s" fill="freeze"/></path>
+</g>
+<!-- the real culprit -->
+<g opacity="0"><set attributeName="opacity" to="1" begin="16.5s" fill="freeze"/>
+<rect x="670" y="650" width="840" height="100" rx="14" fill="#f2c230" stroke="#2a2622" stroke-width="7" transform="rotate(-2 1090 700)"/>
+<text x="1090" y="718" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="50" fill="#2a2622" transform="rotate(-2 1090 700)">A WAITING LINE + A BUSY DAY</text></g>
+<rect y="870" width="1920" height="210" fill="#232a3b" stroke="#2a2622" stroke-width="6"/>

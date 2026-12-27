@@ -1,0 +1,18 @@
+<defs><radialGradient id="igGlow" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#4b3f7a"/><stop offset="1" stop-color="#151827"/></radialGradient></defs>
+<rect width="1920" height="1080" fill="url(#igGlow)"/>
+<!-- big screen -->
+<rect x="460" y="70" width="1000" height="460" rx="16" fill="#1a1d2e" stroke="#2a2622" stroke-width="8"/>
+<rect x="480" y="90" width="960" height="420" rx="8" fill="#26305a"/>
+<text x="960" y="250" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="120" fill="#f4f1ea">IGNITE</text>
+<text x="960" y="340" text-anchor="middle" font-family="Kalam, cursive" font-size="54" fill="#c9c2ef">San Francisco  ·  November 2026</text>
+<g fill="#8b7fd0" opacity="0.5"><circle cx="560" cy="440" r="30"><animate attributeName="opacity" values="0.2;0.7;0.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="1360" cy="160" r="24"><animate attributeName="opacity" values="0.7;0.2;0.7" dur="3s" repeatCount="indefinite"/></circle></g>
+<!-- spotlights -->
+<path d="M300 0 L760 900 L1000 900 L420 0 Z" fill="#fff6d0" opacity="0.06"><animate attributeName="opacity" values="0.04;0.09;0.04" dur="4s" repeatCount="indefinite"/></path>
+<path d="M1620 0 L1160 900 L920 900 L1500 0 Z" fill="#fff6d0" opacity="0.06"><animate attributeName="opacity" values="0.09;0.04;0.09" dur="4s" repeatCount="indefinite"/></path>
+<!-- side screens -->
+<g stroke="#2a2622" stroke-width="6"><rect x="80" y="220" width="300" height="200" rx="10" fill="#26305a"/><rect x="1540" y="220" width="300" height="200" rx="10" fill="#26305a"/></g>
+<text x="230" y="335" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#f4f1ea">KEYNOTE</text>
+<text x="1690" y="335" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#f4f1ea">MICROSOFT</text>
+<!-- stage -->
+<path d="M0 880 L240 800 H1680 L1920 880 V1080 H0 Z" fill="#2c2f3c" stroke="#2a2622" stroke-width="7"/>
+<rect x="240" y="800" width="1440" height="16" fill="#8b7fd0" opacity="0.8"/>

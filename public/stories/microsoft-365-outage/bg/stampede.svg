@@ -1,0 +1,18 @@
+<defs><g id="stEnv"><rect x="-30" y="-20" width="60" height="40" rx="4" fill="#fbfaf2" stroke="#2a2622" stroke-width="4"/><path d="M-30 -20 L0 4 L30 -20" fill="none" stroke="#2a2622" stroke-width="4"/></g></defs>
+<rect width="1920" height="1080" fill="#cfd5d2"/>
+<text x="960" y="100" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="60" fill="#2a2622">A SERVER COMES BACK...</text>
+<!-- the server reopening -->
+<g stroke="#2a2622" stroke-width="8" stroke-linejoin="round"><rect x="1400" y="260" width="360" height="620" rx="14" fill="#3a3f4a"/><rect x="1450" y="420" width="260" height="400" rx="80" fill="#5c4a3b"/></g>
+<rect x="1460" y="300" width="240" height="70" rx="10" fill="#3c8a52" stroke="#2a2622" stroke-width="5"><animate attributeName="fill" values="#3c8a52;#3c8a52;#c8372d" keyTimes="0;0.6;1" dur="3s" fill="freeze"/></rect>
+<text x="1580" y="348" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#fff">OPEN!<animate attributeName="opacity" values="1;1;0" keyTimes="0;0.6;1" dur="3s" fill="freeze"/></text>
+<text x="1580" y="348" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="40" fill="#fff" opacity="0">DOWN<set attributeName="opacity" to="1" begin="3s" fill="freeze"/></text>
+<!-- the crowd of waiting connections rushes in -->
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;900 0" dur="2.4s" fill="freeze"/>
+<use href="#stEnv" x="120" y="400"/><use href="#stEnv" x="200" y="460"/><use href="#stEnv" x="90" y="520"/><use href="#stEnv" x="180" y="580"/><use href="#stEnv" x="260" y="520"/><use href="#stEnv" x="120" y="640"/><use href="#stEnv" x="240" y="700"/><use href="#stEnv" x="330" y="600"/><use href="#stEnv" x="300" y="440"/><use href="#stEnv" x="60" y="720"/><use href="#stEnv" x="380" y="520"/><use href="#stEnv" x="420" y="660"/><use href="#stEnv" x="160" y="780"/><use href="#stEnv" x="460" y="420"/><use href="#stEnv" x="500" y="560"/><use href="#stEnv" x="340" y="760"/>
+</g>
+<g stroke="#2a2622" stroke-width="6" stroke-linecap="round" opacity="0.5"><path d="M40 480 h80 M20 600 h100 M60 700 h70"><animateTransform attributeName="transform" type="translate" values="0 0;900 0" dur="2.4s" fill="freeze"/></path></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="2.6s" fill="freeze"/>
+<path d="M1420 240 l40 40 M1740 240 l-40 40 M1580 200 v50" stroke="#c8372d" stroke-width="10" stroke-linecap="round"/>
+<text x="700" y="960" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="64" fill="#c8372d">...and gets flattened</text></g>
+<rect y="880" width="1920" height="200" fill="#9aa19d" stroke="#2a2622" stroke-width="6" opacity="0.6"/>

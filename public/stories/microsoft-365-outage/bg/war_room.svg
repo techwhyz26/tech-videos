@@ -1,0 +1,32 @@
+<defs><linearGradient id="wrWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d4658"/><stop offset="1" stop-color="#2d3443"/></linearGradient>
+<linearGradient id="wrSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151c30"/><stop offset="1" stop-color="#2a3656"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#wrWall)"/>
+<!-- rainy night window -->
+<rect x="80" y="110" width="460" height="420" rx="8" fill="url(#wrSky)" stroke="#2a2622" stroke-width="8"/>
+<g fill="#1d2640"><path d="M80 530 L80 420 L200 330 L300 400 L420 310 L540 380 L540 530 Z"/></g>
+<g stroke="#8fa3c8" stroke-width="3" opacity="0.5">
+<line x1="140" y1="120" x2="120" y2="180"><animateTransform attributeName="transform" type="translate" values="0 0;-40 380" dur="1s" repeatCount="indefinite"/></line>
+<line x1="300" y1="120" x2="280" y2="180"><animateTransform attributeName="transform" type="translate" values="0 0;-40 380" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="450" y1="120" x2="430" y2="180"><animateTransform attributeName="transform" type="translate" values="0 0;-40 380" dur="0.9s" repeatCount="indefinite"/></line>
+<line x1="220" y1="120" x2="200" y2="180"><animateTransform attributeName="transform" type="translate" values="0 0;-40 380" dur="1.1s" begin="0.4s" repeatCount="indefinite"/></line>
+</g>
+<line x1="310" y1="110" x2="310" y2="530" stroke="#2a2622" stroke-width="8"/>
+<!-- big wall screen -->
+<rect x="680" y="70" width="820" height="440" rx="12" fill="#1a1d24" stroke="#2a2622" stroke-width="8"/>
+<text x="1090" y="130" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="44" fill="#f4f1ea">GATEWAY HEALTH</text>
+<g stroke="#3a3f4a" stroke-width="2"><line x1="720" y1="200" x2="1460" y2="200"/><line x1="720" y1="300" x2="1460" y2="300"/><line x1="720" y1="400" x2="1460" y2="400"/></g>
+<path d="M720 200 L880 205 L960 210 L1020 260 L1080 340 L1140 400 L1220 440 L1460 450" fill="none" stroke="#ff5a4e" stroke-width="8" stroke-linecap="round" stroke-dasharray="1000" stroke-dashoffset="1000"><animate attributeName="stroke-dashoffset" values="1000;0" dur="4s" fill="freeze"/></path>
+<rect x="1300" y="150" width="170" height="44" rx="8" fill="#c8372d"><animate attributeName="opacity" values="1;0.3;1" dur="0.8s" repeatCount="indefinite"/></rect>
+<text x="1385" y="182" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="30" fill="#fff">SEV 1</text>
+<!-- sign -->
+<rect x="1600" y="110" width="260" height="120" rx="10" fill="#2f3440" stroke="#2a2622" stroke-width="6"/>
+<text x="1730" y="160" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="34" fill="#f2c230">MICROSOFT</text>
+<text x="1730" y="205" text-anchor="middle" font-family="Kalam, cursive" font-size="30" fill="#c9cdd2">365 on-call</text>
+<!-- whiteboard -->
+<rect x="1600" y="280" width="260" height="300" rx="6" fill="#f4f1ea" stroke="#2a2622" stroke-width="6"/>
+<g font-family="Kalam, cursive" font-size="30" fill="#2a2622"><text x="1620" y="330">coffee: 9</text><text x="1620" y="380">sleep: 0</text><text x="1620" y="430" fill="#c8372d">servers up:</text><text x="1640" y="480" fill="#c8372d">???</text></g>
+<!-- ceiling lamp -->
+<path d="M600 0 L600 50" stroke="#2a2622" stroke-width="6"/><path d="M540 50 h120 l-20 40 h-80 Z" fill="#c9cfd2" stroke="#2a2622" stroke-width="6"/>
+<path d="M560 90 L340 870 L860 870 L640 90 Z" fill="#ffe9a8" opacity="0.07"><animate attributeName="opacity" values="0.06;0.1;0.06" dur="3s" repeatCount="indefinite"/></path>
+<rect y="870" width="1920" height="210" fill="#232a3b" stroke="#2a2622" stroke-width="6"/>
+<g stroke="#2d3549" stroke-width="4"><line x1="0" y1="950" x2="1920" y2="950"/><line x1="0" y1="1030" x2="1920" y2="1030"/></g>

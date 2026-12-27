@@ -1,0 +1,11 @@
+<g stroke="#2a2622" stroke-width="7" stroke-linejoin="round">
+<rect x="420" y="560" width="300" height="190" rx="10" fill="#2b2e35"/>
+<rect x="436" y="576" width="268" height="150" fill="#eef1f4"/>
+<path d="M390 760 h360 l-20 26 h-320 Z" fill="#9ea6ab"/>
+<rect x="300" y="790" width="920" height="40" fill="#a57a52"/>
+<rect x="330" y="830" width="40" height="250" fill="#8c6340"/><rect x="1150" y="830" width="40" height="250" fill="#8c6340"/>
+</g>
+<rect x="436" y="576" width="268" height="26" fill="#2c6ec4"/>
+<g fill="#c9d2dc"><rect x="450" y="615" width="240" height="18"/><rect x="450" y="642" width="240" height="18"/><rect x="450" y="669" width="240" height="18"/><rect x="450" y="696" width="240" height="18"/></g>
+<text x="570" y="748" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#c8372d">Inbox (400)<animate attributeName="opacity" values="1;0.4;1" dur="1s" repeatCount="indefinite"/></text>
+<g stroke="#2a2622" stroke-width="5"><path d="M880 750 h90 l-10 40 h-70 Z" fill="#f4f1ea"/><path d="M915 750 l20 -60 M935 750 l20 -60" stroke-width="4"/></g>

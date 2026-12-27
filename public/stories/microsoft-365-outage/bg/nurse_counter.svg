@@ -1,0 +1,10 @@
+<g stroke="#2a2622" stroke-width="7" stroke-linejoin="round">
+<rect x="720" y="810" width="900" height="40" fill="#e6e1d5"/>
+<rect x="740" y="850" width="860" height="230" fill="#5b8fb9"/>
+<rect x="740" y="850" width="860" height="230" fill="#000" opacity="0.1" stroke="none"/>
+</g>
+<g stroke="#2a2622" stroke-width="4">
+<rect x="1380" y="760" width="170" height="50" fill="#fbfaf2"/><rect x="1390" y="740" width="170" height="24" fill="#f4efe0"/><rect x="1386" y="722" width="170" height="22" fill="#fbfaf2"/>
+<rect x="800" y="784" width="150" height="26" fill="#f2e08a" transform="rotate(-4 875 797)"/>
+</g>
+<text x="1170" y="960" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="46" fill="#fff">NURSES' STATION</text>
