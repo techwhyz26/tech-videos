@@ -1,10 +1,10 @@
 {
   "title": "The Microsoft 365 Outage Explained: Why the Newest Servers Broke First",
-  "narrator": "en-US-BrianMultilingualNeural|-25Hz",
+  "narrator": "af_heart",
   "cast": {
     "jess": {
       "name": "Jess",
-      "voice": "en-US-JennyNeural|-3Hz",
+      "voice": "en-US-JennyNeural",
       "look": {
         "hair": "long",
         "hairColor": "#3a2c22",
@@ -15,7 +15,7 @@
     },
     "frank": {
       "name": "Frank",
-      "voice": "en-US-GuyNeural|-10Hz",
+      "voice": "en-US-GuyNeural",
       "look": {
         "hair": "bald",
         "beard": "moustache",
@@ -28,7 +28,7 @@
     },
     "gate": {
       "name": "Gate (a gateway server)",
-      "voice": "en-US-RogerNeural|-10Hz",
+      "voice": "en-US-RogerNeural",
       "look": {
         "hair": "buzz",
         "hairColor": "#2b2420",
@@ -42,7 +42,7 @@
     },
     "gus": {
       "name": "Gus (an older server)",
-      "voice": "en-GB-OliverNeural|-14Hz",
+      "voice": "en-GB-OliverNeural",
       "look": {
         "hair": "short",
         "hairColor": "#d2cfc9",
@@ -57,7 +57,7 @@
     },
     "tim": {
       "name": "Tim (Teams traffic)",
-      "voice": "en-US-ChristopherNeural|-6Hz",
+      "voice": "en-US-ChristopherNeural",
       "look": {
         "hair": "swoop",
         "hairColor": "#6b4a33",
@@ -68,7 +68,7 @@
     },
     "raj": {
       "name": "Raj (Microsoft engineer)",
-      "voice": "en-US-AndrewNeural|-10Hz",
+      "voice": "en-US-AndrewNeural",
       "look": {
         "hair": "curly",
         "hairColor": "#2b2420",
@@ -80,7 +80,7 @@
     },
     "mei": {
       "name": "Mei (Microsoft engineer)",
-      "voice": "en-US-AriaNeural|-4Hz",
+      "voice": "en-US-AriaNeural",
       "look": {
         "hair": "bun",
         "hairColor": "#1f1a17",
@@ -102,7 +102,7 @@
     },
     "kenji": {
       "name": "Kenji (trader)",
-      "voice": "en-US-EricNeural|-10Hz",
+      "voice": "en-US-EricNeural",
       "look": {
         "hair": "side",
         "hairColor": "#1f1a17",
@@ -113,7 +113,7 @@
     },
     "haru": {
       "name": "Haru (trader)",
-      "voice": "en-CA-LiamNeural|-8Hz",
+      "voice": "en-CA-LiamNeural",
       "look": {
         "hair": "spiky",
         "hairColor": "#1f1a17",
@@ -124,7 +124,7 @@
     },
     "satya": {
       "name": "Satya Nadella",
-      "voice": "en-US-SteffanNeural|-8Hz",
+      "voice": "en-US-SteffanNeural",
       "look": {
         "hair": "short",
         "hairColor": "#4a4440",
@@ -2529,6 +2529,6 @@
   "thumbnail": {
     "image": "../../../output/stories/microsoft-365-outage/thumb-1.5.png"
   },
-  "description": "Microsoft's newest, most powerful servers broke first, and took Outlook, Teams and Copilot down for almost a day.\n\nOn November 12, 2026, a hidden lock-contention bug from a July update to Microsoft 365's gateway servers hit a perfect storm: Teams traffic moved onto Exchange Online's front door, 14% of capacity was offline, and failover spread the crash to more than 80% of servers. Downdetector logged 3.95 million reports on the worst day.\n\nWhat was the most old-school thing you did when Microsoft went down?\n\nChapters\n0:00 Intro\n1:13 The Front Door\n2:16 One Stamp, Too Many Hands\n3:35 The Perfect Storm\n5:14 A World Without Email\n6:52 Off and On Again Doesn't Work\n8:28 Who Did It?\n\nSources\n- https://office-watch.com/2026/microsoft-365-outage-explained/\n- https://blog.incidenthub.cloud/microsoft-365-outage-nov-12-2026\n- https://www.epifive.com/blog/microsoft-365-outage-november-2026-root-cause-it-admin-lessons\n- https://en.wikipedia.org/wiki/2026_Microsoft_outage\n- https://www.theregister.com/saas/2026/11/16/microsoft-outlook-outage-blamed-after-15-injured-in-hotel-pool-chlorine-incident/5310087\n- https://www.itpro.com/software/microsoft/satya-nadella-issues-apology-to-customers-in-wake-of-microsoft-365-outage\n- https://news.bgov.com/capital-markets/microsoft-outage-gums-up-markets-forces-traders-to-use-phones\n- https://www.ookla.com/articles/largest-outages-of-2026\n\nCharacters are cartoons. Real people's lines are dramatised from their public statements.\n\n#microsoft #outlook #microsoft365 #outage #technews #explained",
-  "minutes": 10.4
+  "description": "Microsoft's newest, most powerful servers broke first, and took Outlook, Teams and Copilot down for almost a day.\n\nOn November 12, 2026, a hidden lock-contention bug from a July update to Microsoft 365's gateway servers hit a perfect storm: Teams traffic moved onto Exchange Online's front door, 14% of capacity was offline, and failover spread the crash to more than 80% of servers. Downdetector logged 3.95 million reports on the worst day.\n\nWhat was the most old-school thing you did when Microsoft went down?\n\nChapters\n0:00 Intro\n1:08 The Front Door\n2:08 One Stamp, Too Many Hands\n3:25 The Perfect Storm\n5:01 A World Without Email\n6:36 Off and On Again Doesn't Work\n8:10 Who Did It?\n\nSources\n- https://office-watch.com/2026/microsoft-365-outage-explained/\n- https://blog.incidenthub.cloud/microsoft-365-outage-nov-12-2026\n- https://www.epifive.com/blog/microsoft-365-outage-november-2026-root-cause-it-admin-lessons\n- https://en.wikipedia.org/wiki/2026_Microsoft_outage\n- https://www.theregister.com/saas/2026/11/16/microsoft-outlook-outage-blamed-after-15-injured-in-hotel-pool-chlorine-incident/5310087\n- https://www.itpro.com/software/microsoft/satya-nadella-issues-apology-to-customers-in-wake-of-microsoft-365-outage\n- https://news.bgov.com/capital-markets/microsoft-outage-gums-up-markets-forces-traders-to-use-phones\n- https://www.ookla.com/articles/largest-outages-of-2026\n\nCharacters are cartoons. Real people's lines are dramatised from their public statements.\n\n#microsoft #outlook #microsoft365 #outage #technews #explained",
+  "minutes": 10.0
 }

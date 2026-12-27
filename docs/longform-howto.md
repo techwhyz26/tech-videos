@@ -39,7 +39,7 @@ format. A finished story is two things in `public/stories/<slug>/`:
 ```json
 {
   "title": "How Nvidia Went From a Denny's Booth to $5 Trillion",
-  "narrator": "am_michael",
+  "narrator": "af_heart",
   "sources": ["https://...", "https://..."],
   "cast": {
     "jensen": {"name": "Jensen Huang", "voice": "am_fenrir",
@@ -50,11 +50,11 @@ format. A finished story is two things in `public/stories/<slug>/`:
 ```
 
 **Voices:**
-- The best voices are the Microsoft neural ones (free, online). Use them for the narrator and every character:
+- **Narrator: always `af_heart`**, the Shorts voice. Characters: the Microsoft neural voices (free, online):
   - US male: `en-US-BrianMultilingualNeural en-US-AndrewNeural en-US-GuyNeural en-US-RogerNeural
     en-US-ChristopherNeural en-US-EricNeural en-US-SteffanNeural`
   - other male: `en-GB-OliverNeural en-AU-WilliamMultilingualNeural en-IE-ConnorNeural en-CA-LiamNeural`
-  - Add `|-4Hz` or `|+6Hz` after a name to shift its pitch, e.g. for an old man or a kid.
+  - Keep the natural pitch. Only a kid may be raised a little (`|+6Hz` after the name).
 - Kokoro voices run locally (a fallback):
   - US male: `am_michael am_fenrir am_onyx am_adam am_echo am_eric am_liam am_puck`
   - UK male: `bm_george bm_lewis bm_daniel bm_fable`
@@ -147,9 +147,10 @@ replace it.
   - Pick the action and prop for every character in every scene.
 - **Sound fills every second:** music underneath, sound effects on actions (plates, clinks, paper, impacts),
   and a room sound only where it belongs (see above). There is never dead air.
-- **Voices:** the narrator is deep, warm and unhurried like the examples (about 100 Hz, about 155 words a
-  minute): `"narrator": "en-US-BrianMultilingualNeural|-25Hz"`. Characters are pitched down slightly too
-  (`|-10Hz`), except kids.
+- **Voices:** the narrator is the channel voice, the same one as the Shorts: `"narrator": "af_heart"` (the
+  owner's choice, 2026-12-27; the old pitched-down Brian voice sounded bad). Characters use Microsoft neural
+  voices at their natural pitch: never lower a voice with `|-10Hz`, it sounds artificial. No character uses
+  `af_heart`.
 - **Look:** like the examples: muted colours (greys, blue-greys, wood browns; the renderer mutes the drawings),
   big round heads on egg-shaped bodies, thick dark outlines, rooms seen from a corner with real furniture.
 - **Every place is its own detailed drawing,** with an overlay when people sit or stand behind something

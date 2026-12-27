@@ -93,7 +93,7 @@ joke inside the story.
 
 ## The sound
 
-- **Narrator:** one warm male storyteller (median pitch about 95-100 Hz), conversational and a little wry.
+- **Narrator (theirs; ours is always `af_heart`):** one warm male storyteller (median pitch about 95-100 Hz), conversational and a little wry.
 - **Character voices:** in the same low range. It sounds like one voice actor doing the characters, with
   small changes. We can do better: Kokoro has several distinct voices, so each real person gets their own.
 - **Music:** a soft bed runs under the whole video. It never drops out (the quietest moments are only about
