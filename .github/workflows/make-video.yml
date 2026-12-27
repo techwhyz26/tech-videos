@@ -111,10 +111,10 @@ jobs:
             if [ "$KIND" = "story" ]; then
               TASK="Make a tech story video (format C in CLAUDE.md) about this idea from the channel owner. Check every fact in at least one current source and leave out anything you cannot confirm: $IDEA"
             else
-              TASK="Make an explainer video about this idea from the channel owner: $IDEA"
+              TASK="Make a DOC STYLE video (real footage, no drawings) about this idea from the channel owner: $IDEA"
             fi
           else
-            # Both styles every day: the midday slot is a doc story, the evening slot a drawn explainer.
+            # Doc style only (owner, 2026-12-27): two stories or news, and in the evening how something works.
             if [ "$KIND" = "alternate" ]; then
               if [ "$CRON" = "0 14 * * *" ] || { [ "$EVENT" != "schedule" ] && [ $(( GITHUB_RUN_NUMBER % 2 )) = 1 ]; }; then
                 KIND=explainer
@@ -127,7 +127,7 @@ jobs:
             elif [ "$KIND" = "news" ]; then
               TASK="Make a DOC STYLE tech-update video about the biggest tech or gaming story people are talking about right now, with real footage and the real people's own voices."
             else
-              TASK="Make a DRAWN STYLE video (animated SVG drawings, see 'The drawn style' in CLAUDE.md) about the surprising technology behind something trending this week: how it works or what is inside it."
+              TASK="Make a DOC STYLE video, with real footage and the real people's own voices, about the surprising technology behind something trending this week and the person behind it: how it works or what is inside it. No drawings."
             fi
           fi
           echo "TASK=$TASK" >> "$GITHUB_ENV"

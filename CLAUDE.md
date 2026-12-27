@@ -4,7 +4,13 @@ Short vertical (1080x1920) videos for the TechWhyz channel: the surprising techn
 right now (launches, new tech, tech news). Remotion renders them, Kokoro voices them, and `run.py` drives everything.
 The README covers the commands, scene types and spec format.
 
-## Two styles, both on the channel (the task says which one)
+## Doc style only (owner's decision, 2026-12-27)
+
+**Every new Short is doc style: real footage, real people.** Do not make drawn (2D) videos any more, also not for
+explainers: show how a thing works with real footage of it. The drawn rules below stay only for the day the owner
+asks for one by name. (The weekly long cartoon video is separate and follows docs/longform-howto.md.)
+
+## The two styles
 
 - **Doc style** (`"style": "doc"`): tech stories and news about companies and people (IPOs, CEOs, launches,
   deals) told with real footage and the real people's own voices. Approved example:
@@ -40,6 +46,20 @@ Both styles share: the Heart voice, music and cut sounds (automatic), the **loop
   No greeting, no "did you know", no "in this video".
   - **The sound-off test**: look at the first frame alone, with no sound. A stranger must see what is
     going on and why it is strange. If not, change the first shot or its text before finishing.
+- **Three hooks, not one** (viewers were swiping away in the first 2 seconds, 2026-12-27):
+  1. **0-2 seconds: something happens.** The first shot is an action or an object everyone knows at a glance (a
+     finger over a stop button, a rocket falling, a door closing on someone), never a person just standing or
+     talking, a logo, a building or a document. Its `text` makes sense to someone who knows nothing: "STOP THE
+     AI?" + "It planned for that" works, "CEO SAID NO" (no to what?) does not. Use `"pos": "top"` so the text
+     never covers the action, and `"hit": true` for the opening sound. The second shot comes within 2 seconds.
+     Write five openings, then keep the one a stranger would stop for.
+  2. **The middle (40-55%): a new question**, bigger than the first, answered at once by a real person or a
+     document ("So Sixty Minutes asked the boss: ..." -> the CEO: "No." -> "But his own team wrote this:").
+  3. **The end: the feeling it was worth it.** Before the loop line, one plain sentence that changes how the
+     viewer sees something in their own life and that they could repeat to a friend. It comes from the facts;
+     it is not a summary and not "time will tell".
+  Every scene must open or answer a question. If a scene can be cut and nobody would notice, cut it.
+- **Never scare with half the truth**: when the source says the danger is low or not proven, the video says so.
 - **Short**: 25-40 seconds (explainers and news: 9-12 scenes, 75-110 spoken words; tech stories: 8-11
   scenes, 70-100 words including sound bites). Shorter videos get finished and replayed, and that is
   what both apps reward. Cut every line that is not the twist, the proof or the payoff.
@@ -114,8 +134,8 @@ Where this and the channel's own numbers disagree, follow the numbers.
 - **The video loops**: the last line is an unfinished sentence that the first line completes (the
   example ends "...would you have bought in on the day they raised" and starts "Eighty-one billion
   dollars."). The last scene has `"tail_ms": 40` and ends on the same clip as the first shot of scene one.
-- Big numbers and short phrases go on the footage as `text` (+ `sub`), at most 3 words, never over a
-  face or on-screen text from the source clip.
+- Big numbers and short phrases go on the footage as `text` (+ `sub`, and `"pos": "top"` to keep the middle
+  clear), at most 4 words, never over a face or on-screen text from the source clip.
 - No clip may show another channel's title graphics, another creator's face, or a cut to something off
   topic. Look at the contact sheet of every clip (`peek`) and pick seconds where the picture is clean.
 - Voice, music, sounds, transitions and captions are automatic (style `doc`); do not change them.

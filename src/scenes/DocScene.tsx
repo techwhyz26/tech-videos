@@ -16,17 +16,21 @@ import {clamp} from '../theme';
  */
 const url = (src: string) => (/^https?:/.test(src) ? src : staticFile(src));
 
-/** Big number or phrase laid over footage (shot.text, optional shot.sub and shot.color). */
+/** Big number or phrase laid over footage (shot.text, optional shot.sub and shot.color). `pos: "top"` puts it in
+ * the upper part of the frame and leaves the middle clear, so the action or face stays visible. */
 const Overlay: React.FC<{s: any}> = ({s}) => {
   const f = useCurrentFrame();
   if (!s.text) return null;
-  const punch = interpolate(f, [0, 5], [1.5, 1], clamp);
+  const top = s.pos === 'top';
+  const punch = interpolate(f, [0, 5], [top ? 1.15 : 1.5, 1], clamp);
   const text: string = s.text;
   const longest = Math.max(...text.split(/\s+/).map((w) => w.length));
   const size = Math.min(230, Math.floor(1250 / Math.max(4, longest)), text.length > 14 ? 150 : 230);
   return (
-    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column',
-      background: 'radial-gradient(900px 600px at 50% 50%, rgba(0,0,0,0.62), transparent 78%)'}}>
+    <AbsoluteFill style={{alignItems: 'center', justifyContent: top ? 'flex-start' : 'center', flexDirection: 'column',
+      paddingTop: top ? 300 : 0,
+      background: top ? 'linear-gradient(rgba(0,0,0,0.78), rgba(0,0,0,0.5) 32%, transparent 46%)'
+        : 'radial-gradient(900px 600px at 50% 50%, rgba(0,0,0,0.62), transparent 78%)'}}>
       <div style={{fontFamily: 'var(--display)', fontSize: size, lineHeight: 0.95, color: s.color ?? '#fff', textAlign: 'center',
         textTransform: 'uppercase', padding: '0 50px', transform: `scale(${punch})`, textShadow: '0 8px 40px rgba(0,0,0,0.9)'}}>{text}</div>
       {s.sub ? <div style={{marginTop: 26, fontSize: 48, fontWeight: 700, color: 'var(--accent)', letterSpacing: 3,

@@ -35,13 +35,13 @@ try {
     [IO.File]::WriteAllText((Join-Path $Root "data\pc_run.json"), $json, (New-Object Text.UTF8Encoding $false))
     git add data/pc_run.json; git commit -q -m "PC is making a video" -- data/pc_run.json; git push -q
 
-    # Both styles every day: the midday slot is a doc story (real footage, real voices), the evening slot a
-    # drawn technology explainer (animated SVG).
-    if ($Kind -eq "alternate") { $Kind = $(if ($hour -ge 15) { "explainer" } else { @("story", "news")[(Get-Date).DayOfYear % 2] }) }
+    # Doc style only (owner, 2026-12-27): stories or news at midday and afternoon, and in the evening how
+    # something works, also with real footage.
+    if ($Kind -eq "alternate") { $Kind = $(if ($hour -ge 18) { "explainer" } else { @("story", "news")[(Get-Date).DayOfYear % 2] }) }
     $task = switch ($Kind) {
         "story" { "Make a DOC STYLE tech story video (format C in CLAUDE.md): the people, money or moves behind a tech headline people are talking about this week, with a shocking number or person in the first sentence, real footage and the real people's own voices. Check every fact in at least one source." }
         "news" { "Make a DOC STYLE tech-update video about the biggest tech or gaming story people are talking about right now, with real footage and the real people's own voices." }
-        default { "Make a DRAWN STYLE video (animated SVG drawings, see 'The drawn style' in CLAUDE.md) about the surprising technology behind something trending this week: how it works or what is inside it." }
+        default { "Make a DOC STYLE video, with real footage and the real people's own voices, about the surprising technology behind something trending this week and the person behind it: how it works or what is inside it. No drawings." }
     }
     if ($Topic) { $task += " The owner chose the subject: $Topic. Make the video about exactly this (skip choosing a subject from topics.json), using only facts from the sources." }
     Remove-Item output\last.json -ErrorAction SilentlyContinue
