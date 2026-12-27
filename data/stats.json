@@ -1,10 +1,52 @@
 {
- "at": "2026-12-26T18:50+00:00",
+ "at": "2026-12-27T18:15+00:00",
  "instagram": {
   "videos": [
    {
-    "when": "2026-12-26T16:39:21+0000",
+    "when": "2026-12-27T15:07:44+0000",
+    "likes": 3,
+    "comments": 0,
+    "caption": "GTA 6 made $3.79 billion on day one, and Circana now calls it the biggest US gam",
+    "link": "https://www.instagram.com/reel/DhdNgrvJ_WK/"
+   },
+   {
+    "when": "2026-12-27T12:08:05+0000",
+    "likes": 2,
+    "comments": 0,
+    "caption": "Your smart TV can take a screenshot of what you watch twice every second.",
+    "link": "https://www.instagram.com/reel/Dhc48LLxRg8/"
+   },
+   {
+    "when": "2026-12-27T09:23:09+0000",
+    "likes": 3,
+    "comments": 0,
+    "caption": "Elon Musk and SpaceX are giving SpaceX stock to American kids through Trump Acco",
+    "link": "https://www.instagram.com/reel/DhcmIXlh1kD/"
+   },
+   {
+    "when": "2026-12-27T07:08:15+0000",
     "likes": 1,
+    "comments": 0,
+    "caption": "The new Apple Watch can rewind the last 15 seconds of talk with Live Rewind.",
+    "link": "https://www.instagram.com/reel/DhcWocph7zo/"
+   },
+   {
+    "when": "2026-12-27T00:41:30+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "OpenAI's EIM1 AI agents threw themselves a virtual wedding and trained an AI 'da",
+    "link": "https://www.instagram.com/reel/DhbqbyJsAgJ/"
+   },
+   {
+    "when": "2026-12-26T18:52:26+0000",
+    "likes": 2,
+    "comments": 0,
+    "caption": "Amazon's new delivery drones never land: Zipline's drone hovers about 300 feet u",
+    "link": "https://www.instagram.com/reel/DhbCfDWP5Tz/"
+   },
+   {
+    "when": "2026-12-26T16:39:21+0000",
+    "likes": 2,
     "comments": 0,
     "caption": "JPMorgan CEO Jamie Dimon compared AI labs to arsonists, and Microsoft CEO Satya ",
     "link": "https://www.instagram.com/reel/DhazND3AdGz/"
@@ -215,27 +257,90 @@
   ],
   "account": {
    "id": "17841454266463531",
-   "followers_count": 1,
-   "media_count": 30,
+   "followers_count": 2,
+   "media_count": 36,
    "username": "tech.whyz"
   },
   "insights_missing": "Instagram 17968778402986057/insights: (#10) Application does not have permission for this action"
  },
  "youtube": {
   "channel": {
-   "viewCount": "4715",
+   "viewCount": "6030",
    "subscriberCount": "10",
    "hiddenSubscriberCount": false,
-   "videoCount": "32"
+   "videoCount": "37"
   },
   "videos": [
+   {
+    "id": "crhtko7V8gI",
+    "status": "public",
+    "when": "2026-12-27T14:00:37Z",
+    "title": "Sam Altman wants a limit on how smart AI can get",
+    "views": 688,
+    "likes": 1,
+    "comments": 2
+   },
+   {
+    "id": "21athvD9Gjo",
+    "status": "private",
+    "when": "2026-12-27T11:25:54Z",
+    "title": "Jeff Bezos' rocket blew up. Then investors gave him $10B",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "ltSP9xFlq3k",
+    "status": "private",
+    "when": "2026-12-27T11:12:19Z",
+    "title": "Anthropic faced 861 staged AI attacks. Staff flagged zero",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "i2eUJ8MT4L8",
+    "status": "public",
+    "when": "2026-12-27T10:48:30Z",
+    "title": "Netflix bought the World Cup. Its Tyson stream froze",
+    "views": 9,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "k7hfBbrRMxQ",
+    "status": "public",
+    "when": "2026-12-27T04:00:08Z",
+    "title": "Elon Musk is giving American kids $18B in SpaceX stock",
+    "views": 4,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "GSH9tka5PzQ",
+    "status": "public",
+    "when": "2026-12-27T01:00:29Z",
+    "title": "Apple Watch can rewind the last 15 seconds of talk",
+    "views": 68,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "ulL-f34XhLM",
+    "status": "public",
+    "when": "2026-12-26T20:00:01Z",
+    "title": "OpenAI's AI agents threw themselves a wedding",
+    "views": 241,
+    "likes": 1,
+    "comments": 2
+   },
    {
     "id": "1tANEAjqi7Q",
     "status": "public",
     "when": "2026-12-26T17:00:25Z",
     "title": "Amazon's new drones never land. A robot rides a rope down",
-    "views": 0,
-    "likes": 0,
+    "views": 36,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -243,8 +348,8 @@
     "status": "public",
     "when": "2026-12-26T14:00:37Z",
     "title": "Jamie Dimon called AI labs arsonists. Nadella gets it",
-    "views": 0,
-    "likes": 0,
+    "views": 618,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -252,8 +357,8 @@
     "status": "public",
     "when": "2026-12-26T04:00:19Z",
     "title": "OpenAI's new AI guessed phone PINs it never saw",
-    "views": 136,
-    "likes": 0,
+    "views": 139,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -261,7 +366,7 @@
     "status": "public",
     "when": "2026-12-26T01:00:03Z",
     "title": "Jensen Huang quit Nvidia. 11 days later, he was back",
-    "views": 787,
+    "views": 1036,
     "likes": 5,
     "comments": 0
    },
@@ -270,8 +375,8 @@
     "status": "public",
     "when": "2026-12-25T21:00:09Z",
     "title": "Slate truck: the Bezos-backed pickup with no paint",
-    "views": 108,
-    "likes": 1,
+    "views": 148,
+    "likes": 2,
     "comments": 0
    },
    {
@@ -279,7 +384,7 @@
     "status": "public",
     "when": "2026-12-25T17:00:39Z",
     "title": "SpaceX Starship catch: the idea engineers called crazy",
-    "views": 1346,
+    "views": 1353,
     "likes": 33,
     "comments": 4
    },
@@ -288,34 +393,7 @@
     "status": "public",
     "when": "2026-12-25T14:00:20Z",
     "title": "This AI panda toy told testers where to find knives",
-    "views": 3,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "k7hfBbrRMxQ",
-    "status": "private",
-    "when": "2026-12-25T13:59:23Z",
-    "title": "Elon Musk is giving American kids $18B in SpaceX stock",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "GSH9tka5PzQ",
-    "status": "private",
-    "when": "2026-12-25T13:57:21Z",
-    "title": "Apple Watch can rewind the last 15 seconds of talk",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "ulL-f34XhLM",
-    "status": "private",
-    "when": "2026-12-25T13:55:13Z",
-    "title": "OpenAI's AI agents threw themselves a wedding",
-    "views": 0,
+    "views": 13,
     "likes": 0,
     "comments": 0
    },
@@ -324,7 +402,7 @@
     "status": "public",
     "when": "2026-12-20T20:00:37Z",
     "title": "Google's AI mind-reader quit, warning of an AI Chernobyl",
-    "views": 1139,
+    "views": 1143,
     "likes": 20,
     "comments": 10
    },
@@ -369,7 +447,7 @@
     "status": "public",
     "when": "2026-12-18T22:00:06Z",
     "title": "Google will pay $1B for switching Gemini on for kids",
-    "views": 50,
+    "views": 51,
     "likes": 1,
     "comments": 0
    },
@@ -450,7 +528,7 @@
     "status": "public",
     "when": "2026-12-08T23:00:20Z",
     "title": "Free AI models on Hugging Face were hiding malware",
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "comments": 0
    },
@@ -459,8 +537,8 @@
     "status": "public",
     "when": "2026-12-07T23:00:36Z",
     "title": "Google's new translator talks in your ear while they speak",
-    "views": 92,
-    "likes": 1,
+    "views": 94,
+    "likes": 2,
     "comments": 0
    },
    {
@@ -468,7 +546,7 @@
     "status": "public",
     "when": "2026-12-06T23:00:11Z",
     "title": "Scientists made cement in 20 seconds in a microwave",
-    "views": 20,
+    "views": 23,
     "likes": 0,
     "comments": 0
    },
@@ -513,7 +591,7 @@
     "status": "public",
     "when": "2026-11-29T09:10:21Z",
     "title": "The 209 GB 'GTA 6 for PC' isn't a PC port",
-    "views": 47,
+    "views": 48,
     "likes": 1,
     "comments": 0
    },
@@ -522,7 +600,7 @@
     "status": "public",
     "when": "2026-11-28T23:00:20Z",
     "title": "Prisons can now jam phones. Your phone might notice",
-    "views": 76,
+    "views": 78,
     "likes": 4,
     "comments": 2
    },
@@ -565,12 +643,12 @@
   ],
   "retention": {
    "rX15Ywr4M4o": {
-    "views": 1132,
-    "avg_view_pct": 60.64000000000001,
+    "views": 1135,
+    "avg_view_pct": 61.01,
     "avg_view_sec": 25
    },
    "WN6ZxuovwRA": {
-    "views": 1106,
+    "views": 1107,
     "avg_view_pct": 58.34,
     "avg_view_sec": 32
    },
@@ -595,12 +673,12 @@
     "avg_view_sec": 24
    },
    "bhGRxrCHrpc": {
-    "views": 74,
+    "views": 75,
     "avg_view_pct": 45.75,
     "avg_view_sec": 29
    },
    "LzFSFBf0qv8": {
-    "views": 64,
+    "views": 66,
     "avg_view_pct": 62.970000000000006,
     "avg_view_sec": 40
    },
