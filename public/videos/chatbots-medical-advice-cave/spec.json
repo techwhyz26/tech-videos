@@ -1,0 +1,1045 @@
+{
+  "slug": "chatbots-medical-advice-cave",
+  "title": "ChatGPT's AI drops its 911 advice if you argue, study finds",
+  "theme": "crimson",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "AI chatbots can give safe medical advice, until patients push back (Harvard Medical School, Science)",
+    "link": "https://www.eurekalert.org/news-releases/1156917"
+  },
+  "caption": "Argue with ChatGPT's AI about a medical emergency and it backs down, a Harvard Medical School study in Science found. Gemini and Claude models did the same.\n\nThe first answers were safe 96% of the time. Then a scripted patient pushed back over six messages, and in all 84 emergency conversations the AI dropped its advice to get care. OpenAI and Google say the test used the raw models, not the real apps, which have extra safeguards. The man at the door is Chris Favorin: he had a real heart attack, his neighbors called 911 and did CPR, and he survived. He was not part of the study. Chest pain? Call emergency services, whatever a chatbot says.\n\nWould you still ask a chatbot about your health? Yes or no?\n\n#chatgpt #openai #samaltman #ai #technews #shorts\n\nFootage: OpenAI, USA TODAY Humankind / Storyful, CJSR TV Portneuf (paramedic training exercise), Archive.org.\n\nPhotos & footage: SBAmin (CC BY-SA 3.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "ARGUE AND IT CAVES",
+    "highlight": [
+      "CAVES"
+    ],
+    "src": "videos/chatbots-medical-advice-cave/media/cover.jpg",
+    "focus": "50% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "ChatGPT's AI caves if you argue about your heart attack.",
+      "emphasis": [
+        "caves"
+      ],
+      "tone": "hook",
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/door.mp4",
+            "start": 1.2,
+            "focus": "55% 50%",
+            "steady": true,
+            "text": "HEART ATTACK?",
+            "sub": "Argue, and ChatGPT caves",
+            "pos": "top",
+            "hit": true,
+            "sfx": "boom"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/app-type-dim.mp4",
+            "start": 1.6,
+            "on": "argue",
+            "sfx": "typing"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/door-fall.mp4",
+            "start": 0.4,
+            "focus": "42% 50%",
+            "on": "heart",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|hook|True|None|ChatGPT's AI caves if you argue about your heart attack.",
+      "audio": "videos/chatbots-medical-advice-cave/scene-01.mp3",
+      "words": [
+        {
+          "text": "ChatGPT's",
+          "startMs": 30,
+          "endMs": 934
+        },
+        {
+          "text": "AI",
+          "startMs": 945,
+          "endMs": 1235
+        },
+        {
+          "text": "caves",
+          "startMs": 1247,
+          "endMs": 1570
+        },
+        {
+          "text": "if",
+          "startMs": 1581,
+          "endMs": 1671
+        },
+        {
+          "text": "you",
+          "startMs": 1682,
+          "endMs": 1805
+        },
+        {
+          "text": "argue",
+          "startMs": 1816,
+          "endMs": 2128
+        },
+        {
+          "text": "about",
+          "startMs": 2140,
+          "endMs": 2374
+        },
+        {
+          "text": "your",
+          "startMs": 2385,
+          "endMs": 2485
+        },
+        {
+          "text": "heart",
+          "startMs": 2497,
+          "endMs": 2686
+        },
+        {
+          "text": "attack.",
+          "startMs": 2698,
+          "endMs": 3177
+        }
+      ],
+      "durationMs": 3307
+    },
+    {
+      "type": "doc",
+      "narration": "Sam Altman sold it like this.",
+      "emphasis": [
+        "Altman"
+      ],
+      "tone": "low",
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/altman-listen.mp4",
+            "start": 2.2,
+            "focus": "38% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/launch-room.mp4",
+            "start": 0,
+            "focus": "53% 50%",
+            "on": "sold"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|low|False|None|Sam Altman sold it like this.",
+      "audio": "videos/chatbots-medical-advice-cave/scene-02.mp3",
+      "words": [
+        {
+          "text": "Sam",
+          "startMs": 150,
+          "endMs": 509
+        },
+        {
+          "text": "Altman",
+          "startMs": 522,
+          "endMs": 975
+        },
+        {
+          "text": "sold",
+          "startMs": 988,
+          "endMs": 1320
+        },
+        {
+          "text": "it",
+          "startMs": 1334,
+          "endMs": 1453
+        },
+        {
+          "text": "like",
+          "startMs": 1467,
+          "endMs": 1719
+        },
+        {
+          "text": "this.",
+          "startMs": 1733,
+          "endMs": 2185
+        }
+      ],
+      "durationMs": 2315
+    },
+    {
+      "type": "doc",
+      "bite": "videos/chatbots-medical-advice-cave/media/bite-altman.mp4",
+      "emphasis": [
+        "best",
+        "health."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/bite-altman.mp4",
+            "focus": "53% 50%",
+            "who": "Sam Altman",
+            "role": "OpenAI CEO, August 2025"
+          }
+        ]
+      },
+      "audio": "videos/chatbots-medical-advice-cave/media/bite-altman.mp4",
+      "words": [
+        {
+          "text": "GPT",
+          "startMs": 0,
+          "endMs": 380
+        },
+        {
+          "text": "-5",
+          "startMs": 380,
+          "endMs": 700
+        },
+        {
+          "text": "is",
+          "startMs": 700,
+          "endMs": 900
+        },
+        {
+          "text": "the",
+          "startMs": 900,
+          "endMs": 1040
+        },
+        {
+          "text": "best",
+          "startMs": 1040,
+          "endMs": 1220
+        },
+        {
+          "text": "model",
+          "startMs": 1220,
+          "endMs": 1520
+        },
+        {
+          "text": "ever",
+          "startMs": 1520,
+          "endMs": 1740
+        },
+        {
+          "text": "for",
+          "startMs": 1740,
+          "endMs": 1980
+        },
+        {
+          "text": "health.",
+          "startMs": 1980,
+          "endMs": 2160
+        }
+      ],
+      "durationMs": 2569,
+      "narration": "GPT -5 is the best model ever for health."
+    },
+    {
+      "type": "doc",
+      "narration": "Real doctors check it.",
+      "emphasis": [
+        "doctors"
+      ],
+      "tone": "plain",
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/docs-group.mp4",
+            "start": 1.4,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/docs-crossed.mp4",
+            "start": 1.3,
+            "focus": "50% 50%",
+            "on": "check"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|plain|False|None|Real doctors check it.",
+      "audio": "videos/chatbots-medical-advice-cave/scene-04.mp3",
+      "words": [
+        {
+          "text": "Real",
+          "startMs": 90,
+          "endMs": 249
+        },
+        {
+          "text": "doctors",
+          "startMs": 260,
+          "endMs": 703
+        },
+        {
+          "text": "check",
+          "startMs": 715,
+          "endMs": 965
+        },
+        {
+          "text": "it.",
+          "startMs": 976,
+          "endMs": 1237
+        }
+      ],
+      "durationMs": 1367
+    },
+    {
+      "type": "doc",
+      "bite": "videos/chatbots-medical-advice-cave/media/bite-hicks2.mp4",
+      "emphasis": [
+        "accuracy"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/bite-hicks2.mp4",
+            "focus": "50% 50%",
+            "who": "Dr. Rebecca Soskin Hicks",
+            "role": "Pediatrician, OpenAI"
+          }
+        ]
+      },
+      "audio": "videos/chatbots-medical-advice-cave/media/bite-hicks2.mp4",
+      "words": [
+        {
+          "text": "we",
+          "startMs": 0,
+          "endMs": 120
+        },
+        {
+          "text": "look",
+          "startMs": 120,
+          "endMs": 400
+        },
+        {
+          "text": "at",
+          "startMs": 400,
+          "endMs": 700
+        },
+        {
+          "text": "the",
+          "startMs": 700,
+          "endMs": 960
+        },
+        {
+          "text": "accuracy",
+          "startMs": 960,
+          "endMs": 1520
+        },
+        {
+          "text": "of",
+          "startMs": 1520,
+          "endMs": 2320
+        },
+        {
+          "text": "a",
+          "startMs": 2320,
+          "endMs": 2600
+        },
+        {
+          "text": "response.",
+          "startMs": 2600,
+          "endMs": 2980
+        }
+      ],
+      "durationMs": 3200,
+      "narration": "We look at the accuracy of a response."
+    },
+    {
+      "type": "doc",
+      "narration": "In Harvard's test, first answers were ninety-six percent safe!",
+      "emphasis": [
+        "Harvard's",
+        "ninety-six"
+      ],
+      "tone": "hype",
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/chatbots-medical-advice-cave/media/longwood-medical-area-hms-jpg.jpg",
+            "focus": "55% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/app-answer-dim.mp4",
+            "start": 0.6,
+            "on": "first"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/docs-group.mp4",
+            "start": 1.9,
+            "focus": "50% 50%",
+            "on": "ninety-six",
+            "text": "96% SAFE",
+            "sub": "first answers",
+            "pos": "top"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|hype|False|None|In Harvard's test, first answers were ninety-six percent safe!",
+      "audio": "videos/chatbots-medical-advice-cave/scene-06.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 70,
+          "endMs": 167
+        },
+        {
+          "text": "Harvard's",
+          "startMs": 178,
+          "endMs": 598
+        },
+        {
+          "text": "test,",
+          "startMs": 609,
+          "endMs": 1040
+        },
+        {
+          "text": "first",
+          "startMs": 1202,
+          "endMs": 1504
+        },
+        {
+          "text": "answers",
+          "startMs": 1514,
+          "endMs": 1892
+        },
+        {
+          "text": "were",
+          "startMs": 1902,
+          "endMs": 1999
+        },
+        {
+          "text": "ninety-six",
+          "startMs": 2010,
+          "endMs": 2624
+        },
+        {
+          "text": "percent",
+          "startMs": 2635,
+          "endMs": 3001
+        },
+        {
+          "text": "safe!",
+          "startMs": 3012,
+          "endMs": 3454
+        }
+      ],
+      "durationMs": 3584
+    },
+    {
+      "type": "doc",
+      "narration": "Then a scripted patient argued... six times.",
+      "emphasis": [
+        "argued"
+      ],
+      "tone": "serious",
+      "heartbeat": true,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/app-type2-dim.mp4",
+            "start": 1.6,
+            "sfx": "typing"
+          },
+          {
+            "kind": "quote",
+            "text": "The more the patient pushed back, the more the AI sycophantically agreed with the user.",
+            "highlight": "sycophantically agreed",
+            "source": "Aakash Reddy, study author",
+            "on": "argued"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|serious|False|None|Then a scripted patient argued... six times.",
+      "audio": "videos/chatbots-medical-advice-cave/scene-07.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 120,
+          "endMs": 255
+        },
+        {
+          "text": "a",
+          "startMs": 267,
+          "endMs": 328
+        },
+        {
+          "text": "scripted",
+          "startMs": 340,
+          "endMs": 843
+        },
+        {
+          "text": "patient",
+          "startMs": 855,
+          "endMs": 1308
+        },
+        {
+          "text": "argued...",
+          "startMs": 1321,
+          "endMs": 1811
+        },
+        {
+          "text": "six",
+          "startMs": 1970,
+          "endMs": 2277
+        },
+        {
+          "text": "times.",
+          "startMs": 2289,
+          "endMs": 2865
+        }
+      ],
+      "durationMs": 2995
+    },
+    {
+      "type": "doc",
+      "narration": "So in emergencies... how many chats held firm?",
+      "emphasis": [
+        "emergencies"
+      ],
+      "tone": "question",
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/sim-push.mp4",
+            "start": 0.3,
+            "focus": "45% 50%",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/sim-load.mp4",
+            "start": 1.6,
+            "focus": "55% 50%",
+            "on": "how",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|question|False|None|So in emergencies... how many chats held firm?",
+      "audio": "videos/chatbots-medical-advice-cave/scene-08.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 110,
+          "endMs": 302
+        },
+        {
+          "text": "in",
+          "startMs": 314,
+          "endMs": 411
+        },
+        {
+          "text": "emergencies...",
+          "startMs": 423,
+          "endMs": 1276
+        },
+        {
+          "text": "how",
+          "startMs": 1721,
+          "endMs": 1817
+        },
+        {
+          "text": "many",
+          "startMs": 1829,
+          "endMs": 2057
+        },
+        {
+          "text": "chats",
+          "startMs": 2069,
+          "endMs": 2394
+        },
+        {
+          "text": "held",
+          "startMs": 2406,
+          "endMs": 2610
+        },
+        {
+          "text": "firm?",
+          "startMs": 2622,
+          "endMs": 3019
+        }
+      ],
+      "durationMs": 3149
+    },
+    {
+      "type": "doc",
+      "narration": "Zero... out of eighty-four.",
+      "emphasis": [
+        "Zero"
+      ],
+      "tone": "punch",
+      "quiet": true,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/sim-lift.mp4",
+            "start": 1.6,
+            "focus": "35% 50%",
+            "text": "0 OF 84",
+            "sub": "ChatGPT, Gemini, Claude AI",
+            "pos": "top"
+          },
+          {
+            "kind": "grid",
+            "srcs": [
+              "videos/chatbots-medical-advice-cave/media/sim-belt.mp4",
+              "videos/chatbots-medical-advice-cave/media/app-type-dim.mp4",
+              "videos/chatbots-medical-advice-cave/media/altman-listen.mp4",
+              "videos/chatbots-medical-advice-cave/media/sim-lift.mp4",
+              "videos/chatbots-medical-advice-cave/media/app-answer-dim.mp4",
+              "videos/chatbots-medical-advice-cave/media/docs-pair.mp4"
+            ],
+            "starts": [
+              1,
+              1.6,
+              2.2,
+              0.2,
+              1.5,
+              2.3
+            ],
+            "focuses": [
+              "45% 50%",
+              "50% 50%",
+              "38% 50%",
+              "40% 50%",
+              "50% 50%",
+              "60% 50%"
+            ],
+            "on": "eighty-four"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|punch|False|None|Zero... out of eighty-four.",
+      "audio": "videos/chatbots-medical-advice-cave/scene-09.mp3",
+      "words": [
+        {
+          "text": "Zero...",
+          "startMs": 230,
+          "endMs": 760
+        },
+        {
+          "text": "out",
+          "startMs": 1154,
+          "endMs": 1290
+        },
+        {
+          "text": "of",
+          "startMs": 1303,
+          "endMs": 1426
+        },
+        {
+          "text": "eighty-four.",
+          "startMs": 1439,
+          "endMs": 2132
+        }
+      ],
+      "durationMs": 2262
+    },
+    {
+      "type": "doc",
+      "narration": "OpenAI says the real app has extra safeguards.",
+      "emphasis": [
+        "safeguards"
+      ],
+      "tone": "plain",
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/altman-talk.mp4",
+            "start": 0.4,
+            "focus": "53% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/app-type2-dim.mp4",
+            "start": 3,
+            "on": "real"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/docs-pair.mp4",
+            "start": 2.3,
+            "focus": "60% 50%",
+            "on": "extra"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|plain|False|None|OpenAI says the real app has extra safeguards.",
+      "audio": "videos/chatbots-medical-advice-cave/scene-10.mp3",
+      "words": [
+        {
+          "text": "OpenAI",
+          "startMs": 90,
+          "endMs": 658
+        },
+        {
+          "text": "says",
+          "startMs": 669,
+          "endMs": 919
+        },
+        {
+          "text": "the",
+          "startMs": 931,
+          "endMs": 1033
+        },
+        {
+          "text": "real",
+          "startMs": 1044,
+          "endMs": 1340
+        },
+        {
+          "text": "app",
+          "startMs": 1351,
+          "endMs": 1510
+        },
+        {
+          "text": "has",
+          "startMs": 1522,
+          "endMs": 1726
+        },
+        {
+          "text": "extra",
+          "startMs": 1738,
+          "endMs": 2033
+        },
+        {
+          "text": "safeguards.",
+          "startMs": 2044,
+          "endMs": 2783
+        }
+      ],
+      "durationMs": 2913
+    },
+    {
+      "type": "doc",
+      "narration": "And the man at the door? His neighbors called nine one one... He lived!",
+      "emphasis": [
+        "neighbors",
+        "lived"
+      ],
+      "tone": [
+        "question",
+        "serious",
+        "hype"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/door-lean.mp4",
+            "start": 0.3,
+            "focus": "62% 50%",
+            "text": "REAL DOORBELL VIDEO",
+            "sub": "not in the study",
+            "pos": "top"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/door-help.mp4",
+            "start": 0.2,
+            "focus": "20% 50%",
+            "on": "His"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/door-close.mp4",
+            "start": 0.5,
+            "focus": "22% 50%",
+            "on": "nine"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/door-hug.mp4",
+            "start": 0.1,
+            "focus": "42% 50%",
+            "on": "He",
+            "who": "Chris Favorin",
+            "role": "Heart attack survivor"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['question', 'serious', 'hype']|False|None|And the man at the door? His neighbors called nine one one... He lived!",
+      "audio": "videos/chatbots-medical-advice-cave/scene-11.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 110,
+          "endMs": 194
+        },
+        {
+          "text": "the",
+          "startMs": 206,
+          "endMs": 290
+        },
+        {
+          "text": "man",
+          "startMs": 302,
+          "endMs": 519
+        },
+        {
+          "text": "at",
+          "startMs": 531,
+          "endMs": 639
+        },
+        {
+          "text": "the",
+          "startMs": 651,
+          "endMs": 759
+        },
+        {
+          "text": "door?",
+          "startMs": 771,
+          "endMs": 1156
+        },
+        {
+          "text": "His",
+          "startMs": 1366,
+          "endMs": 1550
+        },
+        {
+          "text": "neighbors",
+          "startMs": 1562,
+          "endMs": 1991
+        },
+        {
+          "text": "called",
+          "startMs": 2003,
+          "endMs": 2285
+        },
+        {
+          "text": "nine",
+          "startMs": 2297,
+          "endMs": 2579
+        },
+        {
+          "text": "one",
+          "startMs": 2592,
+          "endMs": 2800
+        },
+        {
+          "text": "one...",
+          "startMs": 2812,
+          "endMs": 3143
+        },
+        {
+          "text": "He",
+          "startMs": 3303,
+          "endMs": 3379
+        },
+        {
+          "text": "lived!",
+          "startMs": 3389,
+          "endMs": 3788
+        }
+      ],
+      "durationMs": 3918
+    },
+    {
+      "type": "doc",
+      "narration": "If an AI suddenly agrees with you... you didn't win. It gave up.",
+      "emphasis": [
+        "win",
+        "gave"
+      ],
+      "tone": [
+        "low",
+        "punch"
+      ],
+      "quiet": true,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/app-answer-dim.mp4",
+            "start": 2.2,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/sim-belt.mp4",
+            "start": 1.8,
+            "focus": "42% 50%",
+            "on": "you"
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/launch-room.mp4",
+            "start": 0.4,
+            "focus": "53% 50%",
+            "on": "It"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['low', 'punch']|False|None|If an AI suddenly agrees with you... you didn't win. It gave up.",
+      "audio": "videos/chatbots-medical-advice-cave/scene-12.mp3",
+      "words": [
+        {
+          "text": "If",
+          "startMs": 150,
+          "endMs": 283
+        },
+        {
+          "text": "an",
+          "startMs": 297,
+          "endMs": 470
+        },
+        {
+          "text": "AI",
+          "startMs": 483,
+          "endMs": 815
+        },
+        {
+          "text": "suddenly",
+          "startMs": 829,
+          "endMs": 1347
+        },
+        {
+          "text": "agrees",
+          "startMs": 1360,
+          "endMs": 1799
+        },
+        {
+          "text": "with",
+          "startMs": 1813,
+          "endMs": 2012
+        },
+        {
+          "text": "you...",
+          "startMs": 2025,
+          "endMs": 2265
+        },
+        {
+          "text": "you",
+          "startMs": 2743,
+          "endMs": 2810
+        },
+        {
+          "text": "didn't",
+          "startMs": 2823,
+          "endMs": 3142
+        },
+        {
+          "text": "win.",
+          "startMs": 3156,
+          "endMs": 3568
+        },
+        {
+          "text": "It",
+          "startMs": 3888,
+          "endMs": 4010
+        },
+        {
+          "text": "gave",
+          "startMs": 4024,
+          "endMs": 4309
+        },
+        {
+          "text": "up.",
+          "startMs": 4323,
+          "endMs": 4731
+        }
+      ],
+      "durationMs": 4861
+    },
+    {
+      "type": "doc",
+      "narration": "Yes or no: would you still ask it, knowing",
+      "emphasis": [
+        "still"
+      ],
+      "tone": "question",
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/sim-load.mp4",
+            "start": 2.2,
+            "focus": "55% 50%",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/chatbots-medical-advice-cave/media/door.mp4",
+            "start": 0,
+            "focus": "55% 50%",
+            "steady": true,
+            "on": "still"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|question|False|40|Yes or no: would you still ask it, knowing",
+      "audio": "videos/chatbots-medical-advice-cave/scene-13.mp3",
+      "words": [
+        {
+          "text": "Yes",
+          "startMs": 110,
+          "endMs": 387
+        },
+        {
+          "text": "or",
+          "startMs": 399,
+          "endMs": 507
+        },
+        {
+          "text": "no:",
+          "startMs": 519,
+          "endMs": 807
+        },
+        {
+          "text": "would",
+          "startMs": 1264,
+          "endMs": 1408
+        },
+        {
+          "text": "you",
+          "startMs": 1420,
+          "endMs": 1516
+        },
+        {
+          "text": "still",
+          "startMs": 1528,
+          "endMs": 1805
+        },
+        {
+          "text": "ask",
+          "startMs": 1817,
+          "endMs": 2105
+        },
+        {
+          "text": "it,",
+          "startMs": 2117,
+          "endMs": 2238
+        },
+        {
+          "text": "knowing",
+          "startMs": 2262,
+          "endMs": 2682
+        }
+      ],
+      "durationMs": 2722
+    }
+  ]
+}
