@@ -1,0 +1,1029 @@
+{
+  "slug": "openai-ada-designs-cpu",
+  "title": "OpenAI's AI designed a CPU. Cadence lost $12B in a day",
+  "theme": "matrix",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "news",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "OpenAI says its new AI, GPT-Ada, designed a computer chip by itself: a 64-bit RISC-V CPU core, from a written wish list.\n\nOpenAI says the designs that passed ran an estimated 5x faster than the core they had to beat, and booted Linux in a simulator. No real chip has been built yet. The next day Cadence, whose software designs almost every chip, had its worst stock day since 2008 (down 13.9%, about $12.3 billion in value), on the same day Congress passed a chip export bill.\n\nWould you trust a chip an AI designed?\n\n#openai #gptada #cadence #ai #technews #shorts\nFootage: Cadence Design Systems, CNBC Television, OpenAI, Newegg Studios, AFP News Agency, Apple, Mii beta.",
+  "source": {
+    "title": "OpenAI's GPT-Ada designed a working 64-bit RISC-V processor core from scratch (The Inference)",
+    "link": "https://theinference.org/article/openai-says-its-gpt-ada-model-designed-a-working-64-bit-risc-v-cpu-core-from-scratch"
+  },
+  "thumbnail": {
+    "text": "AI DESIGNED A CPU",
+    "highlight": [
+      "AI"
+    ],
+    "src": "videos/openai-ada-designs-cpu/media/layout-color-still.jpg",
+    "focus": "72% 55%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "OpenAI's new A.I. just designed a computer brain... by itself.",
+      "emphasis": [],
+      "tone": "hook",
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/cpu-drop.mp4",
+            "focus": "74% 40%",
+            "text": "AI DESIGNED A CPU",
+            "sub": "OpenAI's GPT-Ada",
+            "pos": "top",
+            "hit": true,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/layout-color.mp4",
+            "start": 0.5,
+            "focus": "70% 50%",
+            "on": "new",
+            "text": "AI DESIGNED A CPU",
+            "sub": "OpenAI's GPT-Ada",
+            "pos": "top"
+          },
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/waveform.mp4",
+            "start": 0.5,
+            "focus": "60% 50%",
+            "on": "by",
+            "big": [
+              {
+                "t": "BY ITSELF",
+                "on": "itself"
+              }
+            ],
+            "bigPos": "middle"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|hook|True|None|OpenAI's new A.I. just designed a computer brain... by itself.",
+      "audio": "videos/openai-ada-designs-cpu/scene-01.mp3",
+      "words": [
+        {
+          "text": "OpenAI's",
+          "startMs": 30,
+          "endMs": 577
+        },
+        {
+          "text": "new",
+          "startMs": 588,
+          "endMs": 777
+        },
+        {
+          "text": "A.I.",
+          "startMs": 789,
+          "endMs": 1079
+        },
+        {
+          "text": "just",
+          "startMs": 1090,
+          "endMs": 1313
+        },
+        {
+          "text": "designed",
+          "startMs": 1324,
+          "endMs": 1659
+        },
+        {
+          "text": "a",
+          "startMs": 1670,
+          "endMs": 1715
+        },
+        {
+          "text": "computer",
+          "startMs": 1726,
+          "endMs": 2161
+        },
+        {
+          "text": "brain...",
+          "startMs": 2173,
+          "endMs": 2541
+        },
+        {
+          "text": "by",
+          "startMs": 2831,
+          "endMs": 3021
+        },
+        {
+          "text": "itself.",
+          "startMs": 3032,
+          "endMs": 3601
+        }
+      ],
+      "durationMs": 3731
+    },
+    {
+      "type": "doc",
+      "narration": "Engineers gave GPT-Ada a wish list, and a size limit.",
+      "emphasis": [],
+      "tone": "plain",
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/voyager-card.mp4",
+            "start": 0.2,
+            "focus": "50% 50%",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/spec-typing.mp4",
+            "start": 0.5,
+            "focus": "45% 50%",
+            "on": "wish"
+          },
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/a19-chip.mp4",
+            "start": 1.3,
+            "focus": "50% 50%",
+            "on": "size",
+            "big": [
+              {
+                "t": "SIZE LIMIT",
+                "on": "size"
+              }
+            ],
+            "bigPos": "bottom"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|plain|False|None|Engineers gave GPT-Ada a wish list, and a size limit.",
+      "audio": "videos/openai-ada-designs-cpu/scene-02.mp3",
+      "words": [
+        {
+          "text": "Engineers",
+          "startMs": 90,
+          "endMs": 579
+        },
+        {
+          "text": "gave",
+          "startMs": 590,
+          "endMs": 772
+        },
+        {
+          "text": "GPT-Ada",
+          "startMs": 783,
+          "endMs": 1442
+        },
+        {
+          "text": "a",
+          "startMs": 1454,
+          "endMs": 1533
+        },
+        {
+          "text": "wish",
+          "startMs": 1544,
+          "endMs": 1794
+        },
+        {
+          "text": "list,",
+          "startMs": 1806,
+          "endMs": 2135
+        },
+        {
+          "text": "and",
+          "startMs": 2158,
+          "endMs": 2249
+        },
+        {
+          "text": "a",
+          "startMs": 2260,
+          "endMs": 2306
+        },
+        {
+          "text": "size",
+          "startMs": 2317,
+          "endMs": 2658
+        },
+        {
+          "text": "limit.",
+          "startMs": 2669,
+          "endMs": 3113
+        }
+      ],
+      "durationMs": 3243
+    },
+    {
+      "type": "doc",
+      "narration": "It wrote the whole chip... and in a simulator, it booted Linux!",
+      "emphasis": [],
+      "tone": [
+        "serious",
+        "hype"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/rtl-code.mp4",
+            "start": 0.3,
+            "focus": "40% 50%",
+            "big": [
+              {
+                "t": "THE WHOLE CHIP",
+                "on": "whole"
+              }
+            ],
+            "bigPos": "top"
+          },
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/waveform.mp4",
+            "start": 2.5,
+            "focus": "45% 50%",
+            "on": "and"
+          },
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/linux-boot.mp4",
+            "start": 2,
+            "focus": "30% 50%",
+            "on": "booted",
+            "big": [
+              {
+                "t": "LINUX",
+                "on": "Linux"
+              }
+            ],
+            "bigPos": "middle",
+            "transition": "glitch"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['serious', 'hype']|False|None|It wrote the whole chip... and in a simulator, it booted Linux!",
+      "audio": "videos/openai-ada-designs-cpu/scene-03.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 120,
+          "endMs": 255
+        },
+        {
+          "text": "wrote",
+          "startMs": 267,
+          "endMs": 451
+        },
+        {
+          "text": "the",
+          "startMs": 463,
+          "endMs": 536
+        },
+        {
+          "text": "whole",
+          "startMs": 549,
+          "endMs": 757
+        },
+        {
+          "text": "chip...",
+          "startMs": 769,
+          "endMs": 1284
+        },
+        {
+          "text": "and",
+          "startMs": 1835,
+          "endMs": 1982
+        },
+        {
+          "text": "in",
+          "startMs": 1995,
+          "endMs": 2105
+        },
+        {
+          "text": "a",
+          "startMs": 2117,
+          "endMs": 2179
+        },
+        {
+          "text": "simulator,",
+          "startMs": 2191,
+          "endMs": 2804
+        },
+        {
+          "text": "it",
+          "startMs": 2828,
+          "endMs": 2963
+        },
+        {
+          "text": "booted",
+          "startMs": 2975,
+          "endMs": 3318
+        },
+        {
+          "text": "Linux!",
+          "startMs": 3331,
+          "endMs": 3894
+        }
+      ],
+      "durationMs": 4024
+    },
+    {
+      "type": "doc",
+      "narration": "OpenAI says it ran an estimated five times faster than its target.",
+      "emphasis": [],
+      "tone": "plain",
+      "props": {
+        "shots": [
+          {
+            "kind": "count",
+            "src": "videos/openai-ada-designs-cpu/media/socket-pins.mp4",
+            "from": 1,
+            "to": 5,
+            "decimals": 0,
+            "suffix": "X FASTER",
+            "on2": "five",
+            "color": "#f4efe6",
+            "hide": [
+              "five",
+              "times",
+              "faster"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "Our model's passing designs achieved an average estimated throughput of 5.0× that of the reference core.",
+            "highlight": "5.0×",
+            "source": "OpenAI, December 2026",
+            "on": "than"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|plain|False|None|OpenAI says it ran an estimated five times faster than its target.",
+      "audio": "videos/openai-ada-designs-cpu/scene-04.mp3",
+      "words": [
+        {
+          "text": "OpenAI",
+          "startMs": 90,
+          "endMs": 635
+        },
+        {
+          "text": "says",
+          "startMs": 646,
+          "endMs": 885
+        },
+        {
+          "text": "it",
+          "startMs": 896,
+          "endMs": 1010
+        },
+        {
+          "text": "ran",
+          "startMs": 1021,
+          "endMs": 1215
+        },
+        {
+          "text": "an",
+          "startMs": 1226,
+          "endMs": 1362
+        },
+        {
+          "text": "estimated",
+          "startMs": 1374,
+          "endMs": 1908
+        },
+        {
+          "text": "five",
+          "startMs": 1919,
+          "endMs": 2215
+        },
+        {
+          "text": "times",
+          "startMs": 2226,
+          "endMs": 2544
+        },
+        {
+          "text": "faster",
+          "startMs": 2555,
+          "endMs": 2953
+        },
+        {
+          "text": "than",
+          "startMs": 2965,
+          "endMs": 3101
+        },
+        {
+          "text": "its",
+          "startMs": 3112,
+          "endMs": 3260
+        },
+        {
+          "text": "target.",
+          "startMs": 3271,
+          "endMs": 3749
+        }
+      ],
+      "durationMs": 3879
+    },
+    {
+      "type": "doc",
+      "narration": "So who's worried? Ask Anirudh Devgan.",
+      "emphasis": [],
+      "tone": [
+        "question",
+        "punch"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/nyse-traders.mp4",
+            "start": 0.5,
+            "focus": "55% 40%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/devgan-stage.mp4",
+            "start": 1,
+            "focus": "66% 60%",
+            "zoom": "66% 70%",
+            "on": "Ask"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['question', 'punch']|False|None|So who's worried? Ask Anirudh Devgan.",
+      "audio": "videos/openai-ada-designs-cpu/scene-05.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 110,
+          "endMs": 242
+        },
+        {
+          "text": "who's",
+          "startMs": 254,
+          "endMs": 519
+        },
+        {
+          "text": "worried?",
+          "startMs": 531,
+          "endMs": 1000
+        },
+        {
+          "text": "Ask",
+          "startMs": 1320,
+          "endMs": 1660
+        },
+        {
+          "text": "Anirudh",
+          "startMs": 1673,
+          "endMs": 2176
+        },
+        {
+          "text": "Devgan.",
+          "startMs": 2190,
+          "endMs": 2815
+        }
+      ],
+      "durationMs": 2945
+    },
+    {
+      "type": "doc",
+      "bite": "videos/openai-ada-designs-cpu/media/bite-devgan.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/bite-devgan.mp4",
+            "focus": "36% 40%",
+            "who": "Anirudh Devgan",
+            "role": "Cadence CEO",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/cadence-nvidia.mp4",
+            "start": 0.5,
+            "focus": "50% 45%",
+            "on": "designed"
+          }
+        ]
+      },
+      "audio": "videos/openai-ada-designs-cpu/media/bite-devgan.mp4",
+      "words": [
+        {
+          "text": "Almost",
+          "startMs": 0,
+          "endMs": 340
+        },
+        {
+          "text": "any",
+          "startMs": 340,
+          "endMs": 860
+        },
+        {
+          "text": "chip",
+          "startMs": 860,
+          "endMs": 1120
+        },
+        {
+          "text": "in",
+          "startMs": 1120,
+          "endMs": 1640
+        },
+        {
+          "text": "the",
+          "startMs": 1640,
+          "endMs": 1760
+        },
+        {
+          "text": "world",
+          "startMs": 1760,
+          "endMs": 2100
+        },
+        {
+          "text": "is",
+          "startMs": 2100,
+          "endMs": 3420
+        },
+        {
+          "text": "designed",
+          "startMs": 3420,
+          "endMs": 3780
+        },
+        {
+          "text": "with",
+          "startMs": 3780,
+          "endMs": 3980
+        },
+        {
+          "text": "some",
+          "startMs": 3980,
+          "endMs": 4200
+        },
+        {
+          "text": "form",
+          "startMs": 4200,
+          "endMs": 4500
+        },
+        {
+          "text": "of",
+          "startMs": 4500,
+          "endMs": 4820
+        },
+        {
+          "text": "cadence",
+          "startMs": 4820,
+          "endMs": 5040
+        },
+        {
+          "text": "software.",
+          "startMs": 5040,
+          "endMs": 5400
+        }
+      ],
+      "durationMs": 5506,
+      "narration": "Almost any chip in the world is designed with some form of cadence software."
+    },
+    {
+      "type": "doc",
+      "narration": "Next day, Cadence had its worst day since two thousand eight. Twelve billion dollars... gone.",
+      "emphasis": [],
+      "tone": [
+        "serious",
+        "punch"
+      ],
+      "heartbeat": true,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/cadence-hq.mp4",
+            "start": 0.2,
+            "focus": "45% 50%"
+          },
+          {
+            "kind": "headline",
+            "source": "Yahoo Finance",
+            "date": "Dec 23, 2026",
+            "text": "Cadence Stock Just Had Its Worst Day Since December 2008",
+            "highlight": "Worst Day Since December 2008",
+            "on": "worst"
+          },
+          {
+            "kind": "count",
+            "src": "videos/openai-ada-designs-cpu/media/nyse-ticker.mp4",
+            "to": 12.3,
+            "decimals": 1,
+            "prefix": "$",
+            "suffix": "BILLION",
+            "on": "Twelve",
+            "on2": "dollars",
+            "hide": [
+              "Twelve",
+              "billion",
+              "dollars"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/nyse-traders.mp4",
+            "start": 3,
+            "focus": "50% 40%",
+            "on": "gone",
+            "big": [
+              {
+                "t": "GONE",
+                "on": "gone",
+                "color": "red"
+              }
+            ],
+            "bigPos": "bottom"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['serious', 'punch']|False|None|Next day, Cadence had its worst day since two thousand eight. Twelve billion dollars... gone.",
+      "audio": "videos/openai-ada-designs-cpu/scene-07.mp3",
+      "words": [
+        {
+          "text": "Next",
+          "startMs": 120,
+          "endMs": 426
+        },
+        {
+          "text": "day,",
+          "startMs": 438,
+          "endMs": 745
+        },
+        {
+          "text": "Cadence",
+          "startMs": 769,
+          "endMs": 1149
+        },
+        {
+          "text": "had",
+          "startMs": 1161,
+          "endMs": 1321
+        },
+        {
+          "text": "its",
+          "startMs": 1333,
+          "endMs": 1480
+        },
+        {
+          "text": "worst",
+          "startMs": 1492,
+          "endMs": 1811
+        },
+        {
+          "text": "day",
+          "startMs": 1823,
+          "endMs": 2007
+        },
+        {
+          "text": "since",
+          "startMs": 2019,
+          "endMs": 2289
+        },
+        {
+          "text": "two",
+          "startMs": 2301,
+          "endMs": 2448
+        },
+        {
+          "text": "thousand",
+          "startMs": 2460,
+          "endMs": 2865
+        },
+        {
+          "text": "eight.",
+          "startMs": 2877,
+          "endMs": 3232
+        },
+        {
+          "text": "Twelve",
+          "startMs": 3552,
+          "endMs": 3878
+        },
+        {
+          "text": "billion",
+          "startMs": 3892,
+          "endMs": 4286
+        },
+        {
+          "text": "dollars...",
+          "startMs": 4299,
+          "endMs": 4802
+        },
+        {
+          "text": "gone.",
+          "startMs": 4829,
+          "endMs": 5305
+        }
+      ],
+      "durationMs": 5435
+    },
+    {
+      "type": "doc",
+      "narration": "But a chip export bill hit that day too. And no real chip exists yet.",
+      "emphasis": [],
+      "tone": [
+        "plain",
+        "low"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "word",
+            "text": "CHIP EXPORT BILL"
+          },
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/socket-pins.mp4",
+            "start": 1,
+            "focus": "45% 50%",
+            "on": "And",
+            "big": [
+              {
+                "t": "NO REAL CHIP",
+                "on": "real"
+              },
+              {
+                "t": "YET",
+                "on": "yet"
+              }
+            ],
+            "bigPos": "top"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['plain', 'low']|False|None|But a chip export bill hit that day too. And no real chip exists yet.",
+      "audio": "videos/openai-ada-designs-cpu/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 90,
+          "endMs": 169
+        },
+        {
+          "text": "a",
+          "startMs": 180,
+          "endMs": 237
+        },
+        {
+          "text": "chip",
+          "startMs": 249,
+          "endMs": 499
+        },
+        {
+          "text": "export",
+          "startMs": 510,
+          "endMs": 919
+        },
+        {
+          "text": "bill",
+          "startMs": 930,
+          "endMs": 1090
+        },
+        {
+          "text": "hit",
+          "startMs": 1101,
+          "endMs": 1294
+        },
+        {
+          "text": "that",
+          "startMs": 1305,
+          "endMs": 1487
+        },
+        {
+          "text": "day",
+          "startMs": 1499,
+          "endMs": 1658
+        },
+        {
+          "text": "too.",
+          "startMs": 1669,
+          "endMs": 2044
+        },
+        {
+          "text": "And",
+          "startMs": 2284,
+          "endMs": 2390
+        },
+        {
+          "text": "no",
+          "startMs": 2404,
+          "endMs": 2617
+        },
+        {
+          "text": "real",
+          "startMs": 2630,
+          "endMs": 2843
+        },
+        {
+          "text": "chip",
+          "startMs": 2856,
+          "endMs": 3135
+        },
+        {
+          "text": "exists",
+          "startMs": 3148,
+          "endMs": 3627
+        },
+        {
+          "text": "yet.",
+          "startMs": 3640,
+          "endMs": 4053
+        }
+      ],
+      "durationMs": 4183
+    },
+    {
+      "type": "doc",
+      "narration": "A.I. runs on chips. Now it's drawing the chips it runs on.",
+      "emphasis": [],
+      "tone": [
+        "plain",
+        "punch"
+      ],
+      "quiet": true,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/a19-chip.mp4",
+            "start": 1.9,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/layout-color.mp4",
+            "start": 2.5,
+            "focus": "50% 50%",
+            "on": "Now",
+            "big": [
+              {
+                "t": "DRAWING",
+                "on": "drawing"
+              },
+              {
+                "t": "ITS OWN CHIPS",
+                "on": "chips"
+              }
+            ],
+            "bigPos": "middle"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['plain', 'punch']|False|None|A.I. runs on chips. Now it's drawing the chips it runs on.",
+      "audio": "videos/openai-ada-designs-cpu/scene-09.mp3",
+      "words": [
+        {
+          "text": "A.I.",
+          "startMs": 90,
+          "endMs": 328
+        },
+        {
+          "text": "runs",
+          "startMs": 340,
+          "endMs": 624
+        },
+        {
+          "text": "on",
+          "startMs": 635,
+          "endMs": 760
+        },
+        {
+          "text": "chips.",
+          "startMs": 772,
+          "endMs": 1294
+        },
+        {
+          "text": "Now",
+          "startMs": 1614,
+          "endMs": 1831
+        },
+        {
+          "text": "it's",
+          "startMs": 1845,
+          "endMs": 1995
+        },
+        {
+          "text": "drawing",
+          "startMs": 2008,
+          "endMs": 2375
+        },
+        {
+          "text": "the",
+          "startMs": 2389,
+          "endMs": 2484
+        },
+        {
+          "text": "chips",
+          "startMs": 2497,
+          "endMs": 2864
+        },
+        {
+          "text": "it",
+          "startMs": 2878,
+          "endMs": 3041
+        },
+        {
+          "text": "runs",
+          "startMs": 3054,
+          "endMs": 3394
+        },
+        {
+          "text": "on.",
+          "startMs": 3408,
+          "endMs": 3761
+        }
+      ],
+      "durationMs": 3891
+    },
+    {
+      "type": "doc",
+      "narration": "Send this to a friend, and ask how they feel, knowing",
+      "emphasis": [],
+      "tone": "low",
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/iphone-game.mp4",
+            "start": 0.3,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/openai-ada-designs-cpu/media/cpu-drop.mp4",
+            "focus": "74% 40%",
+            "on": "knowing",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|low|False|40|Send this to a friend, and ask how they feel, knowing",
+      "audio": "videos/openai-ada-designs-cpu/scene-10.mp3",
+      "words": [
+        {
+          "text": "Send",
+          "startMs": 150,
+          "endMs": 430
+        },
+        {
+          "text": "this",
+          "startMs": 443,
+          "endMs": 629
+        },
+        {
+          "text": "to",
+          "startMs": 642,
+          "endMs": 789
+        },
+        {
+          "text": "a",
+          "startMs": 802,
+          "endMs": 882
+        },
+        {
+          "text": "friend,",
+          "startMs": 895,
+          "endMs": 1307
+        },
+        {
+          "text": "and",
+          "startMs": 1334,
+          "endMs": 1427
+        },
+        {
+          "text": "ask",
+          "startMs": 1440,
+          "endMs": 1720
+        },
+        {
+          "text": "how",
+          "startMs": 1733,
+          "endMs": 1879
+        },
+        {
+          "text": "they",
+          "startMs": 1892,
+          "endMs": 2065
+        },
+        {
+          "text": "feel,",
+          "startMs": 2079,
+          "endMs": 2438
+        },
+        {
+          "text": "knowing",
+          "startMs": 2464,
+          "endMs": 2983
+        }
+      ],
+      "durationMs": 3023
+    }
+  ]
+}

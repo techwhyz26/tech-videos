@@ -1,0 +1,326 @@
+[
+ {
+  "title": "bite-jensen",
+  "source": "https://www.youtube.com/watch?v=zTSdXX-pZjQ",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/bite-jensen.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-devgan",
+  "source": "https://www.youtube.com/watch?v=BG1_3DpMwyM",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/bite-devgan.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "socket-pins",
+  "source": "https://www.youtube.com/watch?v=dP0vMiHd-_Y",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/socket-pins.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "voyager-card",
+  "source": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/voyager-card.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "waveform",
+  "source": "https://www.youtube.com/watch?v=p_U-4-jKgcU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/waveform.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "layout",
+  "source": "https://www.youtube.com/watch?v=n92_nSbAoXo",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/layout.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "layout-color",
+  "source": "https://www.youtube.com/watch?v=n92_nSbAoXo",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/layout-color.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "linux-boot",
+  "source": "https://www.youtube.com/watch?v=qN8TRtr_D4E",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/linux-boot.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "rtl-code",
+  "source": "https://www.youtube.com/watch?v=p_U-4-jKgcU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/rtl-code.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "chip-float",
+  "source": "https://www.youtube.com/watch?v=n92_nSbAoXo",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/chip-float.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "spec-typing",
+  "source": "https://www.youtube.com/watch?v=p_U-4-jKgcU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/spec-typing.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "devgan-stage",
+  "source": "https://www.youtube.com/watch?v=Ec6kkQH0Fzo",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/devgan-stage.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "devgan-close",
+  "source": "https://www.youtube.com/watch?v=Ec6kkQH0Fzo",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/devgan-close.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "cadence-nvidia",
+  "source": "https://www.youtube.com/watch?v=Ec6kkQH0Fzo",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/cadence-nvidia.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "cadence-hq",
+  "source": "https://www.youtube.com/watch?v=kft296z0h1o",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/cadence-hq.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "nyse-traders",
+  "source": "https://www.youtube.com/watch?v=P7e1hExmFsY",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/nyse-traders.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "nyse-ticker",
+  "source": "https://www.youtube.com/watch?v=P7e1hExmFsY",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/nyse-ticker.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "capitol",
+  "source": "https://www.youtube.com/watch?v=Wq9zWz6iTQU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/capitol.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "cbs-chip",
+  "source": "https://www.youtube.com/watch?v=Wq9zWz6iTQU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/cbs-chip.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "a19-chip",
+  "source": "https://www.youtube.com/watch?v=sKJ0_NNcJzI",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/a19-chip.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "iphone-game",
+  "source": "https://www.youtube.com/watch?v=sKJ0_NNcJzI",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/iphone-game.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "cpu-drop",
+  "source": "https://www.youtube.com/watch?v=dP0vMiHd-_Y",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/cpu-drop.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of bite-devgan",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/bite-devgan-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of chip-float",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/chip-float-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of cadence-nvidia",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/cadence-nvidia-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of capitol",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/capitol-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of devgan-stage",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/devgan-stage-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of layout",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/layout-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of devgan-close",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/devgan-close-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of socket-pins",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/socket-pins-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "Super Blue Blood Moon",
+  "source": "https://images.nasa.gov/details/NHQ201801310001",
+  "author": "NASA",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/super-blue-blood-moon.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "jsc2015e005523",
+  "source": "https://images.nasa.gov/details/jsc2015e005523",
+  "author": "NASA",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/jsc2015e005523.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of spec-typing",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/spec-typing-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of a19-chip",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/a19-chip-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of layout-color",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/layout-color-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of cpu-drop",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/openai-ada-designs-cpu/media/cpu-drop-still.jpg",
+  "kind": "photo"
+ }
+]

@@ -13,6 +13,9 @@
     python tools/media.py clip   <slug> <video id or url> <start> <end> [name]
                                                                      download only that part (seconds), muted
     python tools/media.py still  <slug> <clip name> <second>        save one frame of a clip as a photo (for the cover)
+    python tools/media.py portrait <slug> <clip name> <second> <name> [x y size]
+                                                                     black and white portrait p-<name>.jpg for the board
+                                                                     (face centre x, y and crop height, in percent)
     python tools/media.py hear   <slug> <video id or url> <start> <end>
                                                                      what is said there, word by word with times
                                                                      (to find a sound bite of the person speaking)
@@ -353,6 +356,18 @@ def still(slug: str, name: str, sec: float) -> None:
                                "credit_needed": False})
 
 
+def portrait(slug: str, name: str, sec: float, out_name: str, x: float = 50, y: float = 40, size: float = 70) -> None:
+    """Black and white portrait for the evidence board: centre x, y and height of the crop in percent of the frame."""
+    src = media_dir(slug) / (name if name.endswith(".mp4") else name + ".mp4")
+    out = media_dir(slug) / f"p-{out_name}.jpg"
+    h, k = f"ih*{size / 100}", 0.92   # k: width to height of a photo on the board
+    vf = (f"crop=w={h}*{k}:h={h}:x='min(max(iw*{x / 100}-ow/2,0),iw-ow)':y='min(max(ih*{y / 100}-oh/2,0),ih-oh)',"
+          "scale=520:-2,hue=s=0,eq=contrast=1.25:brightness=0.03")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(sec), "-i", str(src), "-frames:v", "1", "-vf", vf, "-q:v", "2", str(out)], check=True)
+    _done(slug, out, "photo", {"title": f"portrait from {src.stem}", "source": "frame of a clip", "author": "", "license": "news clip (short excerpt)",
+                               "credit_needed": False})
+
+
 def main() -> None:
     a = sys.argv[1:]
     if a[:1] == ["youtube-ok"]:
@@ -383,6 +398,8 @@ def main() -> None:
     elif cmd == "clip":
         pos = [x for x in a[3:] if not x.startswith("--")]
         clip(slug, what, float(pos[0]), float(pos[1]), pos[2] if len(pos) > 2 else None, "--audio" in a)
+    elif cmd == "portrait":
+        portrait(slug, what, float(a[3]), a[4], *[float(x) for x in a[5:8]])
     elif cmd == "hear":
         hear(slug, what, float(a[3]), float(a[4]))
     else:
