@@ -242,6 +242,23 @@ Use the structure, never its words, drawings or look.
 - **Test common beliefs one by one** and visibly cross each one out.
 - **End with something to do or decide**, then one specific question for the comments.
 
+## Made for the big screen (from two interviews with YouTube's CEO, 2026-12-27)
+
+People watch about a billion hours of YouTube a day on TVs, so make every long video work on a big screen too.
+
+- **One person carries the film.** The viewer knows by 0:30 who they are, what they want and what they could
+  lose, and every chapter changes that person's situation. Facts arrive because the person needs them.
+- **Readable from the sofa and on a phone**: one main thing on screen, large words, nothing important in the
+  outer 5% of the frame, and no text over a logo or other text.
+- **Each chapter answers one real question** that people ask, and its name says so ("Why did every screen turn
+  blue?"). YouTube's Ask feature can send viewers straight to the part that answers them. The answer is said
+  plainly in one sentence in that chapter.
+- **Add something of our own**: at least two moments that no single source has (a comparison, a worked example,
+  two facts put side by side), always built from sourced facts.
+- **No filler to reach eight minutes.** If the story runs short, add another real moment from the sources, never
+  repetition or padding. If there is none, the story is too thin: choose another.
+- **Cover character**: worried, thinking or laughing, not open-mouthed shock.
+
 ## Packaging (every long video)
 
 In story.json:

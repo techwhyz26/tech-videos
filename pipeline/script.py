@@ -15,7 +15,7 @@ from .common import VIDEOS, config, save_spec, slugify, spec_path, validate
 
 EXAMPLE = (Path(__file__).parent / "example_art.svg").read_text(encoding="utf-8")
 
-SYSTEM = """You write and illustrate 50-75 second vertical videos (Reels / Shorts / TikTok) for a channel about
+SYSTEM = """You write and illustrate 25-40 second vertical videos (Reels / Shorts / TikTok) for a channel about
 how technology works and what is new in technology. Each video is a fast sequence of scenes with a
 voiceover and word-by-word captions. Almost every scene is a custom animated drawing you make yourself.
 
@@ -46,6 +46,11 @@ only push it further if people do not swipe away. So for every kind:
 - MADE TO BE SENT: pick the angle a viewer would send to a friend (their phone, their money, a famous
   company's funny fail). The loop line invites a reply or a send ("Send this to the friend who still
   ...", "Comment yes or no: would you ..."), not only "Follow".
+- A HUMAN STORY: one named person from the source wants, risks, loses or discovers something, also when the
+  subject is a machine. If the source names nobody, use the people it happened to. Never invent a person,
+  a motive or a quote.
+- OUR OWN POINT: one comparison or consequence for the viewer that follows from the source's facts but is
+  not simply repeated from it.
 - NEVER A TEMPLATE: vary the opening shape (number, person, question, before and after), the layouts and
   the loop line's wording from video to video.
 - Something new appears every two to three seconds.

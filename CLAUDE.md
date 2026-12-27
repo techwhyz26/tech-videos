@@ -51,6 +51,32 @@ Both styles share: the Heart voice, music and cut sounds (automatic), the **loop
   narrated template with superficial differences. Vary from the last few videos: the opening shape
   (number, person, question, before/after), the scene layouts, the theme and the loop line's wording.
 
+## What YouTube rewards (from two interviews with its CEO, Neil Mohan; both styles)
+
+Where this and the channel's own numbers disagree, follow the numbers.
+
+- **The algorithm is the audience.** Do not ask "what does the algorithm want?" but "which viewer picks this,
+  and why?". Before writing, finish this sentence: "Someone who follows ___ will watch this because ___." If
+  the second blank is only "it is new", pick another subject.
+- **A human story rises to the top.** Every video has one named person who wants, risks, loses or discovers
+  something, also when the subject is a machine: the engineer who found the fault, the founder who bet the
+  company. Drawn style shows that person as a stylised figure. If the sources name nobody, use the people it
+  happened to. Never invent a person, a motive or a quote.
+- **AI is fine, low quality is not.** YouTube does not push a video down for using AI tools; it works against
+  cheap videos made in bulk. So every video needs one thing the source article does not hand over: a
+  comparison, a consequence for the viewer, or two facts from different sources put side by side. It must
+  follow from sourced facts. If you cannot find one, choose another story.
+- **Worth the viewer's time.** They should finish knowing something they can repeat to a friend in one
+  sentence. The title, cover and first line promise only what the video pays off.
+- **Stand for one thing.** TechWhyz tells the surprising human story behind the tech in the news. A subject
+  that does not fit that sentence is not ours, even when it is trending.
+- **Follow the feedback.** In `data/stats.json`, compare likes and comments per view and the share watched,
+  not only views, and do more of what people answered.
+- **Mini-series**: when a story was a hit, a real next chapter of it (new event, new facts) may follow as its own
+  video. Each one must make sense alone. Never split one story to get more videos.
+- **Cover faces**: a worried, thinking or laughing face, not the open-mouthed shocked one. Never alter a real
+  person's face: pick a still that already looks like that.
+
 ## Packaging (titles, captions, hashtags, cover)
 
 - `title` (YouTube title): at most 60 characters, the searched name first, then the curiosity gap
