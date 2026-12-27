@@ -43,6 +43,103 @@ def _kokoro_speak(text: str, path, voice: str, speed: float) -> list[dict]:
         t += dur
     return words
 
+# How a sentence is said: (speed %, pitch Hz, silence before it in ms). A scene's "tone" names one of these, or a
+# list with one per sentence. Moving up and down between sentences is what makes the voice sound alive.
+TONES = {
+    "hook": (12, 8, 0),       # the first line: bright and certain
+    "hype": (16, 18, 40),     # it gets bigger
+    "plain": (10, 0, 60),     # telling the story
+    "question": (4, 12, 80),  # lifts at the end
+    "serious": (2, -10, 90),  # facts that matter
+    "low": (-6, -18, 120),    # close and quiet, a secret
+    "punch": (-8, -6, 200),   # a short line after a silence
+}
+CHAIN = ("highpass=f=75,equalizer=f=220:t=q:w=1:g=-1.5,equalizer=f=3400:t=q:w=1.2:g=2.5,"
+         "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=3dB,alimiter=limit=0.95")
+
+
+def _sentences(text: str) -> list[str]:
+    import re
+    return [s for s in re.split(r"(?<=[.!?:])\s+(?=[A-Z\"'])", text.strip()) if s]
+
+
+def _tones(scene: dict, parts: list[str], first: bool) -> list[str]:
+    want = scene.get("tone")
+    if isinstance(want, str):
+        return [want] * len(parts)
+    out = []
+    for i, p in enumerate(parts):
+        auto = ("hook" if first and i == 0 else "question" if p.endswith("?") else "hype" if p.endswith("!") else
+                "punch" if len(p.split()) <= 3 else "serious" if i % 2 else "plain")
+        out.append(want[i] if want and i < len(want) else auto)
+    return out
+
+
+def _fit_words(text: str, heard: list[dict]) -> list[dict]:
+    """The voice reports its real word times without punctuation: put them on the script's own words."""
+    import re
+    key = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
+    out, j = [], 0
+    for tok in text.split():
+        if not key(tok):
+            continue
+        k, got, start = key(tok), "", None
+        while j < len(heard) and len(got) < len(k):
+            start = heard[j]["startMs"] if start is None else start
+            got += key(heard[j]["text"])
+            j += 1
+        last = heard[j - 1] if j else heard[0]
+        out.append({"text": tok, "startMs": last["startMs"] if start is None else start, "endMs": last["endMs"]})
+    return out
+
+
+async def _directed(scene: dict, path, voice: str, first: bool) -> list[dict]:
+    """A Microsoft voice that is directed sentence by sentence (TONES), joined without dead air."""
+    import subprocess
+    import numpy as np
+    import soundfile as sf
+    sr, pieces, words, at = 24000, [], [], 0.0
+    parts = _sentences(scene["narration"])
+
+    async def one(i: int, text: str, tone: str):
+        rate, pitch, _ = TONES[tone]
+        tmp = path.with_name(f"{path.stem}-{i}.tmp.mp3")
+        for attempt in range(1, ATTEMPTS + 1):
+            try:
+                heard = await _speak(text, tmp, voice, f"{rate:+d}%", f"{pitch:+d}Hz")
+                if heard:
+                    return tmp, heard
+            except (edge_tts.exceptions.EdgeTTSException, aiohttp.ClientError):
+                pass
+            await asyncio.sleep(min(8, 1.5 * attempt))
+        raise RuntimeError("no audio from the voice service")
+
+    tones = _tones(scene, parts, first)
+    made = await asyncio.gather(*[one(i, p, t) for i, (p, t) in enumerate(zip(parts, tones))])
+    for i, (tmp, heard) in enumerate(made):
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(tmp), "-af", CHAIN, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                             capture_output=True, check=True).stdout
+        tmp.unlink()
+        x = np.frombuffer(raw, np.float32)
+        a = max(0.0, heard[0]["startMs"] - 30)
+        b = min(len(x) / sr * 1000, heard[-1]["endMs"] + 90)
+        x = x[int(a / 1000 * sr):int(b / 1000 * sr)].copy()
+        fade = min(len(x) // 4, int(.012 * sr))
+        x[:fade] *= np.linspace(0, 1, fade)
+        x[-fade:] *= np.linspace(1, 0, fade)
+        gap = TONES[tones[i]][2] if i or not first else 0
+        pieces += [np.zeros(int(gap / 1000 * sr), np.float32), x]
+        at += gap
+        words += [{**w, "startMs": round(at + w["startMs"] - a), "endMs": round(at + w["endMs"] - a)}
+                  for w in _fit_words(parts[i], heard)]
+        at += b - a
+    wav = path.with_suffix(".tmp.wav")
+    sf.write(wav, np.concatenate(pieces), sr)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(wav), "-b:a", "192k", str(path)], check=True)
+    wav.unlink()
+    return words
+
+
 AUDITION_VOICES = [
     "en-US-AndrewMultilingualNeural",
     "en-US-BrianMultilingualNeural",
@@ -113,6 +210,20 @@ async def _voice_all(spec: dict) -> None:
         # Resume: keep audio from an earlier run if the narration and voice have not changed.
         pitch = cfg.get("pitch", "+0Hz")
         stamp = f"{cfg.get('engine', 'edge')}|{cfg['name']}|{cfg.get('rate', cfg.get('speed'))}|{pitch}|{scene['narration']}"
+        if cfg.get("engine") == "directed":
+            stamp = f"directed2|{cfg['name']}|{scene.get('tone')}|{i == 0}|{scene.get('tail_ms')}|{scene['narration']}"
+            if scene.get("voiced") == stamp and scene.get("words") and (folder / name).exists():
+                continue
+            try:
+                words = await _directed(scene, folder / name, cfg["name"], i == 0)
+            except RuntimeError as err:  # one voice for the whole video: start again with the local one
+                print(f"  {err}; using the local voice for this video instead.")
+                spec["voice"] = {"engine": "kokoro", "name": "af_heart", "speed": 1.05}
+                return await _voice_all(spec)
+            scene.update({"voiced": stamp, "audio": f"videos/{spec['slug']}/{name}", "words": words,
+                          "durationMs": words[-1]["endMs"] + scene.get("tail_ms", 130)})
+            save_spec(spec)
+            continue
         if cfg.get("engine") == "kokoro":
             if not (scene.get("voiced") == stamp and scene.get("words") and (folder / name).exists()):
                 words = _kokoro_speak(scene["narration"], folder / name, cfg["name"], float(cfg.get("speed", 1.05)))

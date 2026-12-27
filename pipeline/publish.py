@@ -227,7 +227,8 @@ def publish(spec: dict, video: Path | None = None, now: bool = False,
         (ready / f"{spec['slug']}.txt").write_text(spec.get("caption", spec["title"]), encoding="utf-8")
         return {"manual": str(ready / video.name)}
 
-    when = None if now else next_slot()
+    # Breaking news goes out the moment it is approved; everything else waits for the next good time.
+    when = None if now or spec.get("breaking") else next_slot()
     results: dict[str, str] = {}
     if direct:
         if instagram_paused():

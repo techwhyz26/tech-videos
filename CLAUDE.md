@@ -20,7 +20,7 @@ asks for one by name. (The weekly long cartoon video is separate and follows doc
   best: 184% average viewed), `qr-code-damage` and `microwave-wifi`; `tools/art_qr.py`,
   `tools/art_microwave.py` and `tools/art_voyager_1_restart.py` are the reference drawings.
 
-Both styles share: the Heart voice, music and cut sounds (automatic), the **loop**, the **key terms** and the
+Both styles share: music and cut sounds (automatic), the **loop**, the **key terms** and the
 **packaging** rules below.
 
 ## Rules for every video (non-negotiable)
@@ -138,8 +138,45 @@ Where this and the channel's own numbers disagree, follow the numbers.
   clear), at most 4 words, never over a face or on-screen text from the source clip.
 - No clip may show another channel's title graphics, another creator's face, or a cut to something off
   topic. Look at the contact sheet of every clip (`peek`) and pick seconds where the picture is clean.
-- Voice, music, sounds, transitions and captions are automatic (style `doc`); do not change them.
+- Music, captions, transitions and most sounds are automatic (style `doc`); you direct them as described in
+  "Voice, editing and sound" below.
 - The theme varies from video to video (`violet ember matrix ocean gold crimson`).
+
+## Voice, editing and sound (owner's decision, 2026-12-27; example: `anthropic-ai-stop-button`)
+
+The owner rejected videos that sound flat and look like the last one. Direct every video like this:
+
+- **The voice goes up and down.** Every sentence has a tone: `hook` (bright), `hype` (it gets bigger), `plain`,
+  `question` (lifts), `serious`, `low` (close, a secret), `punch` (short line after a silence). Set `"tone"` on a scene:
+  one name, or a list with one per sentence. Neighbouring sentences never share a tone. Write for it: short
+  sentences, "..." before a reveal, at most two "!" per video, one line of 1-3 words after a long one.
+- **Promise, delay, pay off.** Early in the video promise something the viewer must wait for ("He said one word.") and
+  give it only after the middle. Before each reveal ask the question; the next scene opens on the answer.
+- **The picture changes about every second.** Use the shot kinds, at least three different ones per video:
+  `video`; `grid` (`srcs`: six clips, `starts`, `focuses`) for "many" or speed; `split` (`srcs`: two clips, `labels`)
+  for one side against the other; `quote` (`text`, `source`, `highlight`) for the real words of a document, copied
+  exactly, never reworded inside the quote marks; `headline`. A long video shot jumps closer by itself
+  (`"steady": true` stops that, for shots with action). `"circle": {"x","y","w","h"}` (percent) draws a red ring
+  around the proof. `"transition"`: `whip`, `spin`, `flash`, `zoom`, `slide`, `glitch`.
+- **Captions** float in word by word. `emphasis`: one or two words per scene, the ones that carry the meaning; they
+  become large, glowing and underlined, with a click. Never mark filler words.
+- **Sound tells the story.** Automatic: clicks on emphasised words, a riser under every question, a hit on its answer,
+  whooshes and shutters on cuts. You add: `"heartbeat": true` on the one or two tensest scenes; `"quiet": true` (music
+  drops out) on the biggest answer or the last honest line; `"sfx"` on a shot (`boom impact glitch typing clang suck`)
+  only when something in the picture makes that sound. Not everything at once: quiet makes loud work.
+- **Check**: never more than 4 seconds with the same picture on screen, and no two scenes in a row built the same way.
+
+## Breaking news
+
+`tools/pc_breaking.ps1` looks every 20 minutes for a new AI model or a story many outlets carry at once. When the task
+says BREAKING NEWS:
+- Be fast: aim to send it within an hour. One round of searching, 10-14 clips, 25-32 seconds, 7-9 scenes, one fix round.
+- Open with what happened and to whom, in the first sentence. Then: what is new, the most surprising number, what it
+  means for the viewer, what is not known yet.
+- Facts come from the official announcement or from two outlets. Rumours are called rumours. Being second is better
+  than being wrong. Company benchmark numbers are "the company says".
+- Not real, not from today or not big: write `output/skip.json` `{"reason": ...}` and stop.
+- It posts the moment the owner approves it in Telegram, without waiting for a slot.
 
 ## Script format
 

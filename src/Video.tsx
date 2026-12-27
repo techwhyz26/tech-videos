@@ -104,6 +104,9 @@ export const Video: React.FC<Spec> = (spec) => {
   );
 };
 
+const key = (w: string) => w.toLowerCase().replace(/[^a-z0-9$%]/g, '');
+const asks = (s: {narration?: string}) => /\?$/.test((s.narration ?? '').trim());
+
 /** Documentary look: real footage with hard cuts, one or two words of caption at a time. */
 const DocVideo: React.FC<Spec> = (spec) => {
   const timeline = resolveTimeline(spec);
@@ -124,13 +127,30 @@ const DocVideo: React.FC<Spec> = (spec) => {
             <Comp props={s.props ?? {}} accent={theme.accent} frames={s.frames} words={s.words} />
             <Captions words={s.words} emphasis={s.emphasis ?? []} accent={theme.accent} style="doc" />
             {s.audio ? <Audio src={staticFile(s.audio)} /> : null}
+            {/* A soft click under each emphasised word, a riser that ends on every question, a hit on its answer. */}
+            {s.words.filter((w) => (s.emphasis ?? []).some((e) => key(e) === key(w.text))).map((w, j) => (
+              <Sequence key={j} from={Math.max(0, Math.round((w.startMs / 1000) * 30) - 1)} durationInFrames={8} layout="none">
+                <Audio src={staticFile(j % 2 ? 'sfx/pop.wav' : 'sfx/tick.wav')} volume={0.32} />
+              </Sequence>
+            ))}
+            {asks(s) && s.frames > 24 ? (
+              <Sequence from={Math.max(0, s.frames - 48)} layout="none"><Audio src={staticFile('sfx/riser.wav')} volume={0.26} /></Sequence>
+            ) : null}
+            {i > 0 && asks(timeline[i - 1]) ? <Audio src={staticFile('sfx/boom.wav')} volume={0.5} /> : null}
+            {(s as any).heartbeat ? [0, 1, 2, 3, 4].filter((b) => b * 30 < s.frames).map((b) => (
+              <Sequence key={`h${b}`} from={b * 30} layout="none"><Audio src={staticFile('sfx/heartbeat.wav')} volume={0.6} /></Sequence>
+            )) : null}
           </Sequence>
         );
       })}
       {/* Music bed under the voice, starting at full level (no fade-in, no progress bar: the video loops),
           dipping while a real person speaks (a sound bite). */}
-      <Audio src={staticFile((spec as any).music ?? 'sfx/music.mp3')} startFrom={60}
-        volume={(f) => (timeline.some((s: any) => s.bite && f >= s.from - 4 && f < s.from + s.frames + 4) ? 0.05 : 0.13)} />
+      {/* A scene with "quiet": true drops the music out, so the line after it hits harder. */}
+      <Audio src={staticFile((spec as any).music ?? 'sfx/music_tense.mp3')} loop
+        volume={(f) => {
+          const s: any = timeline.find((x) => f >= x.from - 2 && f < x.from + x.frames - 2);
+          return s?.quiet ? 0.015 : s?.bite ? 0.05 : 0.15;
+        }} />
       {spec.brand?.name ? <Brand name={spec.brand.name} /> : null}
     </AbsoluteFill>
   );

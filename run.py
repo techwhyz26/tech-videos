@@ -345,6 +345,28 @@ def cmd_send_review(args: argparse.Namespace) -> None:
     print("Sent to Telegram for review.")
 
 
+def cmd_breaking(args: argparse.Namespace) -> None:
+    """Look for huge news. Writes output/breaking_pick.json when there is a story to make at once."""
+    from pipeline import breaking
+    if args.done:
+        breaking.handled(args.done, args.result)
+        return
+    if args.mark:   # this finished video is breaking news: a tap on ✅ posts it straight away
+        spec = common.load_spec(args.mark)
+        spec["breaking"] = True
+        common.save_spec(spec)
+        return
+    out = common.OUTPUT / "breaking_pick.json"
+    out.unlink(missing_ok=True)
+    g = breaking.pick()
+    if not g:
+        print("No breaking news.")
+        return
+    common.OUTPUT.mkdir(exist_ok=True)
+    out.write_text(json.dumps(g, indent=1, ensure_ascii=False), encoding="utf-8")
+    print(f"BREAKING ({len(g['outlets'])} outlets, first seen {g['minutes']} min ago): {g['title']}".encode("ascii", "replace").decode())
+
+
 def cmd_thumbnail(args: argparse.Namespace) -> None:
     """(Re)make output/<slug>.jpg, the cover image for Instagram and YouTube."""
     from pipeline import render as renderer
@@ -438,6 +460,11 @@ def main() -> None:
     post.add_argument("--only", help="comma-separated platforms, e.g. youtube, to retry one that failed")
     post.set_defaults(fn=cmd_post)
     sub.add_parser("post-due", help="publish queued Instagram posts whose time has come").set_defaults(fn=cmd_post_due)
+    br = sub.add_parser("breaking", help="look for huge news that needs a video right now")
+    br.add_argument("--done", default="", help="remember this story title as handled")
+    br.add_argument("--result", default="made", choices=["made", "skipped", "failed"])
+    br.add_argument("--mark", default="", help="mark this video as breaking news (posts as soon as you approve it)")
+    br.set_defaults(fn=cmd_breaking)
     send = sub.add_parser("send-review", help="send a rendered video to Telegram for review")
     send.add_argument("slug")
     send.set_defaults(fn=cmd_send_review)

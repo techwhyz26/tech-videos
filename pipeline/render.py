@@ -9,6 +9,32 @@ import subprocess
 from .common import OUTPUT, ROOT, VIDEOS, refresh_path, save_spec
 
 
+def slim_public(slug: str) -> str:
+    """A public folder with only what this video needs (hard links, no copying). Remotion copies the whole public
+    folder for every render, and all the old videos in it are gigabytes."""
+    import os
+    dest = OUTPUT / "_public" / slug
+    shutil.rmtree(dest, ignore_errors=True)
+
+    def link(src, dst, **_):
+        try:
+            os.link(src, dst)
+        except OSError:
+            shutil.copy2(src, dst)
+        return dst
+
+    for item in (ROOT / "public").iterdir():
+        if item.name in ("videos", "stories"):
+            continue
+        if item.is_dir():
+            shutil.copytree(item, dest / item.name, copy_function=link)
+        else:
+            dest.mkdir(parents=True, exist_ok=True)
+            link(item, dest / item.name)
+    shutil.copytree(VIDEOS / slug, dest / "videos" / slug, copy_function=link, ignore=shutil.ignore_patterns("peek", "*.tmp.*"))
+    return f"--public-dir=output/_public/{slug}"
+
+
 def write_render_spec(spec: dict) -> str:
     """Write spec.render.json: the spec with illustrations (art/<name>.svg) inlined for the renderer."""
     slug = spec["slug"]
@@ -31,7 +57,8 @@ def render_thumbnail(spec: dict, props_file: str | None = None) -> str:
     out = f"output/{spec['slug']}.jpg"
     result = subprocess.run(
         [npx, "remotion", "still", "src/index.ts", "Thumbnail", out,
-         f"--props={props_file or write_render_spec(spec)}", "--image-format=jpeg", "--jpeg-quality=88", "--log=warn"],
+         f"--props={props_file or write_render_spec(spec)}", "--image-format=jpeg", "--jpeg-quality=88", "--log=warn",
+         slim_public(spec["slug"])],
         cwd=ROOT,
     )
     if result.returncode != 0:
@@ -76,7 +103,7 @@ def render(spec: dict) -> str:
     props_file = write_render_spec(spec)
     result = subprocess.run(
         [npx, "remotion", "render", "src/index.ts", "Main", out,
-         f"--props={props_file}", "--log=warn", "--crf=24"],  # smaller files: real footage is heavy
+         f"--props={props_file}", "--log=warn", "--crf=24", slim_public(slug)],  # smaller files: real footage is heavy
         cwd=ROOT,
     )
     if result.returncode != 0:
@@ -84,6 +111,7 @@ def render(spec: dict) -> str:
     _loudness(ROOT / out)
     (OUTPUT / f"{slug}.txt").write_text(spec.get("caption", spec["title"]), encoding="utf-8")
     render_thumbnail(spec, props_file)
+    shutil.rmtree(OUTPUT / "_public" / slug, ignore_errors=True)
     spec["status"] = "rendered"
     save_spec(spec)
     return out

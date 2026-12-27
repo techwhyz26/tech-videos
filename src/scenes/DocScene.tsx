@@ -11,6 +11,10 @@ import {clamp} from '../theme';
  *   {kind: "card",  src, label?}                photo framed on black, tilted, like a print on a desk
  *   {kind: "headline", source, text, highlight?, date?}  a real headline on a paper card, marker sweeps
  *   {kind: "word", text, sub?}                  one huge word or number punching in
+ *   {kind: "grid", srcs: [6 clips], text?}      six clips at once, tiles popping in one by one
+ *   {kind: "split", srcs: [2 clips], labels?}   two clips against each other, top and bottom
+ *   {kind: "quote", text, source, highlight?}   real words from a document typed on a dark page, the key part marked
+ * Any video or photo shot can carry `circle: {x, y, w, h}` (percent of the frame): a hand-drawn ring around the proof.
  * src is a path under public/ ("videos/<slug>/media/x.jpg") or an https URL. focus is a CSS
  * object-position like "50% 30%" (keep faces in frame).
  */
@@ -39,6 +43,85 @@ const Overlay: React.FC<{s: any}> = ({s}) => {
   );
 };
 
+/** A ring drawn by hand around the thing to look at. */
+const Ring: React.FC<{c: {x: number; y: number; w: number; h: number}}> = ({c}) => {
+  const f = useCurrentFrame();
+  const p = interpolate(f, [4, 15], [1, 0], clamp);
+  return (
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" style={{position: 'absolute', left: `${c.x - c.w / 2}%`, top: `${c.y - c.h / 2}%`,
+      width: `${c.w}%`, height: `${c.h}%`, overflow: 'visible', filter: 'drop-shadow(0 0 10px rgba(255,30,60,0.8))'}}>
+      <path d="M62 4 C20 -2 0 24 3 54 C6 88 40 102 66 95 C96 86 104 50 92 26 C82 6 56 0 34 8" fill="none" stroke="#ff2d4d" strokeWidth={11}
+        vectorEffect="non-scaling-stroke" strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={p} />
+    </svg>
+  );
+};
+
+/** Six clips at once; the tiles pop in one after another. */
+const Grid: React.FC<{s: any; frames: number}> = ({s, frames}) => {
+  const f = useCurrentFrame();
+  const srcs: string[] = s.srcs ?? [];
+  return (
+    <AbsoluteFill style={{backgroundColor: '#000'}}>
+      <div style={{position: 'absolute', inset: 0, display: 'grid', gridTemplateColumns: '1fr 1fr', gridAutoRows: `${100 / Math.ceil(srcs.length / 2)}%`,
+        transform: `scale(${1.02 + (f / Math.max(1, frames)) * 0.06})`}}>
+        {srcs.map((src, k) => {
+          const p = k < 2 ? 1 : interpolate(f, [k, k + 4], [0, 1], clamp);
+          return (
+            <div key={k} style={{overflow: 'hidden', border: '4px solid #000', opacity: p, transform: `scale(${1.25 - 0.25 * p})`}}>
+              <OffthreadVideo src={url(src)} muted startFrom={Math.round((s.starts?.[k] ?? 0.5) * 30)}
+                style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: s.focuses?.[k] ?? '50% 50%', filter: 'contrast(1.12) saturate(1.12)'}} />
+            </div>
+          );
+        })}
+      </div>
+      <Overlay s={s} />
+    </AbsoluteFill>
+  );
+};
+
+/** Two clips against each other. */
+const Split: React.FC<{s: any; frames: number}> = ({s, frames}) => {
+  const f = useCurrentFrame();
+  const p = interpolate(f, [0, 7], [1, 0], {...clamp, easing: Easing.out(Easing.cubic)});
+  return (
+    <AbsoluteFill style={{backgroundColor: '#000'}}>
+      {(s.srcs ?? []).slice(0, 2).map((src: string, k: number) => (
+        <div key={k} style={{position: 'absolute', left: 0, right: 0, height: 954, top: k ? 966 : 0, overflow: 'hidden',
+          transform: `translateX(${(k ? 1 : -1) * p * 1080}px)`}}>
+          <OffthreadVideo src={url(src)} muted startFrom={Math.round((s.starts?.[k] ?? 0) * 30)}
+            style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: s.focuses?.[k] ?? '50% 30%',
+              transform: `scale(${1.05 + (f / Math.max(1, frames)) * 0.12})`, filter: 'contrast(1.12) saturate(1.12)'}} />
+          {s.labels?.[k] ? <div style={{position: 'absolute', left: 50, top: k ? 40 : 250, background: k ? 'var(--accent)' : '#fff', color: k ? '#fff' : '#000',
+            fontFamily: 'var(--display)', fontSize: 76, padding: '4px 26px', textTransform: 'uppercase'}}>{s.labels[k]}</div> : null}
+        </div>
+      ))}
+      <div style={{position: 'absolute', left: 0, right: 0, top: 954, height: 12, background: 'var(--accent)', boxShadow: '0 0 40px var(--accent)'}} />
+    </AbsoluteFill>
+  );
+};
+
+/** Real words from a document, typed out on a dark page while the camera drifts; the key part gets marked. */
+const Quote: React.FC<{s: any; frames: number}> = ({s, frames}) => {
+  const f = useCurrentFrame();
+  const text: string = s.text ?? '';
+  const n = Math.floor(interpolate(f, [2, Math.min(frames * 0.62, 50)], [6, text.length], clamp));
+  const at = s.highlight ? text.toLowerCase().indexOf(String(s.highlight).toLowerCase()) : -1;
+  const end = at + String(s.highlight ?? '').length;
+  const mark = interpolate(f, [Math.min(frames * 0.62, 50), Math.min(frames * 0.62, 50) + 9], [0, 100], clamp);
+  const cut = (a: number, b: number) => text.slice(a, Math.max(a, Math.min(b, n)));
+  return (
+    <AbsoluteFill style={{background: 'radial-gradient(1200px 1300px at 50% 40%, #1c1d24, #050507)', perspective: 1600}}>
+      <div style={{position: 'absolute', left: 80, right: 80, top: 330, fontFamily: 'Georgia, "Times New Roman", serif', color: '#f4f1ea', fontSize: text.length > 110 ? 66 : 80,
+        lineHeight: 1.28, transform: `rotateY(${-7 + (f / Math.max(1, frames)) * 6}deg) rotateX(4deg) scale(${1 + (f / Math.max(1, frames)) * 0.07})`}}>
+        <div style={{fontFamily: 'var(--body)', fontSize: 36, fontWeight: 700, letterSpacing: 3, textTransform: 'uppercase', color: 'var(--accent)', marginBottom: 34}}>{s.source}</div>
+        {'\u201c'}{at < 0 ? cut(0, text.length) : (<>{cut(0, at)}<span style={{backgroundImage: 'linear-gradient(var(--accent), var(--accent))', backgroundRepeat: 'no-repeat',
+          backgroundSize: `${mark}% 100%`, padding: '0 6px', boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone'}}>{cut(at, end)}</span>{cut(end, text.length)}</>)}
+        {n >= text.length ? '\u201d' : <span style={{opacity: f % 10 < 6 ? 1 : 0}}>|</span>}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 /** Lower-third name tag for a person speaking in their own voice. */
 const NameTag: React.FC<{who: string; role?: string}> = ({who, role}) => {
   const f = useCurrentFrame();
@@ -55,15 +138,21 @@ const NameTag: React.FC<{who: string; role?: string}> = ({who, role}) => {
 
 const Video: React.FC<{s: any; frames: number}> = ({s, frames}) => {
   const f = useCurrentFrame();
-  const z = 1.08 + (f / Math.max(1, frames)) * 0.1;
+  // A long shot never sits still: it jumps closer or wider about every 0.9 seconds, like a new cut.
+  const STEP = 27;
+  const steps = [1.06, 1.24, 1.12, 1.32];
+  const k = Math.min(Math.floor(f / STEP), Math.max(0, Math.floor(frames / STEP) - 1));
+  const z = s.steady ? 1.06 : steps[k % 4] + ((f - k * STEP) / STEP) * 0.035;
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
       <OffthreadVideo
         src={url(s.src)}
         muted
         startFrom={Math.round((s.start ?? 0) * 30)}
-        style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: s.focus ?? '50% 50%', transform: `scale(${z})`}}
+        style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: s.focus ?? '50% 50%', transform: `scale(${z})`,
+          transformOrigin: s.zoom ?? '50% 38%', filter: 'contrast(1.12) saturate(1.12)'}}
       />
+      {s.circle ? <Ring c={s.circle} /> : null}
       <Overlay s={s} />
       {s.who ? <NameTag who={s.who} role={s.role} /> : null}
     </AbsoluteFill>
@@ -177,7 +266,7 @@ export const FilmLook: React.FC<{cut: number}> = ({cut}) => {
 
 const norm = (w: string) => w.toLowerCase().replace(/[^a-z0-9$%]/g, '');
 const ease = (x: number) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
-const TRANS = 8; // frames a transition lasts
+const TRANS = 6; // frames a transition lasts
 
 /** When each shot starts: by weight, snapped to the nearest spoken word so cuts land on the voice;
  *  a shot with "on": "<word>" starts exactly when that word is said. */
@@ -207,7 +296,7 @@ const shotStarts = (shots: any[], frames: number, words: {text: string; startMs:
 const kindOf = (s: any) => s.kind ?? (s.src && /\.(mp4|webm|mov)$/i.test(s.src) ? 'video' : s.src ? 'photo' : 'word');
 
 const transitionOf = (s: any, k: number) =>
-  s.transition ?? (kindOf(s) === 'word' ? 'zoom' : kindOf(s) === 'headline' ? 'slide' : k % 2 === 0 ? 'zoom' : 'whip');
+  s.transition ?? (kindOf(s) === 'word' ? 'zoom' : ['headline', 'quote'].includes(kindOf(s)) ? 'slide' : ['whip', 'spin', 'zoom', 'flash'][k % 4]);
 
 /** Sounds for one shot: a soft swish on every cut (three variants so it never repeats), a sub drop on the
  * scene's first big number or punch word, paper for headline and card shots. */
@@ -219,6 +308,13 @@ const sounds = (shots: any[], k: number, seed: number) => {
   const firstNumber = shots.findIndex((x) => x.text && /\d/.test(x.text));
   if (s.hit ?? (kind === 'word' || firstNumber === k)) out.push(['sfx/sub.wav', 0.55]);
   if (kind === 'headline' || kind === 'card') out.push(['sfx/paper.wav', 0.4]);
+  if (kind === 'quote') out.push(['sfx/typing.wav', 0.5]);
+  if (kind === 'grid') out.push(['sfx/shutter.wav', 0.5]);
+  if (kind === 'split') out.push(['sfx/boom.wav', 0.45]);
+  if (s.circle) out.push(['sfx/scribble.wav', 0.5]);
+  if (k > 0 && transitionOf(s, k) === 'flash') out.push(['sfx/shutter.wav', 0.35]);
+  if (k > 0 && transitionOf(s, k) === 'whip') out.push(['sfx/whoosh.wav', 0.3]);
+  if (s.sfx) out.push([`sfx/${s.sfx}.wav`, s.sfxVolume ?? 0.5]);
   return out;
 };
 
@@ -245,6 +341,11 @@ export const DocScene: React.FC<SceneProps> = ({props, frames, words}) => {
     } else if (tr === 'zoom') {
       curStyle = {transform: `scale(${1.35 - 0.35 * p})`, filter: `blur(${(1 - p) * 16}px)`, opacity: p};
       prevStyle = {transform: `scale(${1 + 0.25 * p})`, filter: `blur(${p * 10}px)`};
+    } else if (tr === 'spin') {
+      curStyle = {transform: `rotate(${dir * (1 - p) * 14}deg) scale(${1.5 - 0.5 * p})`, filter: `blur(${(1 - p) * 14}px)`};
+      prevStyle = {opacity: 1 - p};
+    } else if (tr === 'flash') {
+      curStyle = {filter: `brightness(${1 + (1 - p) * 2.6})`, transform: `scale(${1.12 - 0.12 * p})`};
     } else if (tr === 'slide') {
       curStyle = {transform: `translateY(${(1 - p) * 1920}px)`};
       prevStyle = {transform: `translateY(${-p * 500}px)`, filter: `brightness(${1 - p * 0.6})`};
@@ -284,6 +385,9 @@ const ShotAt: React.FC<{s: any; len: number; seed: number; from: number}> = ({s,
     kind === 'card' ? <Card s={s} frames={len} seed={seed} /> :
     kind === 'headline' ? <Headline s={s} frames={len} /> :
     kind === 'word' ? <Word s={s} frames={len} /> :
+    kind === 'grid' ? <Grid s={s} frames={len} /> :
+    kind === 'split' ? <Split s={s} frames={len} /> :
+    kind === 'quote' ? <Quote s={s} frames={len} /> :
     <Photo s={s} frames={len} />;
   return <Sequence from={from} durationInFrames={len} layout="none">{Comp}</Sequence>;
 };
