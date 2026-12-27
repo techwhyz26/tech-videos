@@ -1,0 +1,173 @@
+[
+ {
+  "title": "bite-demis",
+  "source": "https://www.youtube.com/watch?v=v_LjhetZ1Jg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/bite-demis.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "lock-cut",
+  "source": "https://www.youtube.com/watch?v=vZnisybIqrs",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/lock-cut.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dc-racks",
+  "source": "https://www.youtube.com/watch?v=kd33UVZhnAA",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/dc-racks.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "nsa-ops",
+  "source": "https://www.youtube.com/watch?v=SrunHo4Qvt4",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/nsa-ops.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "nsa-analysts",
+  "source": "https://www.youtube.com/watch?v=SrunHo4Qvt4",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/nsa-analysts.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "nsa-aerial",
+  "source": "https://www.youtube.com/watch?v=rUWeUDOjAb4",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/nsa-aerial.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "demis-talk",
+  "source": "https://www.youtube.com/watch?v=v_LjhetZ1Jg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/demis-talk.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "gemini-star",
+  "source": "https://www.youtube.com/watch?v=_fuimO6ErKI",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/gemini-star.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "gemini-phone",
+  "source": "https://www.youtube.com/watch?v=_fuimO6ErKI",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/gemini-phone.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "gemini-wave",
+  "source": "https://www.youtube.com/watch?v=_fuimO6ErKI",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/gemini-wave.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "tap-pay",
+  "source": "https://www.youtube.com/watch?v=u7Xjzsqx-eQ",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/tap-pay.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "deepmind-hq",
+  "source": "https://www.youtube.com/watch?v=Lb4jpHoZTjs",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/deepmind-hq.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of lock-cut",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/lock-cut-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of gemini-phone",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/gemini-phone-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of tap-pay",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/tap-pay-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of demis-talk",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/demis-talk-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-demis",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/bite-demis-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "willow",
+  "source": "https://www.youtube.com/watch?v=W7ppd_RY-UE",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/willow.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of willow",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/willow-still.jpg",
+  "kind": "photo"
+ }
+]

@@ -1,0 +1,866 @@
+{
+  "slug": "gemini-codebreaking-ban",
+  "title": "Google banned Gemini from breaking the internet's locks",
+  "theme": "ocean",
+  "style": "doc",
+  "look": "crt",
+  "status": "rendered",
+  "kind": "news",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Dedicated cryptanalysis safeguards for Gemini (Google DeepMind, December 27, 2026)",
+    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  },
+  "caption": "Google DeepMind just banned Gemini from helping break encryption.\nToday Google started rolling out cryptanalysis safeguards on its newest Gemini models, Carbon and Neon, saying AI is \"rapidly accelerating the risk of breaking widely used cryptography.\" It comes weeks after the NSA, CISA and the White House cyber office urged a faster move to post-quantum encryption, while saying there is no immediate, widespread threat.\nShould AI companies lock this down, or does it slow down the people defending us? Comment below.\n\n#gemini #googledeepmind #encryption #ai #technews #shorts\nFootage: Reuters, Google, Google Cloud Tech, Google Quantum AI, National Security Agency, Andrew Dutton, Ultimate Handyman, Reply.",
+  "thumbnail": {
+    "text": "GEMINI BANNED FROM CODEBREAKING",
+    "highlight": [
+      "BANNED"
+    ],
+    "src": "videos/gemini-codebreaking-ban/media/gemini-phone-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Google just banned Gemini from cracking your bank's encryption.",
+      "emphasis": [
+        "banned"
+      ],
+      "tone": "hook",
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/lock-cut.mp4",
+            "start": 0.5,
+            "focus": "60% 50%",
+            "text": "GEMINI: BANNED",
+            "sub": "from cracking codes",
+            "pos": "top",
+            "hit": true,
+            "steady": true,
+            "sfx": "clang"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/gemini-phone.mp4",
+            "focus": "50% 40%",
+            "on": "Gemini"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/tap-pay.mp4",
+            "focus": "60% 50%",
+            "on": "bank's"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|hook|True|None|Google just banned Gemini from cracking your bank's encryption.",
+      "audio": "videos/gemini-codebreaking-ban/scene-01.mp3",
+      "words": [
+        {
+          "text": "Google",
+          "startMs": 30,
+          "endMs": 298
+        },
+        {
+          "text": "just",
+          "startMs": 309,
+          "endMs": 544
+        },
+        {
+          "text": "banned",
+          "startMs": 555,
+          "endMs": 778
+        },
+        {
+          "text": "Gemini",
+          "startMs": 789,
+          "endMs": 1191
+        },
+        {
+          "text": "from",
+          "startMs": 1202,
+          "endMs": 1369
+        },
+        {
+          "text": "cracking",
+          "startMs": 1381,
+          "endMs": 1749
+        },
+        {
+          "text": "your",
+          "startMs": 1760,
+          "endMs": 1872
+        },
+        {
+          "text": "bank's",
+          "startMs": 1883,
+          "endMs": 2162
+        },
+        {
+          "text": "encryption.",
+          "startMs": 2173,
+          "endMs": 2776
+        }
+      ],
+      "durationMs": 2906
+    },
+    {
+      "type": "doc",
+      "narration": "Why? Google says AI is speeding up the risk of breaking it.",
+      "emphasis": [
+        "speeding"
+      ],
+      "tone": [
+        "question",
+        "serious"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "glow",
+            "text": "WHY?"
+          },
+          {
+            "kind": "quote",
+            "text": "The use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.",
+            "highlight": "rapidly accelerating the risk",
+            "source": "Google DeepMind, Dec 27, 2026",
+            "on": "Google"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/dc-racks.mp4",
+            "focus": "55% 50%",
+            "on": "breaking"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['question', 'serious']|False|None|Why? Google says AI is speeding up the risk of breaking it.",
+      "audio": "videos/gemini-codebreaking-ban/scene-02.mp3",
+      "words": [
+        {
+          "text": "Why?",
+          "startMs": 110,
+          "endMs": 387
+        },
+        {
+          "text": "Google",
+          "startMs": 597,
+          "endMs": 903
+        },
+        {
+          "text": "says",
+          "startMs": 915,
+          "endMs": 1222
+        },
+        {
+          "text": "AI",
+          "startMs": 1234,
+          "endMs": 1540
+        },
+        {
+          "text": "is",
+          "startMs": 1553,
+          "endMs": 1651
+        },
+        {
+          "text": "speeding",
+          "startMs": 1663,
+          "endMs": 2043
+        },
+        {
+          "text": "up",
+          "startMs": 2055,
+          "endMs": 2178
+        },
+        {
+          "text": "the",
+          "startMs": 2190,
+          "endMs": 2288
+        },
+        {
+          "text": "risk",
+          "startMs": 2300,
+          "endMs": 2594
+        },
+        {
+          "text": "of",
+          "startMs": 2607,
+          "endMs": 2729
+        },
+        {
+          "text": "breaking",
+          "startMs": 2741,
+          "endMs": 3146
+        },
+        {
+          "text": "it.",
+          "startMs": 3158,
+          "endMs": 3452
+        }
+      ],
+      "durationMs": 3582
+    },
+    {
+      "type": "doc",
+      "narration": "DeepMind's boss, Demis Hassabis, saw it coming.",
+      "emphasis": [
+        "coming"
+      ],
+      "tone": "low",
+      "props": {
+        "shots": [
+          {
+            "kind": "tv",
+            "src": "videos/gemini-codebreaking-ban/media/deepmind-hq.mp4"
+          },
+          {
+            "kind": "glow",
+            "text": "DEMIS\nHASSABIS",
+            "on": "Demis"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|low|False|None|DeepMind's boss, Demis Hassabis, saw it coming.",
+      "audio": "videos/gemini-codebreaking-ban/scene-03.mp3",
+      "words": [
+        {
+          "text": "DeepMind's",
+          "startMs": 150,
+          "endMs": 682
+        },
+        {
+          "text": "boss,",
+          "startMs": 696,
+          "endMs": 1121
+        },
+        {
+          "text": "Demis",
+          "startMs": 1134,
+          "endMs": 1520
+        },
+        {
+          "text": "Hassabis,",
+          "startMs": 1533,
+          "endMs": 2145
+        },
+        {
+          "text": "saw",
+          "startMs": 2172,
+          "endMs": 2411
+        },
+        {
+          "text": "it",
+          "startMs": 2424,
+          "endMs": 2544
+        },
+        {
+          "text": "coming.",
+          "startMs": 2557,
+          "endMs": 3036
+        }
+      ],
+      "durationMs": 3166
+    },
+    {
+      "type": "doc",
+      "bite": "videos/gemini-codebreaking-ban/media/bite-demis.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/demis-talk.mp4",
+            "focus": "45% 40%",
+            "who": "Demis Hassabis",
+            "role": "Google DeepMind CEO",
+            "steady": true
+          }
+        ]
+      },
+      "audio": "videos/gemini-codebreaking-ban/media/bite-demis.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 560
+        },
+        {
+          "text": "think",
+          "startMs": 560,
+          "endMs": 700
+        },
+        {
+          "text": "that",
+          "startMs": 700,
+          "endMs": 860
+        },
+        {
+          "text": "the",
+          "startMs": 860,
+          "endMs": 1040
+        },
+        {
+          "text": "current",
+          "startMs": 1040,
+          "endMs": 1320
+        },
+        {
+          "text": "systems",
+          "startMs": 1320,
+          "endMs": 1760
+        },
+        {
+          "text": "are",
+          "startMs": 1760,
+          "endMs": 2080
+        },
+        {
+          "text": "getting",
+          "startMs": 2080,
+          "endMs": 2260
+        },
+        {
+          "text": "pretty",
+          "startMs": 2260,
+          "endMs": 2580
+        },
+        {
+          "text": "good",
+          "startMs": 2580,
+          "endMs": 2980
+        },
+        {
+          "text": "at",
+          "startMs": 2980,
+          "endMs": 3660
+        },
+        {
+          "text": "cyber.",
+          "startMs": 3660,
+          "endMs": 4580
+        }
+      ],
+      "durationMs": 5000,
+      "narration": "I think that the current systems are getting pretty good at cyber."
+    },
+    {
+      "type": "doc",
+      "narration": "So who sounded the alarm first? The NSA.",
+      "emphasis": [
+        "NSA"
+      ],
+      "tone": [
+        "question",
+        "punch"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "glow",
+            "text": "WHO WARNED\nFIRST?"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/nsa-aerial.mp4",
+            "focus": "50% 50%",
+            "text": "NSA",
+            "pos": "top",
+            "on": "NSA."
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['question', 'punch']|False|None|So who sounded the alarm first? The NSA.",
+      "audio": "videos/gemini-codebreaking-ban/scene-05.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 110,
+          "endMs": 242
+        },
+        {
+          "text": "who",
+          "startMs": 254,
+          "endMs": 411
+        },
+        {
+          "text": "sounded",
+          "startMs": 423,
+          "endMs": 831
+        },
+        {
+          "text": "the",
+          "startMs": 843,
+          "endMs": 915
+        },
+        {
+          "text": "alarm",
+          "startMs": 927,
+          "endMs": 1300
+        },
+        {
+          "text": "first?",
+          "startMs": 1312,
+          "endMs": 1853
+        },
+        {
+          "text": "The",
+          "startMs": 2173,
+          "endMs": 2227
+        },
+        {
+          "text": "NSA.",
+          "startMs": 2241,
+          "endMs": 2662
+        }
+      ],
+      "durationMs": 2792
+    },
+    {
+      "type": "doc",
+      "narration": "On December second, it told America: switch to quantum-proof locks, faster.",
+      "emphasis": [
+        "faster"
+      ],
+      "tone": "plain",
+      "props": {
+        "shots": [
+          {
+            "kind": "calendar",
+            "top": "DEC",
+            "from": 1,
+            "to": 2,
+            "on": "second,"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/nsa-ops.mp4",
+            "focus": "50% 50%",
+            "on": "told"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/willow.mp4",
+            "focus": "51% 45%",
+            "steady": true,
+            "on": "quantum-proof"
+          },
+          {
+            "kind": "glow",
+            "text": "FASTER",
+            "on": "faster."
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|plain|False|None|On December second, it told America: switch to quantum-proof locks, faster.",
+      "audio": "videos/gemini-codebreaking-ban/scene-06.mp3",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 90,
+          "endMs": 181
+        },
+        {
+          "text": "December",
+          "startMs": 192,
+          "endMs": 601
+        },
+        {
+          "text": "second,",
+          "startMs": 613,
+          "endMs": 1010
+        },
+        {
+          "text": "it",
+          "startMs": 1033,
+          "endMs": 1135
+        },
+        {
+          "text": "told",
+          "startMs": 1147,
+          "endMs": 1385
+        },
+        {
+          "text": "America:",
+          "startMs": 1397,
+          "endMs": 1942
+        },
+        {
+          "text": "switch",
+          "startMs": 2454,
+          "endMs": 2794
+        },
+        {
+          "text": "to",
+          "startMs": 2806,
+          "endMs": 2897
+        },
+        {
+          "text": "quantum-proof",
+          "startMs": 2908,
+          "endMs": 3533
+        },
+        {
+          "text": "locks,",
+          "startMs": 3544,
+          "endMs": 3885
+        },
+        {
+          "text": "faster.",
+          "startMs": 3908,
+          "endMs": 4499
+        }
+      ],
+      "durationMs": 4629
+    },
+    {
+      "type": "doc",
+      "narration": "But it also said: no immediate, widespread threat.",
+      "emphasis": [
+        "no"
+      ],
+      "tone": "serious",
+      "quiet": true,
+      "props": {
+        "shots": [
+          {
+            "kind": "glow",
+            "text": "NO IMMEDIATE\nTHREAT",
+            "color": "white",
+            "on": "no"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/nsa-analysts.mp4",
+            "focus": "50% 50%",
+            "on": "widespread"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|serious|False|None|But it also said: no immediate, widespread threat.",
+      "audio": "videos/gemini-codebreaking-ban/scene-07.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 120,
+          "endMs": 230
+        },
+        {
+          "text": "it",
+          "startMs": 242,
+          "endMs": 340
+        },
+        {
+          "text": "also",
+          "startMs": 352,
+          "endMs": 671
+        },
+        {
+          "text": "said:",
+          "startMs": 683,
+          "endMs": 1026
+        },
+        {
+          "text": "no",
+          "startMs": 1541,
+          "endMs": 1762
+        },
+        {
+          "text": "immediate,",
+          "startMs": 1774,
+          "endMs": 2264
+        },
+        {
+          "text": "widespread",
+          "startMs": 2289,
+          "endMs": 2889
+        },
+        {
+          "text": "threat.",
+          "startMs": 2901,
+          "endMs": 3330
+        }
+      ],
+      "durationMs": 3460
+    },
+    {
+      "type": "doc",
+      "narration": "Students and defenders still get help. Google admits Gemini will sometimes refuse innocent questions.",
+      "emphasis": [
+        "refuse"
+      ],
+      "tone": [
+        "plain",
+        "low"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "tv",
+            "src": "videos/gemini-codebreaking-ban/media/gemini-wave.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/gemini-phone.mp4",
+            "start": 1.5,
+            "focus": "50% 40%",
+            "on": "Google"
+          },
+          {
+            "kind": "glow",
+            "text": "REFUSED",
+            "color": "red",
+            "on": "refuse"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['plain', 'low']|False|None|Students and defenders still get help. Google admits Gemini will sometimes refuse innocent questions.",
+      "audio": "videos/gemini-codebreaking-ban/scene-08.mp3",
+      "words": [
+        {
+          "text": "Students",
+          "startMs": 90,
+          "endMs": 555
+        },
+        {
+          "text": "and",
+          "startMs": 567,
+          "endMs": 635
+        },
+        {
+          "text": "defenders",
+          "startMs": 646,
+          "endMs": 1169
+        },
+        {
+          "text": "still",
+          "startMs": 1180,
+          "endMs": 1396
+        },
+        {
+          "text": "get",
+          "startMs": 1408,
+          "endMs": 1567
+        },
+        {
+          "text": "help.",
+          "startMs": 1578,
+          "endMs": 1965
+        },
+        {
+          "text": "Google",
+          "startMs": 2205,
+          "endMs": 2525
+        },
+        {
+          "text": "admits",
+          "startMs": 2538,
+          "endMs": 2923
+        },
+        {
+          "text": "Gemini",
+          "startMs": 2937,
+          "endMs": 3482
+        },
+        {
+          "text": "will",
+          "startMs": 3495,
+          "endMs": 3628
+        },
+        {
+          "text": "sometimes",
+          "startMs": 3642,
+          "endMs": 4280
+        },
+        {
+          "text": "refuse",
+          "startMs": 4293,
+          "endMs": 4772
+        },
+        {
+          "text": "innocent",
+          "startMs": 4785,
+          "endMs": 5277
+        },
+        {
+          "text": "questions.",
+          "startMs": 5291,
+          "endMs": 6088
+        }
+      ],
+      "durationMs": 6218
+    },
+    {
+      "type": "doc",
+      "narration": "The padlock on your bank app? America wants it replaced, sooner. Send this to the friend who thinks encryption can't be broken, because",
+      "emphasis": [
+        "sooner"
+      ],
+      "tone": [
+        "serious",
+        "hook"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/tap-pay.mp4",
+            "start": 2.0,
+            "focus": "60% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/nsa-ops.mp4",
+            "start": 2.5,
+            "focus": "50% 50%",
+            "on": "America"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/dc-racks.mp4",
+            "start": 2.5,
+            "focus": "55% 50%",
+            "on": "Send"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-codebreaking-ban/media/lock-cut.mp4",
+            "start": 0.5,
+            "focus": "60% 50%",
+            "text": "GEMINI: BANNED",
+            "sub": "from cracking codes",
+            "pos": "top",
+            "steady": true,
+            "on": "encryption"
+          }
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['serious', 'hook']|False|40|The padlock on your bank app? America wants it replaced, sooner. Send this to the friend who thinks encryption can't be broken, because",
+      "audio": "videos/gemini-codebreaking-ban/scene-09.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 120,
+          "endMs": 193
+        },
+        {
+          "text": "padlock",
+          "startMs": 205,
+          "endMs": 745
+        },
+        {
+          "text": "on",
+          "startMs": 757,
+          "endMs": 855
+        },
+        {
+          "text": "your",
+          "startMs": 867,
+          "endMs": 990
+        },
+        {
+          "text": "bank",
+          "startMs": 1002,
+          "endMs": 1296
+        },
+        {
+          "text": "app?",
+          "startMs": 1308,
+          "endMs": 1627
+        },
+        {
+          "text": "America",
+          "startMs": 1747,
+          "endMs": 2171
+        },
+        {
+          "text": "wants",
+          "startMs": 2182,
+          "endMs": 2428
+        },
+        {
+          "text": "it",
+          "startMs": 2439,
+          "endMs": 2539
+        },
+        {
+          "text": "replaced,",
+          "startMs": 2550,
+          "endMs": 3053
+        },
+        {
+          "text": "sooner.",
+          "startMs": 3075,
+          "endMs": 3544
+        },
+        {
+          "text": "Send",
+          "startMs": 3724,
+          "endMs": 3974
+        },
+        {
+          "text": "this",
+          "startMs": 3985,
+          "endMs": 4144
+        },
+        {
+          "text": "to",
+          "startMs": 4155,
+          "endMs": 4269
+        },
+        {
+          "text": "the",
+          "startMs": 4280,
+          "endMs": 4383
+        },
+        {
+          "text": "friend",
+          "startMs": 4394,
+          "endMs": 4689
+        },
+        {
+          "text": "who",
+          "startMs": 4701,
+          "endMs": 4826
+        },
+        {
+          "text": "thinks",
+          "startMs": 4837,
+          "endMs": 5087
+        },
+        {
+          "text": "encryption",
+          "startMs": 5099,
+          "endMs": 5587
+        },
+        {
+          "text": "can't",
+          "startMs": 5599,
+          "endMs": 5826
+        },
+        {
+          "text": "be",
+          "startMs": 5837,
+          "endMs": 5974
+        },
+        {
+          "text": "broken,",
+          "startMs": 5985,
+          "endMs": 6394
+        },
+        {
+          "text": "because",
+          "startMs": 6417,
+          "endMs": 6814
+        }
+      ],
+      "durationMs": 6854
+    }
+  ],
+  "breaking": true
+}
