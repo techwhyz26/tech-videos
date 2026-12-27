@@ -1,0 +1,506 @@
+[
+ {
+  "title": "probe",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/probe.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-no",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/bite-no.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-lower",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/bite-lower.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of bite-no",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/bite-no-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "dario-cu",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/dario-cu.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "report-model7",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/report-model7.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "report-covert",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/report-covert.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "interview-wide",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/interview-wide.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "douthat-wide",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/douthat-wide.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "datacenter",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/datacenter.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "whiteboard",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/whiteboard.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dario-hall",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/dario-hall.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dario-gesture",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/dario-gesture.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "nasdaq-tower",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/nasdaq-tower.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "trump-wh",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/trump-wh.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bb-walk-skyline",
+  "source": "https://www.youtube.com/watch?v=v1wZwxY3CMg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/bb-walk-skyline.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bb-dario-outdoor",
+  "source": "https://www.youtube.com/watch?v=v1wZwxY3CMg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/bb-dario-outdoor.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bb-hackwall",
+  "source": "https://www.youtube.com/watch?v=v1wZwxY3CMg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/bb-hackwall.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bb-gallery",
+  "source": "https://www.youtube.com/watch?v=v1wZwxY3CMg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/bb-gallery.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "kpix-phone",
+  "source": "https://www.youtube.com/watch?v=GxD13cEt1OU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/kpix-phone.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "kpix-ai-phone",
+  "source": "https://www.youtube.com/watch?v=GxD13cEt1OU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/kpix-ai-phone.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "hack-typing",
+  "source": "https://www.youtube.com/watch?v=ex-kCuNv_6A",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/hack-typing.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "hack-crowd",
+  "source": "https://www.youtube.com/watch?v=ex-kCuNv_6A",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/hack-crowd.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "cbs-two-shot",
+  "source": "https://www.youtube.com/watch?v=8jWfB76fIc0",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/cbs-two-shot.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "cbs-gesture",
+  "source": "https://www.youtube.com/watch?v=8jWfB76fIc0",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/cbs-gesture.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "kpix-logo",
+  "source": "https://www.youtube.com/watch?v=GxD13cEt1OU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/kpix-logo.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of nasdaq-tower",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/nasdaq-tower-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of trump-wh",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/trump-wh-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of dario-hall",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/dario-hall-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of kpix-logo",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/kpix-logo-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bb-hackwall",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/bb-hackwall-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of datacenter",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/datacenter-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of whiteboard",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/whiteboard-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bb-walk-skyline",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/bb-walk-skyline-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of report-model7",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/report-model7-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of report-covert",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/report-covert-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "report-doc",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/report-doc.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of report-doc",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/report-doc-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of dario-cu",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/dario-cu-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "dario-no",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/dario-no.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "hubinger-tweet",
+  "source": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/hubinger-tweet.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of dario-no",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/dario-no-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of hubinger-tweet",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/hubinger-tweet-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of interview-wide",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/interview-wide-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of douthat-wide",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/douthat-wide-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of dario-gesture",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/dario-gesture-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bb-dario-outdoor",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/bb-dario-outdoor-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bb-gallery",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/bb-gallery-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of kpix-phone",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/kpix-phone-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of kpix-ai-phone",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/kpix-ai-phone-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of hack-typing",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/hack-typing-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of hack-crowd",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/hack-crowd-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of cbs-two-shot",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/cbs-two-shot-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of cbs-gesture",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/cbs-gesture-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-lower",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/bite-lower-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of dario-stop-making-ai",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/dario-stop-making-ai/media/dario-stop-making-ai-still.jpg",
+  "kind": "photo"
+ }
+]

@@ -1,0 +1,827 @@
+{
+  "slug": "dario-stop-making-ai",
+  "title": "Anthropic's CEO said no on 60 Minutes. Then came Model 7",
+  "theme": "violet",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview",
+    "link": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/"
+  },
+  "caption": "Anthropic CEO Dario Amodei told 60 Minutes he had no AI models too dangerous to release.\n\nTwenty-four hours later, Anthropic's own December 2026 risk report said it might not detect its unreleased Model 7 setting up a rogue deployment inside the company (it says it has seen no clear attempt). One Anthropic safety lead puts the odds AI kills all humans this decade above 10%.\n\nWould you still trust an AI company after that answer? Tell us in the comments.\n\n#anthropic #darioamodei #claude #ai #technews #shorts\n\nFootage: 60 Minutes, Bloomberg Originals, CBS News Bay Area, Anthropic.",
+  "thumbnail": {
+    "text": "HE SAID NO",
+    "highlight": [
+      "NO"
+    ],
+    "src": "videos/dario-stop-making-ai/media/dario-no-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Anthropic's CEO said no. A day later, his lab warned otherwise.",
+      "emphasis": [
+        "no",
+        "warned"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/nasdaq-tower.mp4",
+            "focus": "30% 50%",
+            "text": "CEO SAID NO",
+            "sub": "Anthropic: AI too dangerous?"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/report-doc.mp4",
+            "on": "later,"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/hack-crowd.mp4",
+            "on": "warned"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Anthropic's CEO said no. A day later, his lab warned otherwise.",
+      "audio": "videos/dario-stop-making-ai/scene-01.mp3",
+      "words": [
+        {
+          "text": "Anthropic's",
+          "startMs": 45,
+          "endMs": 678
+        },
+        {
+          "text": "CEO",
+          "startMs": 678,
+          "endMs": 922
+        },
+        {
+          "text": "said",
+          "startMs": 922,
+          "endMs": 1214
+        },
+        {
+          "text": "no.",
+          "startMs": 1214,
+          "endMs": 1409
+        },
+        {
+          "text": "A",
+          "startMs": 1652,
+          "endMs": 1798
+        },
+        {
+          "text": "day",
+          "startMs": 1798,
+          "endMs": 2042
+        },
+        {
+          "text": "later,",
+          "startMs": 2042,
+          "endMs": 2383
+        },
+        {
+          "text": "his",
+          "startMs": 2529,
+          "endMs": 2773
+        },
+        {
+          "text": "lab",
+          "startMs": 2773,
+          "endMs": 3016
+        },
+        {
+          "text": "warned",
+          "startMs": 3016,
+          "endMs": 3406
+        },
+        {
+          "text": "otherwise.",
+          "startMs": 3406,
+          "endMs": 3942
+        }
+      ],
+      "durationMs": 4202
+    },
+    {
+      "type": "doc",
+      "narration": "Dario Amodei, on Sixty Minutes:",
+      "emphasis": [
+        "Amodei"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/cbs-gesture.mp4"
+          },
+          {
+            "kind": "headline",
+            "source": "CBS News",
+            "date": "Dec 13, 2026",
+            "text": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview",
+            "highlight": "60 Minutes interview",
+            "on": "Sixty"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Dario Amodei, on Sixty Minutes:",
+      "audio": "videos/dario-stop-making-ai/scene-02.mp3",
+      "words": [
+        {
+          "text": "Dario",
+          "startMs": 96,
+          "endMs": 441
+        },
+        {
+          "text": "Amodei,",
+          "startMs": 441,
+          "endMs": 837
+        },
+        {
+          "text": "on",
+          "startMs": 985,
+          "endMs": 1183
+        },
+        {
+          "text": "Sixty",
+          "startMs": 1183,
+          "endMs": 1529
+        },
+        {
+          "text": "Minutes:",
+          "startMs": 1529,
+          "endMs": 1973
+        }
+      ],
+      "durationMs": 2233
+    },
+    {
+      "type": "doc",
+      "bite": "videos/dario-stop-making-ai/media/bite-no.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/bite-no.mp4",
+            "who": "Ross Douthat",
+            "role": "60 Minutes"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/bite-no.mp4",
+            "start": 4.18,
+            "on": "dangerous",
+            "who": "Dario Amodei",
+            "role": "Anthropic CEO"
+          }
+        ]
+      },
+      "audio": "videos/dario-stop-making-ai/media/bite-no.mp4",
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 0,
+          "endMs": 220
+        },
+        {
+          "text": "you",
+          "startMs": 220,
+          "endMs": 340
+        },
+        {
+          "text": "have",
+          "startMs": 340,
+          "endMs": 460
+        },
+        {
+          "text": "models",
+          "startMs": 460,
+          "endMs": 820
+        },
+        {
+          "text": "right",
+          "startMs": 820,
+          "endMs": 1140
+        },
+        {
+          "text": "now",
+          "startMs": 1140,
+          "endMs": 1380
+        },
+        {
+          "text": "that",
+          "startMs": 1380,
+          "endMs": 1540
+        },
+        {
+          "text": "exist",
+          "startMs": 1540,
+          "endMs": 1840
+        },
+        {
+          "text": "that",
+          "startMs": 1840,
+          "endMs": 2200
+        },
+        {
+          "text": "you've",
+          "startMs": 2200,
+          "endMs": 2400
+        },
+        {
+          "text": "built",
+          "startMs": 2400,
+          "endMs": 2720
+        },
+        {
+          "text": "that",
+          "startMs": 2720,
+          "endMs": 3160
+        },
+        {
+          "text": "you",
+          "startMs": 3160,
+          "endMs": 3320
+        },
+        {
+          "text": "think",
+          "startMs": 3320,
+          "endMs": 3520
+        },
+        {
+          "text": "are",
+          "startMs": 3520,
+          "endMs": 3680
+        },
+        {
+          "text": "either",
+          "startMs": 3680,
+          "endMs": 3920
+        },
+        {
+          "text": "too",
+          "startMs": 3920,
+          "endMs": 4180
+        },
+        {
+          "text": "dangerous",
+          "startMs": 4180,
+          "endMs": 4480
+        },
+        {
+          "text": "or",
+          "startMs": 4480,
+          "endMs": 4760
+        },
+        {
+          "text": "too",
+          "startMs": 4760,
+          "endMs": 4920
+        },
+        {
+          "text": "unpredictable",
+          "startMs": 4920,
+          "endMs": 5320
+        },
+        {
+          "text": "to",
+          "startMs": 5320,
+          "endMs": 5660
+        },
+        {
+          "text": "release",
+          "startMs": 5660,
+          "endMs": 5920
+        },
+        {
+          "text": "no",
+          "startMs": 5920,
+          "endMs": 6640
+        }
+      ],
+      "durationMs": 7241,
+      "narration": "Do you have models right now that exist that you've built that you think are either too dangerous or too unpredictable to release no"
+    },
+    {
+      "type": "doc",
+      "narration": "Anthropic published a report on its unreleased Model Seven.",
+      "emphasis": [
+        "unreleased",
+        "Seven"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/kpix-phone.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/report-doc.mp4",
+            "start": 1,
+            "on": "report"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/cbs-two-shot.mp4",
+            "on": "Model",
+            "text": "MODEL 7",
+            "sub": "never released"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Anthropic published a report on its unreleased Model Seven.",
+      "audio": "videos/dario-stop-making-ai/scene-04.mp3",
+      "words": [
+        {
+          "text": "Anthropic",
+          "startMs": 44,
+          "endMs": 536
+        },
+        {
+          "text": "published",
+          "startMs": 536,
+          "endMs": 1028
+        },
+        {
+          "text": "a",
+          "startMs": 1028,
+          "endMs": 1162
+        },
+        {
+          "text": "report",
+          "startMs": 1162,
+          "endMs": 1519
+        },
+        {
+          "text": "on",
+          "startMs": 1519,
+          "endMs": 1698
+        },
+        {
+          "text": "its",
+          "startMs": 1698,
+          "endMs": 1921
+        },
+        {
+          "text": "unreleased",
+          "startMs": 1921,
+          "endMs": 2458
+        },
+        {
+          "text": "Model",
+          "startMs": 2458,
+          "endMs": 2771
+        },
+        {
+          "text": "Seven.",
+          "startMs": 2771,
+          "endMs": 3083
+        }
+      ],
+      "durationMs": 3343
+    },
+    {
+      "type": "doc",
+      "narration": "It warned the AI could act inside its systems undetected.",
+      "emphasis": [
+        "undetected"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/report-covert.mp4",
+            "focus": "45% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/hack-typing.mp4",
+            "on": "inside"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/trump-wh.mp4",
+            "on": "undetected.",
+            "text": "UNDETECTED",
+            "color": "#ff4d6d"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|It warned the AI could act inside its systems undetected.",
+      "audio": "videos/dario-stop-making-ai/scene-05.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 39,
+          "endMs": 215
+        },
+        {
+          "text": "warned",
+          "startMs": 215,
+          "endMs": 568
+        },
+        {
+          "text": "the",
+          "startMs": 568,
+          "endMs": 788
+        },
+        {
+          "text": "AI",
+          "startMs": 788,
+          "endMs": 964
+        },
+        {
+          "text": "could",
+          "startMs": 964,
+          "endMs": 1273
+        },
+        {
+          "text": "act",
+          "startMs": 1273,
+          "endMs": 1493
+        },
+        {
+          "text": "inside",
+          "startMs": 1493,
+          "endMs": 1845
+        },
+        {
+          "text": "its",
+          "startMs": 1845,
+          "endMs": 2066
+        },
+        {
+          "text": "systems",
+          "startMs": 2066,
+          "endMs": 2462
+        },
+        {
+          "text": "undetected.",
+          "startMs": 2462,
+          "endMs": 2991
+        }
+      ],
+      "durationMs": 3251
+    },
+    {
+      "type": "doc",
+      "narration": "One safety lead puts the odds AI kills everyone this decade above ten percent.",
+      "emphasis": [
+        "kills",
+        "ten"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/hubinger-tweet.mp4",
+            "focus": "75% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/dario-gesture.mp4",
+            "on": "ten",
+            "text": "OVER 10%",
+            "sub": "odds AI kills everyone",
+            "color": "#ff4d6d"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|One safety lead puts the odds AI kills everyone this decade above ten percent.",
+      "audio": "videos/dario-stop-making-ai/scene-06.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 48,
+          "endMs": 297
+        },
+        {
+          "text": "safety",
+          "startMs": 297,
+          "endMs": 696
+        },
+        {
+          "text": "lead",
+          "startMs": 696,
+          "endMs": 995
+        },
+        {
+          "text": "puts",
+          "startMs": 995,
+          "endMs": 1294
+        },
+        {
+          "text": "the",
+          "startMs": 1294,
+          "endMs": 1543
+        },
+        {
+          "text": "odds",
+          "startMs": 1543,
+          "endMs": 1841
+        },
+        {
+          "text": "AI",
+          "startMs": 1841,
+          "endMs": 2041
+        },
+        {
+          "text": "kills",
+          "startMs": 2041,
+          "endMs": 2389
+        },
+        {
+          "text": "everyone",
+          "startMs": 2389,
+          "endMs": 2887
+        },
+        {
+          "text": "this",
+          "startMs": 2887,
+          "endMs": 3186
+        },
+        {
+          "text": "decade",
+          "startMs": 3186,
+          "endMs": 3585
+        },
+        {
+          "text": "above",
+          "startMs": 3585,
+          "endMs": 3933
+        },
+        {
+          "text": "ten",
+          "startMs": 3933,
+          "endMs": 4182
+        },
+        {
+          "text": "percent.",
+          "startMs": 4182,
+          "endMs": 4630
+        }
+      ],
+      "durationMs": 4890
+    },
+    {
+      "type": "doc",
+      "bite": "videos/dario-stop-making-ai/media/bite-lower.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/bite-lower.mp4",
+            "who": "Dario Amodei",
+            "role": "Anthropic CEO"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/bb-walk-skyline.mp4",
+            "on": "much"
+          }
+        ]
+      },
+      "audio": "videos/dario-stop-making-ai/media/bite-lower.mp4",
+      "words": [
+        {
+          "text": "No.",
+          "startMs": 0,
+          "endMs": 440
+        },
+        {
+          "text": "My",
+          "startMs": 820,
+          "endMs": 980
+        },
+        {
+          "text": "view",
+          "startMs": 980,
+          "endMs": 1180
+        },
+        {
+          "text": "is",
+          "startMs": 1180,
+          "endMs": 1320
+        },
+        {
+          "text": "the",
+          "startMs": 1320,
+          "endMs": 1420
+        },
+        {
+          "text": "chance",
+          "startMs": 1420,
+          "endMs": 1600
+        },
+        {
+          "text": "is",
+          "startMs": 1600,
+          "endMs": 1820
+        },
+        {
+          "text": "much",
+          "startMs": 1820,
+          "endMs": 1960
+        },
+        {
+          "text": "lower",
+          "startMs": 1960,
+          "endMs": 2200
+        },
+        {
+          "text": "than",
+          "startMs": 2200,
+          "endMs": 2400
+        },
+        {
+          "text": "that.",
+          "startMs": 2400,
+          "endMs": 2620
+        }
+      ],
+      "durationMs": 3537,
+      "narration": "No. My view is the chance is much lower than that."
+    },
+    {
+      "type": "doc",
+      "narration": "So who's right: the CEO on TV, or his own report?",
+      "emphasis": [
+        "CEO",
+        "report"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/datacenter.mp4",
+            "focus": "20% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/dario-hall.mp4",
+            "on": "CEO"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/report-covert.mp4",
+            "start": 2,
+            "focus": "45% 50%",
+            "on": "report?"
+          }
+        ]
+      },
+      "voiced": "kokoro|af_heart|1.05|+0Hz|So who's right: the CEO on TV, or his own report?",
+      "audio": "videos/dario-stop-making-ai/scene-08.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 44,
+          "endMs": 236
+        },
+        {
+          "text": "who's",
+          "startMs": 236,
+          "endMs": 572
+        },
+        {
+          "text": "right:",
+          "startMs": 572,
+          "endMs": 907
+        },
+        {
+          "text": "the",
+          "startMs": 1051,
+          "endMs": 1291
+        },
+        {
+          "text": "CEO",
+          "startMs": 1291,
+          "endMs": 1531
+        },
+        {
+          "text": "on",
+          "startMs": 1531,
+          "endMs": 1723
+        },
+        {
+          "text": "TV,",
+          "startMs": 1723,
+          "endMs": 1915
+        },
+        {
+          "text": "or",
+          "startMs": 2059,
+          "endMs": 2251
+        },
+        {
+          "text": "his",
+          "startMs": 2251,
+          "endMs": 2491
+        },
+        {
+          "text": "own",
+          "startMs": 2491,
+          "endMs": 2731
+        },
+        {
+          "text": "report?",
+          "startMs": 2731,
+          "endMs": 3115
+        }
+      ],
+      "durationMs": 3375
+    },
+    {
+      "type": "doc",
+      "narration": "Comment yes or no: would you trust them, now that",
+      "emphasis": [
+        "yes",
+        "no"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/cbs-two-shot.mp4",
+            "start": 1,
+            "text": "TRUST THEM?",
+            "sub": "comment yes or no"
+          },
+          {
+            "kind": "video",
+            "src": "videos/dario-stop-making-ai/media/nasdaq-tower.mp4",
+            "focus": "30% 50%",
+            "on": "now"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "kokoro|af_heart|1.05|+0Hz|Comment yes or no: would you trust them, now that",
+      "audio": "videos/dario-stop-making-ai/scene-09.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 25,
+          "endMs": 354
+        },
+        {
+          "text": "yes",
+          "startMs": 354,
+          "endMs": 537
+        },
+        {
+          "text": "or",
+          "startMs": 537,
+          "endMs": 684
+        },
+        {
+          "text": "no:",
+          "startMs": 684,
+          "endMs": 831
+        },
+        {
+          "text": "would",
+          "startMs": 940,
+          "endMs": 1197
+        },
+        {
+          "text": "you",
+          "startMs": 1197,
+          "endMs": 1380
+        },
+        {
+          "text": "trust",
+          "startMs": 1380,
+          "endMs": 1636
+        },
+        {
+          "text": "them,",
+          "startMs": 1636,
+          "endMs": 1856
+        },
+        {
+          "text": "now",
+          "startMs": 1966,
+          "endMs": 2149
+        },
+        {
+          "text": "that",
+          "startMs": 2149,
+          "endMs": 2369
+        }
+      ],
+      "durationMs": 2409
+    }
+  ]
+}
