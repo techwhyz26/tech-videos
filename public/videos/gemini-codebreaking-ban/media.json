@@ -169,5 +169,140 @@
   "credit_needed": false,
   "file": "videos/gemini-codebreaking-ban/media/willow-still.jpg",
   "kind": "photo"
+ },
+ {
+  "title": "openai-hq",
+  "source": "https://www.youtube.com/watch?v=ZF48xbVk6QI",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/openai-hq.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "openai-sign",
+  "source": "https://www.youtube.com/watch?v=ZF48xbVk6QI",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/openai-sign.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "anthropic-laptop",
+  "source": "https://www.youtube.com/watch?v=v1wZwxY3CMg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/anthropic-laptop.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "anthropic-office",
+  "source": "https://www.youtube.com/watch?v=v1wZwxY3CMg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/anthropic-office.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of openai-hq",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/openai-hq-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of openai-sign",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/openai-sign-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of anthropic-laptop",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/anthropic-laptop-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "openai-keynote",
+  "source": "https://www.youtube.com/watch?v=hS1YqcewH0c",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/openai-keynote.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of openai-keynote",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/openai-keynote-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of anthropic-lobby",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/anthropic-lobby-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of kpix-logo",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/kpix-logo-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of anthropic-office",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/anthropic-office-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "anthropic-logo",
+  "source": "channel owner's clips",
+  "author": "",
+  "license": "supplied by the channel owner",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/anthropic-logo-v.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of anthropic-logo-v",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/anthropic-logo-v-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of gemini-codebreaking-ban",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/gemini-codebreaking-ban/media/gemini-codebreaking-ban-still.jpg",
+  "kind": "photo"
  }
 ]
