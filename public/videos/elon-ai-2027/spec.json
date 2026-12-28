@@ -4,7 +4,7 @@
   "style": "doc",
   "look": "case",
   "kind": "news",
-  "status": "rendered",
+  "status": "published",
   "theme": "ember",
   "brand": {
     "name": "TechWhyz"
@@ -1617,5 +1617,10 @@
       "durationMs": 874,
       "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Because once again,|40"
     }
-  ]
+  ],
+  "instagram_at": "2026-12-28T06:34:27.824045+00:00",
+  "posts": {
+    "instagram": "https://www.instagram.com/reel/Dhe3jUNvgez/",
+    "youtube": "https://www.youtube.com/shorts/8FY7fMyK1n4"
+  }
 }
