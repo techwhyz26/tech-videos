@@ -1,0 +1,1789 @@
+{
+ "slug": "us-cuba-precision-strike",
+ "title": "US strikes Cuba: did the F-35s ever enter its airspace?",
+ "style": "doc",
+ "look": "crt",
+ "kind": "news",
+ "status": "rendered",
+ "theme": "ocean",
+ "brand": {
+  "name": "TechWhyz"
+ },
+ "breaking": true,
+ "caption": "US strikes Cuba: how could F-35 jets hit Havana without entering Cuban airspace?\n\nOn December 28, the U.S. hit what officials call four drone warehouses in the Port of Havana. One official says standoff weapons were fired from outside Cuban airspace. President Trump says the jets flew right over the island. The weapon has not been named, so the glide bomb shown is only an example. The damage, any casualties and the drone claims have not been independently confirmed. Cuba calls the strike a violation of international law.\n\nDoes better aim make war safer, or easier to start?\n\n#cuba #f35 #havana #gps #technews #shorts\nFootage: Smithsonian National Air and Space Museum, Lockheed Martin, U.S. Marine Corps, U.S. Air Force, The White House, BBC News (photos released by the U.S. government), chris12381, Richard B. Langley. Bomb and jet clips are tests and training, not this strike. Map: NASA.",
+ "source": {
+  "title": "Live updates: U.S. launches 'precision' strike against Cuba, Trump says",
+  "link": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+ },
+ "thumbnail": {
+  "text": "CUBA BOMBED FROM OUTSIDE?",
+  "highlight": [
+   "OUTSIDE?"
+  ],
+  "src": "videos/us-cuba-precision-strike/media/cover.jpg"
+ },
+ "scenes": [
+  {
+   "type": "doc",
+   "narration": "The jets that bombed Havana never entered Cuba's airspace.",
+   "emphasis": [
+    "airspace"
+   ],
+   "red": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "depth",
+      "src": "videos/us-cuba-precision-strike/media/jet.mp4",
+      "fg": "videos/us-cuba-precision-strike/media/jet-fg.webm",
+      "rows": [
+       {
+        "t": " BOMBED CUBA ",
+        "on": 0
+       },
+       {
+        "t": " FROM OUTSIDE? ",
+        "on": 0,
+        "color": "red"
+       }
+      ],
+      "y": 330,
+      "zoom": 1.02,
+      "push": 0.05,
+      "start": 0
+     },
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/hav.mp4",
+      "on": "Cuba's",
+      "start": 0.3
+     }
+    ],
+    "cap": "low",
+    "hide": []
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-01.mp3",
+   "words": [
+    {
+     "text": "The",
+     "startMs": 26,
+     "endMs": 255
+    },
+    {
+     "text": "jets",
+     "startMs": 255,
+     "endMs": 530
+    },
+    {
+     "text": "that",
+     "startMs": 530,
+     "endMs": 805
+    },
+    {
+     "text": "bombed",
+     "startMs": 805,
+     "endMs": 1171
+    },
+    {
+     "text": "Havana",
+     "startMs": 1171,
+     "endMs": 1537
+    },
+    {
+     "text": "never",
+     "startMs": 1537,
+     "endMs": 1858
+    },
+    {
+     "text": "entered",
+     "startMs": 1858,
+     "endMs": 2270
+    },
+    {
+     "text": "Cuba's",
+     "startMs": 2270,
+     "endMs": 2636
+    },
+    {
+     "text": "airspace.",
+     "startMs": 2636,
+     "endMs": 3094
+    }
+   ],
+   "durationMs": 3354,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The jets that bombed Havana never entered Cuba's airspace.|None"
+  },
+  {
+   "type": "doc",
+   "narration": "At least, that's what one U.S. official says. President Trump says they flew right over.",
+   "emphasis": [
+    "over"
+   ],
+   "red": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "map",
+      "src": "videos/us-cuba-precision-strike/media/earthmap.jpg",
+      "box": [
+       -128,
+       6,
+       -76,
+       44
+      ],
+      "route": [
+       [
+        -82.35,
+        23.14
+       ]
+      ],
+      "cam": [
+       [
+        -81.5,
+        25.5
+       ],
+       [
+        -82.35,
+        23.6
+       ]
+      ],
+      "zoom": [
+       1.5,
+       3.2
+      ],
+      "pins": [],
+      "target": {
+       "lon": -82.35,
+       "lat": 23.14,
+       "t": "HAVANA",
+       "on": 0
+      }
+     },
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/trump.mp4",
+      "on": "President",
+      "start": 0.4
+     }
+    ],
+    "cap": "low",
+    "hide": []
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-02.mp3",
+   "words": [
+    {
+     "text": "At",
+     "startMs": 40,
+     "endMs": 191
+    },
+    {
+     "text": "least,",
+     "startMs": 191,
+     "endMs": 455
+    },
+    {
+     "text": "that's",
+     "startMs": 569,
+     "endMs": 871
+    },
+    {
+     "text": "what",
+     "startMs": 871,
+     "endMs": 1098
+    },
+    {
+     "text": "one",
+     "startMs": 1098,
+     "endMs": 1287
+    },
+    {
+     "text": "U.S.",
+     "startMs": 1287,
+     "endMs": 1476
+    },
+    {
+     "text": "official",
+     "startMs": 1665,
+     "endMs": 2042
+    },
+    {
+     "text": "says.",
+     "startMs": 2042,
+     "endMs": 2269
+    },
+    {
+     "text": "President",
+     "startMs": 2587,
+     "endMs": 2981
+    },
+    {
+     "text": "Trump",
+     "startMs": 2981,
+     "endMs": 3231
+    },
+    {
+     "text": "says",
+     "startMs": 3231,
+     "endMs": 3446
+    },
+    {
+     "text": "they",
+     "startMs": 3446,
+     "endMs": 3661
+    },
+    {
+     "text": "flew",
+     "startMs": 3661,
+     "endMs": 3876
+    },
+    {
+     "text": "right",
+     "startMs": 3876,
+     "endMs": 4126
+    },
+    {
+     "text": "over.",
+     "startMs": 4126,
+     "endMs": 4341
+    }
+   ],
+   "durationMs": 4601,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|At least, that's what one U.S. official says. President Trump says they flew right over.|None"
+  },
+  {
+   "type": "doc",
+   "narration": "Officials say four warehouses in Havana's port were hit, at two in the morning.",
+   "emphasis": [
+    "four",
+    "warehouses"
+   ],
+   "red": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/yard.mp4",
+      "start": 0.4,
+      "text": "HAVANA SHIPYARD",
+      "sub": "U.S. image",
+      "pos": "top"
+     },
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/night1.mp4",
+      "on": "two",
+      "start": 0.2
+     }
+    ],
+    "cap": "low",
+    "hide": []
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-03.mp3",
+   "words": [
+    {
+     "text": "Officials",
+     "startMs": 35,
+     "endMs": 494
+    },
+    {
+     "text": "say",
+     "startMs": 494,
+     "endMs": 703
+    },
+    {
+     "text": "four",
+     "startMs": 703,
+     "endMs": 953
+    },
+    {
+     "text": "warehouses",
+     "startMs": 953,
+     "endMs": 1454
+    },
+    {
+     "text": "in",
+     "startMs": 1454,
+     "endMs": 1621
+    },
+    {
+     "text": "Havana's",
+     "startMs": 1621,
+     "endMs": 2039
+    },
+    {
+     "text": "port",
+     "startMs": 2039,
+     "endMs": 2289
+    },
+    {
+     "text": "were",
+     "startMs": 2289,
+     "endMs": 2540
+    },
+    {
+     "text": "hit,",
+     "startMs": 2540,
+     "endMs": 2749
+    },
+    {
+     "text": "at",
+     "startMs": 2874,
+     "endMs": 3041
+    },
+    {
+     "text": "two",
+     "startMs": 3041,
+     "endMs": 3250
+    },
+    {
+     "text": "in",
+     "startMs": 3250,
+     "endMs": 3417
+    },
+    {
+     "text": "the",
+     "startMs": 3417,
+     "endMs": 3625
+    },
+    {
+     "text": "morning.",
+     "startMs": 3625,
+     "endMs": 4001
+    }
+   ],
+   "durationMs": 4261,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Officials say four warehouses in Havana's port were hit, at two in the morning.|None"
+  },
+  {
+   "type": "doc",
+   "narration": "So how does a bomb find one building from that far away?",
+   "emphasis": [],
+   "red": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "glow",
+      "text": "FIND\nONE\nBUILDING",
+      "on": "find"
+     },
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/box.mp4",
+      "on": "far",
+      "start": 0.6
+     }
+    ],
+    "cap": "low",
+    "hide": [
+     "find",
+     "one",
+     "building"
+    ]
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-04.mp3",
+   "words": [
+    {
+     "text": "So",
+     "startMs": 32,
+     "endMs": 188
+    },
+    {
+     "text": "how",
+     "startMs": 188,
+     "endMs": 383
+    },
+    {
+     "text": "does",
+     "startMs": 383,
+     "endMs": 617
+    },
+    {
+     "text": "a",
+     "startMs": 617,
+     "endMs": 734
+    },
+    {
+     "text": "bomb",
+     "startMs": 734,
+     "endMs": 968
+    },
+    {
+     "text": "find",
+     "startMs": 968,
+     "endMs": 1202
+    },
+    {
+     "text": "one",
+     "startMs": 1202,
+     "endMs": 1397
+    },
+    {
+     "text": "building",
+     "startMs": 1397,
+     "endMs": 1787
+    },
+    {
+     "text": "from",
+     "startMs": 1787,
+     "endMs": 2021
+    },
+    {
+     "text": "that",
+     "startMs": 2021,
+     "endMs": 2255
+    },
+    {
+     "text": "far",
+     "startMs": 2255,
+     "endMs": 2450
+    },
+    {
+     "text": "away?",
+     "startMs": 2450,
+     "endMs": 2684
+    }
+   ],
+   "durationMs": 2944,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So how does a bomb find one building from that far away?|None"
+  },
+  {
+   "type": "doc",
+   "narration": "The jets were F-35s. The exact weapon has not been named. But here is one built for this.",
+   "emphasis": [
+    "one"
+   ],
+   "red": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/night2.mp4",
+      "start": 0.3,
+      "text": "F-35",
+      "pos": "top"
+     },
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/drop.mp4",
+      "on": "exact",
+      "start": 0.8
+     },
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/wings.mp4",
+      "on": "here",
+      "start": 0.0,
+      "text": "SMALL DIAMETER BOMB",
+      "sub": "example, not confirmed",
+      "pos": "top"
+     }
+    ],
+    "cap": "low",
+    "hide": []
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-05.mp3",
+   "words": [
+    {
+     "text": "The",
+     "startMs": 40,
+     "endMs": 309
+    },
+    {
+     "text": "jets",
+     "startMs": 309,
+     "endMs": 632
+    },
+    {
+     "text": "were",
+     "startMs": 632,
+     "endMs": 955
+    },
+    {
+     "text": "F-35s.",
+     "startMs": 955,
+     "endMs": 1333
+    },
+    {
+     "text": "The",
+     "startMs": 1658,
+     "endMs": 1837
+    },
+    {
+     "text": "exact",
+     "startMs": 1837,
+     "endMs": 2087
+    },
+    {
+     "text": "weapon",
+     "startMs": 2087,
+     "endMs": 2374
+    },
+    {
+     "text": "has",
+     "startMs": 2374,
+     "endMs": 2553
+    },
+    {
+     "text": "not",
+     "startMs": 2553,
+     "endMs": 2732
+    },
+    {
+     "text": "been",
+     "startMs": 2732,
+     "endMs": 2946
+    },
+    {
+     "text": "named.",
+     "startMs": 2946,
+     "endMs": 3197
+    },
+    {
+     "text": "But",
+     "startMs": 3522,
+     "endMs": 3707
+    },
+    {
+     "text": "here",
+     "startMs": 3707,
+     "endMs": 3929
+    },
+    {
+     "text": "is",
+     "startMs": 3929,
+     "endMs": 4077
+    },
+    {
+     "text": "one",
+     "startMs": 4077,
+     "endMs": 4261
+    },
+    {
+     "text": "built",
+     "startMs": 4261,
+     "endMs": 4520
+    },
+    {
+     "text": "for",
+     "startMs": 4520,
+     "endMs": 4705
+    },
+    {
+     "text": "this.",
+     "startMs": 4705,
+     "endMs": 4927
+    }
+   ],
+   "durationMs": 5187,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The jets were F-35s. The exact weapon has not been named. But here is one built for this.|None"
+  },
+  {
+   "type": "doc",
+   "narration": "It falls. Wings pop out. Then it glides... for more than sixty miles.",
+   "emphasis": [
+    "Wings"
+   ],
+   "red": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/fall.mp4",
+      "start": 0.3
+     },
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/wings.mp4",
+      "on": "Wings",
+      "start": 2.0
+     },
+     {
+      "kind": "glow",
+      "text": "60+\nMILES",
+      "on": "sixty"
+     }
+    ],
+    "cap": "low",
+    "hide": [
+     "sixty",
+     "miles"
+    ]
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-06.mp3",
+   "words": [
+    {
+     "text": "It",
+     "startMs": 34,
+     "endMs": 191
+    },
+    {
+     "text": "falls.",
+     "startMs": 191,
+     "endMs": 466
+    },
+    {
+     "text": "Wings",
+     "startMs": 796,
+     "endMs": 1087
+    },
+    {
+     "text": "pop",
+     "startMs": 1087,
+     "endMs": 1295
+    },
+    {
+     "text": "out.",
+     "startMs": 1295,
+     "endMs": 1503
+    },
+    {
+     "text": "Then",
+     "startMs": 1833,
+     "endMs": 2063
+    },
+    {
+     "text": "it",
+     "startMs": 2063,
+     "endMs": 2216
+    },
+    {
+     "text": "glides...",
+     "startMs": 2216,
+     "endMs": 2522
+    },
+    {
+     "text": "for",
+     "startMs": 2713,
+     "endMs": 2905
+    },
+    {
+     "text": "more",
+     "startMs": 2905,
+     "endMs": 3134
+    },
+    {
+     "text": "than",
+     "startMs": 3134,
+     "endMs": 3364
+    },
+    {
+     "text": "sixty",
+     "startMs": 3364,
+     "endMs": 3632
+    },
+    {
+     "text": "miles.",
+     "startMs": 3632,
+     "endMs": 3900
+    }
+   ],
+   "durationMs": 4160,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|It falls. Wings pop out. Then it glides... for more than sixty miles.|None"
+  },
+  {
+   "type": "doc",
+   "bite": "videos/us-cuba-precision-strike/media/bite.mp4",
+   "emphasis": [
+    "drift"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/bite.mp4",
+      "steady": true
+     }
+    ],
+    "cap": "low",
+    "hide": []
+   },
+   "audio": "videos/us-cuba-precision-strike/media/bite.mp4",
+   "words": [
+    {
+     "text": "The",
+     "startMs": 80,
+     "endMs": 220
+    },
+    {
+     "text": "bomb",
+     "startMs": 220,
+     "endMs": 400
+    },
+    {
+     "text": "is",
+     "startMs": 400,
+     "endMs": 580
+    },
+    {
+     "text": "guided",
+     "startMs": 580,
+     "endMs": 800
+    },
+    {
+     "text": "by",
+     "startMs": 800,
+     "endMs": 1060
+    },
+    {
+     "text": "an",
+     "startMs": 1060,
+     "endMs": 1120
+    },
+    {
+     "text": "inertial",
+     "startMs": 1120,
+     "endMs": 1540
+    },
+    {
+     "text": "navigation",
+     "startMs": 1540,
+     "endMs": 1940
+    },
+    {
+     "text": "system,",
+     "startMs": 1940,
+     "endMs": 2620
+    },
+    {
+     "text": "which",
+     "startMs": 3160,
+     "endMs": 3460
+    },
+    {
+     "text": "will",
+     "startMs": 3460,
+     "endMs": 3880
+    },
+    {
+     "text": "drift",
+     "startMs": 3880,
+     "endMs": 4160
+    },
+    {
+     "text": "in",
+     "startMs": 4160,
+     "endMs": 4500
+    },
+    {
+     "text": "time,",
+     "startMs": 4500,
+     "endMs": 4980
+    },
+    {
+     "text": "so",
+     "startMs": 5480,
+     "endMs": 5740
+    },
+    {
+     "text": "it's",
+     "startMs": 5740,
+     "endMs": 6060
+    },
+    {
+     "text": "corrected",
+     "startMs": 6060,
+     "endMs": 6500
+    },
+    {
+     "text": "with",
+     "startMs": 6500,
+     "endMs": 6840
+    },
+    {
+     "text": "GPS",
+     "startMs": 6840,
+     "endMs": 7280
+    },
+    {
+     "text": "updates.",
+     "startMs": 7280,
+     "endMs": 7780
+    }
+   ],
+   "durationMs": 8000,
+   "gain": 0.629,
+   "narration": "The bomb is guided by an inertial navigation system, which will drift in time, so it's corrected with GPS updates."
+  },
+  {
+   "type": "doc",
+   "narration": "So satellites keep telling it exactly where it is.",
+   "emphasis": [
+    "satellites"
+   ],
+   "red": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/gps.mp4",
+      "start": 0.2
+     }
+    ],
+    "cap": "low",
+    "hide": []
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-08.mp3",
+   "words": [
+    {
+     "text": "So",
+     "startMs": 35,
+     "endMs": 191
+    },
+    {
+     "text": "satellites",
+     "startMs": 191,
+     "endMs": 657
+    },
+    {
+     "text": "keep",
+     "startMs": 657,
+     "endMs": 890
+    },
+    {
+     "text": "telling",
+     "startMs": 890,
+     "endMs": 1240
+    },
+    {
+     "text": "it",
+     "startMs": 1240,
+     "endMs": 1396
+    },
+    {
+     "text": "exactly",
+     "startMs": 1396,
+     "endMs": 1746
+    },
+    {
+     "text": "where",
+     "startMs": 1746,
+     "endMs": 2018
+    },
+    {
+     "text": "it",
+     "startMs": 2018,
+     "endMs": 2173
+    },
+    {
+     "text": "is.",
+     "startMs": 2173,
+     "endMs": 2329
+    }
+   ],
+   "durationMs": 2589,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So satellites keep telling it exactly where it is.|None"
+  },
+  {
+   "type": "doc",
+   "narration": "How exact? The Air Force says half of its GPS guided JDAM bombs land within five meters.",
+   "emphasis": [],
+   "red": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/box.mp4",
+      "start": 2.2,
+      "transition": "zoom"
+     },
+     {
+      "kind": "ratio",
+      "of": 2,
+      "hit": 1,
+      "label": "land within 5 meters",
+      "on": "half"
+     }
+    ],
+    "cap": "low",
+    "hide": [
+     "half",
+     "five",
+     "meters",
+     "within",
+     "land"
+    ]
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-09.mp3",
+   "words": [
+    {
+     "text": "How",
+     "startMs": 40,
+     "endMs": 258
+    },
+    {
+     "text": "exact?",
+     "startMs": 258,
+     "endMs": 563
+    },
+    {
+     "text": "The",
+     "startMs": 888,
+     "endMs": 1158
+    },
+    {
+     "text": "Air",
+     "startMs": 1158,
+     "endMs": 1428
+    },
+    {
+     "text": "Force",
+     "startMs": 1428,
+     "endMs": 1807
+    },
+    {
+     "text": "says",
+     "startMs": 1807,
+     "endMs": 2131
+    },
+    {
+     "text": "half",
+     "startMs": 2131,
+     "endMs": 2456
+    },
+    {
+     "text": "of",
+     "startMs": 2456,
+     "endMs": 2672
+    },
+    {
+     "text": "its",
+     "startMs": 2672,
+     "endMs": 2942
+    },
+    {
+     "text": "GPS",
+     "startMs": 2942,
+     "endMs": 3213
+    },
+    {
+     "text": "guided",
+     "startMs": 3213,
+     "endMs": 3645
+    },
+    {
+     "text": "JDAM",
+     "startMs": 3645,
+     "endMs": 3970
+    },
+    {
+     "text": "bombs",
+     "startMs": 3970,
+     "endMs": 4348
+    },
+    {
+     "text": "land",
+     "startMs": 4348,
+     "endMs": 4673
+    },
+    {
+     "text": "within",
+     "startMs": 4673,
+     "endMs": 5105
+    },
+    {
+     "text": "five",
+     "startMs": 5105,
+     "endMs": 5430
+    },
+    {
+     "text": "meters.",
+     "startMs": 5430,
+     "endMs": 5862
+    }
+   ],
+   "durationMs": 6122,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|How exact? The Air Force says half of its GPS guided JDAM bombs land within five meters.|None"
+  },
+  {
+   "type": "doc",
+   "narration": "Block the GPS... and five becomes thirty.",
+   "emphasis": [],
+   "red": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "glow",
+      "text": "NO GPS\n30 METERS",
+      "color": "red",
+      "on": "thirty"
+     }
+    ],
+    "cap": "low",
+    "hide": [
+     "thirty",
+     "GPS"
+    ]
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-10.mp3",
+   "words": [
+    {
+     "text": "Block",
+     "startMs": 32,
+     "endMs": 345
+    },
+    {
+     "text": "the",
+     "startMs": 345,
+     "endMs": 568
+    },
+    {
+     "text": "GPS...",
+     "startMs": 568,
+     "endMs": 792
+    },
+    {
+     "text": "and",
+     "startMs": 1015,
+     "endMs": 1239
+    },
+    {
+     "text": "five",
+     "startMs": 1239,
+     "endMs": 1507
+    },
+    {
+     "text": "becomes",
+     "startMs": 1507,
+     "endMs": 1909
+    },
+    {
+     "text": "thirty.",
+     "startMs": 1909,
+     "endMs": 2267
+    }
+   ],
+   "durationMs": 2527,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Block the GPS... and five becomes thirty.|None"
+  },
+  {
+   "type": "doc",
+   "narration": "But precise only means it hits where you aimed. Not that you aimed at the right thing.",
+   "emphasis": [
+    "aimed"
+   ],
+   "red": [
+    "right",
+    "thing"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/impact.mp4",
+      "start": 0.3
+     },
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/yard.mp4",
+      "on": "Not",
+      "start": 0.2,
+      "transition": "zoom"
+     }
+    ],
+    "cap": "low",
+    "hide": []
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-11.mp3",
+   "words": [
+    {
+     "text": "But",
+     "startMs": 37,
+     "endMs": 225
+    },
+    {
+     "text": "precise",
+     "startMs": 225,
+     "endMs": 565
+    },
+    {
+     "text": "only",
+     "startMs": 565,
+     "endMs": 792
+    },
+    {
+     "text": "means",
+     "startMs": 792,
+     "endMs": 1056
+    },
+    {
+     "text": "it",
+     "startMs": 1056,
+     "endMs": 1207
+    },
+    {
+     "text": "hits",
+     "startMs": 1207,
+     "endMs": 1433
+    },
+    {
+     "text": "where",
+     "startMs": 1433,
+     "endMs": 1697
+    },
+    {
+     "text": "you",
+     "startMs": 1697,
+     "endMs": 1886
+    },
+    {
+     "text": "aimed.",
+     "startMs": 1886,
+     "endMs": 2150
+    },
+    {
+     "text": "Not",
+     "startMs": 2480,
+     "endMs": 2622
+    },
+    {
+     "text": "that",
+     "startMs": 2622,
+     "endMs": 2792
+    },
+    {
+     "text": "you",
+     "startMs": 2792,
+     "endMs": 2934
+    },
+    {
+     "text": "aimed",
+     "startMs": 2934,
+     "endMs": 3133
+    },
+    {
+     "text": "at",
+     "startMs": 3133,
+     "endMs": 3246
+    },
+    {
+     "text": "the",
+     "startMs": 3246,
+     "endMs": 3388
+    },
+    {
+     "text": "right",
+     "startMs": 3388,
+     "endMs": 3587
+    },
+    {
+     "text": "thing.",
+     "startMs": 3587,
+     "endMs": 3786
+    }
+   ],
+   "durationMs": 4046,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But precise only means it hits where you aimed. Not that you aimed at the right thing.|None"
+  },
+  {
+   "type": "doc",
+   "narration": "Trump told Fox News that every bomb hit its target, and says the attack drones are gone.",
+   "emphasis": [
+    "gone"
+   ],
+   "red": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "quote",
+      "text": "Every bomb hit its target.",
+      "source": "President Trump, to Fox News",
+      "highlight": "Every bomb"
+     },
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/torp.mp4",
+      "on": "says",
+      "start": 0.5
+     },
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/drones.mp4",
+      "on": "drones",
+      "start": 0.3,
+      "text": "UNVERIFIED",
+      "sub": "photos released by the U.S.",
+      "pos": "top"
+     }
+    ],
+    "cap": "low",
+    "hide": [
+     "every",
+     "bomb",
+     "hit",
+     "its",
+     "target"
+    ]
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-12.mp3",
+   "words": [
+    {
+     "text": "Trump",
+     "startMs": 35,
+     "endMs": 352
+    },
+    {
+     "text": "told",
+     "startMs": 352,
+     "endMs": 623
+    },
+    {
+     "text": "Fox",
+     "startMs": 623,
+     "endMs": 850
+    },
+    {
+     "text": "News",
+     "startMs": 850,
+     "endMs": 1121
+    },
+    {
+     "text": "that",
+     "startMs": 1121,
+     "endMs": 1393
+    },
+    {
+     "text": "every",
+     "startMs": 1393,
+     "endMs": 1709
+    },
+    {
+     "text": "bomb",
+     "startMs": 1709,
+     "endMs": 1981
+    },
+    {
+     "text": "hit",
+     "startMs": 1981,
+     "endMs": 2207
+    },
+    {
+     "text": "its",
+     "startMs": 2207,
+     "endMs": 2433
+    },
+    {
+     "text": "target,",
+     "startMs": 2433,
+     "endMs": 2795
+    },
+    {
+     "text": "and",
+     "startMs": 2931,
+     "endMs": 3157
+    },
+    {
+     "text": "says",
+     "startMs": 3157,
+     "endMs": 3429
+    },
+    {
+     "text": "the",
+     "startMs": 3429,
+     "endMs": 3655
+    },
+    {
+     "text": "attack",
+     "startMs": 3655,
+     "endMs": 4017
+    },
+    {
+     "text": "drones",
+     "startMs": 4017,
+     "endMs": 4379
+    },
+    {
+     "text": "are",
+     "startMs": 4379,
+     "endMs": 4605
+    },
+    {
+     "text": "gone.",
+     "startMs": 4605,
+     "endMs": 4877
+    }
+   ],
+   "durationMs": 5137,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Trump told Fox News that every bomb hit its target, and says the attack drones are gone.|None"
+  },
+  {
+   "type": "doc",
+   "narration": "No independent check has confirmed that yet. Or whether anyone was hurt. Cuba calls it a violation of international law.",
+   "emphasis": [
+    "hurt"
+   ],
+   "red": [
+    "violation"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "glow",
+      "text": "NOT\nVERIFIED",
+      "color": "red",
+      "on": 0
+     },
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/hav.mp4",
+      "on": "whether",
+      "start": 2.0
+     }
+    ],
+    "cap": "low",
+    "hide": [
+     "independent",
+     "confirmed"
+    ]
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-13.mp3",
+   "words": [
+    {
+     "text": "No",
+     "startMs": 40,
+     "endMs": 204
+    },
+    {
+     "text": "independent",
+     "startMs": 204,
+     "endMs": 738
+    },
+    {
+     "text": "check",
+     "startMs": 738,
+     "endMs": 1026
+    },
+    {
+     "text": "has",
+     "startMs": 1026,
+     "endMs": 1231
+    },
+    {
+     "text": "confirmed",
+     "startMs": 1231,
+     "endMs": 1683
+    },
+    {
+     "text": "that",
+     "startMs": 1683,
+     "endMs": 1930
+    },
+    {
+     "text": "yet.",
+     "startMs": 1930,
+     "endMs": 2135
+    },
+    {
+     "text": "Or",
+     "startMs": 2465,
+     "endMs": 2602
+    },
+    {
+     "text": "whether",
+     "startMs": 2602,
+     "endMs": 2912
+    },
+    {
+     "text": "anyone",
+     "startMs": 2912,
+     "endMs": 3187
+    },
+    {
+     "text": "was",
+     "startMs": 3187,
+     "endMs": 3359
+    },
+    {
+     "text": "hurt.",
+     "startMs": 3359,
+     "endMs": 3565
+    },
+    {
+     "text": "Cuba",
+     "startMs": 3888,
+     "endMs": 4158
+    },
+    {
+     "text": "calls",
+     "startMs": 4158,
+     "endMs": 4472
+    },
+    {
+     "text": "it",
+     "startMs": 4472,
+     "endMs": 4651
+    },
+    {
+     "text": "a",
+     "startMs": 4651,
+     "endMs": 4786
+    },
+    {
+     "text": "violation",
+     "startMs": 4786,
+     "endMs": 5280
+    },
+    {
+     "text": "of",
+     "startMs": 5280,
+     "endMs": 5459
+    },
+    {
+     "text": "international",
+     "startMs": 5459,
+     "endMs": 6133
+    },
+    {
+     "text": "law.",
+     "startMs": 6133,
+     "endMs": 6357
+    }
+   ],
+   "durationMs": 6617,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|No independent check has confirmed that yet. Or whether anyone was hurt. Cuba calls it a violation of international law.|None"
+  },
+  {
+   "type": "doc",
+   "narration": "So when you hear precision strike, ask two things. Where did it land? And who checked?",
+   "emphasis": [
+    "land"
+   ],
+   "red": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/us-cuba-precision-strike/media/fly.mp4",
+      "start": 0.4
+     },
+     {
+      "kind": "glow",
+      "text": "WHO\nCHECKED?",
+      "on": "who"
+     }
+    ],
+    "cap": "low",
+    "hide": [
+     "who",
+     "checked"
+    ]
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-14.mp3",
+   "words": [
+    {
+     "text": "So",
+     "startMs": 38,
+     "endMs": 189
+    },
+    {
+     "text": "when",
+     "startMs": 189,
+     "endMs": 417
+    },
+    {
+     "text": "you",
+     "startMs": 417,
+     "endMs": 607
+    },
+    {
+     "text": "hear",
+     "startMs": 607,
+     "endMs": 835
+    },
+    {
+     "text": "precision",
+     "startMs": 835,
+     "endMs": 1252
+    },
+    {
+     "text": "strike,",
+     "startMs": 1252,
+     "endMs": 1556
+    },
+    {
+     "text": "ask",
+     "startMs": 1669,
+     "endMs": 1859
+    },
+    {
+     "text": "two",
+     "startMs": 1859,
+     "endMs": 2049
+    },
+    {
+     "text": "things.",
+     "startMs": 2049,
+     "endMs": 2353
+    },
+    {
+     "text": "Where",
+     "startMs": 2683,
+     "endMs": 2875
+    },
+    {
+     "text": "did",
+     "startMs": 2875,
+     "endMs": 3013
+    },
+    {
+     "text": "it",
+     "startMs": 3013,
+     "endMs": 3123
+    },
+    {
+     "text": "land?",
+     "startMs": 3123,
+     "endMs": 3288
+    },
+    {
+     "text": "And",
+     "startMs": 3618,
+     "endMs": 3770
+    },
+    {
+     "text": "who",
+     "startMs": 3770,
+     "endMs": 3922
+    },
+    {
+     "text": "checked?",
+     "startMs": 3922,
+     "endMs": 4196
+    }
+   ],
+   "durationMs": 4456,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So when you hear precision strike, ask two things. Where did it land? And who checked?|None"
+  },
+  {
+   "type": "doc",
+   "narration": "Does better aim make war safer, or easier to start? Comment safer or easier. Hit like if you learned something. And subscribe... we'll follow the proof.",
+   "emphasis": [
+    "safer",
+    "easier"
+   ],
+   "red": [
+    "proof"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "cta",
+      "src": "videos/us-cuba-precision-strike/media/night1.mp4",
+      "start": 1.4,
+      "comment": [
+       "Easier. Who checks?",
+       "Comment"
+      ],
+      "like": "like",
+      "subscribe": "subscribe",
+      "push": 0.12
+     }
+    ],
+    "cap": "low",
+    "hide": []
+   },
+   "audio": "videos/us-cuba-precision-strike/scene-15.mp3",
+   "words": [
+    {
+     "text": "Does",
+     "startMs": 28,
+     "endMs": 277
+    },
+    {
+     "text": "better",
+     "startMs": 277,
+     "endMs": 609
+    },
+    {
+     "text": "aim",
+     "startMs": 609,
+     "endMs": 817
+    },
+    {
+     "text": "make",
+     "startMs": 817,
+     "endMs": 1067
+    },
+    {
+     "text": "war",
+     "startMs": 1067,
+     "endMs": 1274
+    },
+    {
+     "text": "safer,",
+     "startMs": 1274,
+     "endMs": 1565
+    },
+    {
+     "text": "or",
+     "startMs": 1690,
+     "endMs": 1856
+    },
+    {
+     "text": "easier",
+     "startMs": 1856,
+     "endMs": 2189
+    },
+    {
+     "text": "to",
+     "startMs": 2189,
+     "endMs": 2355
+    },
+    {
+     "text": "start?",
+     "startMs": 2355,
+     "endMs": 2646
+    },
+    {
+     "text": "Comment",
+     "startMs": 2970,
+     "endMs": 3358
+    },
+    {
+     "text": "safer",
+     "startMs": 3358,
+     "endMs": 3660
+    },
+    {
+     "text": "or",
+     "startMs": 3660,
+     "endMs": 3832
+    },
+    {
+     "text": "easier.",
+     "startMs": 3832,
+     "endMs": 4177
+    },
+    {
+     "text": "Hit",
+     "startMs": 4507,
+     "endMs": 4647
+    },
+    {
+     "text": "like",
+     "startMs": 4647,
+     "endMs": 4815
+    },
+    {
+     "text": "if",
+     "startMs": 4815,
+     "endMs": 4927
+    },
+    {
+     "text": "you",
+     "startMs": 4927,
+     "endMs": 5067
+    },
+    {
+     "text": "learned",
+     "startMs": 5067,
+     "endMs": 5320
+    },
+    {
+     "text": "something.",
+     "startMs": 5320,
+     "endMs": 5628
+    },
+    {
+     "text": "And",
+     "startMs": 5958,
+     "endMs": 6146
+    },
+    {
+     "text": "subscribe...",
+     "startMs": 6146,
+     "endMs": 6560
+    },
+    {
+     "text": "we'll",
+     "startMs": 6749,
+     "endMs": 7012
+    },
+    {
+     "text": "follow",
+     "startMs": 7012,
+     "endMs": 7314
+    },
+    {
+     "text": "the",
+     "startMs": 7314,
+     "endMs": 7502
+    },
+    {
+     "text": "proof.",
+     "startMs": 7502,
+     "endMs": 7765
+    }
+   ],
+   "durationMs": 8025,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Does better aim make war safer, or easier to start? Comment safer or easier. Hit like if you learned something. And subscribe... we'll follow the proof.|None"
+  },
+  {
+   "type": "doc",
+   "narration": "Because, according to one U.S. official,",
+   "emphasis": [],
+   "red": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "depth",
+      "src": "videos/us-cuba-precision-strike/media/jet.mp4",
+      "fg": "videos/us-cuba-precision-strike/media/jet-fg.webm",
+      "rows": [
+       {
+        "t": " BOMBED CUBA ",
+        "on": 0
+       },
+       {
+        "t": " FROM OUTSIDE? ",
+        "on": 0,
+        "color": "red"
+       }
+      ],
+      "y": 330,
+      "zoom": 1.07,
+      "push": -0.05,
+      "start": 0
+     }
+    ],
+    "cap": "low",
+    "hide": []
+   },
+   "tail_ms": 40,
+   "audio": "videos/us-cuba-precision-strike/scene-16.mp3",
+   "words": [
+    {
+     "text": "Because,",
+     "startMs": 32,
+     "endMs": 430
+    },
+    {
+     "text": "according",
+     "startMs": 562,
+     "endMs": 1048
+    },
+    {
+     "text": "to",
+     "startMs": 1048,
+     "endMs": 1224
+    },
+    {
+     "text": "one",
+     "startMs": 1224,
+     "endMs": 1445
+    },
+    {
+     "text": "U.S.",
+     "startMs": 1445,
+     "endMs": 1666
+    },
+    {
+     "text": "official,",
+     "startMs": 1886,
+     "endMs": 2328
+    }
+   ],
+   "durationMs": 2368,
+   "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Because, according to one U.S. official,|40"
+  }
+ ]
+}
