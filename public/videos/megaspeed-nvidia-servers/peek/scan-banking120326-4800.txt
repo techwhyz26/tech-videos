@@ -1,0 +1,387 @@
+4800.0 that they're an unfortunate collateral damage.
+4804.2 You've made a couple of points that I think are pretty important.
+4806.7 And I think it would be helpful to submit to the record
+4809.6 the nature of the complex supply chains
+4812.0 in exactly what you've said.
+4813.4 I think there are some people who think that boxes of chips
+4817.7 just went to mega speed and then we're
+4820.8 handed out like playing cards.
+4823.0 We all know that's not the case.
+4824.4 And we also know that some of these devices that were
+4827.7 ultimately laundered through have found their way
+4830.2 into the data center or clouds and could
+4833.2 be enabled for nefarious purposes,
+4835.1 depending upon where those data centers and clouds are.
+4838.0 I think you would do yourself a justice
+4841.3 by making sure the members clearly understand
+4844.3 all those intricacies for the purposes of going forward.
+4848.6 The reason that's important is it
+4850.1 will lay the groundwork for the sort of tracking
+4852.6 that we're going to need going forward.
+4855.2 I could even imagine blockchain being used on a high end basis
+4859.6 to track every single instance of where these chips are
+4862.9 so that we have a better handle on it going forward.
+4865.5 And I hope the next Congress, which is likely
+4868.3 to pass regulation on this, is sensitive to that.
+4871.0 Otherwise, this crisis could potentially
+4874.2 create the same sorts of obstacles that Dodd-Frank did
+4878.5 by overreaching.
+4879.9 And I hope that we don't have to have,
+4881.4 and I know some of my colleagues on the other side
+4883.0 they all disagree with that.
+4884.5 Spend years clawing back an overreach
+4886.6 that created a competitive disadvantage
+4888.6 for some of the banking systems because of the Dodd-Frank
+4893.2 overreach.
+4894.0 Now, I'm going to ask a different beginning question
+4898.4 because this is really concerning me.
+4901.2 This week we've talked about how AI and Thropic
+4904.0 is one of the first among them, who have talked about
+4908.5 the instances of AI now that are likely
+4911.7 going to be able to accelerate and completely
+4914.9 disintermediate the current cryptology that we have now.
+4918.8 Clearly, they're going to do that with these technologies.
+4923.6 What should the American people know about the fact
+4927.4 that they have been successfully smuggled,
+4930.7 that we, the marriage of these chips being available
+4934.8 in one form or another, and this technology that
+4938.0 could potentially disrupt financial works,
+4940.3 that works globally?
+4941.9 While we're dealing with this horrible incident here,
+4945.9 what should the American people know about the grave risk
+4948.6 that it exists out there now if we also don't focus
+4951.2 on that main thing in the coming weeks and months?
+4954.0 Thank you, sir.
+4955.4 One of the most important things to realize about
+4957.2 artificial intelligence is not just the existence
+4960.4 of the chip.
+4961.7 It's about the existence of a very large scale AI supercomputer.
+4967.3 That's the reason why these AI frontier companies,
+4971.4 that's the reason why these CSPs are talking about such
+4974.6 giant installations of computing.
+4977.8 Artificial intelligence is effective not just
+4980.6 by the existence of a chip that does computation and math.
+4984.1 It is effective when the large scale of computing
+4987.8 is put to bear.
+4989.4 United States, United States, I appreciate.
+4991.9 I know, I actually believe there's probably a white paper
+4995.3 or there should be out there.
+4996.4 If we could get it submitted for the record,
+4998.2 it's similar to the supply chain that I'd referred to
+5003.2 and chain of custody, sort of regulatory framework
+5005.9 that I think this body should consider.
+5007.9 We need to understand the imminent threat right now.
+5010.2 Somewhat enabled by having this computing capability
+5014.0 that exists today in the hands of malign actors,
+5016.2 China who recently welcomed the president
+5019.4 with great fanfare, I think, and Beijing.
+5022.8 I got a question on corporate governance, though,
+5024.8 and you're not gonna have time to answer it here,
+5026.5 so I think it would be helpful to submit it to the record.
+5029.1 I don't get how a board, I've never served on a board,
+5032.5 but I've worked in a profession that has dealt with boards,
+5035.2 so that dealt with boards for about 20 years.
+5037.8 And I don't get the corporate governance.
+5040.3 I need to understand what made a board decide
+5045.8 to have you step down in a very visible decision
+5049.9 and then decide to have you come back.
+5052.7 The only rational basis for that would be that all of the reasons
+5058.0 that they voted to remove you from the board
+5061.3 have been somehow reversed.
+5064.8 The decision's been reversed.
+5066.9 So if the facts that led to removal
+5071.1 are no longer relevant, and now you're back on CEO, SEO,
+5076.6 I think it's gonna be very helpful
+5078.6 to have everybody explain the rational basis.
+5081.1 Now, personally, once a spec,
+5084.4 that it was a board, still MR,
+5086.2 or what I describe as a CEO, still MR, right?
+5089.2 You have people from the administration call
+5092.0 and say, we want this guy back, right?
+5095.5 One board could say, my fiduciary responsibility
+5098.0 is to say no, because Mr. Wang made some personal judgment errors.
+5103.7 And I would, that's the easy one,
+5105.9 but the reality is, if they didn't bring you back,
+5109.2 they may also not be performing their fiduciary responsibility
+5112.2 to the shareholders, because they think there may be consequences
+5115.0 from the administration.
+5116.6 So I'd like, and we will submit for the record,
+5119.0 questions about that period of time
+5121.9 between the decision to go and the decision to come back
+5124.6 and the facts related to it.
+5125.8 Thank you, Mr. Chair.
+5126.8 I yield one second.
+5129.9 First time in history here, Senator Vennall.
+5133.6 Thank you, Mr. Chairman.
+5135.2 Mr. Wang, I wanna start with your relationship
+5137.6 with President Trump.
+5139.3 Last year you attended a fundraising dinner
+5141.4 with the president at Mar-a-Lago
+5143.3 that reportedly cost $1 million per plate.
+5147.0 In video also donated $25 million to the president's
+5150.3 ballroom project.
+5152.1 You don't deny any of that, do you?
+5155.4 I was in Mar-a-Lago.
+5157.7 I was in Florida receiving the Edison Award,
+5160.6 and I was invited to dinner because he heard I was in Florida,
+5163.0 and I did not pay a million dollars for dinner, sir.
+5165.0 Did you contribute a million dollars
+5166.6 to the inaugural fund in video?
+5169.1 I believe we did, but I didn't pay a million dollars
+5171.6 for dinner, sir.
+5172.8 And when your actions at Megaspede contributed
+5176.3 to your leaving your job, it was President Trump
+5179.4 who came to your rescue.
+5181.4 And I do believe that the heart of this case
+5184.5 is that your cozy back-scratchy relationship
+5188.0 with the president has compromised
+5190.2 the national security of the American people.
+5192.6 I wanna turn to your relationship with Alice Wang
+5195.2 and Megaspede, and it's affiliates.
+5198.1 Because Megaspede saw an incredible rise.
+5200.2 In 2023, the year Alice Wang took control.
+5204.0 Megaspede was an obscure offshoot of a Chinese gaming company,
+5207.6 but thanks to its relationship with NVIDIA,
+5210.1 it just took off.
+5211.5 And it happened to take off shortly after the Biden
+5215.0 administration issued rules in October 2023
+5219.3 that prevented US companies from selling chips
+5222.8 to any company that was owned or controlled
+5226.2 by the government of China.
+5228.6 And after that relationship between NVIDIA
+5231.4 and Megaspede started, you saw Megaspede
+5233.9 in port at least $4.6 billion in video hardware
+5238.7 according to Bloomberg.
+5240.7 Mr. Wang, when did your sexual relationship
+5243.8 with Alice Wang begin and when did it end?
+5250.3 In late, second half of 24, late 24,
+5255.2 and I believe late 25 or early 25.
+5259.6 Excuse me, early 26, something like that.
+5262.9 Are you aware of the fact that Alice Wang has attributed
+5266.4 her access to NVIDIA chips to her relationships
+5270.8 at the company?
+5271.9 According to a tech publication, the information she told,
+5276.7 colleagues and customers that she could always get supplies
+5280.1 of your chips citing her close relationship with folks in video.
+5284.4 Are you aware of that?
+5286.5 I've heard of it, but obviously it's her boasting
+5289.2 and it's just not true.
+5291.3 Well, she did clearly have a close relationship with you.
+5293.9 Did she not?
+5297.0 I mean, that's true.
+5297.9 Is it not?
+5298.7 At the time she made those comments, I believe we were not.
+5302.9 I'm right.
+5304.2 Okay, Mr. Wang, you said in October this year
+5307.8 that your interactions with Ms. Wang
+5309.5 were quote, normal and not unusual, unquote.
+5313.0 Is that your testimony today?
+5315.5 I did not share, I had sexual, I had sex with Alice.
+5322.5 You would agree that a sexual relationship
+5326.0 with a big recipient of NVIDIA chips is not normal.
+5329.0 Would you agree with that?
+5331.6 The business relationship was managed by my business team.
+5335.5 I can assure you that was clearly the case the entire time.
+5339.4 But I missed you, yeah.
+5340.9 Mr. Wang, if I could.
+5342.0 you just testified today that when Alice Wang got in trouble
+5348.4 with Singapore authorities, she called you.
+5350.3 Didn't you say that earlier in your testimony today?
+5354.2 She called me because she wondered why she was being held
+5358.2 even though she had an answer to all the questions.
+5360.6 She obviously had a special relationship with you
+5362.6 when you can call up the CEO of NVIDIA
+5364.9 and ask about the situation.
+5367.0 And what appears to have happened is that relationship
+5371.1 did lead to this very cozy relationship
+5375.1 between NVIDIA and megaspede and its feelings.
+5379.5 I wanna ask you this.
+5382.3 There's been a huge demand for NVIDIA chips, right?
+5384.9 At the time you were selling to megaspede,
+5388.0 American companies were demanding more chips.
+5392.2 In fact, and you said this morning in your testimony,
+5394.9 we should sell to American companies first.
+5396.7 We want America to be upfront.
+5399.5 So why did NVIDIA choose to sell these chips
+5404.7 to megaspede and its affiliates?
+5406.7 When you had all these American companies
+5408.6 wanting the same chips?
+5410.9 America represents a large part of the world's computing market.
+5415.4 It doesn't represent 100% of the world's computing market.
+5418.6 And Mr. Wang, I understand that.
+5420.2 You said earlier and I agreed with you,
+5422.6 that America should be leading when it comes to AI.
+5425.9 And my question to you is when you had all these American
+5428.5 companies clamoring for your chips,
+5431.6 why wouldn't you sell to them?
+5433.9 And why would you sell to megaspede
+5435.5 and its affiliates instead?
+5437.3 And I think the lesson here is pretty clear.
+5440.1 Again, megaspede had a special relationship with you.
+5444.8 Let me just pick up on something that Senator Warren
+5447.6 and others have mentioned that just in October,
+5450.1 you said you studied all of megaspedes deployments
+5452.9 of our GPUs encountered every single one.
+5458.2 And I wanna make sure I understand your answer today
+5460.4 because I understand you to say that you looked
+5463.1 in the megaspede and whether or not
+5465.5 it transferred high-end chips to China.
+5469.4 We also know now from reporting that China
+5472.6 has received the black-well chips.
+5476.8 So is it your testimony today that you do not believe
+5480.1 that megaspede or any of its affiliates
+5482.8 transferred any chips including black-well chips
+5487.8 to China, to companies in China?
+5491.0 Is that your testimony today?
+5492.6 In our investigation through site visits,
+5495.6 we correlate the inventory of what is in the data center
+5501.7 versus what we shipped.
+5503.4 Based on our investigation, we've found no evidence
+5506.4 that the claims were substantiated.
+5508.6 Just if I could, Mr. Wang, have you looked
+5511.0 at all the affiliates here too?
+5512.5 I mean, you have megaspede, then you have all these affiliates.
+5515.1 And we looked at all of those and made the determination
+5517.7 that none of them transferred black-well
+5519.9 or other chips to China.
+5521.1 We are learning about the affiliates
+5522.6 through media reports just as you are.
+5525.1 And we are gonna get to the bottom of this.
+5527.4 We don't know all of them today.
+5529.4 We don't know existence is true or the relationship today,
+5532.9 but we are going to get to the bottom of this.
+5535.5 With respect to the black-well in China,
+5539.0 we're gonna look into it.
+5540.7 We're gonna work with law enforcement.
+5542.8 We're gonna find a way to understand more about it.
+5545.5 But at the moment, I don't think we have any conclusions
+5548.3 we can make.
+5549.1 But as soon as we do, and we chase the stood-of-ground,
+5551.8 we'll share information with you.
+5553.2 Senator Kennedy.
+5554.1 Senator Kennedy.
+5554.9 Senator Kennedy, I'm sorry, I'm sorry.
+5555.9 Senator Kennedy, I'm sorry.
+5556.8 Senator Kennedy, I knew he'd come to you.
+5558.3 I do think in video as an obligation to look
+5560.1 at the affiliates of a company
+5563.3 that they put on the no-sell list.
+5564.9 Senator Kennedy?
+5573.5 Mr. Wang, I'm trying to understand you.
+5578.2 You've built an extraordinary company
+5580.6 and it's an American company.
+5582.0 I'm very proud of that.
+5587.4 But I woke up this morning to television coverage
+5592.4 of you joking about this entire mess
+5597.0 with some of your AI colleagues last night.
+5601.8 Does this amuse you?
+5608.2 I do not understand.
+5610.4 I don't know what you're referring.
+5612.0 That is just not true.
+5614.2 Yes, it is.
+5615.8 Now, your PR staff can show you the TV clips.
+5623.2 I'm not interested in your moral property.
+5633.7 We all know people who have cheated on their spouses
+5643.8 like a rabbit on spring break.
+5645.9 But I got to ask you about this.
+5651.7 Did you have a sexual affair with a senior employee
+5656.4 at your company?
+5658.3 Yes, sir, I did.
+5660.6 Now, you're still employed.
+5664.1 In fact, you're the CEO at NVIDIA.
+5667.2 And she's not with the company anymore.
+5670.0 Do you think that's fair?
+5676.4 Her status hasn't changed, sir.
+5679.1 And it doesn't change the fact.
+5681.2 She's at work today.
+5683.5 I don't know where she is today, but she is still employed.
+5687.4 I feel terrible.
+5689.1 She said, take leave, hasn't she?
+5691.4 I don't know, sir.
+5693.2 First of all, I've got a comment that I made.
+5696.7 I just want to make sure that you make one comment.
+5698.5 I made a code of conduct violations.
+5701.1 The reason why it's submitted my resignation.
+5703.3 You and I both know that she's no longer with the company.
+5707.1 And I'm just suggesting to you that that's not fair.
+5712.1 And I don't like NVIDIA wants to be known as me, too,
+5717.9 for everybody except for NVIDIA.
+5720.0 That's all.
+5720.9 I violated the code of conduct.
+5722.4 I took it very seriously.
+5723.5 I submitted my resignation.
+5725.6 The board did not ask me to leave.
+5727.5 I submitted my resignation because of that.
+5729.9 Let me ask you this.
+5740.9 We have an attractive Chinese businesswoman.
+5748.3 20 years here, junior, who's buying billions of dollars
+5755.9 worth of NVIDIA ships and technology.
+5763.1 NVIDIA is making a 75% profit margin on those chips.
+5769.4 She's using that technology to run a data center or data
+5774.9 centers whose main customers or Chinese companies
+5782.3 listed as military, as Chinese military companies,
+5787.3 by the Department of Defense.
+5789.8 And on top of that, she wants to have sex with you.
+5796.0 That didn't raise any red flags?
+5801.0 No red flags from our work with Mega Speed
+5804.7 was a very serious answer.
+5806.2 Are you aware that China has the Communist Party of China,
+5809.4 has a very sophisticated intelligence service?
+5815.9 I have learned about the MSS.
+5817.3 And certainly you must be aware that you, as head of the leading
+5825.6 chipmaking company, or chip design company,
+5829.5 perhaps in all of the human history,
+5831.4 would be a prime target.
+5834.0 Isn't that correct?
+5836.6 Sir, I've been going to China for 25 years,
+5838.7 and we started as a video game company.
+5840.7 That didn't raise any credit.
+5842.7 Over time, it is clear to me that, and it's clear to me now,
+5848.8 that NVIDIA is an important company.
+5851.2 We are clearly a company that also is involved in geopolitics today.
+5858.3 I understand all that.
+5859.7 I should have been much better than I care for.
+5862.3 You're using my time as well.
+5863.9 I've seen this vampire movie before,
+5866.7 and you probably have to.
+5873.7 And were you aware that the Chinese intelligence services sometimes
+5879.7 use intermediaries?
+5882.0 They don't just send somebody to talk to you.
+5884.7 And they say, I want to be your best friend.
+5886.6 I'm a Chinese spy.
+5887.6 It doesn't work that way, does it?
+5892.5 And none of this raised a red flag.
+5895.8 I did not believe she was a spy.
+5898.3 It did not raise a red flag.
+5899.7 It did you have to share your services?
+5902.6 Clearly, I should have a more careful.
+5904.4 Do you have your security services, Vatter?
+5909.8 No, I don't know if anybody Vatter per server.
+5912.4 You want to share the need to work here.
+5914.4 This knife, I don't mean to disrespect,
+5919.2 but do you think Elvis is still alive?
+5923.9 When I started going to China 25 years ago,
+5925.9 NVIDIA was building a video game,
+5927.2 and thanks, you can land those.
+5928.9 I have it, didn't you think you can land on the sun?
+5931.0 If you go at night, honestly, did you pick up the phone
+5939.6 and call Secretary Lettnik with whom you're friends?
+5944.1 And say, do you know anything about Maga Speed?
+5952.7 Did you do that?
+5955.9 What was your question, sir?
+5957.8 Oh, I think you're in my question.
+5959.4 I just, I don't understand.
+5963.2 I don't understand.
+5965.4 On top of this, I'm almost done, Mr. Chairman.
+5968.6 You let, you, you let, tell us go on forever.
+5973.8 Last question.
+5975.0 Only felt like for a long time.
+5975.8 And on top of this, you gave Ms. Wong Alice Wong
+5982.4 unsupervised access to your phone
+5986.4 and to your computer, didn't you?
+5989.2 I did not, sir.
+5990.3 However, I needed to be more careful.
+5993.3 And it is the exact reason.
+5994.2 You think?
+5995.1 It is the reason why.
+5996.2 What was the first clue, sir, my, I don't mean.

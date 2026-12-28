@@ -1,0 +1,177 @@
+2400.0 part of our National Defense Authorization Act, and I certainly hope that you will be as
+2404.1 full-throated in your support of some of the legislation that you will see coming forward soon.
+2409.5 I will say the fact is that in June of 2025, in video change the way it reported revenue coming
+2419.8 from Singapore. When we think about the challenges of chip smuggling, we look at the
+2424.7 Southeast Asia region. And with the change in how revenue was reported, it could be a suggestion
+2434.0 that some would take that as necessary information that digests as it relates to was, in fact,
+2443.3 Singapore, Thailand, and parts of Southeast Asia, the place where the greatest chip smuggling
+2450.3 was actually happening. It appears to many of us that that was the case. Can NVIDIA
+2456.8 provide the committee with a complete accounting of revenue from and chips sold or shipped to
+2462.4 Singapore, Malaysian, and or other Southeast Asian countries and companies? My team would be
+2471.5 delighted to work with you on that, sir, and we'll provide the information. But let me explain,
+2476.1 first of all, we changed the reporting of Singapore billing and procurement entity, because it
+2485.6 was more helpful to the shareholders to understand where our chips were being shipped to,
+2493.1 rather than where the entity of the central entity of billing and procurement was done historically.
+2502.6 Singapore has been typically a place where many technology companies locate our entities for
+2508.9 billing and procurement because of all the beneficial tax treaties they've established with many
+2515.0 countries in that area. However, we sell our chips to computer makers who then sell their computers
+2525.0 to data centers and cloud service providers. We felt that it was more informative to the shareholders
+2532.4 to break it out based on where are we shipping the chips? Who are we selling it to? And then finally,
+2538.9 where would the computers end up in the regions? Whatever information you're looking for,
+2544.1 my team will be delighted to provide that, sir. Thank you. In late 2025, the summer,
+2549.8 Tim Teeter called Undersecretary Kessler to ask whether BIS was involved in Singapore's
+2555.1 detention of Alice Wong. Did you direct Mr. Teeter to make the call or know anything about it beforehand?
+2563.0 I had conversations with Tim Teeter, Mr. Teeter's Tim. He's my GC. During that time,
+2574.0 Alice Wong was detained in Singapore after answering questions about her business. She called me to
+2582.0 ask me whether I knew anything about it. I called my GC to ask him whether he knew anything about it.
+2590.1 I believe that he did contact Commerce Department and asked them, but after that, I don't recall
+2596.6 exactly what happened. Have you heard it? Well, are you aware of any facts around megaspeed
+2608.1 as it relates to chips smuggling? Tell me what you know. And what you, well, you got 30 seconds,
+2616.1 good news for you. But tell me what you know from your perspective.
+2620.1 I do not believe megaspeed diverted chips to China. However, all the recent media reports
+2627.6 and the affiliated companies, we want to get to the bottom of it ourselves. We're learning about
+2633.9 these megaspeed affiliated companies in real time. We have a large team of people studying it,
+2640.8 and we will get to the bottom of it, and we will share what we learned with the US government.
+2646.2 And for the committee and for the public. One of the things that's so important around chips
+2651.4 smuggling is that the thing that you and I disagree with on this topic of whether or not China
+2657.5 should have access to the most advanced chips in the world. My answer is no. What we know about China
+2664.0 is the history of China is that they first let you in, they second copy your stuff, and they third,
+2672.4 then replace you. This is their strategy that has never changed nor will it ever change. So giving
+2678.9 them the most advanced chips to me is a mistake colossal. Right? Remember your six minutes and 28 seconds
+2686.8 are now available. Thank you, Mr. Chairman. Mr. Wang, last year you told the public that in video
+2692.4 chips are not being smuggled to China. And a Bloomberg interview in November 2025, you said that you
+2700.4 quote, chase down every single concern, close quote, and you told reporters in May 2025 that quote,
+2709.5 there's no evidence of any chip diversion. You're under oath now. So tell me where
+2717.9 Nvidia's chips, in fact, being diverted to China when you made those statements.
+2727.0 At the time, the reports, the investigations that we I knew of, largely were related to megaspeed.
+2735.3 And as I've said before, and I still believe now, the investigations we did at the time,
+2740.7 we did not believe megaspeed diverted chips to China. Now there's a very important
+2746.4 point, man. I just want to know, I want to focus in on this particular statement you made.
+2751.4 And I really kind of wondering, are you the only CEO in the world who doesn't read front page
+2757.8 stories about your own business? Because when you made those statements, those rock solid absolute,
+2766.6 no evidence of any chip diversion. It was already front page news that Nvidia's advanced chips
+2776.2 were being funneled into China. Those chips were being smuggled into China. And there is no way
+2783.9 that you didn't know that. You lied to the public and you lied to your investors. And I want
+2789.4 to go deeper into that in the specific case. Megaspeed was one of your biggest customers,
+2796.3 reportedly by more than $4.6 billion in Nvidia chips. Now, just two months ago, you insisted in a
+2805.8 Bloomberg interview that there was no evidence of chips smuggling. You didn't say, I don't know.
+2813.0 There's contradictory evidence. Maybe yes, maybe no. We performed an internal investigation.
+2819.6 This is what we think. Now that's not what you said. You said you'd quote, studied all the
+2826.8 deployments of our GPUs. That means where they ended up. And you counted everyone. You counted
+2835.7 every one of those chips. So what I want to know now is when you made that statement two months
+2841.0 ago, was that a lie? Or if it was true, tell us right now, how many chips did Nvidia sell to
+2848.5 megaspeed and which ones were deployed to China? It was not a lie. It is my belief that
+2857.5 megaspeed had not diverted chips to China. I'm sorry. Let me just make sure I understand here.
+2863.7 The point I'm making is a factual question. You did not say, I think that's the right answer.
+2871.3 You stood in front of Bloomberg. You stood in front of the American public. And you said,
+2876.9 I counted everyone of those chips. And I know where they went. You are under oath. I
+2884.2 remind you. Was that a true statement? Megaspeed, we invested. That's a true statement.
+2893.8 There's just an easy yes or no here. I made truth. I made statements that were truthful.
+2899.8 You think that was a true statement. I made statements that you are testifying today here
+2904.6 under oath that you had counted every chip knew where they went and know for a fact that they
+2911.2 didn't get diverted to China. You're testifying to that right now today under oath.
+2917.8 In the context of that article, the statement I'm asking you about your testimony today.
+2924.0 In the context of your question, statement I'm making is truthful.
+2929.3 Yeah. We we said again. You didn't say we sold a lot of chips and maybe some of the
+2934.5 men did up in China. You said, I know where they went. Let me ask you one more question.
+2939.4 I want to know whether or not you lied to the United States government. When you filled out
+2943.9 the applications for approval to sell hundreds of thousands of your chips to customers in China.
+2950.9 Now, you filled out multiple export license applications. And on those applications,
+2958.0 did Nvidia tell the commerce department that China's military has no motive, no reason to rely
+2966.3 on diverted chips statements that would make it more likely that that application to sell those
+2972.9 chips would be approved. Did you make those statements? We said that it is unlikely that the
+2981.6 Chinese military would depend on American technology just as American military would not rely on
+2988.8 Chinese technology. Mr. Pong, I will remind you that you are under oath. I will also remind you
+2997.2 that this committee has access to those licenses and that we can vote to release them publicly.
+3004.8 Would you like to clarify your answer? Perhaps to something a bit more accurate?
+3010.7 Could you repeat your question? Yes. My question is, did Nvidia in its applications to be able
+3018.2 to sell chips to China tell the commerce department that China's military has no motive,
+3024.5 no reason to rely on diverted chips? I don't understand the question and the reason for that.
+3032.4 I'm asking what's on the form. I don't understand the question because it conflates a
+3038.3 several things. The reason I'm asking is what you put on the form. I'm just going to close by
+3044.1 saying what we put. Your credibility is on the line here and the facts seem clear.
+3048.9 You've been selling some of our most sensitive technology to China and a company's tied to
+3054.0 China's military for years. You seem to have lied about it to the public, to the federal government,
+3060.9 and to your investors, which by the way would violate a double handful of export control,
+3067.2 criminal fraud, and securities laws. And for years, you have claimed we don't need any new laws
+3073.4 to regulate AI in your chips. We should just trust you to do the right thing. You obviously
+3080.2 don't care about protecting the safety and security of the American people as long as you are
+3085.1 making money. If it turns out that you have committed one or more crimes, including based on the
+3091.6 testimony today, you should be prosecuted to the full extent of the law. Thank you, Mr. Chairman.
+3097.6 Thank you, Mr. Chairman. Mr. Swam, Mr. Huang, you've testified if I understand you correctly that
+3106.4 you do not believe that megaspede has smuggled or transferred your chips into China. Is that accurate?
+3116.3 We have done site visits and we did investigation and we have found no evidence that
+3123.2 the concerns were substantiated. So you've also referenced today several times,
+3132.8 megaspede affiliate companies. Is your testimony that you don't, what is a megaspede affiliate
+3141.3 company that you're referring to? We are learning about these affiliate companies that somehow are
+3147.3 holding companies, maybe they're financial, financial entities. I don't personally,
+3155.9 at this moment, know all the details. We have a large team of people studying it. We're learning
+3160.5 about this relatively in real time, just as everybody else is. And we're studying it. And we will
+3167.2 get to the bottom of this. I want to get to the bottom of this. I will get to the bottom of this.
+3171.4 And we're working with U.S. Government law enforcement and we'll make sure that we continue to
+3176.9 share information. But we will get to the bottom of this. Is it fair to say that you acknowledge
+3182.1 that that NVIDIA chips have been located illegally in China? Is that true? The instance that I know of
+3191.8 is related to a system maker who had employees that worked to divert some computer systems with
+3203.9 our chips in it to China. And we worked with law enforcement and we helped law enforcement ultimately
+3211.5 come to an indictment. This, when there are issues like this, brought to our attention, we have a very
+3217.7 capable team in Leo and finance that works with law enforcement to chase it down. The complexity,
+3223.8 sir, is that NVIDIA sells chips. And even though we comply fully with expert control,
+3232.1 we sell it to computer companies, and we require that they fully comply with expert control. But then
+3239.3 they sell those computers to data centers. Some of them are just data centers and some of them are
+3246.1 cloud service providers. That supply chain is fairly large and complex. And the reason for that is
+3253.2 because the world's computer industry is a few trillion dollars large. What I've learned, sir, is that
+3262.1 and this is something I learned the last couple of years, that even though we focus on expert control,
+3268.1 and even though we ensure that or we require that our customers and we know our customers and we
+3274.6 require that they comply with expert control, there are still leakages in this network. There are
+3281.6 several solutions for that, I believe, and it's still not complete. There are four pillars. One,
+3288.3 every chip company has to absolutely comply with expert control. Two, we have to ensure our customers do.
+3295.2 Number three, we created a new piece of technology called fleet intelligence that allows us to verify
+3302.7 the identity and the location of our chip that are not located in our customers, but our customers
+3309.6 customers. And so we've now started to impose that on customers. Not all of them will accept it,
+3316.0 not all countries may be able to accept it, but we're doing our best to impose it. And then lastly,
+3321.5 I believe we're one of the first chip companies to have established a global intelligence organization
+3327.3 with expert and long-term intelligence community veterans who are now working at our company,
+3336.2 monitoring the global supply chain and working with the US government so that we can
+3340.7 in partnership identify leakages so that we can bring the appropriate actions to bear.
+3347.2 This is very complicated and it took me a couple of years, took our company a couple of years,
+3352.4 to realize that ultimately the goals of a chip company is to fully comply with laws,
+3358.5 fully comply with expert control laws. But one of the things that I'm starting to
+3362.4 rule, and I've learned over the couple of years and we've done many things to support it,
+3366.6 is that the United States government would like our support and partnership to enforce
+3371.6 national security. These two goals are related but not fully overlapping. We as the chip industry,
+3379.7 the technology industry have to develop additional capabilities so that we could be in support
+3385.5 of the United States mission of ensuring national security.
+3390.1 Well, thank you. The reason I let you go on with that long answer is because you actually,
+3394.8 we're answering what was going to be my second question, which is if I understand it,
+3399.9 you believe it's the supply chain you've described, which is where the issue is in terms of these
+3405.2 chips getting illegally out of the United States and into the inappropriate hands in China,
+3411.9 Singapore or elsewhere. And we need to have you indicated in your opening testimony that you've
+3417.3 created a strong compliance team. You're pursuing that in video that you have created a national
+3424.9 security and export control division at Nvidia. And I assume that those are steps that you believe
+3432.2 need to be taken so that you can accomplish what you believe in video's part of this solution is.
+3439.3 Could you just, in the 20 seconds we have, tell me if I got that right and do we need to
+3444.3 do we need to continue to focus on how to address smuggling and the version as we deal with
+3453.0 companies like Nvidia? Yes, sir. What your description is correct. What it basically says is that
+3459.6 smuggling is complex issue and the United States government and the technology industry has the
+3464.3 partner, the leakages did not happen from Nvidia shipping our chips that were diverted to China.
+3472.5 It's somewhere down the road from our customers customers, customers. And so even though the product
+3479.5 has far left our company, we need to create technologies and monitors in partnership with the US
+3487.3 government so that we could support the US government and achieving your goal in national security.
+3491.4 My time is up. Senator Reid. Thank you, Mr. Chairman. Mr. Wang, the American people believe
+3501.5 with good reason that under the Trump administration, the ultra rich and well connected are simply
+3507.2 too big to be accountable. And you frankly embody that notion. You have not been forthright with
+3513.7 your shareholders and the American people. You violated Nvidia's code of conduct and hit it.
+3519.3 You lied about multiple affairs with customers and subordinates including at alleged Chinese
+3524.4 intelligence asset. You told Bloomberg News in November of 2025 that Nvidia has investigated
+3531.8 and quote, found no chip diversion. We know that to be entirely false. On February 25th, you
+3538.6 personally sort of that in Nvidia's annual report that it did not contain any material
+3544.8 misstatements or emissions to the best of your knowledge. And yet that report contained nothing
+3549.6 about your own ongoing affairs. Information has obviously material to your shareholders
+3555.5 in which you obviously knew. I'm choosing you, Joe Converse, that you did not know of Chinese
+3560.6 intelligence is interested in cutting edge technologies like Nvidia chips. And you directly
+3566.2 contradict that statement in today's testimony. You're proven over and over again that you cannot
+3571.2 be trusted to tell the truth that your only priority is the video's profits and US national
+3577.6 security be damned. It seems you believe you're above the law, above Congress, and the president
+3585.1 seems to concur with you because you avoid all accountability under Donald Trump.
+3591.5 No working class in America, no small business would so brazenly flout the law and get this kind of
+3596.3 treatment. It is not fair. It's capitalism.

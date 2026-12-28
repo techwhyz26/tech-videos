@@ -1,0 +1,1912 @@
+{
+  "slug": "megaspeed-nvidia-servers",
+  "title": "Nvidia asked to look in the boxes. Megaspeed said no",
+  "theme": "matrix",
+  "look": "reel",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "boards": {
+    "deal": {
+      "items": [
+        {
+          "id": "servers",
+          "kind": "photo",
+          "name": "576 SERVERS",
+          "x": 540,
+          "y": 470,
+          "w": 380,
+          "h": 440,
+          "rot": -2,
+          "src": "videos/megaspeed-nvidia-servers/media/dell-rack-still.jpg"
+        },
+        {
+          "id": "aperia",
+          "kind": "logo",
+          "name": "APERIA",
+          "x": 275,
+          "y": 930,
+          "w": 380,
+          "h": 180,
+          "rot": 3,
+          "color": "#b3201f"
+        },
+        {
+          "id": "megaspeed",
+          "kind": "logo",
+          "name": "MEGASPEED",
+          "x": 805,
+          "y": 930,
+          "w": 400,
+          "h": 180,
+          "rot": -3
+        },
+        {
+          "id": "superphi",
+          "kind": "logo",
+          "name": "SUPERPHI",
+          "x": 540,
+          "y": 1210,
+          "w": 400,
+          "h": 180,
+          "rot": 2
+        }
+      ],
+      "strings": []
+    }
+  },
+  "caption": "Nvidia asked to look inside the boxes at Megaspeed, its customer in Singapore. CEO Jensen Huang says Megaspeed didn't want that.\n\nOn December 28, Singapore charged Megaspeed with conspiring to transfer 576 servers with Nvidia chips, worth about $162 million. Police say another firm, Aperia, got them by misleading suppliers. Megaspeed denies wrongdoing, Nvidia is not accused in the case, and former Megaspeed CEO Alice Huang has not been charged. Police have not said where the servers are now.\n\nWould you have kept selling to them?\n\n#nvidia #megaspeed #jensenhuang #ai #technews #shorts\nFootage: NVIDIA, US Senate Banking Committee, Dell, Shanghai aerials via Archive.org. The box and container footage shows US customs checks (US CBP), used as illustration. Satellite image: NASA / Dave Pape.\n\nPhotos & footage: Exec8 (CC BY-SA 4.0); Timberland Pham (CC BY 3.0); Wikimedia Commons (see source), via Wikimedia Commons",
+  "source": {
+    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds (CNBC)",
+    "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+  },
+  "thumbnail": {
+    "text": "NVIDIA COULDN'T LOOK INSIDE",
+    "highlight": [
+      "INSIDE"
+    ],
+    "src": "videos/megaspeed-nvidia-servers/media/cover-huang.jpg",
+    "focus": "50% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Nvidia asked to look inside the boxes. The customer refused.",
+      "emphasis": [
+        "boxes"
+      ],
+      "red": [],
+      "props": {
+        "cap": {
+          "y": 1330,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/boxes-wall.mp4",
+            "start": 1.2,
+            "lift": 1.25,
+            "push": 0.06,
+            "hit": true,
+            "instant": true,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "NVIDIA"
+              },
+              {
+                "t": "CAN'T LOOK INSIDE",
+                "color": "red"
+              }
+            ],
+            "hide": []
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/boxes-officers.mp4",
+            "start": 1.4,
+            "on": "boxes",
+            "lift": 1.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/container-air.mp4",
+            "start": 0.2,
+            "on": "customer",
+            "shake": true,
+            "bigPos": "bottom",
+            "bigPad": 620,
+            "big": [
+              {
+                "t": "REFUSED",
+                "on": "refused",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Nvidia asked to look inside the boxes. The customer refused.|None",
+      "audio": "videos/megaspeed-nvidia-servers/scene-01.mp3",
+      "words": [
+        {
+          "text": "Nvidia",
+          "startMs": 40,
+          "endMs": 393
+        },
+        {
+          "text": "asked",
+          "startMs": 393,
+          "endMs": 702
+        },
+        {
+          "text": "to",
+          "startMs": 702,
+          "endMs": 879
+        },
+        {
+          "text": "look",
+          "startMs": 879,
+          "endMs": 1144
+        },
+        {
+          "text": "inside",
+          "startMs": 1144,
+          "endMs": 1498
+        },
+        {
+          "text": "the",
+          "startMs": 1498,
+          "endMs": 1719
+        },
+        {
+          "text": "boxes.",
+          "startMs": 1719,
+          "endMs": 2028
+        },
+        {
+          "text": "The",
+          "startMs": 2358,
+          "endMs": 2566
+        },
+        {
+          "text": "customer",
+          "startMs": 2566,
+          "endMs": 2982
+        },
+        {
+          "text": "refused.",
+          "startMs": 2982,
+          "endMs": 3357
+        }
+      ],
+      "durationMs": 3617
+    },
+    {
+      "type": "doc",
+      "narration": "On Monday, Singapore charged that customer. It's called Megaspeed.",
+      "emphasis": [
+        "charged"
+      ],
+      "red": [
+        "charged"
+      ],
+      "props": {
+        "cap": {
+          "y": 1330,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "map",
+            "src": "videos/megaspeed-nvidia-servers/media/sg-map.jpg",
+            "box": [
+              103.535,
+              1.2137,
+              104.15,
+              1.572
+            ],
+            "route": [
+              [
+                103.641,
+                1.377
+              ],
+              [
+                103.625,
+                1.322
+              ],
+              [
+                103.65,
+                1.308
+              ],
+              [
+                103.743,
+                1.3
+              ],
+              [
+                103.81,
+                1.294
+              ],
+              [
+                103.855,
+                1.29
+              ],
+              [
+                103.884,
+                1.313
+              ],
+              [
+                103.935,
+                1.33
+              ],
+              [
+                103.989,
+                1.345
+              ],
+              [
+                104.037,
+                1.34
+              ],
+              [
+                104.041,
+                1.383
+              ],
+              [
+                104.005,
+                1.418
+              ],
+              [
+                103.951,
+                1.412
+              ],
+              [
+                103.919,
+                1.449
+              ],
+              [
+                103.871,
+                1.466
+              ],
+              [
+                103.842,
+                1.492
+              ],
+              [
+                103.775,
+                1.474
+              ],
+              [
+                103.74,
+                1.468
+              ],
+              [
+                103.679,
+                1.431
+              ],
+              [
+                103.641,
+                1.377
+              ]
+            ],
+            "pins": [
+              {
+                "lon": 103.83,
+                "lat": 1.39,
+                "t": "SINGAPORE",
+                "on": "Singapore"
+              }
+            ],
+            "cam": [
+              [
+                103.83,
+                1.38
+              ],
+              [
+                103.84,
+                1.37
+              ]
+            ],
+            "zoom": [
+              0.62,
+              0.8
+            ],
+            "hide": [
+              "Singapore"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/dji-mavic-pro-in-marina-bay-singapore-20.mp4",
+            "start": 3.5,
+            "on": "charged"
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/hall-dark.mp4",
+            "start": 3.3,
+            "on": "It's",
+            "lift": 1.5,
+            "bigPos": "middle",
+            "big": [
+              {
+                "t": "MEGASPEED",
+                "on": "Megaspeed"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|On Monday, Singapore charged that customer. It's called Megaspeed.|None",
+      "audio": "videos/megaspeed-nvidia-servers/scene-02.mp3",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 40,
+          "endMs": 203
+        },
+        {
+          "text": "Monday,",
+          "startMs": 203,
+          "endMs": 529
+        },
+        {
+          "text": "Singapore",
+          "startMs": 651,
+          "endMs": 1100
+        },
+        {
+          "text": "charged",
+          "startMs": 1100,
+          "endMs": 1466
+        },
+        {
+          "text": "that",
+          "startMs": 1466,
+          "endMs": 1711
+        },
+        {
+          "text": "customer.",
+          "startMs": 1711,
+          "endMs": 2119
+        },
+        {
+          "text": "It's",
+          "startMs": 2438,
+          "endMs": 2664
+        },
+        {
+          "text": "called",
+          "startMs": 2664,
+          "endMs": 2965
+        },
+        {
+          "text": "Megaspeed.",
+          "startMs": 2965,
+          "endMs": 3379
+        }
+      ],
+      "durationMs": 3639
+    },
+    {
+      "type": "doc",
+      "narration": "Police say it helped move five hundred seventy-six servers... worth one hundred sixty-two million dollars.",
+      "emphasis": [
+        "servers"
+      ],
+      "red": [],
+      "props": {
+        "cap": {
+          "y": 1330,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/container-drop.mp4",
+            "start": 0.6,
+            "read": {
+              "label": "SERVERS",
+              "from": 0,
+              "to": 576,
+              "unit": "",
+              "decimals": 0,
+              "top": 330
+            },
+            "hide": [
+              "five",
+              "hundred",
+              "seventy-six"
+            ]
+          },
+          {
+            "kind": "count",
+            "src": "videos/megaspeed-nvidia-servers/media/dell-lights.mp4",
+            "to": 162,
+            "prefix": "$",
+            "suffix": "MILLION",
+            "on": "worth",
+            "on2": "million",
+            "hide": [
+              "one",
+              "hundred",
+              "sixty-two",
+              "million",
+              "dollars"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Police say it helped move five hundred seventy-six servers... worth one hundred sixty-two million dollars.|None",
+      "audio": "videos/megaspeed-nvidia-servers/scene-03.mp3",
+      "words": [
+        {
+          "text": "Police",
+          "startMs": 40,
+          "endMs": 426
+        },
+        {
+          "text": "say",
+          "startMs": 426,
+          "endMs": 667
+        },
+        {
+          "text": "it",
+          "startMs": 667,
+          "endMs": 860
+        },
+        {
+          "text": "helped",
+          "startMs": 860,
+          "endMs": 1246
+        },
+        {
+          "text": "move",
+          "startMs": 1246,
+          "endMs": 1536
+        },
+        {
+          "text": "five",
+          "startMs": 1536,
+          "endMs": 1826
+        },
+        {
+          "text": "hundred",
+          "startMs": 1826,
+          "endMs": 2260
+        },
+        {
+          "text": "seventy-six",
+          "startMs": 2260,
+          "endMs": 2887
+        },
+        {
+          "text": "servers...",
+          "startMs": 2887,
+          "endMs": 3322
+        },
+        {
+          "text": "worth",
+          "startMs": 3563,
+          "endMs": 3901
+        },
+        {
+          "text": "one",
+          "startMs": 3901,
+          "endMs": 4142
+        },
+        {
+          "text": "hundred",
+          "startMs": 4142,
+          "endMs": 4576
+        },
+        {
+          "text": "sixty-two",
+          "startMs": 4576,
+          "endMs": 5107
+        },
+        {
+          "text": "million",
+          "startMs": 5107,
+          "endMs": 5541
+        },
+        {
+          "text": "dollars.",
+          "startMs": 5541,
+          "endMs": 5976
+        }
+      ],
+      "durationMs": 6236
+    },
+    {
+      "type": "doc",
+      "narration": "Another firm allegedly got them by lying about who they were for.",
+      "emphasis": [
+        "lying"
+      ],
+      "red": [
+        "lying"
+      ],
+      "props": {
+        "cap": {
+          "y": 1540,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "board",
+            "board": "deal",
+            "cam": [
+              {
+                "to": [
+                  540,
+                  780
+                ],
+                "zoom": 0.86
+              },
+              {
+                "to": [
+                  540,
+                  820
+                ],
+                "zoom": 1.0,
+                "on": "lying"
+              }
+            ],
+            "strings": [
+              {
+                "from": "servers",
+                "to": "aperia",
+                "on": "firm"
+              },
+              {
+                "from": "servers",
+                "to": "megaspeed",
+                "on": "lying"
+              },
+              {
+                "from": "megaspeed",
+                "to": "superphi",
+                "on": "who"
+              }
+            ],
+            "ring": "aperia"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Another firm allegedly got them by lying about who they were for.|None",
+      "audio": "videos/megaspeed-nvidia-servers/scene-04.mp3",
+      "words": [
+        {
+          "text": "Another",
+          "startMs": 35,
+          "endMs": 411
+        },
+        {
+          "text": "firm",
+          "startMs": 411,
+          "endMs": 662
+        },
+        {
+          "text": "allegedly",
+          "startMs": 662,
+          "endMs": 1121
+        },
+        {
+          "text": "got",
+          "startMs": 1121,
+          "endMs": 1330
+        },
+        {
+          "text": "them",
+          "startMs": 1330,
+          "endMs": 1581
+        },
+        {
+          "text": "by",
+          "startMs": 1581,
+          "endMs": 1748
+        },
+        {
+          "text": "lying",
+          "startMs": 1748,
+          "endMs": 2040
+        },
+        {
+          "text": "about",
+          "startMs": 2040,
+          "endMs": 2333
+        },
+        {
+          "text": "who",
+          "startMs": 2333,
+          "endMs": 2542
+        },
+        {
+          "text": "they",
+          "startMs": 2542,
+          "endMs": 2792
+        },
+        {
+          "text": "were",
+          "startMs": 2792,
+          "endMs": 3043
+        },
+        {
+          "text": "for.",
+          "startMs": 3043,
+          "endMs": 3252
+        }
+      ],
+      "durationMs": 3512
+    },
+    {
+      "type": "doc",
+      "narration": "And Nvidia's boss, Jensen Huang? He admitted an affair with Megaspeed's former C.E.O. She has not been charged.",
+      "emphasis": [],
+      "red": [],
+      "props": {
+        "cap": {
+          "y": 1400,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/jensen-walk.mp4",
+            "start": 0.4,
+            "focus": "48% 50%",
+            "at": "45% 25%",
+            "zoom": 1.35,
+            "who": "Jensen Huang",
+            "role": "Nvidia CEO",
+            "whoY": 1130,
+            "hide": [
+              "Jensen",
+              "Huang"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/huang-listens.mp4",
+            "start": 0.2,
+            "on": "admitted",
+            "focus": "54% 50%",
+            "tint": "bw",
+            "bigPos": "bottom",
+            "bigPad": 640,
+            "big": [
+              {
+                "t": "AFFAIR",
+                "on": "affair",
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/a-drone-video-in-singapore-webm.mp4",
+            "start": 15,
+            "on": "She",
+            "focus": "20% 50%",
+            "bigPos": "middle",
+            "big": [
+              {
+                "t": "NOT",
+                "on": "not"
+              },
+              {
+                "t": "CHARGED",
+                "on": "charged"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And Nvidia's boss, Jensen Huang? He admitted an affair with Megaspeed's former C.E.O. She has not been charged.|None",
+      "audio": "videos/megaspeed-nvidia-servers/scene-05.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 40,
+          "endMs": 241
+        },
+        {
+          "text": "Nvidia's",
+          "startMs": 241,
+          "endMs": 643
+        },
+        {
+          "text": "boss,",
+          "startMs": 643,
+          "endMs": 885
+        },
+        {
+          "text": "Jensen",
+          "startMs": 1006,
+          "endMs": 1328
+        },
+        {
+          "text": "Huang?",
+          "startMs": 1328,
+          "endMs": 1609
+        },
+        {
+          "text": "He",
+          "startMs": 1939,
+          "endMs": 2126
+        },
+        {
+          "text": "admitted",
+          "startMs": 2126,
+          "endMs": 2592
+        },
+        {
+          "text": "an",
+          "startMs": 2592,
+          "endMs": 2778
+        },
+        {
+          "text": "affair",
+          "startMs": 2778,
+          "endMs": 3152
+        },
+        {
+          "text": "with",
+          "startMs": 3152,
+          "endMs": 3431
+        },
+        {
+          "text": "Megaspeed's",
+          "startMs": 3431,
+          "endMs": 4038
+        },
+        {
+          "text": "former",
+          "startMs": 4038,
+          "endMs": 4411
+        },
+        {
+          "text": "C.E.O.",
+          "startMs": 4411,
+          "endMs": 4737
+        },
+        {
+          "text": "She",
+          "startMs": 5067,
+          "endMs": 5237
+        },
+        {
+          "text": "has",
+          "startMs": 5237,
+          "endMs": 5408
+        },
+        {
+          "text": "not",
+          "startMs": 5408,
+          "endMs": 5578
+        },
+        {
+          "text": "been",
+          "startMs": 5578,
+          "endMs": 5783
+        },
+        {
+          "text": "charged.",
+          "startMs": 5783,
+          "endMs": 6090
+        }
+      ],
+      "durationMs": 6350
+    },
+    {
+      "type": "doc",
+      "narration": "So did the chips end up in China? Senators asked him.",
+      "emphasis": [
+        "Senators"
+      ],
+      "red": [],
+      "props": {
+        "cap": {
+          "y": 1390,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/chip.mp4",
+            "start": 0.3
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/shanghai-flag.mp4",
+            "start": 1.2,
+            "on": "end",
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "CHINA?",
+                "on": "China",
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/scott-asks.mp4",
+            "start": 2.2,
+            "on": "Senators",
+            "who": "Tim Scott",
+            "role": "Senate Banking chairman",
+            "whoY": 1130
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So did the chips end up in China? Senators asked him.|None",
+      "audio": "videos/megaspeed-nvidia-servers/scene-06.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 181
+        },
+        {
+          "text": "did",
+          "startMs": 181,
+          "endMs": 358
+        },
+        {
+          "text": "the",
+          "startMs": 358,
+          "endMs": 535
+        },
+        {
+          "text": "chips",
+          "startMs": 535,
+          "endMs": 782
+        },
+        {
+          "text": "end",
+          "startMs": 782,
+          "endMs": 959
+        },
+        {
+          "text": "up",
+          "startMs": 959,
+          "endMs": 1101
+        },
+        {
+          "text": "in",
+          "startMs": 1101,
+          "endMs": 1242
+        },
+        {
+          "text": "China?",
+          "startMs": 1242,
+          "endMs": 1490
+        },
+        {
+          "text": "Senators",
+          "startMs": 1817,
+          "endMs": 2196
+        },
+        {
+          "text": "asked",
+          "startMs": 2196,
+          "endMs": 2462
+        },
+        {
+          "text": "him.",
+          "startMs": 2462,
+          "endMs": 2651
+        }
+      ],
+      "durationMs": 2911
+    },
+    {
+      "type": "doc",
+      "bite": "videos/megaspeed-nvidia-servers/media/bite-believe.mp4",
+      "emphasis": [
+        "not"
+      ],
+      "red": [],
+      "props": {
+        "cap": {
+          "y": 1390,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/scott-asks.mp4",
+            "start": 4.6
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/bite-believe.mp4",
+            "start": 0.6,
+            "on": "not",
+            "focus": "50% 50%",
+            "who": "Jensen Huang",
+            "role": "To the Senate, Dec 3",
+            "whoY": 1130
+          }
+        ]
+      },
+      "gain": 0.662,
+      "audio": "videos/megaspeed-nvidia-servers/media/bite-believe.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 380
+        },
+        {
+          "text": "do",
+          "startMs": 380,
+          "endMs": 600
+        },
+        {
+          "text": "not",
+          "startMs": 600,
+          "endMs": 840
+        },
+        {
+          "text": "believe",
+          "startMs": 840,
+          "endMs": 1200
+        },
+        {
+          "text": "Megaspeed",
+          "startMs": 1200,
+          "endMs": 2060
+        },
+        {
+          "text": "diverted",
+          "startMs": 2060,
+          "endMs": 2700
+        },
+        {
+          "text": "chips",
+          "startMs": 2700,
+          "endMs": 3000
+        },
+        {
+          "text": "to",
+          "startMs": 3000,
+          "endMs": 3260
+        },
+        {
+          "text": "China.",
+          "startMs": 3260,
+          "endMs": 3540
+        }
+      ],
+      "durationMs": 3800,
+      "narration": "I do not believe Megaspeed diverted chips to China."
+    },
+    {
+      "type": "doc",
+      "narration": "Twenty-five minutes later... he told them this.",
+      "emphasis": [],
+      "red": [],
+      "props": {
+        "cap": {
+          "y": 1390,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "clock",
+            "src": "videos/megaspeed-nvidia-servers/media/hearing-table.mp4",
+            "start": 2.8,
+            "from": 0,
+            "to": 1550,
+            "label": "SAME HEARING"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Twenty-five minutes later... he told them this.|None",
+      "audio": "videos/megaspeed-nvidia-servers/scene-08.mp3",
+      "words": [
+        {
+          "text": "Twenty-five",
+          "startMs": 37,
+          "endMs": 516
+        },
+        {
+          "text": "minutes",
+          "startMs": 516,
+          "endMs": 848
+        },
+        {
+          "text": "later...",
+          "startMs": 848,
+          "endMs": 1106
+        },
+        {
+          "text": "he",
+          "startMs": 1291,
+          "endMs": 1438
+        },
+        {
+          "text": "told",
+          "startMs": 1438,
+          "endMs": 1660
+        },
+        {
+          "text": "them",
+          "startMs": 1660,
+          "endMs": 1881
+        },
+        {
+          "text": "this.",
+          "startMs": 1881,
+          "endMs": 2102
+        }
+      ],
+      "durationMs": 2362
+    },
+    {
+      "type": "doc",
+      "bite": "videos/megaspeed-nvidia-servers/media/bite-boxes.mp4",
+      "emphasis": [
+        "not"
+      ],
+      "red": [],
+      "props": {
+        "cap": {
+          "y": 1390,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/bite-boxes.mp4",
+            "focus": "54% 50%",
+            "who": "Jensen Huang",
+            "role": "Nvidia CEO, on Megaspeed",
+            "whoY": 1130
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/boxes-hall.mp4",
+            "start": 1,
+            "on": "investigate",
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "THE BOXES",
+                "on": "boxes",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "gain": 0.642,
+      "audio": "videos/megaspeed-nvidia-servers/media/bite-boxes.mp4",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 0,
+          "endMs": 300
+        },
+        {
+          "text": "did",
+          "startMs": 300,
+          "endMs": 460
+        },
+        {
+          "text": "not",
+          "startMs": 460,
+          "endMs": 700
+        },
+        {
+          "text": "want",
+          "startMs": 700,
+          "endMs": 920
+        },
+        {
+          "text": "us",
+          "startMs": 920,
+          "endMs": 1140
+        },
+        {
+          "text": "to",
+          "startMs": 1140,
+          "endMs": 1600
+        },
+        {
+          "text": "investigate",
+          "startMs": 1600,
+          "endMs": 2640
+        },
+        {
+          "text": "the",
+          "startMs": 2640,
+          "endMs": 2900
+        },
+        {
+          "text": "boxes.",
+          "startMs": 2900,
+          "endMs": 3220
+        }
+      ],
+      "durationMs": 3600,
+      "narration": "They did not want us to investigate the boxes."
+    },
+    {
+      "type": "doc",
+      "narration": "Servers like these usually hold eight chips each. That makes about forty-six hundred. DeepSeek says it trained its famous A.I. on two thousand and forty-eight.",
+      "emphasis": [
+        "trained"
+      ],
+      "red": [],
+      "props": {
+        "cap": {
+          "y": 1390,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/dell-rack.mp4",
+            "start": 0.4,
+            "lift": 1.4
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/techs.mp4",
+            "start": 0.2,
+            "on": "hold",
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "8 CHIPS",
+                "on": "eight",
+                "hide": [
+                  "eight",
+                  "chips"
+                ]
+              }
+            ],
+            "hide": [
+              "eight",
+              "chips"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/chip.mp4",
+            "start": 2.4,
+            "on": "That",
+            "bigPos": "bottom",
+            "bigPad": 640,
+            "big": [
+              {
+                "t": "4,600 CHIPS",
+                "on": "forty-six",
+                "hide": [
+                  "forty-six",
+                  "hundred"
+                ]
+              }
+            ],
+            "hide": [
+              "forty-six",
+              "hundred"
+            ]
+          },
+          {
+            "kind": "quote",
+            "on": "DeepSeek",
+            "source": "DeepSeek-V3 technical report",
+            "text": "DeepSeek-V3 is trained on a cluster equipped with 2048 NVIDIA H800 GPUs.",
+            "highlight": "2048 NVIDIA H800 GPUs"
+          },
+          {
+            "kind": "choice",
+            "on": "on",
+            "a": {
+              "src": "videos/megaspeed-nvidia-servers/media/dell-pull.mp4",
+              "start": 1.6,
+              "t": "4,600 CHIPS",
+              "on": "on"
+            },
+            "b": {
+              "src": "videos/megaspeed-nvidia-servers/media/cables.mp4",
+              "start": 1.5,
+              "t": "DEEPSEEK: 2,048",
+              "on": "thousand"
+            },
+            "hide": [
+              "two",
+              "thousand",
+              "and",
+              "forty-eight"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Servers like these usually hold eight chips each. That makes about forty-six hundred. DeepSeek says it trained its famous A.I. on two thousand and forty-eight.|None",
+      "audio": "videos/megaspeed-nvidia-servers/scene-10.mp3",
+      "words": [
+        {
+          "text": "Servers",
+          "startMs": 40,
+          "endMs": 401
+        },
+        {
+          "text": "like",
+          "startMs": 401,
+          "endMs": 642
+        },
+        {
+          "text": "these",
+          "startMs": 642,
+          "endMs": 924
+        },
+        {
+          "text": "usually",
+          "startMs": 924,
+          "endMs": 1286
+        },
+        {
+          "text": "hold",
+          "startMs": 1286,
+          "endMs": 1527
+        },
+        {
+          "text": "eight",
+          "startMs": 1527,
+          "endMs": 1808
+        },
+        {
+          "text": "chips",
+          "startMs": 1808,
+          "endMs": 2089
+        },
+        {
+          "text": "each.",
+          "startMs": 2089,
+          "endMs": 2331
+        },
+        {
+          "text": "That",
+          "startMs": 2661,
+          "endMs": 2878
+        },
+        {
+          "text": "makes",
+          "startMs": 2878,
+          "endMs": 3132
+        },
+        {
+          "text": "about",
+          "startMs": 3132,
+          "endMs": 3385
+        },
+        {
+          "text": "forty-six",
+          "startMs": 3385,
+          "endMs": 3784
+        },
+        {
+          "text": "hundred.",
+          "startMs": 3784,
+          "endMs": 4109
+        },
+        {
+          "text": "DeepSeek",
+          "startMs": 4439,
+          "endMs": 4900
+        },
+        {
+          "text": "says",
+          "startMs": 4900,
+          "endMs": 5177
+        },
+        {
+          "text": "it",
+          "startMs": 5177,
+          "endMs": 5361
+        },
+        {
+          "text": "trained",
+          "startMs": 5361,
+          "endMs": 5776
+        },
+        {
+          "text": "its",
+          "startMs": 5776,
+          "endMs": 6007
+        },
+        {
+          "text": "famous",
+          "startMs": 6007,
+          "endMs": 6376
+        },
+        {
+          "text": "A.I.",
+          "startMs": 6376,
+          "endMs": 6606
+        },
+        {
+          "text": "on",
+          "startMs": 6837,
+          "endMs": 7021
+        },
+        {
+          "text": "two",
+          "startMs": 7021,
+          "endMs": 7252
+        },
+        {
+          "text": "thousand",
+          "startMs": 7252,
+          "endMs": 7713
+        },
+        {
+          "text": "and",
+          "startMs": 7713,
+          "endMs": 7944
+        },
+        {
+          "text": "forty-eight.",
+          "startMs": 7944,
+          "endMs": 8543
+        }
+      ],
+      "durationMs": 8803
+    },
+    {
+      "type": "doc",
+      "narration": "Nobody has shown these went there. And Megaspeed denies wrongdoing.",
+      "emphasis": [
+        "denies"
+      ],
+      "red": [],
+      "props": {
+        "cap": {
+          "y": 1390,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/shanghai-night.mp4",
+            "start": 0.5,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "NO PROOF",
+                "on": "shown"
+              }
+            ],
+            "hide": []
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/racks-gold.mp4",
+            "start": 0.4,
+            "on": "And",
+            "lift": 1.3
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Nobody has shown these went there. And Megaspeed denies wrongdoing.|None",
+      "audio": "videos/megaspeed-nvidia-servers/scene-11.mp3",
+      "words": [
+        {
+          "text": "Nobody",
+          "startMs": 40,
+          "endMs": 306
+        },
+        {
+          "text": "has",
+          "startMs": 306,
+          "endMs": 472
+        },
+        {
+          "text": "shown",
+          "startMs": 472,
+          "endMs": 705
+        },
+        {
+          "text": "these",
+          "startMs": 705,
+          "endMs": 937
+        },
+        {
+          "text": "went",
+          "startMs": 937,
+          "endMs": 1137
+        },
+        {
+          "text": "there.",
+          "startMs": 1137,
+          "endMs": 1369
+        },
+        {
+          "text": "And",
+          "startMs": 1699,
+          "endMs": 1908
+        },
+        {
+          "text": "Megaspeed",
+          "startMs": 1908,
+          "endMs": 2367
+        },
+        {
+          "text": "denies",
+          "startMs": 2367,
+          "endMs": 2701
+        },
+        {
+          "text": "wrongdoing.",
+          "startMs": 2701,
+          "endMs": 3202
+        }
+      ],
+      "durationMs": 3462
+    },
+    {
+      "type": "doc",
+      "narration": "But think about it. You can track a ten-dollar parcel to your door. Police still haven't said where these servers went.",
+      "emphasis": [
+        "parcel"
+      ],
+      "red": [],
+      "props": {
+        "cap": {
+          "y": 1390,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/lock-saw.mp4",
+            "start": 1.1
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/parcels.mp4",
+            "start": 0.2,
+            "on": "You",
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "$10 PARCEL",
+                "on": "ten-dollar",
+                "hide": [
+                  "ten-dollar"
+                ]
+              }
+            ],
+            "hide": [
+              "ten-dollar"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/container-open.mp4",
+            "start": 3.4,
+            "on": "Police"
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/inside-wait.mp4",
+            "start": 1,
+            "on": "where",
+            "tint": "red",
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "WHERE",
+                "on": "where",
+                "color": "red"
+              },
+              {
+                "t": "ARE THEY?",
+                "on": "servers"
+              }
+            ],
+            "hide": [
+              "where"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But think about it. You can track a ten-dollar parcel to your door. Police still haven't said where these servers went.|None",
+      "audio": "videos/megaspeed-nvidia-servers/scene-12.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 40,
+          "endMs": 195
+        },
+        {
+          "text": "think",
+          "startMs": 195,
+          "endMs": 413
+        },
+        {
+          "text": "about",
+          "startMs": 413,
+          "endMs": 630
+        },
+        {
+          "text": "it.",
+          "startMs": 630,
+          "endMs": 754
+        },
+        {
+          "text": "You",
+          "startMs": 1084,
+          "endMs": 1261
+        },
+        {
+          "text": "can",
+          "startMs": 1261,
+          "endMs": 1439
+        },
+        {
+          "text": "track",
+          "startMs": 1439,
+          "endMs": 1687
+        },
+        {
+          "text": "a",
+          "startMs": 1687,
+          "endMs": 1793
+        },
+        {
+          "text": "ten-dollar",
+          "startMs": 1793,
+          "endMs": 2219
+        },
+        {
+          "text": "parcel",
+          "startMs": 2219,
+          "endMs": 2503
+        },
+        {
+          "text": "to",
+          "startMs": 2503,
+          "endMs": 2645
+        },
+        {
+          "text": "your",
+          "startMs": 2645,
+          "endMs": 2858
+        },
+        {
+          "text": "door.",
+          "startMs": 2858,
+          "endMs": 3070
+        },
+        {
+          "text": "Police",
+          "startMs": 3386,
+          "endMs": 3698
+        },
+        {
+          "text": "still",
+          "startMs": 3698,
+          "endMs": 3970
+        },
+        {
+          "text": "haven't",
+          "startMs": 3970,
+          "endMs": 4321
+        },
+        {
+          "text": "said",
+          "startMs": 4321,
+          "endMs": 4554
+        },
+        {
+          "text": "where",
+          "startMs": 4554,
+          "endMs": 4827
+        },
+        {
+          "text": "these",
+          "startMs": 4827,
+          "endMs": 5099
+        },
+        {
+          "text": "servers",
+          "startMs": 5099,
+          "endMs": 5449
+        },
+        {
+          "text": "went.",
+          "startMs": 5449,
+          "endMs": 5683
+        }
+      ],
+      "durationMs": 5943
+    },
+    {
+      "type": "doc",
+      "narration": "Would you keep selling to them? Comment yes or no. Hit like if you'd have opened the boxes. And subscribe... because they're back in court in February.",
+      "emphasis": [
+        "selling"
+      ],
+      "red": [],
+      "props": {
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/box-look.mp4",
+            "start": 0.5
+          },
+          {
+            "kind": "cta",
+            "src": "videos/megaspeed-nvidia-servers/media/yard-long.mp4",
+            "start": 0.2,
+            "on": "Comment",
+            "comment": [
+              "Yes or no?",
+              "Comment"
+            ],
+            "like": "like",
+            "subscribe": "subscribe"
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/dji-mavic-pro-in-marina-bay-singapore-20.mp4",
+            "start": 11.5,
+            "on": "because",
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "BACK IN COURT",
+                "on": "court"
+              },
+              {
+                "t": "FEBRUARY",
+                "on": "February",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Would you keep selling to them? Comment yes or no. Hit like if you'd have opened the boxes. And subscribe... because they're back in court in February.|None",
+      "audio": "videos/megaspeed-nvidia-servers/scene-13.mp3",
+      "words": [
+        {
+          "text": "Would",
+          "startMs": 40,
+          "endMs": 233
+        },
+        {
+          "text": "you",
+          "startMs": 233,
+          "endMs": 371
+        },
+        {
+          "text": "keep",
+          "startMs": 371,
+          "endMs": 537
+        },
+        {
+          "text": "selling",
+          "startMs": 537,
+          "endMs": 786
+        },
+        {
+          "text": "to",
+          "startMs": 786,
+          "endMs": 896
+        },
+        {
+          "text": "them?",
+          "startMs": 896,
+          "endMs": 1062
+        },
+        {
+          "text": "Comment",
+          "startMs": 1380,
+          "endMs": 1749
+        },
+        {
+          "text": "yes",
+          "startMs": 1749,
+          "endMs": 1954
+        },
+        {
+          "text": "or",
+          "startMs": 1954,
+          "endMs": 2118
+        },
+        {
+          "text": "no.",
+          "startMs": 2118,
+          "endMs": 2282
+        },
+        {
+          "text": "Hit",
+          "startMs": 2612,
+          "endMs": 2774
+        },
+        {
+          "text": "like",
+          "startMs": 2774,
+          "endMs": 2969
+        },
+        {
+          "text": "if",
+          "startMs": 2969,
+          "endMs": 3099
+        },
+        {
+          "text": "you'd",
+          "startMs": 3099,
+          "endMs": 3327
+        },
+        {
+          "text": "have",
+          "startMs": 3327,
+          "endMs": 3522
+        },
+        {
+          "text": "opened",
+          "startMs": 3522,
+          "endMs": 3782
+        },
+        {
+          "text": "the",
+          "startMs": 3782,
+          "endMs": 3945
+        },
+        {
+          "text": "boxes.",
+          "startMs": 3945,
+          "endMs": 4172
+        },
+        {
+          "text": "And",
+          "startMs": 4495,
+          "endMs": 4687
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 4687,
+          "endMs": 5109
+        },
+        {
+          "text": "because",
+          "startMs": 5301,
+          "endMs": 5647
+        },
+        {
+          "text": "they're",
+          "startMs": 5647,
+          "endMs": 5992
+        },
+        {
+          "text": "back",
+          "startMs": 5992,
+          "endMs": 6223
+        },
+        {
+          "text": "in",
+          "startMs": 6223,
+          "endMs": 6376
+        },
+        {
+          "text": "court",
+          "startMs": 6376,
+          "endMs": 6645
+        },
+        {
+          "text": "in",
+          "startMs": 6645,
+          "endMs": 6799
+        },
+        {
+          "text": "February.",
+          "startMs": 6799,
+          "endMs": 7183
+        }
+      ],
+      "durationMs": 7443
+    },
+    {
+      "type": "doc",
+      "narration": "Nvidia stopped selling to Megaspeed... right after",
+      "emphasis": [
+        "stopped"
+      ],
+      "red": [
+        "stopped"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "cap": {
+          "y": 1330,
+          "align": "center"
+        },
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/hq-sign.mp4",
+            "start": 0.5,
+            "focus": "95% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/megaspeed-nvidia-servers/media/boxes-wall.mp4",
+            "start": 0.3,
+            "on": "right",
+            "lift": 1.25,
+            "push": 0,
+            "instant": true,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "NVIDIA"
+              },
+              {
+                "t": "CAN'T LOOK INSIDE",
+                "color": "red"
+              }
+            ],
+            "hide": []
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Nvidia stopped selling to Megaspeed... right after|40",
+      "audio": "videos/megaspeed-nvidia-servers/scene-14.mp3",
+      "words": [
+        {
+          "text": "Nvidia",
+          "startMs": 39,
+          "endMs": 397
+        },
+        {
+          "text": "stopped",
+          "startMs": 397,
+          "endMs": 801
+        },
+        {
+          "text": "selling",
+          "startMs": 801,
+          "endMs": 1204
+        },
+        {
+          "text": "to",
+          "startMs": 1204,
+          "endMs": 1384
+        },
+        {
+          "text": "Megaspeed...",
+          "startMs": 1384,
+          "endMs": 1877
+        },
+        {
+          "text": "right",
+          "startMs": 2101,
+          "endMs": 2415
+        },
+        {
+          "text": "after",
+          "startMs": 2415,
+          "endMs": 2729
+        }
+      ],
+      "durationMs": 2769
+    }
+  ]
+}
