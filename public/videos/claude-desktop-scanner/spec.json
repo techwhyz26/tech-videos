@@ -1,0 +1,1094 @@
+{
+  "slug": "claude-desktop-scanner",
+  "title": "Claude Desktop hid a scanner, and a stranger found it",
+  "style": "doc",
+  "look": "case",
+  "status": "rendered",
+  "kind": "news",
+  "theme": "violet",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "Claude Desktop shipped with a hidden scanner called Umber Finch, and a developer found it.\n\nA Chinese developer known as Wild Variable reverse-engineered Anthropic's Claude Desktop app and found a module that ran 153 system checks: device IDs, usernames, IP addresses and keyboard and mouse activity counts (the researcher found no sign it recorded the keys themselves). Anthropic's Addy Osmani said it was a test on some accounts to catch account farms and resellers; version 20.3155.2 removes it. Anthropic has not said how many accounts were checked.\n\nFair way to stop fraud, or spyware? Tell us below.\n\n#claude #anthropic #privacy #ai #technews #shorts\nThe person on the call screen is an illustration.\nFootage: Anthropic, Claude, The Pragmatic Engineer, Bloomberg Originals, CBS Sunday Morning.",
+  "source": {
+    "title": "Anthropic removes Claude app system scanner after backlash",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+  },
+  "thumbnail": {
+    "text": "CLAUDE'S HIDDEN SCANNER",
+    "highlight": [
+      "HIDDEN"
+    ],
+    "src": "videos/claude-desktop-scanner/media/app-home-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Claude Desktop shipped with a hidden scanner.",
+      "emphasis": [
+        "Claude",
+        "Desktop"
+      ],
+      "red": [
+        "scanner"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "face",
+            "src": "videos/claude-desktop-scanner/media/app-home.mp4",
+            "focus": "58% 45%",
+            "label": "HIDDEN SCANNER",
+            "instant": true,
+            "hit": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-desktop-scanner/media/app-terminal.mp4",
+            "focus": "82% 40%",
+            "look": "night",
+            "on": "hidden"
+          }
+        ],
+        "cap": "low"
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Claude Desktop shipped with a hidden scanner.|None",
+      "audio": "videos/claude-desktop-scanner/scene-01.mp3",
+      "words": [
+        {
+          "text": "Claude",
+          "startMs": 35,
+          "endMs": 316
+        },
+        {
+          "text": "Desktop",
+          "startMs": 316,
+          "endMs": 631
+        },
+        {
+          "text": "shipped",
+          "startMs": 631,
+          "endMs": 947
+        },
+        {
+          "text": "with",
+          "startMs": 947,
+          "endMs": 1158
+        },
+        {
+          "text": "a",
+          "startMs": 1158,
+          "endMs": 1263
+        },
+        {
+          "text": "hidden",
+          "startMs": 1263,
+          "endMs": 1544
+        },
+        {
+          "text": "scanner.",
+          "startMs": 1544,
+          "endMs": 1859
+        }
+      ],
+      "durationMs": 2119
+    },
+    {
+      "type": "doc",
+      "narration": "A Chinese developer, Wild Variable, cracked it open.",
+      "emphasis": [
+        "Wild",
+        "Variable"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "dossier",
+            "nobody": true,
+            "seed": 5,
+            "box": {
+              "x": 50,
+              "y": 42,
+              "w": 46,
+              "h": 26
+            },
+            "cardTitle": "CASE FILE 01",
+            "card": [
+              [
+                "Name",
+                "Wild Variable",
+                "Wild"
+              ],
+              [
+                "Job",
+                "Developer",
+                "developer"
+              ],
+              [
+                "From",
+                "China",
+                "cracked"
+              ]
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|A Chinese developer, Wild Variable, cracked it open.|None",
+      "audio": "videos/claude-desktop-scanner/scene-02.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 39,
+          "endMs": 174
+        },
+        {
+          "text": "Chinese",
+          "startMs": 174,
+          "endMs": 579
+        },
+        {
+          "text": "developer,",
+          "startMs": 579,
+          "endMs": 1075
+        },
+        {
+          "text": "Wild",
+          "startMs": 1210,
+          "endMs": 1480
+        },
+        {
+          "text": "Variable,",
+          "startMs": 1480,
+          "endMs": 1931
+        },
+        {
+          "text": "cracked",
+          "startMs": 2066,
+          "endMs": 2471
+        },
+        {
+          "text": "it",
+          "startMs": 2471,
+          "endMs": 2651
+        },
+        {
+          "text": "open.",
+          "startMs": 2651,
+          "endMs": 2922
+        }
+      ],
+      "durationMs": 3182
+    },
+    {
+      "type": "doc",
+      "narration": "Code name: Umber Finch. One hundred fifty-three checks.",
+      "emphasis": [
+        "Umber",
+        "Finch"
+      ],
+      "red": [
+        "fifty-three"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "file",
+            "head": "CASE NOTES",
+            "rows": [
+              [
+                "Module",
+                "Umber Finch",
+                "Umber"
+              ],
+              [
+                "System checks",
+                "153",
+                "One"
+              ],
+              [
+                "Data fields",
+                "136",
+                "checks"
+              ]
+            ],
+            "stamp": "HIDDEN",
+            "stampOn": "Finch"
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-desktop-scanner/media/app-mac.mp4",
+            "focus": "70% 45%",
+            "on": "checks"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Code name: Umber Finch. One hundred fifty-three checks.|None",
+      "audio": "videos/claude-desktop-scanner/scene-03.mp3",
+      "words": [
+        {
+          "text": "Code",
+          "startMs": 35,
+          "endMs": 285
+        },
+        {
+          "text": "name:",
+          "startMs": 285,
+          "endMs": 534
+        },
+        {
+          "text": "Umber",
+          "startMs": 864,
+          "endMs": 1122
+        },
+        {
+          "text": "Finch.",
+          "startMs": 1122,
+          "endMs": 1379
+        },
+        {
+          "text": "One",
+          "startMs": 1709,
+          "endMs": 1896
+        },
+        {
+          "text": "hundred",
+          "startMs": 1896,
+          "endMs": 2234
+        },
+        {
+          "text": "fifty-three",
+          "startMs": 2234,
+          "endMs": 2721
+        },
+        {
+          "text": "checks.",
+          "startMs": 2721,
+          "endMs": 3021
+        }
+      ],
+      "durationMs": 3281
+    },
+    {
+      "type": "doc",
+      "narration": "Your username. Your IP address. Your device ID... even how often you type. Not the keys, though.",
+      "emphasis": [
+        "username",
+        "IP"
+      ],
+      "red": [
+        "type"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/claude-desktop-scanner/media/app-sidebar.mp4",
+            "focus": "15% 80%",
+            "text": "USERNAME",
+            "pos": "top"
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-desktop-scanner/media/bb-a.mp4",
+            "start": 26,
+            "focus": "40% 45%",
+            "on": "IP",
+            "text": "IP ADDRESS",
+            "pos": "top"
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-desktop-scanner/media/devs.mp4",
+            "focus": "76% 55%",
+            "on": "even"
+          }
+        ],
+        "hide": [
+          "username",
+          "IP",
+          "address"
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Your username. Your IP address. Your device ID... even how often you type. Not the keys, though.|None",
+      "audio": "videos/claude-desktop-scanner/scene-04.mp3",
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 40,
+          "endMs": 266
+        },
+        {
+          "text": "username.",
+          "startMs": 266,
+          "endMs": 643
+        },
+        {
+          "text": "Your",
+          "startMs": 973,
+          "endMs": 1229
+        },
+        {
+          "text": "IP",
+          "startMs": 1229,
+          "endMs": 1399
+        },
+        {
+          "text": "address.",
+          "startMs": 1399,
+          "endMs": 1783
+        },
+        {
+          "text": "Your",
+          "startMs": 2113,
+          "endMs": 2371
+        },
+        {
+          "text": "device",
+          "startMs": 2371,
+          "endMs": 2716
+        },
+        {
+          "text": "ID...",
+          "startMs": 2716,
+          "endMs": 2888
+        },
+        {
+          "text": "even",
+          "startMs": 3104,
+          "endMs": 3362
+        },
+        {
+          "text": "how",
+          "startMs": 3362,
+          "endMs": 3578
+        },
+        {
+          "text": "often",
+          "startMs": 3578,
+          "endMs": 3880
+        },
+        {
+          "text": "you",
+          "startMs": 3880,
+          "endMs": 4095
+        },
+        {
+          "text": "type.",
+          "startMs": 4095,
+          "endMs": 4354
+        },
+        {
+          "text": "Not",
+          "startMs": 4684,
+          "endMs": 4823
+        },
+        {
+          "text": "the",
+          "startMs": 4823,
+          "endMs": 4962
+        },
+        {
+          "text": "keys,",
+          "startMs": 4962,
+          "endMs": 5129
+        },
+        {
+          "text": "though.",
+          "startMs": 5212,
+          "endMs": 5434
+        }
+      ],
+      "durationMs": 5694
+    },
+    {
+      "type": "doc",
+      "narration": "So why would an AI company scan your PC?",
+      "emphasis": [
+        "why"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "face",
+            "seed": 19,
+            "label": "WHY?",
+            "stolenOn": "scan",
+            "drop": 200
+          }
+        ],
+        "cap": "low"
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So why would an AI company scan your PC?|None",
+      "audio": "videos/claude-desktop-scanner/scene-05.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 34,
+          "endMs": 207
+        },
+        {
+          "text": "why",
+          "startMs": 207,
+          "endMs": 422
+        },
+        {
+          "text": "would",
+          "startMs": 422,
+          "endMs": 724
+        },
+        {
+          "text": "an",
+          "startMs": 724,
+          "endMs": 897
+        },
+        {
+          "text": "AI",
+          "startMs": 897,
+          "endMs": 1069
+        },
+        {
+          "text": "company",
+          "startMs": 1069,
+          "endMs": 1457
+        },
+        {
+          "text": "scan",
+          "startMs": 1457,
+          "endMs": 1716
+        },
+        {
+          "text": "your",
+          "startMs": 1716,
+          "endMs": 1975
+        },
+        {
+          "text": "PC?",
+          "startMs": 1975,
+          "endMs": 2147
+        }
+      ],
+      "durationMs": 2407
+    },
+    {
+      "type": "doc",
+      "narration": "Anthropic's Addy Osmani: a test, to catch account farms and resellers.",
+      "emphasis": [
+        "Addy",
+        "Osmani",
+        "test"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "dossier",
+            "src": "videos/claude-desktop-scanner/media/osmani-long.mp4",
+            "start": 6,
+            "focus": "47% 40%",
+            "box": {
+              "x": 50,
+              "y": 30,
+              "w": 40,
+              "h": 22
+            },
+            "cardTitle": "ANTHROPIC",
+            "card": [
+              [
+                "Name",
+                "Addy Osmani",
+                "Addy"
+              ],
+              [
+                "Works at",
+                "Anthropic",
+                "said"
+              ]
+            ]
+          },
+          {
+            "kind": "quote",
+            "on": "test",
+            "text": "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude",
+            "source": "Addy Osmani, Anthropic",
+            "highlight": [
+              "a test",
+              "account farms"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Anthropic's Addy Osmani: a test, to catch account farms and resellers.|None",
+      "audio": "videos/claude-desktop-scanner/scene-06.mp3",
+      "words": [
+        {
+          "text": "Anthropic's",
+          "startMs": 40,
+          "endMs": 698
+        },
+        {
+          "text": "Addy",
+          "startMs": 698,
+          "endMs": 1002
+        },
+        {
+          "text": "Osmani:",
+          "startMs": 1002,
+          "endMs": 1408
+        },
+        {
+          "text": "a",
+          "startMs": 1560,
+          "endMs": 1712
+        },
+        {
+          "text": "test,",
+          "startMs": 1712,
+          "endMs": 2016
+        },
+        {
+          "text": "to",
+          "startMs": 2168,
+          "endMs": 2370
+        },
+        {
+          "text": "catch",
+          "startMs": 2370,
+          "endMs": 2725
+        },
+        {
+          "text": "account",
+          "startMs": 2725,
+          "endMs": 3181
+        },
+        {
+          "text": "farms",
+          "startMs": 3181,
+          "endMs": 3536
+        },
+        {
+          "text": "and",
+          "startMs": 3536,
+          "endMs": 3789
+        },
+        {
+          "text": "resellers.",
+          "startMs": 3789,
+          "endMs": 4346
+        }
+      ],
+      "durationMs": 4606
+    },
+    {
+      "type": "doc",
+      "narration": "Critics say nobody was told. How many accounts? Anthropic hasn't said.",
+      "emphasis": [
+        "nobody"
+      ],
+      "red": [
+        "How",
+        "many"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/claude-desktop-scanner/media/room.mp4",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "wall",
+            "label": "HOW MANY?",
+            "on": "How"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Critics say nobody was told. How many accounts? Anthropic hasn't said.|None",
+      "audio": "videos/claude-desktop-scanner/scene-07.mp3",
+      "words": [
+        {
+          "text": "Critics",
+          "startMs": 31,
+          "endMs": 385
+        },
+        {
+          "text": "say",
+          "startMs": 385,
+          "endMs": 581
+        },
+        {
+          "text": "nobody",
+          "startMs": 581,
+          "endMs": 895
+        },
+        {
+          "text": "was",
+          "startMs": 895,
+          "endMs": 1092
+        },
+        {
+          "text": "told.",
+          "startMs": 1092,
+          "endMs": 1328
+        },
+        {
+          "text": "How",
+          "startMs": 1658,
+          "endMs": 1839
+        },
+        {
+          "text": "many",
+          "startMs": 1839,
+          "endMs": 2056
+        },
+        {
+          "text": "accounts?",
+          "startMs": 2056,
+          "endMs": 2418
+        },
+        {
+          "text": "Anthropic",
+          "startMs": 2748,
+          "endMs": 3173
+        },
+        {
+          "text": "hasn't",
+          "startMs": 3173,
+          "endMs": 3482
+        },
+        {
+          "text": "said.",
+          "startMs": 3482,
+          "endMs": 3714
+        }
+      ],
+      "durationMs": 3974
+    },
+    {
+      "type": "doc",
+      "narration": "Its own CEO says outsiders should check AI companies.",
+      "emphasis": [
+        "outsiders"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/claude-desktop-scanner/media/dario-bite.mp4",
+            "start": 1,
+            "focus": "33% 40%"
+          }
+        ],
+        "cap": "low"
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Its own CEO says outsiders should check AI companies.|None",
+      "audio": "videos/claude-desktop-scanner/scene-08.mp3",
+      "words": [
+        {
+          "text": "Its",
+          "startMs": 40,
+          "endMs": 275
+        },
+        {
+          "text": "own",
+          "startMs": 275,
+          "endMs": 510
+        },
+        {
+          "text": "CEO",
+          "startMs": 510,
+          "endMs": 745
+        },
+        {
+          "text": "says",
+          "startMs": 745,
+          "endMs": 1028
+        },
+        {
+          "text": "outsiders",
+          "startMs": 1028,
+          "endMs": 1545
+        },
+        {
+          "text": "should",
+          "startMs": 1545,
+          "endMs": 1921
+        },
+        {
+          "text": "check",
+          "startMs": 1921,
+          "endMs": 2251
+        },
+        {
+          "text": "AI",
+          "startMs": 2251,
+          "endMs": 2439
+        },
+        {
+          "text": "companies.",
+          "startMs": 2439,
+          "endMs": 2956
+        }
+      ],
+      "durationMs": 3216
+    },
+    {
+      "type": "doc",
+      "bite": "videos/claude-desktop-scanner/media/dario-food.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/claude-desktop-scanner/media/dario-food.mp4",
+            "focus": "33% 40%",
+            "who": "Dario Amodei",
+            "role": "Anthropic CEO"
+          }
+        ],
+        "cap": "low"
+      },
+      "gain": 0.704,
+      "audio": "videos/claude-desktop-scanner/media/dario-food.mp4",
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 0,
+          "endMs": 140
+        },
+        {
+          "text": "like",
+          "startMs": 140,
+          "endMs": 300
+        },
+        {
+          "text": "a",
+          "startMs": 300,
+          "endMs": 460
+        },
+        {
+          "text": "food",
+          "startMs": 460,
+          "endMs": 700
+        },
+        {
+          "text": "inspector.",
+          "startMs": 700,
+          "endMs": 1200
+        }
+      ],
+      "durationMs": 1835,
+      "narration": "It's like a food inspector."
+    },
+    {
+      "type": "doc",
+      "narration": "This time, the inspector was one stranger. Now the scanner is gone.",
+      "emphasis": [
+        "one",
+        "stranger"
+      ],
+      "red": [
+        "gone"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/claude-desktop-scanner/media/app-terminal.mp4",
+            "focus": "84% 40%",
+            "look": "night"
+          },
+          {
+            "kind": "article",
+            "on": "Now",
+            "source": "BleepingComputer",
+            "date": "December 28, 2026",
+            "text": "Anthropic removes Claude app system scanner after backlash",
+            "mark": "removes Claude app system scanner"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|This time, the inspector was one stranger. Now the scanner is gone.|None",
+      "audio": "videos/claude-desktop-scanner/scene-10.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 40,
+          "endMs": 283
+        },
+        {
+          "text": "time,",
+          "startMs": 283,
+          "endMs": 527
+        },
+        {
+          "text": "the",
+          "startMs": 649,
+          "endMs": 852
+        },
+        {
+          "text": "inspector",
+          "startMs": 852,
+          "endMs": 1299
+        },
+        {
+          "text": "was",
+          "startMs": 1299,
+          "endMs": 1502
+        },
+        {
+          "text": "one",
+          "startMs": 1502,
+          "endMs": 1705
+        },
+        {
+          "text": "stranger.",
+          "startMs": 1705,
+          "endMs": 2111
+        },
+        {
+          "text": "Now",
+          "startMs": 2441,
+          "endMs": 2614
+        },
+        {
+          "text": "the",
+          "startMs": 2614,
+          "endMs": 2788
+        },
+        {
+          "text": "scanner",
+          "startMs": 2788,
+          "endMs": 3100
+        },
+        {
+          "text": "is",
+          "startMs": 3100,
+          "endMs": 3239
+        },
+        {
+          "text": "gone.",
+          "startMs": 3239,
+          "endMs": 3447
+        }
+      ],
+      "durationMs": 3707
+    },
+    {
+      "type": "doc",
+      "narration": "No pop-up warned anyone. Only the code gave it away.",
+      "emphasis": [
+        "code"
+      ],
+      "red": [
+        "No",
+        "pop-up"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "call",
+            "people": [
+              "You",
+              "Claude"
+            ],
+            "seeds": [
+              19,
+              4
+            ],
+            "recOn": "warned"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|No pop-up warned anyone. Only the code gave it away.|None",
+      "audio": "videos/claude-desktop-scanner/scene-11.mp3",
+      "words": [
+        {
+          "text": "No",
+          "startMs": 40,
+          "endMs": 208
+        },
+        {
+          "text": "pop-up",
+          "startMs": 208,
+          "endMs": 546
+        },
+        {
+          "text": "warned",
+          "startMs": 546,
+          "endMs": 883
+        },
+        {
+          "text": "anyone.",
+          "startMs": 883,
+          "endMs": 1220
+        },
+        {
+          "text": "Only",
+          "startMs": 1550,
+          "endMs": 1764
+        },
+        {
+          "text": "the",
+          "startMs": 1764,
+          "endMs": 1943
+        },
+        {
+          "text": "code",
+          "startMs": 1943,
+          "endMs": 2157
+        },
+        {
+          "text": "gave",
+          "startMs": 2157,
+          "endMs": 2371
+        },
+        {
+          "text": "it",
+          "startMs": 2371,
+          "endMs": 2514
+        },
+        {
+          "text": "away.",
+          "startMs": 2514,
+          "endMs": 2728
+        }
+      ],
+      "durationMs": 2988
+    },
+    {
+      "type": "doc",
+      "narration": "Fair, or spyware? Comment, like, subscribe... and send this to a friend on Claude, because nobody told them that",
+      "emphasis": [
+        "Fair",
+        "friend"
+      ],
+      "red": [
+        "spyware"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "ring",
+            "name": "A friend on Claude",
+            "sub": "Send this",
+            "seed": 15
+          },
+          {
+            "kind": "face",
+            "src": "videos/claude-desktop-scanner/media/app-home.mp4",
+            "focus": "58% 45%",
+            "label": "HIDDEN SCANNER",
+            "instant": true,
+            "drift": 0,
+            "on": "because"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Fair, or spyware? Comment, like, subscribe... and send this to a friend on Claude, because nobody told them that|40",
+      "audio": "videos/claude-desktop-scanner/scene-12.mp3",
+      "words": [
+        {
+          "text": "Fair,",
+          "startMs": 40,
+          "endMs": 251
+        },
+        {
+          "text": "or",
+          "startMs": 356,
+          "endMs": 496
+        },
+        {
+          "text": "spyware?",
+          "startMs": 496,
+          "endMs": 812
+        },
+        {
+          "text": "Comment,",
+          "startMs": 1127,
+          "endMs": 1501
+        },
+        {
+          "text": "like,",
+          "startMs": 1626,
+          "endMs": 1875
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 2000,
+          "endMs": 2457
+        },
+        {
+          "text": "and",
+          "startMs": 2665,
+          "endMs": 2873
+        },
+        {
+          "text": "send",
+          "startMs": 2873,
+          "endMs": 3122
+        },
+        {
+          "text": "this",
+          "startMs": 3122,
+          "endMs": 3372
+        },
+        {
+          "text": "to",
+          "startMs": 3372,
+          "endMs": 3538
+        },
+        {
+          "text": "a",
+          "startMs": 3538,
+          "endMs": 3663
+        },
+        {
+          "text": "friend",
+          "startMs": 3663,
+          "endMs": 3995
+        },
+        {
+          "text": "on",
+          "startMs": 3995,
+          "endMs": 4161
+        },
+        {
+          "text": "Claude,",
+          "startMs": 4161,
+          "endMs": 4494
+        },
+        {
+          "text": "because",
+          "startMs": 4619,
+          "endMs": 4993
+        },
+        {
+          "text": "nobody",
+          "startMs": 4993,
+          "endMs": 5325
+        },
+        {
+          "text": "told",
+          "startMs": 5325,
+          "endMs": 5575
+        },
+        {
+          "text": "them",
+          "startMs": 5575,
+          "endMs": 5824
+        },
+        {
+          "text": "that",
+          "startMs": 5824,
+          "endMs": 6074
+        }
+      ],
+      "durationMs": 6114
+    }
+  ],
+  "breaking": true
+}

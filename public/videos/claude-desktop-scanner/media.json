@@ -1,0 +1,290 @@
+[
+ {
+  "title": "osmani",
+  "source": "https://www.youtube.com/watch?v=2fyPnxKu8ZM",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/osmani.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "app-home",
+  "source": "https://www.youtube.com/watch?v=zrcCS9oHjtI",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/app-home.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "app-sidebar",
+  "source": "https://www.youtube.com/watch?v=zrcCS9oHjtI",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/app-sidebar.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "app-terminal",
+  "source": "https://www.youtube.com/watch?v=NAauIR6JFps",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/app-terminal.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "app-mac",
+  "source": "https://www.youtube.com/watch?v=NAauIR6JFps",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/app-mac.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "typing",
+  "source": "https://www.youtube.com/watch?v=v1wZwxY3CMg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/typing.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "office-laptop",
+  "source": "https://www.youtube.com/watch?v=v1wZwxY3CMg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/office-laptop.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "office-wall",
+  "source": "https://www.youtube.com/watch?v=v1wZwxY3CMg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/office-wall.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dario-bite",
+  "source": "https://www.youtube.com/watch?v=h0x7KpG4Lf0",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/dario-bite.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "dario-food",
+  "source": "https://www.youtube.com/watch?v=h0x7KpG4Lf0",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/dario-food.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of dario-food",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/dario-food-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of osmani",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/osmani-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of typing",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/typing-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of office-laptop",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/office-laptop-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of office-wall",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/office-wall-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of app-terminal",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/app-terminal-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of app-mac",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/app-mac-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of app-home",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/app-home-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "osmani-long",
+  "source": "https://www.youtube.com/watch?v=2fyPnxKu8ZM",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/osmani-long.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bb-a",
+  "source": "https://www.youtube.com/watch?v=v1wZwxY3CMg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/bb-a.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bb-b",
+  "source": "https://www.youtube.com/watch?v=v1wZwxY3CMg",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/bb-b.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of osmani-long",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/osmani-long-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bb-a",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/bb-a-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bb-b",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/bb-b-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "hands-typing",
+  "source": "https://www.youtube.com/watch?v=ex-kCuNv_6A",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/hands-typing.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "stickers",
+  "source": "https://www.youtube.com/watch?v=ex-kCuNv_6A",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/stickers.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "devs",
+  "source": "https://www.youtube.com/watch?v=ex-kCuNv_6A",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/devs.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "room",
+  "source": "https://www.youtube.com/watch?v=ex-kCuNv_6A",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/room.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of hands-typing",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/hands-typing-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of stickers",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/stickers-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of devs",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/devs-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of claude-desktop-scanner",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/claude-desktop-scanner/media/claude-desktop-scanner-still.jpg",
+  "kind": "photo"
+ }
+]
