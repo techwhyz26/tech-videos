@@ -53,7 +53,7 @@
           "20:00"
         ],
         "Tue": [
-          "11:00",
+          "12:00",
           "16:00",
           "20:00"
         ],
@@ -63,7 +63,7 @@
           "20:00"
         ],
         "Thu": [
-          "11:00",
+          "12:00",
           "16:00",
           "20:00"
         ],
@@ -73,17 +73,17 @@
           "20:00"
         ],
         "Sat": [
-          "12:00",
-          "15:00",
+          "13:00",
+          "16:00",
           "20:00"
         ],
         "Sun": [
           "13:00",
-          "16:00",
+          "17:00",
           "20:00"
         ]
       },
-      "times_updated": "2026-12-27"
+      "times_updated": "2026-12-28"
     }
   },
   "niche": "how everyday technology works, new technology updates, and technology news, explained simply for a general audience",

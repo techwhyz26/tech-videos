@@ -1,11 +1,53 @@
 {
- "at": "2026-12-27T18:15+00:00",
+ "at": "2026-12-28T22:58+00:00",
  "instagram": {
   "videos": [
    {
-    "when": "2026-12-27T15:07:44+0000",
+    "when": "2026-12-28T17:43:18+0000",
     "likes": 3,
     "comments": 0,
+    "caption": "Netflix World Cup: FIFA just gave Netflix every US match of the 2030 and 2034 me",
+    "link": "https://www.instagram.com/reel/DhgEGzkpEFl/"
+   },
+   {
+    "when": "2026-12-28T10:36:04+0000",
+    "likes": 3,
+    "comments": 0,
+    "caption": "US strikes Cuba: how could F-35 jets hit Havana without entering Cuban airspace?",
+    "link": "https://www.instagram.com/reel/DhfTOz3KDsC/"
+   },
+   {
+    "when": "2026-12-28T06:34:20+0000",
+    "likes": 2,
+    "comments": 0,
+    "caption": "Elon Musk says AI will beat almost all humans at everything in 2027. He has move",
+    "link": "https://www.instagram.com/reel/Dhe3jUNvgez/"
+   },
+   {
+    "when": "2026-12-28T01:08:31+0000",
+    "likes": 3,
+    "comments": 0,
+    "caption": "ChatGPT was America's most downloaded iPhone app of 2026. Gemini was second. Cla",
+    "link": "https://www.instagram.com/reel/DheSQxWOr5v/"
+   },
+   {
+    "when": "2026-12-27T21:08:19+0000",
+    "likes": 2,
+    "comments": 0,
+    "caption": "Apple broke a 3G patent, and a judge just cut what it owes from $110.7 million t",
+    "link": "https://www.instagram.com/reel/Dhd2xUnxVeS/"
+   },
+   {
+    "when": "2026-12-27T18:23:56+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "Anduril co-founder Trae Stephens won Founders Fund's Mafia game as the secret ma",
+    "link": "https://www.instagram.com/reel/Dhdj9Z3vts8/"
+   },
+   {
+    "when": "2026-12-27T15:07:44+0000",
+    "likes": 6,
+    "comments": 1,
     "caption": "GTA 6 made $3.79 billion on day one, and Circana now calls it the biggest US gam",
     "link": "https://www.instagram.com/reel/DhdNgrvJ_WK/"
    },
@@ -95,7 +137,7 @@
    },
    {
     "when": "2026-12-19T22:59:55+0000",
-    "likes": 3,
+    "likes": 4,
     "comments": 0,
     "caption": "ChatGPT's new live video chat watches through your phone camera while it talks a",
     "link": "https://www.instagram.com/reel/DhJdL4QOrxx/"
@@ -258,53 +300,80 @@
   "account": {
    "id": "17841454266463531",
    "followers_count": 2,
-   "media_count": 36,
+   "media_count": 42,
    "username": "tech.whyz"
   },
   "insights_missing": "Instagram 17968778402986057/insights: (#10) Application does not have permission for this action"
  },
  "youtube": {
   "channel": {
-   "viewCount": "6030",
-   "subscriberCount": "10",
+   "viewCount": "8865",
+   "subscriberCount": "14",
    "hiddenSubscriberCount": false,
-   "videoCount": "37"
+   "videoCount": "41"
   },
   "videos": [
+   {
+    "id": "TFuFsL3diQk",
+    "status": "public",
+    "when": "2026-12-28T10:36:47Z",
+    "title": "US strikes Cuba: did the F-35s ever enter its airspace?",
+    "views": 1262,
+    "likes": 30,
+    "comments": 6
+   },
+   {
+    "id": "8FY7fMyK1n4",
+    "status": "public",
+    "when": "2026-12-28T06:34:50Z",
+    "title": "Elon Musk: AI beats you at everything in 2027. Or not?",
+    "views": 1245,
+    "likes": 8,
+    "comments": 4
+   },
+   {
+    "id": "RtlEeuz2XtA",
+    "status": "private",
+    "when": "2026-12-28T05:51:45Z",
+    "title": "SpaceX caught both halves of Starship, a day apart",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "21athvD9Gjo",
+    "status": "public",
+    "when": "2026-12-28T02:00:33Z",
+    "title": "Jeff Bezos' rocket blew up. Then investors gave him $10B",
+    "views": 379,
+    "likes": 3,
+    "comments": 2
+   },
+   {
+    "id": "ltSP9xFlq3k",
+    "status": "public",
+    "when": "2026-12-27T23:00:39Z",
+    "title": "Anthropic faced 861 staged AI attacks. Staff flagged zero",
+    "views": 95,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "crhtko7V8gI",
     "status": "public",
     "when": "2026-12-27T14:00:37Z",
     "title": "Sam Altman wants a limit on how smart AI can get",
-    "views": 688,
+    "views": 1122,
     "likes": 1,
-    "comments": 2
-   },
-   {
-    "id": "21athvD9Gjo",
-    "status": "private",
-    "when": "2026-12-27T11:25:54Z",
-    "title": "Jeff Bezos' rocket blew up. Then investors gave him $10B",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "ltSP9xFlq3k",
-    "status": "private",
-    "when": "2026-12-27T11:12:19Z",
-    "title": "Anthropic faced 861 staged AI attacks. Staff flagged zero",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
+    "comments": 5
    },
    {
     "id": "i2eUJ8MT4L8",
     "status": "public",
     "when": "2026-12-27T10:48:30Z",
     "title": "Netflix bought the World Cup. Its Tyson stream froze",
-    "views": 9,
-    "likes": 1,
+    "views": 598,
+    "likes": 9,
     "comments": 0
    },
    {
@@ -312,7 +381,7 @@
     "status": "public",
     "when": "2026-12-27T04:00:08Z",
     "title": "Elon Musk is giving American kids $18B in SpaceX stock",
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "comments": 0
    },
@@ -321,7 +390,7 @@
     "status": "public",
     "when": "2026-12-27T01:00:29Z",
     "title": "Apple Watch can rewind the last 15 seconds of talk",
-    "views": 68,
+    "views": 88,
     "likes": 1,
     "comments": 0
    },
@@ -330,7 +399,7 @@
     "status": "public",
     "when": "2026-12-26T20:00:01Z",
     "title": "OpenAI's AI agents threw themselves a wedding",
-    "views": 241,
+    "views": 284,
     "likes": 1,
     "comments": 2
    },
@@ -339,7 +408,7 @@
     "status": "public",
     "when": "2026-12-26T17:00:25Z",
     "title": "Amazon's new drones never land. A robot rides a rope down",
-    "views": 36,
+    "views": 48,
     "likes": 1,
     "comments": 0
    },
@@ -348,8 +417,8 @@
     "status": "public",
     "when": "2026-12-26T14:00:37Z",
     "title": "Jamie Dimon called AI labs arsonists. Nadella gets it",
-    "views": 618,
-    "likes": 1,
+    "views": 891,
+    "likes": 3,
     "comments": 0
    },
    {
@@ -357,7 +426,7 @@
     "status": "public",
     "when": "2026-12-26T04:00:19Z",
     "title": "OpenAI's new AI guessed phone PINs it never saw",
-    "views": 139,
+    "views": 144,
     "likes": 1,
     "comments": 0
    },
@@ -366,7 +435,7 @@
     "status": "public",
     "when": "2026-12-26T01:00:03Z",
     "title": "Jensen Huang quit Nvidia. 11 days later, he was back",
-    "views": 1036,
+    "views": 1046,
     "likes": 5,
     "comments": 0
    },
@@ -375,7 +444,7 @@
     "status": "public",
     "when": "2026-12-25T21:00:09Z",
     "title": "Slate truck: the Bezos-backed pickup with no paint",
-    "views": 148,
+    "views": 153,
     "likes": 2,
     "comments": 0
    },
@@ -384,8 +453,8 @@
     "status": "public",
     "when": "2026-12-25T17:00:39Z",
     "title": "SpaceX Starship catch: the idea engineers called crazy",
-    "views": 1353,
-    "likes": 33,
+    "views": 1370,
+    "likes": 35,
     "comments": 4
    },
    {
@@ -393,7 +462,7 @@
     "status": "public",
     "when": "2026-12-25T14:00:20Z",
     "title": "This AI panda toy told testers where to find knives",
-    "views": 13,
+    "views": 15,
     "likes": 0,
     "comments": 0
    },
@@ -402,7 +471,7 @@
     "status": "public",
     "when": "2026-12-20T20:00:37Z",
     "title": "Google's AI mind-reader quit, warning of an AI Chernobyl",
-    "views": 1143,
+    "views": 1144,
     "likes": 20,
     "comments": 10
    },
@@ -429,7 +498,7 @@
     "status": "public",
     "when": "2026-12-19T17:00:09Z",
     "title": "Jack Clark says the AI singularity started this summer",
-    "views": 1113,
+    "views": 1125,
     "likes": 14,
     "comments": 2
    },
@@ -501,7 +570,7 @@
     "status": "public",
     "when": "2026-12-13T20:00:31Z",
     "title": "AI hackers fell for a video game trap",
-    "views": 49,
+    "views": 51,
     "likes": 2,
     "comments": 0
    },
@@ -537,7 +606,7 @@
     "status": "public",
     "when": "2026-12-07T23:00:36Z",
     "title": "Google's new translator talks in your ear while they speak",
-    "views": 94,
+    "views": 95,
     "likes": 2,
     "comments": 0
    },
@@ -546,7 +615,7 @@
     "status": "public",
     "when": "2026-12-06T23:00:11Z",
     "title": "Scientists made cement in 20 seconds in a microwave",
-    "views": 23,
+    "views": 24,
     "likes": 0,
     "comments": 0
    },
@@ -582,7 +651,7 @@
     "status": "public",
     "when": "2026-11-29T09:51:35Z",
     "title": "Signal is hiding your chats from your phone's AI",
-    "views": 66,
+    "views": 67,
     "likes": 0,
     "comments": 0
    },
@@ -642,40 +711,60 @@
    }
   ],
   "retention": {
+   "G5wI8yQ4O6E": {
+    "views": 1358,
+    "avg_view_pct": 84.91,
+    "avg_view_sec": 27
+   },
    "rX15Ywr4M4o": {
-    "views": 1135,
-    "avg_view_pct": 61.01,
+    "views": 1142,
+    "avg_view_pct": 61.309999999999995,
     "avg_view_sec": 25
    },
    "WN6ZxuovwRA": {
-    "views": 1107,
-    "avg_view_pct": 58.34,
+    "views": 1113,
+    "avg_view_pct": 58.56,
     "avg_view_sec": 32
+   },
+   "MFJHjx-E4IA": {
+    "views": 796,
+    "avg_view_pct": 79.35,
+    "avg_view_sec": 31
    },
    "qnRPwrMqlac": {
     "views": 314,
     "avg_view_pct": 87.19,
     "avg_view_sec": 61
    },
+   "xnRBQMxLq24": {
+    "views": 138,
+    "avg_view_pct": 163.92,
+    "avg_view_sec": 54
+   },
    "yntzgD3KdRs": {
     "views": 134,
     "avg_view_pct": 179.1,
     "avg_view_sec": 123
    },
+   "80jEmNvceg8": {
+    "views": 119,
+    "avg_view_pct": 72.46,
+    "avg_view_sec": 23
+   },
    "ir_rslIckOg": {
-    "views": 90,
-    "avg_view_pct": 39.74,
-    "avg_view_sec": 27
+    "views": 94,
+    "avg_view_pct": 39.51,
+    "avg_view_sec": 26
+   },
+   "bhGRxrCHrpc": {
+    "views": 78,
+    "avg_view_pct": 47.41,
+    "avg_view_sec": 30
    },
    "Nh50c3XtfA0": {
     "views": 76,
     "avg_view_pct": 40.46,
     "avg_view_sec": 24
-   },
-   "bhGRxrCHrpc": {
-    "views": 75,
-    "avg_view_pct": 45.75,
-    "avg_view_sec": 29
    },
    "LzFSFBf0qv8": {
     "views": 66,
@@ -683,8 +772,8 @@
     "avg_view_sec": 40
    },
    "rF03_ldl7kU": {
-    "views": 58,
-    "avg_view_pct": 39.59,
+    "views": 59,
+    "avg_view_pct": 39.18,
     "avg_view_sec": 20
    },
    "i6Kx0FG0MLA": {
@@ -708,7 +797,7 @@
     "avg_view_sec": 38
    },
    "sHG3AqJSQEg": {
-    "views": 28,
+    "views": 29,
     "avg_view_pct": 58.97,
     "avg_view_sec": 41
    },
@@ -718,12 +807,12 @@
     "avg_view_sec": 35
    },
    "tfU7NU5PvnA": {
-    "views": 18,
-    "avg_view_pct": 22.96,
+    "views": 23,
+    "avg_view_pct": 22.76,
     "avg_view_sec": 15
    },
    "-rN0IvgPs_g": {
-    "views": 10,
+    "views": 11,
     "avg_view_pct": 9.64,
     "avg_view_sec": 5
    },
@@ -742,6 +831,11 @@
     "avg_view_pct": 16.55,
     "avg_view_sec": 11
    },
+   "k7hfBbrRMxQ": {
+    "views": 4,
+    "avg_view_pct": 5.67,
+    "avg_view_sec": 2
+   },
    "rhay1reE6yU": {
     "views": 4,
     "avg_view_pct": 60.53000000000001,
@@ -752,10 +846,25 @@
     "avg_view_pct": 52.77,
     "avg_view_sec": 37
    },
+   "uyoBVO8us78": {
+    "views": 3,
+    "avg_view_pct": 57.96,
+    "avg_view_sec": 19
+   },
    "0ihDdRdfIj8": {
     "views": 2,
     "avg_view_pct": 26.890000000000004,
     "avg_view_sec": 19
+   },
+   "1tANEAjqi7Q": {
+    "views": 2,
+    "avg_view_pct": 0,
+    "avg_view_sec": 0
+   },
+   "GSH9tka5PzQ": {
+    "views": 2,
+    "avg_view_pct": 31.46,
+    "avg_view_sec": 17
    },
    "ieupLpL6XhY": {
     "views": 2,
@@ -766,44 +875,49 @@
     "views": 1,
     "avg_view_pct": 86.48,
     "avg_view_sec": 629
+   },
+   "iR-KB3ev07M": {
+    "views": 1,
+    "avg_view_pct": 4.89,
+    "avg_view_sec": 1
    }
   },
   "countries": [
    [
     "US",
-    1297
+    2707
    ],
    [
     "DE",
-    176
+    223
    ],
    [
     "GB",
-    107
+    190
    ],
    [
     "CA",
-    92
+    168
    ],
    [
     "IN",
-    82
+    167
+   ],
+   [
+    "AU",
+    100
+   ],
+   [
+    "ZA",
+    63
    ],
    [
     "NL",
     52
    ],
    [
-    "AU",
-    50
-   ],
-   [
     "RO",
     44
-   ],
-   [
-    "ZA",
-    41
    ],
    [
     "SE",
