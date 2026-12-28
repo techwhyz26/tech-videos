@@ -4,7 +4,7 @@
   "style": "doc",
   "look": "reel",
   "kind": "story",
-  "status": "rendered",
+  "status": "published",
   "theme": "crimson",
   "brand": {
     "name": "TechWhyz"
@@ -1970,5 +1970,9 @@
       "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Just one day earlier,|40"
     }
   ],
-  "post_at": "2026-12-28T20:00:00-05:00"
+  "post_at": "2026-12-28T20:00:00-05:00",
+  "posts": {
+    "youtube": "scheduled https://www.youtube.com/shorts/RtlEeuz2XtA"
+  },
+  "scheduled_for": "2026-12-28T20:00:00-05:00"
 }
