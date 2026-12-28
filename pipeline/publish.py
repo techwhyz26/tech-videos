@@ -228,7 +228,11 @@ def publish(spec: dict, video: Path | None = None, now: bool = False,
         return {"manual": str(ready / video.name)}
 
     # Breaking news goes out the moment it is approved; everything else waits for the next good time.
-    when = None if now or spec.get("breaking") else next_slot()
+    # "post_at" in the spec (ISO time with offset) is a time the owner chose: it skips the queue.
+    chosen = dt.datetime.fromisoformat(spec["post_at"]) if spec.get("post_at") else None
+    if chosen and chosen < dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=15):
+        chosen = None  # already past
+    when = None if now or spec.get("breaking") else chosen or next_slot()
     results: dict[str, str] = {}
     if direct:
         if instagram_paused():
