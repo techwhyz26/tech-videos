@@ -43,6 +43,60 @@ def _kokoro_speak(text: str, path, voice: str, speed: float) -> list[dict]:
         t += dur
     return words
 
+VOICE_RMS = 10 ** (-19 / 20)  # every sentence, and every real person's clip, is brought to this level
+PAUSE_MS = 150  # between two sentences
+
+
+def _level(x):
+    """The gain that brings the spoken parts (not the silences) to VOICE_RMS."""
+    import numpy as np
+    n = 1200
+    rms = np.sqrt(np.array([np.mean(x[i:i + n] ** 2) for i in range(0, max(1, len(x) - n), n)]) + 1e-12)
+    spoken = rms[rms > rms.max() * 0.1]
+    return float(VOICE_RMS / np.sqrt(np.mean(spoken ** 2)))
+
+
+# Names Heart says wrong: written name -> how to write it for her (one word each; the captions keep the written name).
+SAY = {"BYD": "B-Y-D"}
+
+
+def _steady(text: str, path, voice: str, speed: float) -> list[dict]:
+    """The channel voice for Shorts: Heart as she is (no pitch or speed changes), every sentence equally loud."""
+    import re
+    import subprocess
+    import numpy as np
+    import soundfile as sf
+    pieces, words, at, sr = [], [], 0.0, 24000
+    for i, part in enumerate(_sentences(text)):
+        tmp = path.with_name(f"{path.stem}-{i}.tmp.mp3")
+        say = part
+        for name, spoken in SAY.items():
+            say = re.sub(rf"\b{name}\b", spoken, say)
+        heard = [{**w, "text": t} for w, t in zip(_kokoro_speak(say, tmp, voice, speed), part.split())]
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(tmp), "-af",
+                              "highpass=f=70,acompressor=threshold=-22dB:ratio=2:attack=12:release=160", "-ac", "1",
+                              "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+        tmp.unlink()
+        x = np.frombuffer(raw, np.float32)
+        a = max(0.0, heard[0]["startMs"] - 40)
+        b = min(len(x) / sr * 1000, heard[-1]["endMs"] + 140)
+        x = x[int(a / 1000 * sr):int(b / 1000 * sr)].copy()
+        x *= _level(x)
+        fade = min(len(x) // 4, int(.015 * sr))
+        x[:fade] *= np.linspace(0, 1, fade)
+        x[-fade:] *= np.linspace(1, 0, fade)
+        gap = PAUSE_MS if i else 0
+        pieces += [np.zeros(int(gap / 1000 * sr), np.float32), x]
+        at += gap
+        words += [{**w, "startMs": round(at + w["startMs"] - a), "endMs": round(at + w["endMs"] - a)} for w in heard]
+        at += b - a
+    wav = path.with_suffix(".tmp.wav")
+    sf.write(wav, np.clip(np.concatenate(pieces), -0.98, 0.98), sr)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(wav), "-b:a", "192k", str(path)], check=True)
+    wav.unlink()
+    return words
+
+
 # How a sentence is said: (speed %, pitch Hz, silence before it in ms). A scene's "tone" names one of these, or a
 # list with one per sentence. Moving up and down between sentences is what makes the voice sound alive.
 TONES = {
@@ -225,8 +279,9 @@ async def _voice_all(spec: dict) -> None:
             save_spec(spec)
             continue
         if cfg.get("engine") == "kokoro":
+            stamp = f"steady1|{[v for k, v in SAY.items() if k in scene['narration']] or ''}|{stamp}|{scene.get('tail_ms')}"
             if not (scene.get("voiced") == stamp and scene.get("words") and (folder / name).exists()):
-                words = _kokoro_speak(scene["narration"], folder / name, cfg["name"], float(cfg.get("speed", 1.05)))
+                words = _steady(scene["narration"], folder / name, cfg["name"], float(cfg.get("speed", 1.05)))
                 scene.update({"voiced": stamp, "audio": f"videos/{spec['slug']}/{name}", "words": words,
                               "durationMs": words[-1]["endMs"] + scene.get("tail_ms", TAIL_MS)})
                 save_spec(spec)
@@ -263,6 +318,11 @@ def _bite(scene: dict) -> None:
     words = json.loads(clip.with_suffix(".words.json").read_text(encoding="utf-8"))
     ms = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(clip)],
                               capture_output=True, text=True, check=True).stdout.strip()) * 1000
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(clip), "-vn", "-ac", "1", "-ar", "24000", "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, np.float32)
+    scene["gain"] = round(min(2.5, _level(x), 0.95 / max(1e-3, float(np.abs(x).max()))), 3)  # as loud as the narrator
     scene.update({"audio": scene["bite"], "words": words, "durationMs": round(ms), "narration": scene.get("narration") or
                   " ".join(w["text"] for w in words)})
 

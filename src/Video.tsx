@@ -1,3 +1,4 @@
+import {MUSIC, sfxLevel} from './sfx';
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import type {SceneProps, SceneType, Spec} from './types';
@@ -20,7 +21,10 @@ import {CardScene} from './scenes/CardScene';
 import {GridScene} from './scenes/GridScene';
 import {ImageScene} from './scenes/ImageScene';
 import {ArtScene} from './scenes/ArtScene';
-import {DocScene} from './scenes/DocScene';
+import {DocScene, Look} from './scenes/DocScene';
+import {Screen} from './scenes/DocCrt';
+import {CaseCaptions, CrtCaptions, ReelCaptions} from './components/LookCaptions';
+import {Boards, shownBig} from './scenes/DocSets';
 
 const SCENES: Record<SceneType, React.FC<SceneProps>> = {
   title: TitleScene,
@@ -111,6 +115,8 @@ const asks = (s: {narration?: string}) => /\?$/.test((s.narration ?? '').trim())
 const DocVideo: React.FC<Spec> = (spec) => {
   const timeline = resolveTimeline(spec);
   const theme = pickTheme(spec.theme, spec.slug);
+  const look: string = (spec as any).look ?? '';
+  const Frame = look === 'crt' ? Screen : React.Fragment;
   const vars = {
     '--body': theme.body,
     '--display': theme.display,
@@ -119,39 +125,42 @@ const DocVideo: React.FC<Spec> = (spec) => {
     '--accent2': theme.accent2,
   } as React.CSSProperties;
   return (
+    <Boards.Provider value={(spec as any).boards ?? {}}>
+    <Look.Provider value={look}>
     <AbsoluteFill style={{...vars, fontFamily: theme.body, color: '#fff', backgroundColor: '#000'}}>
+      <Frame>
       {timeline.map((s, i) => {
         const Comp = SCENES[s.type] ?? DocScene;
         return (
           <Sequence key={i} from={s.from} durationInFrames={s.frames}>
-            <Comp props={s.props ?? {}} accent={theme.accent} frames={s.frames} words={s.words} />
-            <Captions words={s.words} emphasis={s.emphasis ?? []} accent={theme.accent} style="doc" />
-            {s.audio ? <Audio src={staticFile(s.audio)} /> : null}
+            <Comp props={{...s.props, _i: i}} accent={theme.accent} frames={s.frames} words={s.words} />
+            {look === 'reel' ? <ReelCaptions words={s.words} emphasis={s.emphasis ?? []} red={(s as any).red ?? []} props={s.props} index={i} />
+              : look === 'case' ? <CaseCaptions words={s.words} emphasis={s.emphasis ?? []} red={(s as any).red ?? []} props={s.props} frames={s.frames} open={i === 0} />
+              : look === 'crt' ? <CrtCaptions words={s.words} emphasis={s.emphasis ?? []} props={s.props} />
+              : <Captions words={s.words.filter((w) => !shownBig(s.props).has(key(w.text)))} emphasis={s.emphasis ?? []} accent={theme.accent} style="doc" />}
+            {s.audio ? <Audio src={staticFile(s.audio)} volume={(s as any).gain ?? 1} /> : null}
             {/* A soft click under each emphasised word, a riser that ends on every question, a hit on its answer. */}
             {s.words.filter((w) => (s.emphasis ?? []).some((e) => key(e) === key(w.text))).map((w, j) => (
               <Sequence key={j} from={Math.max(0, Math.round((w.startMs / 1000) * 30) - 1)} durationInFrames={8} layout="none">
-                <Audio src={staticFile(j % 2 ? 'sfx/pop.wav' : 'sfx/tick.wav')} volume={0.32} />
+                <Audio src={staticFile(j % 2 ? 'sfx/pop.wav' : 'sfx/tick.wav')} volume={sfxLevel(j % 2 ? 'pop' : 'tick')} />
               </Sequence>
             ))}
             {asks(s) && s.frames > 24 ? (
-              <Sequence from={Math.max(0, s.frames - 48)} layout="none"><Audio src={staticFile('sfx/riser.wav')} volume={0.26} /></Sequence>
+              <Sequence from={Math.max(0, s.frames - 48)} layout="none"><Audio src={staticFile('sfx/riser.wav')} volume={sfxLevel('riser')} /></Sequence>
             ) : null}
-            {i > 0 && asks(timeline[i - 1]) ? <Audio src={staticFile('sfx/boom.wav')} volume={0.5} /> : null}
+            {i > 0 && asks(timeline[i - 1]) ? <Audio src={staticFile('sfx/boom.wav')} volume={sfxLevel('boom')} /> : null}
             {(s as any).heartbeat ? [0, 1, 2, 3, 4].filter((b) => b * 30 < s.frames).map((b) => (
-              <Sequence key={`h${b}`} from={b * 30} layout="none"><Audio src={staticFile('sfx/heartbeat.wav')} volume={0.6} /></Sequence>
+              <Sequence key={`h${b}`} from={b * 30} layout="none"><Audio src={staticFile('sfx/heartbeat.wav')} volume={sfxLevel('heartbeat')} /></Sequence>
             )) : null}
           </Sequence>
         );
       })}
-      {/* Music bed under the voice, starting at full level (no fade-in, no progress bar: the video loops),
-          dipping while a real person speaks (a sound bite). */}
-      {/* A scene with "quiet": true drops the music out, so the line after it hits harder. */}
-      <Audio src={staticFile((spec as any).music ?? 'sfx/music_tense.mp3')} loop
-        volume={(f) => {
-          const s: any = timeline.find((x) => f >= x.from - 2 && f < x.from + x.frames - 2);
-          return s?.quiet ? 0.015 : s?.bite ? 0.05 : 0.15;
-        }} />
+      </Frame>
+      {/* Music bed under the voice: one steady level from the first frame to the last (the video loops). */}
+      <Audio src={staticFile((spec as any).music ?? 'sfx/music_tense.mp3')} loop volume={MUSIC} />
       {spec.brand?.name ? <Brand name={spec.brand.name} /> : null}
     </AbsoluteFill>
+    </Look.Provider>
+    </Boards.Provider>
   );
 };

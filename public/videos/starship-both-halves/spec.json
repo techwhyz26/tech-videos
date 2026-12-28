@@ -1,0 +1,1973 @@
+{
+  "slug": "starship-both-halves",
+  "title": "SpaceX caught both halves of Starship, a day apart",
+  "style": "doc",
+  "look": "reel",
+  "kind": "story",
+  "status": "rendered",
+  "theme": "crimson",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "SpaceX caught both halves of the same Starship, one day apart.\n\nOn Flight 16, Elon Musk's team caught the Super Heavy booster about six and a half minutes after launch, even though one of its center engines did not relight. The ship then spent more than 22 hours in orbit before the same tower caught it too: the first time an orbital rocket was fully recovered. Whether this one flies again is not known yet.\n\nTower or ocean: would you have said go?\n\n#spacex #starship #elonmusk #space #technews #shorts\nFootage: SpaceX, International Rocket Launches, CNN, Associated Press, NASASpaceflight, CobraEmergency, The Launch Pad, Lefty Videos, Everyday Astronaut, National Geographic. Map: NASA.",
+  "source": {
+    "title": "SpaceX Pulls Off the Double Starship Catch",
+    "link": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+  },
+  "thumbnail": {
+    "text": "CAUGHT IT TWICE",
+    "highlight": [
+      "TWICE"
+    ],
+    "src": "videos/starship-both-halves/media/cover.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "SpaceX had caught half a Starship. The other half was still in space.",
+      "emphasis": [
+        "still",
+        "space"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "depth",
+            "src": "videos/starship-both-halves/media/b-hang.mp4",
+            "fg": "videos/starship-both-halves/media/b-hang-fg.webm",
+            "rows": [
+              {
+                "t": "CAUGHT",
+                "on": 0
+              },
+              {
+                "t": "HALF A",
+                "on": 0
+              },
+              {
+                "t": "STARSHIP",
+                "on": 0,
+                "color": "red"
+              }
+            ],
+            "y": 560,
+            "hide": [
+              "spacex",
+              "had",
+              "caught",
+              "half",
+              "a",
+              "starship"
+            ],
+            "zoom": 1.02,
+            "push": 0.05,
+            "start": 1.0,
+            "weight": 1.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/earth.mp4",
+            "on": "other",
+            "start": 0.3,
+            "push": 0.14,
+            "sfx": "whoosh"
+          }
+        ],
+        "cap": "mid"
+      },
+      "audio": "videos/starship-both-halves/scene-01.mp3",
+      "words": [
+        {
+          "text": "SpaceX",
+          "startMs": 40,
+          "endMs": 351
+        },
+        {
+          "text": "had",
+          "startMs": 351,
+          "endMs": 546
+        },
+        {
+          "text": "caught",
+          "startMs": 546,
+          "endMs": 856
+        },
+        {
+          "text": "half",
+          "startMs": 856,
+          "endMs": 1090
+        },
+        {
+          "text": "a",
+          "startMs": 1090,
+          "endMs": 1206
+        },
+        {
+          "text": "Starship.",
+          "startMs": 1206,
+          "endMs": 1595
+        },
+        {
+          "text": "The",
+          "startMs": 1925,
+          "endMs": 2090
+        },
+        {
+          "text": "other",
+          "startMs": 2090,
+          "endMs": 2322
+        },
+        {
+          "text": "half",
+          "startMs": 2322,
+          "endMs": 2521
+        },
+        {
+          "text": "was",
+          "startMs": 2521,
+          "endMs": 2686
+        },
+        {
+          "text": "still",
+          "startMs": 2686,
+          "endMs": 2918
+        },
+        {
+          "text": "in",
+          "startMs": 2918,
+          "endMs": 3050
+        },
+        {
+          "text": "space.",
+          "startMs": 3050,
+          "endMs": 3282
+        }
+      ],
+      "durationMs": 3542,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|SpaceX had caught half a Starship. The other half was still in space.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "And nobody had ever brought both halves home.",
+      "emphasis": [
+        "nobody"
+      ],
+      "red": [
+        "both"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "versus",
+            "bg": "videos/starship-both-halves/media/rise.mp4",
+            "left": {
+              "fg": "videos/starship-both-halves/media/booster-fg.png",
+              "label": "CAUGHT",
+              "on": "And",
+              "x": 10,
+              "w": 500,
+              "h": 1250,
+              "bottom": 170
+            },
+            "right": {
+              "fg": "videos/starship-both-halves/media/ship-fg.png",
+              "label": "MISSING",
+              "on": "both",
+              "ghost": true,
+              "x": 560,
+              "w": 460,
+              "h": 1150,
+              "bottom": 200
+            }
+          }
+        ],
+        "cap": {
+          "y": 1500,
+          "align": "center"
+        }
+      },
+      "audio": "videos/starship-both-halves/scene-02.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 30,
+          "endMs": 216
+        },
+        {
+          "text": "nobody",
+          "startMs": 216,
+          "endMs": 515
+        },
+        {
+          "text": "had",
+          "startMs": 515,
+          "endMs": 702
+        },
+        {
+          "text": "ever",
+          "startMs": 702,
+          "endMs": 926
+        },
+        {
+          "text": "brought",
+          "startMs": 926,
+          "endMs": 1263
+        },
+        {
+          "text": "both",
+          "startMs": 1263,
+          "endMs": 1487
+        },
+        {
+          "text": "halves",
+          "startMs": 1487,
+          "endMs": 1786
+        },
+        {
+          "text": "home.",
+          "startMs": 1786,
+          "endMs": 2010
+        }
+      ],
+      "durationMs": 2270,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And nobody had ever brought both halves home.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "One flight earlier, SpaceX tried. The ship came back. But the booster ran low on fuel, turned away from the tower... and exploded at sea.",
+      "emphasis": [
+        "tried",
+        "back",
+        "low",
+        "fuel"
+      ],
+      "red": [
+        "exploded",
+        "sea"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/f15-ship.mp4",
+            "start": 0.8,
+            "tint": "bw",
+            "transition": "cut"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/f15-fall.mp4",
+            "on": "But",
+            "start": 0,
+            "hud": {
+              "x": 46,
+              "y": 46,
+              "w": 80,
+              "h": 58,
+              "label": "LOW FUEL"
+            },
+            "transition": "push"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/f15-fall.mp4",
+            "on": "fuel",
+            "start": 2.7,
+            "transition": "cut"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/f15-end.mp4",
+            "on": "turned",
+            "start": 0.0,
+            "transition": "drop"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/f15-boom.mp4",
+            "on": "exploded",
+            "start": 0.1,
+            "sat": 1.5,
+            "tint": "red",
+            "shake": true,
+            "sfx": "impact"
+          }
+        ]
+      },
+      "audio": "videos/starship-both-halves/scene-03.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 40,
+          "endMs": 265
+        },
+        {
+          "text": "flight",
+          "startMs": 265,
+          "endMs": 626
+        },
+        {
+          "text": "earlier,",
+          "startMs": 626,
+          "endMs": 1032
+        },
+        {
+          "text": "SpaceX",
+          "startMs": 1167,
+          "endMs": 1527
+        },
+        {
+          "text": "tried.",
+          "startMs": 1527,
+          "endMs": 1843
+        },
+        {
+          "text": "The",
+          "startMs": 2173,
+          "endMs": 2329
+        },
+        {
+          "text": "ship",
+          "startMs": 2329,
+          "endMs": 2515
+        },
+        {
+          "text": "came",
+          "startMs": 2515,
+          "endMs": 2701
+        },
+        {
+          "text": "back.",
+          "startMs": 2701,
+          "endMs": 2887
+        },
+        {
+          "text": "But",
+          "startMs": 3217,
+          "endMs": 3424
+        },
+        {
+          "text": "the",
+          "startMs": 3424,
+          "endMs": 3630
+        },
+        {
+          "text": "booster",
+          "startMs": 3630,
+          "endMs": 4002
+        },
+        {
+          "text": "ran",
+          "startMs": 4002,
+          "endMs": 4208
+        },
+        {
+          "text": "low",
+          "startMs": 4208,
+          "endMs": 4415
+        },
+        {
+          "text": "on",
+          "startMs": 4415,
+          "endMs": 4580
+        },
+        {
+          "text": "fuel,",
+          "startMs": 4580,
+          "endMs": 4828
+        },
+        {
+          "text": "turned",
+          "startMs": 4952,
+          "endMs": 5282
+        },
+        {
+          "text": "away",
+          "startMs": 5282,
+          "endMs": 5530
+        },
+        {
+          "text": "from",
+          "startMs": 5530,
+          "endMs": 5778
+        },
+        {
+          "text": "the",
+          "startMs": 5778,
+          "endMs": 5984
+        },
+        {
+          "text": "tower...",
+          "startMs": 5984,
+          "endMs": 6273
+        },
+        {
+          "text": "and",
+          "startMs": 6480,
+          "endMs": 6686
+        },
+        {
+          "text": "exploded",
+          "startMs": 6686,
+          "endMs": 7099
+        },
+        {
+          "text": "at",
+          "startMs": 7099,
+          "endMs": 7265
+        },
+        {
+          "text": "sea.",
+          "startMs": 7265,
+          "endMs": 7471
+        }
+      ],
+      "durationMs": 7731,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|One flight earlier, SpaceX tried. The ship came back. But the booster ran low on fuel, turned away from the tower... and exploded at sea.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "So Elon Musk's team tried again.",
+      "emphasis": [
+        "again"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "cutout",
+            "bg": "videos/starship-both-halves/media/fire.mp4",
+            "bgStart": 0.2,
+            "fg": "videos/starship-both-halves/media/musk-fg.png",
+            "tag": "ELON",
+            "name": [
+              "MUSK"
+            ],
+            "nameOn": "Musk's",
+            "role": "SPACEX CEO",
+            "roleOn": "team",
+            "hide": [
+              "so",
+              "elon",
+              "musk's"
+            ],
+            "drop": 330,
+            "y": 230,
+            "roleY": 1330,
+            "red": true
+          }
+        ],
+        "cap": {
+          "y": 1450,
+          "align": "center"
+        }
+      },
+      "audio": "videos/starship-both-halves/scene-04.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 201
+        },
+        {
+          "text": "Elon",
+          "startMs": 201,
+          "endMs": 444
+        },
+        {
+          "text": "Musk's",
+          "startMs": 444,
+          "endMs": 767
+        },
+        {
+          "text": "team",
+          "startMs": 767,
+          "endMs": 1010
+        },
+        {
+          "text": "tried",
+          "startMs": 1010,
+          "endMs": 1292
+        },
+        {
+          "text": "again.",
+          "startMs": 1292,
+          "endMs": 1575
+        }
+      ],
+      "durationMs": 1835,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So Elon Musk's team tried again.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "December twenty-first. Thirty-three engines. Six and a half minutes later, the booster came falling home.",
+      "emphasis": [
+        "december",
+        "falling",
+        "home"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "depth",
+            "src": "videos/starship-both-halves/media/launch.mp4",
+            "fg": "videos/starship-both-halves/media/launch-fg.webm",
+            "start": 0.1,
+            "rows": [
+              {
+                "t": "33",
+                "on": "Thirty-three"
+              },
+              {
+                "t": "ENGINES",
+                "on": "engines"
+              }
+            ],
+            "hide": [
+              "thirtythree",
+              "engines"
+            ],
+            "y": 330,
+            "shake": true,
+            "zoom": 1.05
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/above.mp4",
+            "on": "Six",
+            "start": 0.4,
+            "shake": true,
+            "transition": "drop"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/booster-side.mp4",
+            "on": "booster",
+            "start": 0.1,
+            "lift": 1.25,
+            "push": 0.2,
+            "transition": "dive"
+          }
+        ],
+        "cap": "low"
+      },
+      "audio": "videos/starship-both-halves/scene-05.mp3",
+      "words": [
+        {
+          "text": "December",
+          "startMs": 40,
+          "endMs": 425
+        },
+        {
+          "text": "twenty-first.",
+          "startMs": 425,
+          "endMs": 964
+        },
+        {
+          "text": "Thirty-three",
+          "startMs": 1294,
+          "endMs": 1776
+        },
+        {
+          "text": "engines.",
+          "startMs": 1776,
+          "endMs": 2087
+        },
+        {
+          "text": "Six",
+          "startMs": 2417,
+          "endMs": 2607
+        },
+        {
+          "text": "and",
+          "startMs": 2607,
+          "endMs": 2798
+        },
+        {
+          "text": "a",
+          "startMs": 2798,
+          "endMs": 2912
+        },
+        {
+          "text": "half",
+          "startMs": 2912,
+          "endMs": 3141
+        },
+        {
+          "text": "minutes",
+          "startMs": 3141,
+          "endMs": 3485
+        },
+        {
+          "text": "later,",
+          "startMs": 3485,
+          "endMs": 3752
+        },
+        {
+          "text": "the",
+          "startMs": 3866,
+          "endMs": 4057
+        },
+        {
+          "text": "booster",
+          "startMs": 4057,
+          "endMs": 4400
+        },
+        {
+          "text": "came",
+          "startMs": 4400,
+          "endMs": 4629
+        },
+        {
+          "text": "falling",
+          "startMs": 4629,
+          "endMs": 4973
+        },
+        {
+          "text": "home.",
+          "startMs": 4973,
+          "endMs": 5202
+        }
+      ],
+      "durationMs": 5462,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|December twenty-first. Thirty-three engines. Six and a half minutes later, the booster came falling home.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "Then one engine stayed dark. The computer found a replacement... on its own.",
+      "emphasis": [
+        "replacement"
+      ],
+      "red": [
+        "dark"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "engines",
+            "src": "videos/starship-both-halves/media/fire.mp4",
+            "start": 1.5,
+            "litOn": "Then",
+            "deadOn": "dark",
+            "swapOn": "found",
+            "note": "REDRAWN FROM SPACEX'S LIVE DISPLAY"
+          }
+        ],
+        "cap": {
+          "y": 1290,
+          "align": "center"
+        }
+      },
+      "audio": "videos/starship-both-halves/scene-06.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 40,
+          "endMs": 256
+        },
+        {
+          "text": "one",
+          "startMs": 256,
+          "endMs": 436
+        },
+        {
+          "text": "engine",
+          "startMs": 436,
+          "endMs": 724
+        },
+        {
+          "text": "stayed",
+          "startMs": 724,
+          "endMs": 1013
+        },
+        {
+          "text": "dark.",
+          "startMs": 1013,
+          "endMs": 1229
+        },
+        {
+          "text": "The",
+          "startMs": 1559,
+          "endMs": 1750
+        },
+        {
+          "text": "computer",
+          "startMs": 1750,
+          "endMs": 2133
+        },
+        {
+          "text": "found",
+          "startMs": 2133,
+          "endMs": 2400
+        },
+        {
+          "text": "a",
+          "startMs": 2400,
+          "endMs": 2515
+        },
+        {
+          "text": "replacement...",
+          "startMs": 2515,
+          "endMs": 3011
+        },
+        {
+          "text": "on",
+          "startMs": 3202,
+          "endMs": 3355
+        },
+        {
+          "text": "its",
+          "startMs": 3355,
+          "endMs": 3546
+        },
+        {
+          "text": "own.",
+          "startMs": 3546,
+          "endMs": 3737
+        }
+      ],
+      "durationMs": 3997,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Then one engine stayed dark. The computer found a replacement... on its own.|None"
+    },
+    {
+      "type": "doc",
+      "emphasis": [
+        "landed",
+        "one",
+        "go"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/b-under.mp4",
+            "start": 2.4,
+            "who": "SpaceX webcast",
+            "role": "Live, December 21"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/b-far.mp4",
+            "on": "landed",
+            "start": 0.6,
+            "transition": "split"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/clap.mp4",
+            "on": "down",
+            "start": 0.6,
+            "transition": "drop"
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "bite": "videos/starship-both-halves/media/bite-booster.mp4",
+      "audio": "videos/starship-both-halves/media/bite-booster.mp4",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 100,
+          "endMs": 300
+        },
+        {
+          "text": "booster",
+          "startMs": 300,
+          "endMs": 1000
+        },
+        {
+          "text": "has",
+          "startMs": 1000,
+          "endMs": 1400
+        },
+        {
+          "text": "landed!",
+          "startMs": 1400,
+          "endMs": 1950
+        },
+        {
+          "text": "One",
+          "startMs": 2200,
+          "endMs": 2700
+        },
+        {
+          "text": "down,",
+          "startMs": 2700,
+          "endMs": 3050
+        },
+        {
+          "text": "one",
+          "startMs": 3200,
+          "endMs": 3400
+        },
+        {
+          "text": "to",
+          "startMs": 3400,
+          "endMs": 3500
+        },
+        {
+          "text": "go.",
+          "startMs": 3500,
+          "endMs": 3900
+        }
+      ],
+      "durationMs": 4300,
+      "gain": 0.459,
+      "narration": "The booster has landed! One down, one to go."
+    },
+    {
+      "type": "doc",
+      "narration": "For twenty-two hours, the other half circled the Earth.",
+      "emphasis": [
+        "twentytwo",
+        "hours"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "clock",
+            "src": "videos/starship-both-halves/media/earth.mp4",
+            "start": 0.4,
+            "from": 389,
+            "to": 81060,
+            "label": "TIME SINCE LIFTOFF"
+          }
+        ],
+        "cap": {
+          "y": 1380,
+          "align": "center"
+        }
+      },
+      "audio": "videos/starship-both-halves/scene-08.mp3",
+      "words": [
+        {
+          "text": "For",
+          "startMs": 40,
+          "endMs": 219
+        },
+        {
+          "text": "twenty-two",
+          "startMs": 219,
+          "endMs": 649
+        },
+        {
+          "text": "hours,",
+          "startMs": 649,
+          "endMs": 900
+        },
+        {
+          "text": "the",
+          "startMs": 1007,
+          "endMs": 1186
+        },
+        {
+          "text": "other",
+          "startMs": 1186,
+          "endMs": 1437
+        },
+        {
+          "text": "half",
+          "startMs": 1437,
+          "endMs": 1652
+        },
+        {
+          "text": "circled",
+          "startMs": 1652,
+          "endMs": 1974
+        },
+        {
+          "text": "the",
+          "startMs": 1974,
+          "endMs": 2153
+        },
+        {
+          "text": "Earth.",
+          "startMs": 2153,
+          "endMs": 2404
+        }
+      ],
+      "durationMs": 2664,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|For twenty-two hours, the other half circled the Earth.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "And its way home passed over people, in Mexico and in Texas.",
+      "emphasis": [
+        "people"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "map",
+            "src": "videos/starship-both-halves/media/earthmap.jpg",
+            "box": [
+              -128,
+              6,
+              -76,
+              44
+            ],
+            "route": [
+              [
+                -126,
+                18.5
+              ],
+              [
+                -120,
+                20.5
+              ],
+              [
+                -113,
+                22.6
+              ],
+              [
+                -107,
+                24.2
+              ],
+              [
+                -102,
+                25.2
+              ],
+              [
+                -97.15,
+                26.0
+              ]
+            ],
+            "cam": [
+              [
+                -114,
+                22.5
+              ],
+              [
+                -99.5,
+                26.2
+              ]
+            ],
+            "zoom": [
+              0.95,
+              1.9
+            ],
+            "pins": [
+              {
+                "lon": -100.9,
+                "lat": 22.9,
+                "t": "MEXICO",
+                "on": "Mexico"
+              },
+              {
+                "lon": -99.6,
+                "lat": 29.9,
+                "t": "TEXAS",
+                "on": "Texas"
+              }
+            ],
+            "target": {
+              "lon": -97.15,
+              "lat": 26.0,
+              "t": "STARBASE",
+              "on": "home"
+            },
+            "hide": [
+              "in",
+              "mexico",
+              "and",
+              "in",
+              "texas"
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "audio": "videos/starship-both-halves/scene-09.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 40,
+          "endMs": 268
+        },
+        {
+          "text": "its",
+          "startMs": 268,
+          "endMs": 496
+        },
+        {
+          "text": "way",
+          "startMs": 496,
+          "endMs": 724
+        },
+        {
+          "text": "home",
+          "startMs": 724,
+          "endMs": 997
+        },
+        {
+          "text": "passed",
+          "startMs": 997,
+          "endMs": 1361
+        },
+        {
+          "text": "over",
+          "startMs": 1361,
+          "endMs": 1635
+        },
+        {
+          "text": "people,",
+          "startMs": 1635,
+          "endMs": 1999
+        },
+        {
+          "text": "in",
+          "startMs": 2136,
+          "endMs": 2318
+        },
+        {
+          "text": "Mexico",
+          "startMs": 2318,
+          "endMs": 2683
+        },
+        {
+          "text": "and",
+          "startMs": 2683,
+          "endMs": 2910
+        },
+        {
+          "text": "in",
+          "startMs": 2910,
+          "endMs": 3093
+        },
+        {
+          "text": "Texas.",
+          "startMs": 3093,
+          "endMs": 3412
+        }
+      ],
+      "durationMs": 3672,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And its way home passed over people, in Mexico and in Texas.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "The safe choice: drop it in the ocean. The other choice: aim it at the tower. Would you have said go?",
+      "emphasis": [
+        "would",
+        "you"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "choice",
+            "a": {
+              "src": "videos/starship-both-halves/media/f15-boom.mp4",
+              "start": 1.2,
+              "t": "OCEAN",
+              "on": "ocean",
+              "shift": -55
+            },
+            "b": {
+              "src": "videos/starship-both-halves/media/s-caught.mp4",
+              "start": 0,
+              "t": "TOWER",
+              "on": "tower",
+              "shift": -40
+            },
+            "hide": [
+              "ocean",
+              "tower"
+            ]
+          },
+          {
+            "kind": "depth",
+            "src": "videos/starship-both-halves/media/s-arms.mp4",
+            "fg": "videos/starship-both-halves/media/s-arms-fg.webm",
+            "on": "Would",
+            "start": 0.0,
+            "rows": [
+              {
+                "t": "GO?",
+                "on": "go",
+                "color": "red"
+              }
+            ],
+            "y": 240,
+            "transition": "dive"
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "audio": "videos/starship-both-halves/scene-10.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40,
+          "endMs": 245
+        },
+        {
+          "text": "safe",
+          "startMs": 245,
+          "endMs": 491
+        },
+        {
+          "text": "choice:",
+          "startMs": 491,
+          "endMs": 819
+        },
+        {
+          "text": "drop",
+          "startMs": 943,
+          "endMs": 1189
+        },
+        {
+          "text": "it",
+          "startMs": 1189,
+          "endMs": 1353
+        },
+        {
+          "text": "in",
+          "startMs": 1353,
+          "endMs": 1517
+        },
+        {
+          "text": "the",
+          "startMs": 1517,
+          "endMs": 1723
+        },
+        {
+          "text": "ocean.",
+          "startMs": 1723,
+          "endMs": 2010
+        },
+        {
+          "text": "The",
+          "startMs": 2340,
+          "endMs": 2517
+        },
+        {
+          "text": "other",
+          "startMs": 2517,
+          "endMs": 2766
+        },
+        {
+          "text": "choice:",
+          "startMs": 2766,
+          "endMs": 3050
+        },
+        {
+          "text": "aim",
+          "startMs": 3156,
+          "endMs": 3333
+        },
+        {
+          "text": "it",
+          "startMs": 3333,
+          "endMs": 3475
+        },
+        {
+          "text": "at",
+          "startMs": 3475,
+          "endMs": 3617
+        },
+        {
+          "text": "the",
+          "startMs": 3617,
+          "endMs": 3795
+        },
+        {
+          "text": "tower.",
+          "startMs": 3795,
+          "endMs": 4043
+        },
+        {
+          "text": "Would",
+          "startMs": 4373,
+          "endMs": 4575
+        },
+        {
+          "text": "you",
+          "startMs": 4575,
+          "endMs": 4720
+        },
+        {
+          "text": "have",
+          "startMs": 4720,
+          "endMs": 4894
+        },
+        {
+          "text": "said",
+          "startMs": 4894,
+          "endMs": 5068
+        },
+        {
+          "text": "go?",
+          "startMs": 5068,
+          "endMs": 5184
+        }
+      ],
+      "durationMs": 5444,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The safe choice: drop it in the ocean. The other choice: aim it at the tower. Would you have said go?|None"
+    },
+    {
+      "type": "doc",
+      "narration": "They said go. It came down belly first... scorched by the heat. One kilometre up, and still falling.",
+      "emphasis": [
+        "go",
+        "belly",
+        "scorched"
+      ],
+      "red": [
+        "falling"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/plasma.mp4",
+            "start": 0.2,
+            "push": 0.2,
+            "transition": "cut"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/nose.mp4",
+            "on": "belly",
+            "start": 1.4,
+            "lift": 1.7,
+            "sat": 0.6,
+            "push": 0.1,
+            "transition": "push"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/relight.mp4",
+            "on": "One",
+            "start": 0,
+            "read": {
+              "label": "ALTITUDE",
+              "from": 1.0,
+              "to": 1.0,
+              "unit": "KM",
+              "decimals": 1
+            },
+            "transition": "drop",
+            "at": "50% 48%",
+            "zoom": 1.5,
+            "push": 0.5
+          }
+        ],
+        "cap": "low"
+      },
+      "audio": "videos/starship-both-halves/scene-11.mp3",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 40,
+          "endMs": 249
+        },
+        {
+          "text": "said",
+          "startMs": 249,
+          "endMs": 458
+        },
+        {
+          "text": "go.",
+          "startMs": 458,
+          "endMs": 598
+        },
+        {
+          "text": "It",
+          "startMs": 919,
+          "endMs": 1077
+        },
+        {
+          "text": "came",
+          "startMs": 1077,
+          "endMs": 1314
+        },
+        {
+          "text": "down",
+          "startMs": 1314,
+          "endMs": 1551
+        },
+        {
+          "text": "belly",
+          "startMs": 1551,
+          "endMs": 1828
+        },
+        {
+          "text": "first...",
+          "startMs": 1828,
+          "endMs": 2104
+        },
+        {
+          "text": "scorched",
+          "startMs": 2302,
+          "endMs": 2697
+        },
+        {
+          "text": "by",
+          "startMs": 2697,
+          "endMs": 2855
+        },
+        {
+          "text": "the",
+          "startMs": 2855,
+          "endMs": 3053
+        },
+        {
+          "text": "heat.",
+          "startMs": 3053,
+          "endMs": 3290
+        },
+        {
+          "text": "One",
+          "startMs": 3620,
+          "endMs": 3817
+        },
+        {
+          "text": "kilometre",
+          "startMs": 3817,
+          "endMs": 4251
+        },
+        {
+          "text": "up,",
+          "startMs": 4251,
+          "endMs": 4408
+        },
+        {
+          "text": "and",
+          "startMs": 4527,
+          "endMs": 4724
+        },
+        {
+          "text": "still",
+          "startMs": 4724,
+          "endMs": 5000
+        },
+        {
+          "text": "falling.",
+          "startMs": 5000,
+          "endMs": 5355
+        }
+      ],
+      "durationMs": 5615,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|They said go. It came down belly first... scorched by the heat. One kilometre up, and still falling.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "Then... the engines lit.",
+      "emphasis": [
+        "engines",
+        "lit"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/s-flip.mp4",
+            "start": 0.4,
+            "tint": "red",
+            "shake": true,
+            "push": 0.25,
+            "sfx": "impact"
+          }
+        ],
+        "cap": "low"
+      },
+      "audio": "videos/starship-both-halves/scene-12.mp3",
+      "words": [
+        {
+          "text": "Then...",
+          "startMs": 40,
+          "endMs": 267
+        },
+        {
+          "text": "the",
+          "startMs": 456,
+          "endMs": 645
+        },
+        {
+          "text": "engines",
+          "startMs": 645,
+          "endMs": 986
+        },
+        {
+          "text": "lit.",
+          "startMs": 986,
+          "endMs": 1175
+        }
+      ],
+      "durationMs": 1435,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Then... the engines lit.|None"
+    },
+    {
+      "type": "doc",
+      "emphasis": [
+        "caught",
+        "tower",
+        "human",
+        "history",
+        "recovered"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/s-slide.mp4",
+            "start": 0.1,
+            "who": "SpaceX webcast",
+            "role": "Live, December 22",
+            "push": 0.12
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/s-caught.mp4",
+            "on": "tower",
+            "start": 0.2,
+            "shake": true,
+            "transition": "split"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/clap.mp4",
+            "on": "time",
+            "start": 1.8,
+            "transition": "drop"
+          },
+          {
+            "kind": "depth",
+            "src": "videos/starship-both-halves/media/s-arms.mp4",
+            "fg": "videos/starship-both-halves/media/s-arms-fg.webm",
+            "on": "we",
+            "start": 0.9,
+            "rows": [
+              {
+                "t": "FIRST TIME",
+                "on": 0
+              },
+              {
+                "t": "IN HISTORY",
+                "on": 0,
+                "color": "red"
+              }
+            ],
+            "y": 170,
+            "transition": "push"
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "bite": "videos/starship-both-halves/media/bite-ship.mp4",
+      "audio": "videos/starship-both-halves/media/bite-ship.mp4",
+      "words": [
+        {
+          "text": "Starship",
+          "startMs": 100,
+          "endMs": 850
+        },
+        {
+          "text": "has",
+          "startMs": 860,
+          "endMs": 1150
+        },
+        {
+          "text": "been",
+          "startMs": 1160,
+          "endMs": 1350
+        },
+        {
+          "text": "caught",
+          "startMs": 1360,
+          "endMs": 1750
+        },
+        {
+          "text": "by",
+          "startMs": 1760,
+          "endMs": 2200
+        },
+        {
+          "text": "the",
+          "startMs": 2220,
+          "endMs": 2550
+        },
+        {
+          "text": "tower!",
+          "startMs": 2580,
+          "endMs": 2900
+        },
+        {
+          "text": "For",
+          "startMs": 3150,
+          "endMs": 3800
+        },
+        {
+          "text": "the",
+          "startMs": 3820,
+          "endMs": 3900
+        },
+        {
+          "text": "first",
+          "startMs": 3920,
+          "endMs": 4050
+        },
+        {
+          "text": "time",
+          "startMs": 4070,
+          "endMs": 4250
+        },
+        {
+          "text": "in",
+          "startMs": 4270,
+          "endMs": 4420
+        },
+        {
+          "text": "human",
+          "startMs": 4440,
+          "endMs": 4700
+        },
+        {
+          "text": "history,",
+          "startMs": 4720,
+          "endMs": 5150
+        },
+        {
+          "text": "we",
+          "startMs": 5380,
+          "endMs": 5420
+        },
+        {
+          "text": "have",
+          "startMs": 5430,
+          "endMs": 5640
+        },
+        {
+          "text": "fully",
+          "startMs": 5650,
+          "endMs": 6050
+        },
+        {
+          "text": "recovered",
+          "startMs": 6070,
+          "endMs": 6600
+        },
+        {
+          "text": "an",
+          "startMs": 6650,
+          "endMs": 7250
+        },
+        {
+          "text": "orbital",
+          "startMs": 7280,
+          "endMs": 7670
+        },
+        {
+          "text": "landing",
+          "startMs": 7680,
+          "endMs": 8000
+        },
+        {
+          "text": "system.",
+          "startMs": 8020,
+          "endMs": 8500
+        }
+      ],
+      "durationMs": 8700,
+      "gain": 0.565,
+      "narration": "Starship has been caught by the tower! For the first time in human history, we have fully recovered an orbital landing system."
+    },
+    {
+      "type": "doc",
+      "narration": "Every orbital rocket before it threw part of itself away. Imagine scrapping the plane... after every flight.",
+      "emphasis": [
+        "every",
+        "away",
+        "scrapping",
+        "plane"
+      ],
+      "red": [
+        "flight"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/rise.mp4",
+            "start": 0.3,
+            "tint": "bw",
+            "transition": "cut"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/f15-end.mp4",
+            "on": "threw",
+            "start": 0.7,
+            "transition": "drop",
+            "shake": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/plane-face.mp4",
+            "on": "Imagine",
+            "start": 0.3,
+            "transition": "dive"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/plane-claw.mp4",
+            "on": "plane",
+            "start": 0.3,
+            "transition": "push"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starship-both-halves/media/plane-body.mp4",
+            "on": "every",
+            "start": 0.3,
+            "transition": "split"
+          }
+        ]
+      },
+      "audio": "videos/starship-both-halves/scene-14.mp3",
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 39,
+          "endMs": 333
+        },
+        {
+          "text": "orbital",
+          "startMs": 333,
+          "endMs": 712
+        },
+        {
+          "text": "rocket",
+          "startMs": 712,
+          "endMs": 1049
+        },
+        {
+          "text": "before",
+          "startMs": 1049,
+          "endMs": 1386
+        },
+        {
+          "text": "it",
+          "startMs": 1386,
+          "endMs": 1554
+        },
+        {
+          "text": "threw",
+          "startMs": 1554,
+          "endMs": 1849
+        },
+        {
+          "text": "part",
+          "startMs": 1849,
+          "endMs": 2101
+        },
+        {
+          "text": "of",
+          "startMs": 2101,
+          "endMs": 2270
+        },
+        {
+          "text": "itself",
+          "startMs": 2270,
+          "endMs": 2606
+        },
+        {
+          "text": "away.",
+          "startMs": 2606,
+          "endMs": 2859
+        },
+        {
+          "text": "Imagine",
+          "startMs": 3181,
+          "endMs": 3549
+        },
+        {
+          "text": "scrapping",
+          "startMs": 3549,
+          "endMs": 4000
+        },
+        {
+          "text": "the",
+          "startMs": 4000,
+          "endMs": 4205
+        },
+        {
+          "text": "plane...",
+          "startMs": 4205,
+          "endMs": 4491
+        },
+        {
+          "text": "after",
+          "startMs": 4696,
+          "endMs": 4983
+        },
+        {
+          "text": "every",
+          "startMs": 4983,
+          "endMs": 5270
+        },
+        {
+          "text": "flight.",
+          "startMs": 5270,
+          "endMs": 5597
+        }
+      ],
+      "durationMs": 5857,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Every orbital rocket before it threw part of itself away. Imagine scrapping the plane... after every flight.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "So, ocean or tower? Comment your call. Hit like if you'd have said go. And subscribe... because now, they have to prove it can fly again.",
+      "emphasis": [
+        "ocean",
+        "tower",
+        "subscribe"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/starship-both-halves/media/s-drone.mp4",
+            "start": 0,
+            "comment": [
+              "Tower. I say go!",
+              "Comment"
+            ],
+            "like": "like",
+            "subscribe": "subscribe",
+            "push": 0.12
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "audio": "videos/starship-both-halves/scene-15.mp3",
+      "words": [
+        {
+          "text": "So,",
+          "startMs": 40,
+          "endMs": 198
+        },
+        {
+          "text": "ocean",
+          "startMs": 316,
+          "endMs": 593
+        },
+        {
+          "text": "or",
+          "startMs": 593,
+          "endMs": 751
+        },
+        {
+          "text": "tower?",
+          "startMs": 751,
+          "endMs": 1027
+        },
+        {
+          "text": "Comment",
+          "startMs": 1344,
+          "endMs": 1615
+        },
+        {
+          "text": "your",
+          "startMs": 1615,
+          "endMs": 1795
+        },
+        {
+          "text": "call.",
+          "startMs": 1795,
+          "endMs": 1975
+        },
+        {
+          "text": "Hit",
+          "startMs": 2305,
+          "endMs": 2455
+        },
+        {
+          "text": "like",
+          "startMs": 2455,
+          "endMs": 2634
+        },
+        {
+          "text": "if",
+          "startMs": 2634,
+          "endMs": 2754
+        },
+        {
+          "text": "you'd",
+          "startMs": 2754,
+          "endMs": 2964
+        },
+        {
+          "text": "have",
+          "startMs": 2964,
+          "endMs": 3143
+        },
+        {
+          "text": "said",
+          "startMs": 3143,
+          "endMs": 3323
+        },
+        {
+          "text": "go.",
+          "startMs": 3323,
+          "endMs": 3442
+        },
+        {
+          "text": "And",
+          "startMs": 3767,
+          "endMs": 3957
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 3957,
+          "endMs": 4374
+        },
+        {
+          "text": "because",
+          "startMs": 4563,
+          "endMs": 4905
+        },
+        {
+          "text": "now,",
+          "startMs": 4905,
+          "endMs": 5094
+        },
+        {
+          "text": "they",
+          "startMs": 5208,
+          "endMs": 5436
+        },
+        {
+          "text": "have",
+          "startMs": 5436,
+          "endMs": 5663
+        },
+        {
+          "text": "to",
+          "startMs": 5663,
+          "endMs": 5815
+        },
+        {
+          "text": "prove",
+          "startMs": 5815,
+          "endMs": 6081
+        },
+        {
+          "text": "it",
+          "startMs": 6081,
+          "endMs": 6232
+        },
+        {
+          "text": "can",
+          "startMs": 6232,
+          "endMs": 6422
+        },
+        {
+          "text": "fly",
+          "startMs": 6422,
+          "endMs": 6611
+        },
+        {
+          "text": "again.",
+          "startMs": 6611,
+          "endMs": 6877
+        }
+      ],
+      "durationMs": 7137,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So, ocean or tower? Comment your call. Hit like if you'd have said go. And subscribe... because now, they have to prove it can fly again.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "Just one day earlier,",
+      "emphasis": [
+        "one",
+        "day"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "depth",
+            "src": "videos/starship-both-halves/media/b-hang.mp4",
+            "fg": "videos/starship-both-halves/media/b-hang-fg.webm",
+            "rows": [
+              {
+                "t": "CAUGHT",
+                "on": 0
+              },
+              {
+                "t": "HALF A",
+                "on": 0
+              },
+              {
+                "t": "STARSHIP",
+                "on": 0,
+                "color": "red"
+              }
+            ],
+            "y": 560,
+            "hide": [
+              "none"
+            ],
+            "zoom": 1.07,
+            "push": -0.05,
+            "start": 0
+          }
+        ],
+        "cap": {
+          "y": 1530,
+          "align": "center"
+        }
+      },
+      "tail_ms": 40,
+      "audio": "videos/starship-both-halves/scene-16.mp3",
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 31,
+          "endMs": 265
+        },
+        {
+          "text": "one",
+          "startMs": 265,
+          "endMs": 460
+        },
+        {
+          "text": "day",
+          "startMs": 460,
+          "endMs": 655
+        },
+        {
+          "text": "earlier,",
+          "startMs": 655,
+          "endMs": 1006
+        }
+      ],
+      "durationMs": 1046,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Just one day earlier,|40"
+    }
+  ]
+}

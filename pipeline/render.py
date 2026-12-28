@@ -82,10 +82,17 @@ def add_credits(spec: dict) -> None:
 
 
 def _loudness(video) -> None:
-    """Bring the sound to the loudness Instagram and YouTube play at (about -14 LUFS), video untouched."""
+    """Bring the sound to the loudness Instagram and YouTube play at (about -14 LUFS), video untouched.
+    One fixed gain for the whole video, so the volume never moves up and down by itself."""
+    import re
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(video), "-vn", "-af", "ebur128", "-f", "null", "-"],
+                         capture_output=True, text=True, encoding="utf-8", errors="replace").stderr
+    now = re.findall(r"I:\s+(-?[\d.]+) LUFS", log)
+    if not now or float(now[-1]) < -60:
+        return
     tmp = str(video) + ".loud.mp4"
     r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-c:v", "copy",
-                        "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k",
+                        "-af", f"volume={-14 - float(now[-1]):.2f}dB,alimiter=limit=0.84:level=false", "-ar", "48000", "-c:a", "aac", "-b:a", "192k",
                         "-movflags", "+faststart", tmp])
     if r.returncode == 0:
         shutil.move(tmp, str(video))

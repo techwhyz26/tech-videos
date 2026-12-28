@@ -122,7 +122,7 @@ Where this and the channel's own numbers disagree, follow the numbers.
   one `headline` card from the source article per video; `word` punch cards are rare (at most one).
 - **Fast cuts**: 2-4 shots per scene, so the picture changes about every 1-1.5 seconds. Cuts land on the
   spoken word (`"on": "<word>"`).
-- **Variety**: at least 16 different clips per video, from at least 5 different source videos (the
+- **Variety** (case file and retro looks need only 6 or more clips and photos): at least 16 different clips per video, from at least 5 different source videos (the
   event itself, interviews, offices, factories or data centers, the product, the documents). A clip
   carries at most 2 shots (the build refuses more) and never in neighbouring scenes. News clips often
   cut to a presenter or a YouTuber halfway: check each clip's first and last second, and set `start`
@@ -142,14 +142,102 @@ Where this and the channel's own numbers disagree, follow the numbers.
   "Voice, editing and sound" below.
 - The theme varies from video to video (`violet ember matrix ocean gold crimson`).
 
+## Four looks: pick the one that fits the story, never the same as the last video (owner's decision, 2026-12-27)
+
+The owner sent three sample videos and said "use these things variably, do not align to one format". Before writing, read
+the `look` and `style` of the last three `public/videos/*/spec.json` files (newest first) and pick a different look.
+
+| Look | Spec | Best for | Example |
+|---|---|---|---|
+| **Reel** | `"look": "reel"` | the strongest look: real events with great footage (launches, crashes, tests, products), a decision against the clock | `starship-both-halves` |
+| **Sets** | no `look` | people, betrayals, company stories | `google-eight-transformer` |
+| **Case file** | `"look": "case"` | hacks, spying, crime, privacy, leaks, anything that threatens the viewer | `north-korea-facestealer` |
+| **Retro screen** | `"look": "crt"` | how something works, code, chips, numbers, old against new | see the shots below |
+
+**Never plain clips with captions** (owner's decision, 2026-12-28, about `xpeng-robot-cut-open` and `ford-ceo-chinese-car`: "you
+have used our old format"). Every video uses one of the four looks fully. At least 5 of its scenes have a built shot (text
+behind a cut-out subject, a board, a map, a clock, a choice, a dossier...), not only `video`, `split` and `quote`.
+
+**Reel** (example: `starship-both-halves`, 70 s, 16 scenes, 190 words): real footage in layers. Fields: top of `src/scenes/DocReel.tsx`.
+- **Cut the subject out** (`tools/cutout.py`, PC only: needs `models/isnet-general-use.onnx`): `photo` for a person (`cutout`: white
+  shape, then the picture, the name standing behind the head), `video` for a clip of at most 4 seconds (`depth`: huge words between the
+  subject and the sky). Use it 3-5 times per video, always on the first shot. Look at every cut-out before using it.
+- **No cut-out model (cloud server)**: when `models/isnet-general-use.onnx` is missing, leave out `depth`, `cutout` and `versus`; put the
+  huge words on `video` shots with `"big"` and use `map`, `clock`, `choice`, `cta`, `tint`, `hud` and `read` instead.
+- Built shots: `versus`, `engines` (parts as lights, only from a real display), `map` (real satellite map, route drawn), `clock`,
+  `choice` (the viewer's dilemma), `cta`. On clips: `tint` (`bw` turns into colour, `red` flash on the bad news), `shake`, `hud`,
+  `read` (a live number, only one the source shows), `lift` and `sat` for dark clips.
+- Transitions change by themselves (`drop`, `push`, `split`, `dive`); scenes also arrive with the camera moving.
+- Captions hover: a thin line leads in, `emphasis` words are big, `red` words big and red, and each phrase stands somewhere else. Put
+  `"cap": {"y": 1420, "align": "center"}` when they would cover a face, a tag or a label. Words already huge in the picture go in `hide`.
+- Cut clips from 4K sources, cropped to 1080x1920 around the subject, without the source's logos and tickers.
+
+**The script of a reel** (from the owner's Starship example; use the method, never its words, and vary the shape): what is at stake in the
+first sentence, then the problem, then the rule or the safe choice, then ask the viewer what they would do BEFORE telling them what
+happened, a clock running, the real voice at the high point, the relief, one thought to take home, a question with two sides. Every
+sentence 3-14 words, a new fact in each.
+
+**The end of every video asks for a comment, a like and a subscribe** (owner's decision, 2026-12-28), in one natural sentence each, tied
+to the story ("Hit like if you'd have said go. And subscribe... because now, they have to prove it can fly again."): the `cta` shot, just
+before the short loop line.
+
+**Case file**: everything is cold and dark; red means the threat. All clips and photos get one teal grade by themselves
+(`"look": "night"` on a shot = green night vision, `"look": "plain"` = no grade). 35-45 seconds, 9-11 scenes.
+- Captions are set like a film poster: small words lead in, `emphasis` words are huge, `red` words (a list on the scene)
+  are huge and red. 1-3 huge words per phrase. In `props`: `"cap"` `top` (default), `mid` or `low` (when a face is at the
+  top); `"hide"`: words the picture already shows.
+- Shots: `face` (faceless figure scanned by a mesh), `dossier` (file card fills in on the voice), `call` (video call with
+  `soundOn`, `popup`, `recOn`), `ring` (incoming call), `wall` (hundreds of webcams), `file` (case notes, a stamp slams),
+  `bars` (real numbers), `article` (real headline, marked). Fields: top of `src/scenes/DocCase.tsx`.
+- **No picture of the real person? Use the faceless figure.** Never show someone else as them, and say "The people on
+  the calls are illustrations" in the caption. Real places and leaders are real photos.
+- `file` is our own notes: never make it look like a real official document.
+
+**Retro screen**: the whole video plays on one glowing old screen, a new picture about every 0.7 seconds, 30-42 seconds.
+Shots: `glow` (a neon word), `gauge` (tube filling to a percentage), `calendar`, `tv` (a clip on an old television),
+`podium` (who wins), `ratio` (3 of 4). Mix them with real clips. Fields: top of `src/scenes/DocCrt.tsx`.
+
+In every look: an object for every idea (a number is a gauge, a week is a calendar, a secret is a stamp), and the first
+frame is readable without sound. Scenes of one video never use the same shot kind twice in a row.
+
+When `youtube-ok` says "no", choose the case file or retro look: they need few clips. If Wikimedia's search is busy, wait and
+try again later. Credit CC BY photos in the caption.
+
+## The sets look: a story told on sets (2026-12-27; example: `google-eight-transformer`)
+
+The owner sent a video like this and said "make my videos like this". Copy its method, never its frames or words.
+Copy the structure of `public/videos/google-eight-transformer/spec.json`.
+
+- **The story**: a small group or one person, a betrayal or a gamble, money, and a twist that leads back to the first
+  line. Every sentence is a cause of the next ("so", "but then", "because"). Name the hero early, promise more, and
+  pay off at the end. These may run 55-75 seconds and 170-230 words; news and explainers stay at 25-40.
+- **Every phrase has its own picture**, and the picture is either the real person or thing, or a clear symbol of the
+  sentence in real footage (a chess king for a duel, a vault for money, a man with a box for quitting).
+- **The board** (`{"kind": "board", "board": "<name>", "cam": [...], "strings": [...], "cross": [...], "ring": "<id>"}`):
+  a cork evidence board with black and white portraits, company cards and red string, defined once in the spec's
+  `boards`. The camera flies from person to person on the spoken words. Open on it, return to it 3-4 times as the
+  story changes (string to a new company, red crosses), and end on it exactly as in the first frame.
+- **Other sets**: `letters` (footage inside huge letters on white, for "BUT THIS ONE"), `page` (magazine page that
+  introduces the hero), `count` (a number or year rolling up), `paper` (title page of a real paper).
+- **Huge words** `"big": [{"t": "WALKED", "on": "walked", "color": "red"}]` on a shot: 1-4 words that carry the
+  meaning, one per spoken word, red only for the bad news. The small captions leave those words out by themselves.
+  `"bigPos"` top, middle or bottom; not over eyes. On the first shot add `"opening": true`.
+- **`"look": "film"`** (old black and white film) for the past and for symbols; colour for today and for the hero.
+- **Who is who**: before naming a face, prove it (a name tag, or what they say about themselves). Never guess.
+- Portraits: `python tools/media.py portrait <slug> <clip> <second> <name> <x> <y> <size>`; open each one with Read: face
+  centred, eyes open. No photo of someone: `"initials"` instead of `src`.
+
 ## Voice, editing and sound (owner's decision, 2026-12-27; example: `anthropic-ai-stop-button`)
 
-The owner rejected videos that sound flat and look like the last one. Direct every video like this:
+The owner rejected videos that look like the last one, and voices that sound artificial. Direct every video like this:
 
-- **The voice goes up and down.** Every sentence has a tone: `hook` (bright), `hype` (it gets bigger), `plain`,
-  `question` (lifts), `serious`, `low` (close, a secret), `punch` (short line after a silence). Set `"tone"` on a scene:
-  one name, or a list with one per sentence. Neighbouring sentences never share a tone. Write for it: short
-  sentences, "..." before a reveal, at most two "!" per video, one line of 1-3 words after a long one.
+- **One voice: Heart, always** (Kokoro `af_heart`, set in `config.json`; owner's decision, 2026-12-27: "use that only", the
+  other voices sound artificial). Never set `voice` or `tone` in a spec. Every sentence gets the same volume and the same
+  natural pitch by itself. Life comes from the writing: short sentences, a question, "..." before a reveal, a line of 1-3
+  words after a long one.
+- **More real footage**: at least 9 of 10 shots are real clips of the real people, places and things, and at least one real
+  person speaks in their own voice (also in another language, with the translation as captions). Watch for AI-made
+  videos that pose as real footage and never use them.
 - **Promise, delay, pay off.** Early in the video promise something the viewer must wait for ("He said one word.") and
   give it only after the middle. Before each reveal ask the question; the next scene opens on the answer.
 - **The picture changes about every second.** Use the shot kinds, at least three different ones per video:
@@ -158,12 +246,12 @@ The owner rejected videos that sound flat and look like the last one. Direct eve
   exactly, never reworded inside the quote marks; `headline`. A long video shot jumps closer by itself
   (`"steady": true` stops that, for shots with action). `"circle": {"x","y","w","h"}` (percent) draws a red ring
   around the proof. `"transition"`: `whip`, `spin`, `flash`, `zoom`, `slide`, `glitch`.
-- **Captions** float in word by word. `emphasis`: one or two words per scene, the ones that carry the meaning; they
-  become large, glowing and underlined, with a click. Never mark filler words.
-- **Sound tells the story.** Automatic: clicks on emphasised words, a riser under every question, a hit on its answer,
-  whooshes and shutters on cuts. You add: `"heartbeat": true` on the one or two tensest scenes; `"quiet": true` (music
-  drops out) on the biggest answer or the last honest line; `"sfx"` on a shot (`boom impact glitch typing clang suck`)
-  only when something in the picture makes that sound. Not everything at once: quiet makes loud work.
+- **Captions** are small, clean and white and float in word by word. `emphasis`: at most one word per scene, shown
+  bolder with a click. The loud words are the `big` ones in the picture.
+- **Sound is steady** (owner's decision, 2026-12-27: no noises that go very low and very high). The music stays at one level
+  from start to end, every effect plays at one level well under the voice (`src/sfx.ts`), one effect per cut. All
+  automatic. You may choose which effect a shot gets with `"sfx"` (`boom impact glitch typing clang suck`), only when
+  something in the picture makes that sound. Never set `sfxVolume`.
 - **Check**: never more than 4 seconds with the same picture on screen, and no two scenes in a row built the same way.
 
 ## Breaking news
@@ -184,7 +272,7 @@ The rules live in the `SYSTEM` prompt in `pipeline/script.py`, sections "THE SCR
 - explainers and news: hook -> "So..." question -> one-line answer -> story with one mid-video re-hook -> "So..." payoff -> the unfinished loop line with the call to action ("Follow, because ..."), which the first line completes
 - tech stories (people, money and moves behind a headline, like the samples in `Sample videos/`):
   shocking number or person -> fast context -> twist -> why it matters -> a question that splits people
-  as the unfinished loop line ("Comment yes or no: would you ..."); 8-11 scenes, 70-100 words
+  as the unfinished loop line ("Comment yes or no: would you ..."); 8-11 scenes, 70-100 words (a story told on sets: 11-13 scenes, 170-230 words)
 - never use stock phrases like "here's the part most people miss", "did you know" or "let's dive in"; every
   line is written fresh for this story
 - the first sentence is the twist itself, at most ten words, with a number, name or concrete thing, and

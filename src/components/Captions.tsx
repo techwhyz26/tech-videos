@@ -1,10 +1,9 @@
 import React, {useMemo} from 'react';
 import {interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
 import type {Word} from '../types';
-import {loadFont as loadPlayfair} from '@remotion/google-fonts/PlayfairDisplay';
 import {body, clamp, display} from '../theme';
+import {heavy} from '../scenes/DocSets';
 
-const serif = loadPlayfair('italic', {weights: ['700'], subsets: ['latin']}).fontFamily;
 
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9%$]/g, '');
 
@@ -135,34 +134,29 @@ const DocWords: React.FC<{words: Word[]; emph: Set<string>; accent: string; ms: 
     }
     return out;
   }, [words]);
-  if (ms < words[0].startMs - 80) return null;
+  if (!words.length || ms < words[0].startMs - 80) return null;
   let i = chunks.findIndex((c, k) => ms < (chunks[k + 1]?.[0].startMs ?? Infinity) - 40);
   if (i === -1) i = chunks.length - 1;
   const chunk = chunks[i];
+  if (ms > chunk[chunk.length - 1].endMs + 650) return null;   // the picture says the rest
   const t0 = chunk[0].startMs;
   const drift = Math.sin((ms - t0) / 420) * 5;
   return (
     <div style={{position: 'absolute', top: 1290, left: 70, right: 70, height: 330, display: 'flex', justifyContent: 'center',
-      alignContent: 'center', alignItems: 'baseline', columnGap: 22, rowGap: 0, flexWrap: 'wrap',
+      alignContent: 'center', alignItems: 'baseline', columnGap: 17, rowGap: 0, flexWrap: 'wrap',
       transform: `translateY(${drift}px) scale(${1 + Math.min(0.05, (ms - t0) / 30000)})`}}>
       {chunk.map((w, k) => {
         const strong = emph.has(norm(w.text));
         const t = interpolate(ms, [w.startMs - 60, w.startMs + 120], [0, 1], clamp);
         const e = 1 - Math.pow(1 - t, 3);
-        const line = interpolate(ms, [w.startMs + 60, w.startMs + 300], [0, 100], clamp);
         const now = ms >= w.startMs - 40 && ms < w.endMs + 60;
         return (
           <span key={`${i}-${k}`} style={{display: 'inline-block', position: 'relative', opacity: e,
             filter: t < 1 ? `blur(${(1 - e) * 16}px)` : undefined,
             transform: `translateY(${(1 - e) * 38}px) scale(${strong ? 1.35 - 0.35 * e : 1 + (now ? 0.04 : 0)})`,
-            fontFamily: strong ? serif : body, fontStyle: strong ? 'italic' : 'normal', fontWeight: 700,
-            fontSize: strong ? 132 : 80, color: strong ? accent : '#fff', lineHeight: 1.12, letterSpacing: strong ? -2 : -1,
-            textShadow: strong
-              ? `0 0 34px ${accent}aa, 0 6px 22px rgba(0,0,0,0.95)`
-              : '0 4px 18px rgba(0,0,0,0.95), 0 0 5px rgba(0,0,0,0.9)'}}>
-            {w.text.replace(/[.,;:]+$/, '')}
-            {strong ? <span style={{position: 'absolute', left: 0, bottom: 2, height: 7, width: `${line}%`, borderRadius: 4,
-              background: accent, boxShadow: `0 0 18px ${accent}`}} /> : null}
+            fontFamily: heavy, fontWeight: strong ? 800 : 500, fontSize: strong ? 84 : 64, color: '#fff', lineHeight: 1.1, letterSpacing: '-0.04em',
+            textShadow: '0 3px 16px rgba(0,0,0,0.95), 0 0 4px rgba(0,0,0,0.85)'}}>
+            {w.text.replace(/[.,;:!]+$/, '')}
           </span>
         );
       })}

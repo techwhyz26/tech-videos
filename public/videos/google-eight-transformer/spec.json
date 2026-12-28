@@ -1,0 +1,1957 @@
+{
+ "slug": "google-eight-transformer",
+ "title": "Google's 8 AI inventors all quit. It bought one back",
+ "theme": "gold",
+ "style": "doc",
+ "status": "rendered",
+ "kind": "story",
+ "brand": {
+  "name": "TechWhyz"
+ },
+ "boards": {
+  "eight": {
+   "items": [
+    {
+     "id": "aidan",
+     "kind": "photo",
+     "name": "A. GOMEZ",
+     "x": 205,
+     "y": 470,
+     "rot": -3,
+     "src": "videos/google-eight-transformer/media/p-aidan.jpg"
+    },
+    {
+     "id": "ashish",
+     "kind": "photo",
+     "name": "A. VASWANI",
+     "x": 540,
+     "y": 440,
+     "rot": 2,
+     "src": "videos/google-eight-transformer/media/p-ashish.jpg"
+    },
+    {
+     "id": "niki",
+     "kind": "photo",
+     "name": "N. PARMAR",
+     "x": 875,
+     "y": 475,
+     "rot": -2,
+     "initials": "NP"
+    },
+    {
+     "id": "llion",
+     "kind": "photo",
+     "name": "L. JONES",
+     "x": 205,
+     "y": 850,
+     "rot": 2.5,
+     "src": "videos/google-eight-transformer/media/p-llion.jpg"
+    },
+    {
+     "id": "google",
+     "kind": "logo",
+     "src": "logos/google.svg",
+     "x": 540,
+     "y": 835,
+     "w": 300,
+     "h": 190,
+     "rot": -2
+    },
+    {
+     "id": "jakob",
+     "kind": "photo",
+     "name": "J. USZKOREIT",
+     "x": 875,
+     "y": 850,
+     "rot": 3,
+     "src": "videos/google-eight-transformer/media/p-jakob.jpg"
+    },
+    {
+     "id": "illia",
+     "kind": "photo",
+     "name": "I. POLOSUKHIN",
+     "x": 205,
+     "y": 1235,
+     "rot": -2,
+     "src": "videos/google-eight-transformer/media/p-illia.jpg"
+    },
+    {
+     "id": "kaiser",
+     "kind": "photo",
+     "name": "L. KAISER",
+     "x": 540,
+     "y": 1225,
+     "rot": 3,
+     "src": "videos/google-eight-transformer/media/p-kaiser.jpg"
+    },
+    {
+     "id": "noam",
+     "kind": "photo",
+     "name": "N. SHAZEER",
+     "x": 875,
+     "y": 1235,
+     "rot": -3,
+     "src": "videos/google-eight-transformer/media/p-noam-cnbc.jpg"
+    },
+    {
+     "id": "cohere",
+     "kind": "logo",
+     "name": "cohere",
+     "x": -330,
+     "y": 420,
+     "w": 360,
+     "h": 180,
+     "rot": 4,
+     "color": "#2f4f3f"
+    },
+    {
+     "id": "sakana",
+     "kind": "logo",
+     "name": "Sakana AI",
+     "x": -360,
+     "y": 900,
+     "w": 380,
+     "h": 180,
+     "rot": -3,
+     "color": "#b3201f"
+    },
+    {
+     "id": "openai",
+     "kind": "logo",
+     "src": "logos/openai.svg",
+     "x": 700,
+     "y": 1830,
+     "w": 420,
+     "h": 230,
+     "rot": 2
+    }
+   ],
+   "strings": [
+    {
+     "from": "google",
+     "to": "aidan"
+    },
+    {
+     "from": "google",
+     "to": "ashish"
+    },
+    {
+     "from": "google",
+     "to": "niki"
+    },
+    {
+     "from": "google",
+     "to": "llion"
+    },
+    {
+     "from": "google",
+     "to": "jakob"
+    },
+    {
+     "from": "google",
+     "to": "illia"
+    },
+    {
+     "from": "google",
+     "to": "kaiser"
+    },
+    {
+     "from": "google",
+     "to": "noam"
+    }
+   ]
+  }
+ },
+ "caption": "Eight people at Google invented the engine inside ChatGPT. Then all eight left.\n\nIn 2017 they wrote \"Attention Is All You Need\", the paper behind the transformer, the T in GPT. Google reportedly paid about $2.7 billion in a deal that brought one of them, Noam Shazeer, back from Character.AI. In June 2026 he announced he was leaving again, for OpenAI.\n\nWas he worth $2.7 billion?\n\n#google #chatgpt #openai #noamshazeer #ai #technews #shorts\nFootage: NVIDIA, CNBC Television, Dwarkesh Patel, Google, stock footage.",
+ "source": {
+  "title": "Google's Gemini co-lead Noam Shazeer is leaving for OpenAI (The Next Web)",
+  "link": "https://thenextweb.com/news/googles-gemini-co-lead-noam-shazeer-is-leaving-for-openai"
+ },
+ "thumbnail": {
+  "text": "ALL 8 QUIT GOOGLE",
+  "highlight": [
+   "QUIT"
+  ],
+  "src": "videos/google-eight-transformer/media/cover.jpg"
+ },
+ "scenes": [
+  {
+   "type": "doc",
+   "narration": "Eight people at Google built the engine inside ChatGPT. And every single one of them... walked out!",
+   "emphasis": [],
+   "tone": [
+    "hook",
+    "serious"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "board",
+      "board": "eight",
+      "cam": [
+       {
+        "to": [
+         540,
+         1010
+        ],
+        "zoom": 0.94
+       },
+       {
+        "to": [
+         540,
+         960
+        ],
+        "zoom": 1.0,
+        "on": "Google"
+       }
+      ],
+      "big": [
+       {
+        "t": "EIGHT PEOPLE",
+        "on": "Eight"
+       }
+      ],
+      "bigPos": "bottom",
+      "steady": true,
+      "hit": true,
+      "opening": true
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/gpt-typing.mp4",
+      "start": 1.5,
+      "on": "engine",
+      "big": [
+       {
+        "t": "CHATGPT",
+        "on": "ChatGPT"
+       }
+      ],
+      "bigPos": "top"
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/box-walk.mp4",
+      "on": "every",
+      "look": "film",
+      "big": [
+       {
+        "t": "WALKED",
+        "on": "walked",
+        "color": "red"
+       },
+       {
+        "t": "OUT",
+        "on": "out",
+        "color": "red"
+       }
+      ]
+     }
+    ]
+   },
+   "audio": "videos/google-eight-transformer/scene-01.mp3",
+   "words": [
+    {
+     "text": "Eight",
+     "startMs": 30,
+     "endMs": 186
+    },
+    {
+     "text": "people",
+     "startMs": 198,
+     "endMs": 477
+    },
+    {
+     "text": "at",
+     "startMs": 488,
+     "endMs": 577
+    },
+    {
+     "text": "Google",
+     "startMs": 588,
+     "endMs": 901
+    },
+    {
+     "text": "built",
+     "startMs": 912,
+     "endMs": 1124
+    },
+    {
+     "text": "the",
+     "startMs": 1135,
+     "endMs": 1191
+    },
+    {
+     "text": "engine",
+     "startMs": 1202,
+     "endMs": 1559
+    },
+    {
+     "text": "inside",
+     "startMs": 1570,
+     "endMs": 1939
+    },
+    {
+     "text": "ChatGPT.",
+     "startMs": 1950,
+     "endMs": 2809
+    },
+    {
+     "text": "And",
+     "startMs": 3019,
+     "endMs": 3154
+    },
+    {
+     "text": "every",
+     "startMs": 3166,
+     "endMs": 3399
+    },
+    {
+     "text": "single",
+     "startMs": 3411,
+     "endMs": 3779
+    },
+    {
+     "text": "one",
+     "startMs": 3791,
+     "endMs": 3962
+    },
+    {
+     "text": "of",
+     "startMs": 3975,
+     "endMs": 4085
+    },
+    {
+     "text": "them...",
+     "startMs": 4097,
+     "endMs": 4379
+    },
+    {
+     "text": "walked",
+     "startMs": 4943,
+     "endMs": 5298
+    },
+    {
+     "text": "out!",
+     "startMs": 5310,
+     "endMs": 5690
+    }
+   ],
+   "durationMs": 5820,
+   "voiced": "directed2|en-US-EmmaMultilingualNeural|['hook', 'serious']|True|None|Eight people at Google built the engine inside ChatGPT. And every single one of them... walked out!"
+  },
+  {
+   "type": "doc",
+   "narration": "But this one? Google paid two point seven billion dollars to get him back.",
+   "emphasis": [],
+   "tone": [
+    "question",
+    "hype"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "letters",
+      "src": "videos/google-eight-transformer/media/noam-dw2.mp4",
+      "start": 0.5,
+      "focus": "42% 50%",
+      "lines": [
+       "BUT",
+       "THIS",
+       "ONE"
+      ],
+      "on2": [
+       "But",
+       "this",
+       "one"
+      ],
+      "hide": [
+       "But",
+       "this",
+       "one"
+      ]
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/noam-stage.mp4",
+      "start": 3.5,
+      "focus": "45% 50%",
+      "on": "Google",
+      "look": "film"
+     },
+     {
+      "kind": "count",
+      "src": "videos/google-eight-transformer/media/money.mp4",
+      "to": 2.7,
+      "decimals": 1,
+      "prefix": "$",
+      "suffix": "BILLION",
+      "on": "two",
+      "on2": "billion",
+      "hide": [
+       "two",
+       "point",
+       "seven",
+       "billion",
+       "dollars"
+      ]
+     },
+     {
+      "kind": "board",
+      "board": "eight",
+      "cam": [
+       {
+        "to": "google",
+        "zoom": 1.7
+       },
+       {
+        "to": "noam",
+        "zoom": 2.1,
+        "on": "him"
+       }
+      ],
+      "on": "to",
+      "ring": "noam"
+     }
+    ]
+   },
+   "audio": "videos/google-eight-transformer/scene-02.mp3",
+   "words": [
+    {
+     "text": "But",
+     "startMs": 110,
+     "endMs": 242
+    },
+    {
+     "text": "this",
+     "startMs": 254,
+     "endMs": 519
+    },
+    {
+     "text": "one?",
+     "startMs": 531,
+     "endMs": 867
+    },
+    {
+     "text": "Google",
+     "startMs": 1027,
+     "endMs": 1329
+    },
+    {
+     "text": "paid",
+     "startMs": 1340,
+     "endMs": 1609
+    },
+    {
+     "text": "two",
+     "startMs": 1620,
+     "endMs": 1771
+    },
+    {
+     "text": "point",
+     "startMs": 1782,
+     "endMs": 2008
+    },
+    {
+     "text": "seven",
+     "startMs": 2019,
+     "endMs": 2310
+    },
+    {
+     "text": "billion",
+     "startMs": 2321,
+     "endMs": 2611
+    },
+    {
+     "text": "dollars",
+     "startMs": 2622,
+     "endMs": 2967
+    },
+    {
+     "text": "to",
+     "startMs": 2978,
+     "endMs": 3064
+    },
+    {
+     "text": "get",
+     "startMs": 3075,
+     "endMs": 3204
+    },
+    {
+     "text": "him",
+     "startMs": 3215,
+     "endMs": 3344
+    },
+    {
+     "text": "back.",
+     "startMs": 3355,
+     "endMs": 3786
+    }
+   ],
+   "durationMs": 3916,
+   "voiced": "directed2|en-US-EmmaMultilingualNeural|['question', 'hype']|False|None|But this one? Google paid two point seven billion dollars to get him back."
+  },
+  {
+   "type": "doc",
+   "narration": "His name is Noam Shazeer. Remember it.",
+   "emphasis": [],
+   "tone": [
+    "plain",
+    "low"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "page",
+      "src": "videos/google-eight-transformer/media/noam-portrait.jpg",
+      "focus": "40% 20%",
+      "name": [
+       "NOAM",
+       "SHAZEER"
+      ],
+      "text": "The man Google could not keep",
+      "mark": "could not keep",
+      "markOn": "Remember",
+      "hide": [
+       "His",
+       "name",
+       "is",
+       "Remember",
+       "it"
+      ]
+     }
+    ]
+   },
+   "audio": "videos/google-eight-transformer/scene-03.mp3",
+   "words": [
+    {
+     "text": "His",
+     "startMs": 90,
+     "endMs": 249
+    },
+    {
+     "text": "name",
+     "startMs": 260,
+     "endMs": 476
+    },
+    {
+     "text": "is",
+     "startMs": 487,
+     "endMs": 624
+    },
+    {
+     "text": "Noam",
+     "startMs": 635,
+     "endMs": 862
+    },
+    {
+     "text": "Shazeer.",
+     "startMs": 874,
+     "endMs": 1465
+    },
+    {
+     "text": "Remember",
+     "startMs": 1705,
+     "endMs": 2197
+    },
+    {
+     "text": "it.",
+     "startMs": 2210,
+     "endMs": 2436
+    }
+   ],
+   "durationMs": 2566,
+   "voiced": "directed2|en-US-EmmaMultilingualNeural|['plain', 'low']|False|None|His name is Noam Shazeer. Remember it."
+  },
+  {
+   "type": "doc",
+   "narration": "In twenty seventeen, he and seven others wrote one paper... named after a Beatles song.",
+   "emphasis": [],
+   "tone": "plain",
+   "props": {
+    "shots": [
+     {
+      "kind": "count",
+      "src": "videos/google-eight-transformer/media/hq-aerial.mp4",
+      "from": 1990,
+      "to": 2017,
+      "on2": "seventeen",
+      "color": "#f4efe6",
+      "hide": [
+       "twenty",
+       "seventeen"
+      ]
+     },
+     {
+      "kind": "grid",
+      "srcs": [
+       "videos/google-eight-transformer/media/noam-stage.mp4",
+       "videos/google-eight-transformer/media/kaiser.mp4",
+       "videos/google-eight-transformer/media/llion.mp4",
+       "videos/google-eight-transformer/media/aidan.mp4",
+       "videos/google-eight-transformer/media/ashish.mp4",
+       "videos/google-eight-transformer/media/jakob.mp4"
+      ],
+      "focuses": [
+       "45% 40%",
+       "52% 40%",
+       "48% 40%",
+       "52% 40%",
+       "45% 40%",
+       "52% 40%"
+      ],
+      "on": "he"
+     },
+     {
+      "kind": "paper",
+      "title": "Attention Is All You Need",
+      "names": [
+       "Ashish Vaswani",
+       "Noam Shazeer",
+       "Niki Parmar",
+       "Jakob Uszkoreit",
+       "Llion Jones",
+       "Aidan N. Gomez",
+       "Lukasz Kaiser",
+       "Illia Polosukhin"
+      ],
+      "org": "2017",
+      "markOn": "named",
+      "on": "wrote"
+     }
+    ]
+   },
+   "audio": "videos/google-eight-transformer/scene-04.mp3",
+   "words": [
+    {
+     "text": "In",
+     "startMs": 90,
+     "endMs": 203
+    },
+    {
+     "text": "twenty",
+     "startMs": 215,
+     "endMs": 510
+    },
+    {
+     "text": "seventeen,",
+     "startMs": 521,
+     "endMs": 1180
+    },
+    {
+     "text": "he",
+     "startMs": 1203,
+     "endMs": 1442
+    },
+    {
+     "text": "and",
+     "startMs": 1453,
+     "endMs": 1521
+    },
+    {
+     "text": "seven",
+     "startMs": 1533,
+     "endMs": 1851
+    },
+    {
+     "text": "others",
+     "startMs": 1862,
+     "endMs": 2146
+    },
+    {
+     "text": "wrote",
+     "startMs": 2158,
+     "endMs": 2351
+    },
+    {
+     "text": "one",
+     "startMs": 2362,
+     "endMs": 2544
+    },
+    {
+     "text": "paper...",
+     "startMs": 2555,
+     "endMs": 3010
+    },
+    {
+     "text": "named",
+     "startMs": 3442,
+     "endMs": 3737
+    },
+    {
+     "text": "after",
+     "startMs": 3749,
+     "endMs": 4010
+    },
+    {
+     "text": "a",
+     "startMs": 4021,
+     "endMs": 4078
+    },
+    {
+     "text": "Beatles",
+     "startMs": 4090,
+     "endMs": 4408
+    },
+    {
+     "text": "song.",
+     "startMs": 4419,
+     "endMs": 4817
+    }
+   ],
+   "durationMs": 4947,
+   "voiced": "directed2|en-US-EmmaMultilingualNeural|plain|False|None|In twenty seventeen, he and seven others wrote one paper... named after a Beatles song."
+  },
+  {
+   "type": "doc",
+   "narration": "Inside was a new kind of A.I. The transformer. It's the T... in ChatGPT.",
+   "emphasis": [],
+   "tone": [
+    "serious",
+    "punch",
+    "low"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/illia.mp4",
+      "start": 0.4,
+      "focus": "48% 50%",
+      "look": "film"
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/chess-close.mp4",
+      "on": "The",
+      "start": 2.9,
+      "big": [
+       {
+        "t": "TRANS-",
+        "on": "transformer"
+       },
+       {
+        "t": "FORMER",
+        "on": "transformer"
+       }
+      ],
+      "hide": [
+       "transformer"
+      ],
+      "bigPos": "middle"
+     },
+     {
+      "kind": "letters",
+      "src": "videos/google-eight-transformer/media/gpt-tablet.mp4",
+      "start": 0.4,
+      "lines": [
+       "GPT"
+      ],
+      "red": "T",
+      "redOn": "T",
+      "on": "It's"
+     }
+    ]
+   },
+   "audio": "videos/google-eight-transformer/scene-05.mp3",
+   "words": [
+    {
+     "text": "Inside",
+     "startMs": 120,
+     "endMs": 500
+    },
+    {
+     "text": "was",
+     "startMs": 512,
+     "endMs": 672
+    },
+    {
+     "text": "a",
+     "startMs": 684,
+     "endMs": 733
+    },
+    {
+     "text": "new",
+     "startMs": 745,
+     "endMs": 954
+    },
+    {
+     "text": "kind",
+     "startMs": 966,
+     "endMs": 1223
+    },
+    {
+     "text": "of",
+     "startMs": 1235,
+     "endMs": 1358
+    },
+    {
+     "text": "A.I.",
+     "startMs": 1370,
+     "endMs": 1873
+    },
+    {
+     "text": "The",
+     "startMs": 2193,
+     "endMs": 2260
+    },
+    {
+     "text": "transformer.",
+     "startMs": 2274,
+     "endMs": 3307
+    },
+    {
+     "text": "It's",
+     "startMs": 3547,
+     "endMs": 3707
+    },
+    {
+     "text": "the",
+     "startMs": 3720,
+     "endMs": 3827
+    },
+    {
+     "text": "T...",
+     "startMs": 3840,
+     "endMs": 3906
+    },
+    {
+     "text": "in",
+     "startMs": 3933,
+     "endMs": 4026
+    },
+    {
+     "text": "ChatGPT.",
+     "startMs": 4039,
+     "endMs": 5117
+    }
+   ],
+   "durationMs": 5247,
+   "voiced": "directed2|en-US-EmmaMultilingualNeural|['serious', 'punch', 'low']|False|None|Inside was a new kind of A.I. The transformer. It's the T... in ChatGPT."
+  },
+  {
+   "type": "doc",
+   "bite": "videos/google-eight-transformer/media/bite-jensen.mp4",
+   "emphasis": [],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/bite-jensen.mp4",
+      "focus": "38% 50%",
+      "who": "Jensen Huang",
+      "role": "Nvidia CEO"
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/llion.mp4",
+      "start": 1.5,
+      "on": "traced",
+      "look": "film",
+      "focus": "48% 50%"
+     }
+    ]
+   },
+   "audio": "videos/google-eight-transformer/media/bite-jensen.mp4",
+   "words": [
+    {
+     "text": "Everything",
+     "startMs": 0,
+     "endMs": 420
+    },
+    {
+     "text": "that",
+     "startMs": 420,
+     "endMs": 780
+    },
+    {
+     "text": "we're",
+     "startMs": 780,
+     "endMs": 1280
+    },
+    {
+     "text": "enjoying",
+     "startMs": 1280,
+     "endMs": 1540
+    },
+    {
+     "text": "today",
+     "startMs": 1540,
+     "endMs": 2000
+    },
+    {
+     "text": "can",
+     "startMs": 2000,
+     "endMs": 2740
+    },
+    {
+     "text": "be",
+     "startMs": 2740,
+     "endMs": 2900
+    },
+    {
+     "text": "traced",
+     "startMs": 2900,
+     "endMs": 3200
+    },
+    {
+     "text": "back",
+     "startMs": 3200,
+     "endMs": 3520
+    },
+    {
+     "text": "to",
+     "startMs": 3520,
+     "endMs": 3700
+    },
+    {
+     "text": "that",
+     "startMs": 3700,
+     "endMs": 3820
+    },
+    {
+     "text": "moment.",
+     "startMs": 3820,
+     "endMs": 4040
+    }
+   ],
+   "durationMs": 4600,
+   "narration": "Everything that we're enjoying today can be traced back to that moment."
+  },
+  {
+   "type": "doc",
+   "narration": "Noam even helped build a chatbot, before ChatGPT existed. Google wouldn't release it. So in twenty twenty-one... he quit.",
+   "emphasis": [],
+   "tone": [
+    "plain",
+    "serious",
+    "low"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/noam-stage.mp4",
+      "start": 0.4,
+      "focus": "45% 50%"
+     },
+     {
+      "kind": "count",
+      "src": "videos/google-eight-transformer/media/hq-campus.mp4",
+      "start": 1.1,
+      "from": 2026,
+      "to": 2020,
+      "on2": "existed",
+      "on": "before",
+      "color": "#f4efe6"
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/google-g-sign.mp4",
+      "start": 1.4,
+      "on": "Google",
+      "big": [
+       {
+        "t": "WOULDN'T",
+        "on": "wouldn't",
+        "color": "red"
+       },
+       {
+        "t": "RELEASE IT",
+        "on": "release",
+        "color": "red"
+       }
+      ],
+      "bigPos": "middle"
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/box-pack.mp4",
+      "start": 1,
+      "on": "So",
+      "look": "film",
+      "big": [
+       {
+        "t": "HE QUIT",
+        "on": "he"
+       }
+      ]
+     }
+    ]
+   },
+   "audio": "videos/google-eight-transformer/scene-07.mp3",
+   "words": [
+    {
+     "text": "Noam",
+     "startMs": 90,
+     "endMs": 317
+    },
+    {
+     "text": "even",
+     "startMs": 328,
+     "endMs": 521
+    },
+    {
+     "text": "helped",
+     "startMs": 533,
+     "endMs": 794
+    },
+    {
+     "text": "build",
+     "startMs": 805,
+     "endMs": 999
+    },
+    {
+     "text": "a",
+     "startMs": 1010,
+     "endMs": 1055
+    },
+    {
+     "text": "chatbot,",
+     "startMs": 1067,
+     "endMs": 1624
+    },
+    {
+     "text": "before",
+     "startMs": 1646,
+     "endMs": 1930
+    },
+    {
+     "text": "ChatGPT",
+     "startMs": 1942,
+     "endMs": 2601
+    },
+    {
+     "text": "existed.",
+     "startMs": 2612,
+     "endMs": 3249
+    },
+    {
+     "text": "Google",
+     "startMs": 3459,
+     "endMs": 3753
+    },
+    {
+     "text": "wouldn't",
+     "startMs": 3765,
+     "endMs": 4059
+    },
+    {
+     "text": "release",
+     "startMs": 4072,
+     "endMs": 4488
+    },
+    {
+     "text": "it.",
+     "startMs": 4500,
+     "endMs": 4758
+    },
+    {
+     "text": "So",
+     "startMs": 4998,
+     "endMs": 5184
+    },
+    {
+     "text": "in",
+     "startMs": 5198,
+     "endMs": 5291
+    },
+    {
+     "text": "twenty",
+     "startMs": 5304,
+     "endMs": 5663
+    },
+    {
+     "text": "twenty-one...",
+     "startMs": 5676,
+     "endMs": 6394
+    },
+    {
+     "text": "he",
+     "startMs": 6408,
+     "endMs": 6953
+    },
+    {
+     "text": "quit.",
+     "startMs": 6966,
+     "endMs": 7498
+    }
+   ],
+   "durationMs": 7628,
+   "voiced": "directed2|en-US-EmmaMultilingualNeural|['plain', 'serious', 'low']|False|None|Noam even helped build a chatbot, before ChatGPT existed. Google wouldn't release it. So in twenty twenty-one... he quit."
+  },
+  {
+   "type": "doc",
+   "narration": "And he wasn't alone. One started Cohere. One started Sakana. And one went to OpenAI... then told everyone why!",
+   "emphasis": [],
+   "tone": [
+    "punch",
+    "plain",
+    "plain",
+    "hype"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/window-man.mp4",
+      "look": "film",
+      "start": 0.5,
+      "focus": "82% 50%"
+     },
+     {
+      "kind": "board",
+      "board": "eight",
+      "cam": [
+       {
+        "to": [
+         -60,
+         440
+        ],
+        "zoom": 1.15
+       },
+       {
+        "to": [
+         -80,
+         880
+        ],
+        "zoom": 1.15,
+        "on": "Sakana"
+       },
+       {
+        "to": [
+         620,
+         1520
+        ],
+        "zoom": 1.2,
+        "on": "went"
+       }
+      ],
+      "on": "One",
+      "strings": [
+       {
+        "from": "aidan",
+        "to": "cohere",
+        "on": "Cohere"
+       },
+       {
+        "from": "llion",
+        "to": "sakana",
+        "on": "Sakana"
+       },
+       {
+        "from": "kaiser",
+        "to": "openai",
+        "on": "OpenAI"
+       }
+      ]
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/kaiser.mp4",
+      "start": 1,
+      "on": "told",
+      "focus": "52% 50%"
+     }
+    ]
+   },
+   "audio": "videos/google-eight-transformer/scene-08.mp3",
+   "words": [
+    {
+     "text": "And",
+     "startMs": 230,
+     "endMs": 325
+    },
+    {
+     "text": "he",
+     "startMs": 338,
+     "endMs": 542
+    },
+    {
+     "text": "wasn't",
+     "startMs": 556,
+     "endMs": 977
+    },
+    {
+     "text": "alone.",
+     "startMs": 991,
+     "endMs": 1616
+    },
+    {
+     "text": "One",
+     "startMs": 1796,
+     "endMs": 1967
+    },
+    {
+     "text": "started",
+     "startMs": 1978,
+     "endMs": 2353
+    },
+    {
+     "text": "Cohere.",
+     "startMs": 2364,
+     "endMs": 2989
+    },
+    {
+     "text": "One",
+     "startMs": 3169,
+     "endMs": 3350
+    },
+    {
+     "text": "started",
+     "startMs": 3362,
+     "endMs": 3725
+    },
+    {
+     "text": "Sakana.",
+     "startMs": 3737,
+     "endMs": 4384
+    },
+    {
+     "text": "And",
+     "startMs": 4544,
+     "endMs": 4663
+    },
+    {
+     "text": "one",
+     "startMs": 4674,
+     "endMs": 4868
+    },
+    {
+     "text": "went",
+     "startMs": 4879,
+     "endMs": 5040
+    },
+    {
+     "text": "to",
+     "startMs": 5051,
+     "endMs": 5148
+    },
+    {
+     "text": "OpenAI...",
+     "startMs": 5159,
+     "endMs": 5719
+    },
+    {
+     "text": "then",
+     "startMs": 6312,
+     "endMs": 6463
+    },
+    {
+     "text": "told",
+     "startMs": 6473,
+     "endMs": 6710
+    },
+    {
+     "text": "everyone",
+     "startMs": 6721,
+     "endMs": 7120
+    },
+    {
+     "text": "why!",
+     "startMs": 7131,
+     "endMs": 7529
+    }
+   ],
+   "durationMs": 7659,
+   "voiced": "directed2|en-US-EmmaMultilingualNeural|['punch', 'plain', 'plain', 'hype']|False|None|And he wasn't alone. One started Cohere. One started Sakana. And one went to OpenAI... then told everyone why!"
+  },
+  {
+   "type": "doc",
+   "bite": "videos/google-eight-transformer/media/bite-kaiser.mp4",
+   "emphasis": [
+    "money"
+   ],
+   "quiet": true,
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/bite-kaiser.mp4",
+      "focus": "50% 50%",
+      "who": "Lukasz Kaiser",
+      "role": "One of the eight"
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/cash-hands.mp4",
+      "on": "where",
+      "look": "film"
+     }
+    ]
+   },
+   "audio": "videos/google-eight-transformer/media/bite-kaiser.mp4",
+   "words": [
+    {
+     "text": "Al",
+     "startMs": 150,
+     "endMs": 420
+    },
+    {
+     "text": "Capone",
+     "startMs": 420,
+     "endMs": 780
+    },
+    {
+     "text": "was",
+     "startMs": 780,
+     "endMs": 980
+    },
+    {
+     "text": "asked",
+     "startMs": 980,
+     "endMs": 1260
+    },
+    {
+     "text": "why",
+     "startMs": 1260,
+     "endMs": 1620
+    },
+    {
+     "text": "do",
+     "startMs": 1620,
+     "endMs": 1800
+    },
+    {
+     "text": "you",
+     "startMs": 1800,
+     "endMs": 1880
+    },
+    {
+     "text": "rob",
+     "startMs": 1880,
+     "endMs": 2040
+    },
+    {
+     "text": "banks",
+     "startMs": 2040,
+     "endMs": 2400
+    },
+    {
+     "text": "he",
+     "startMs": 2400,
+     "endMs": 2580
+    },
+    {
+     "text": "said",
+     "startMs": 2580,
+     "endMs": 2720
+    },
+    {
+     "text": "that's",
+     "startMs": 2720,
+     "endMs": 2960
+    },
+    {
+     "text": "where",
+     "startMs": 2960,
+     "endMs": 3080
+    },
+    {
+     "text": "the",
+     "startMs": 3080,
+     "endMs": 3220
+    },
+    {
+     "text": "money",
+     "startMs": 3220,
+     "endMs": 3360
+    },
+    {
+     "text": "is.",
+     "startMs": 3360,
+     "endMs": 3640
+    }
+   ],
+   "durationMs": 4167,
+   "narration": "Al Capone was asked why do you rob banks he said that's where the money is."
+  },
+  {
+   "type": "doc",
+   "narration": "By twenty twenty-three, all eight were gone. So Google opened the vault... for a deal that brought Noam home.",
+   "emphasis": [],
+   "tone": [
+    "serious",
+    "plain"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "board",
+      "board": "eight",
+      "cam": [
+       {
+        "to": [
+         540,
+         1010
+        ],
+        "zoom": 0.94
+       },
+       {
+        "to": [
+         540,
+         960
+        ],
+        "zoom": 1.0,
+        "on": "eight"
+       }
+      ],
+      "cross": [
+       "aidan",
+       "ashish",
+       "niki",
+       "llion",
+       "jakob",
+       "illia",
+       "kaiser",
+       "noam"
+      ],
+      "big": [
+       {
+        "t": "ALL GONE",
+        "on": "gone"
+       }
+      ],
+      "bigPos": "bottom"
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/vault.mp4",
+      "on": "So",
+      "start": 0.6
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/noam-cnbc.mp4",
+      "on": "brought",
+      "focus": "52% 50%",
+      "big": [
+       {
+        "t": "BROUGHT",
+        "on": "brought"
+       },
+       {
+        "t": "BACK",
+        "on": "home"
+       }
+      ],
+      "hide": [
+       "home"
+      ]
+     }
+    ]
+   },
+   "audio": "videos/google-eight-transformer/scene-10.mp3",
+   "words": [
+    {
+     "text": "By",
+     "startMs": 120,
+     "endMs": 218
+    },
+    {
+     "text": "twenty",
+     "startMs": 230,
+     "endMs": 561
+    },
+    {
+     "text": "twenty-three,",
+     "startMs": 573,
+     "endMs": 1296
+    },
+    {
+     "text": "all",
+     "startMs": 1321,
+     "endMs": 1603
+    },
+    {
+     "text": "eight",
+     "startMs": 1615,
+     "endMs": 1799
+    },
+    {
+     "text": "were",
+     "startMs": 1811,
+     "endMs": 1946
+    },
+    {
+     "text": "gone.",
+     "startMs": 1958,
+     "endMs": 2436
+    },
+    {
+     "text": "So",
+     "startMs": 2616,
+     "endMs": 2797
+    },
+    {
+     "text": "Google",
+     "startMs": 2809,
+     "endMs": 3161
+    },
+    {
+     "text": "opened",
+     "startMs": 3172,
+     "endMs": 3434
+    },
+    {
+     "text": "the",
+     "startMs": 3445,
+     "endMs": 3502
+    },
+    {
+     "text": "vault...",
+     "startMs": 3513,
+     "endMs": 3956
+    },
+    {
+     "text": "for",
+     "startMs": 4456,
+     "endMs": 4638
+    },
+    {
+     "text": "a",
+     "startMs": 4650,
+     "endMs": 4718
+    },
+    {
+     "text": "deal",
+     "startMs": 4729,
+     "endMs": 4945
+    },
+    {
+     "text": "that",
+     "startMs": 4956,
+     "endMs": 5116
+    },
+    {
+     "text": "brought",
+     "startMs": 5127,
+     "endMs": 5354
+    },
+    {
+     "text": "Noam",
+     "startMs": 5366,
+     "endMs": 5593
+    },
+    {
+     "text": "home.",
+     "startMs": 5604,
+     "endMs": 6025
+    }
+   ],
+   "durationMs": 6155,
+   "voiced": "directed2|en-US-EmmaMultilingualNeural|['serious', 'plain']|False|None|By twenty twenty-three, all eight were gone. So Google opened the vault... for a deal that brought Noam home."
+  },
+  {
+   "type": "doc",
+   "narration": "It lasted less than two years.",
+   "emphasis": [],
+   "tone": "punch",
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/chess-two.mp4",
+      "start": 0.8,
+      "focus": "32% 50%",
+      "zoom": "50% 60%",
+      "big": [
+       {
+        "t": "LESS THAN",
+        "on": "less"
+       },
+       {
+        "t": "2 YEARS",
+        "on": "two",
+        "color": "red"
+       }
+      ],
+      "hide": [
+       "years"
+      ],
+      "bigPos": "top"
+     }
+    ]
+   },
+   "quiet": true,
+   "heartbeat": true,
+   "audio": "videos/google-eight-transformer/scene-11.mp3",
+   "words": [
+    {
+     "text": "It",
+     "startMs": 230,
+     "endMs": 352
+    },
+    {
+     "text": "lasted",
+     "startMs": 366,
+     "endMs": 869
+    },
+    {
+     "text": "less",
+     "startMs": 882,
+     "endMs": 1168
+    },
+    {
+     "text": "than",
+     "startMs": 1181,
+     "endMs": 1344
+    },
+    {
+     "text": "two",
+     "startMs": 1358,
+     "endMs": 1575
+    },
+    {
+     "text": "years.",
+     "startMs": 1589,
+     "endMs": 2200
+    }
+   ],
+   "durationMs": 2330,
+   "voiced": "directed2|en-US-EmmaMultilingualNeural|punch|False|None|It lasted less than two years."
+  },
+  {
+   "type": "doc",
+   "narration": "This June, Noam said he was leaving again. And guess where he's going? OpenAI. The company behind ChatGPT!",
+   "emphasis": [],
+   "tone": [
+    "plain",
+    "question",
+    "punch",
+    "hype"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/noam-dw2.mp4",
+      "start": 1.4,
+      "focus": "42% 50%"
+     },
+     {
+      "kind": "board",
+      "board": "eight",
+      "cam": [
+       {
+        "to": "noam",
+        "zoom": 1.9
+       },
+       {
+        "to": "openai",
+        "zoom": 1.75,
+        "on": "OpenAI"
+       }
+      ],
+      "on": "And",
+      "strings": [
+       {
+        "from": "noam",
+        "to": "openai",
+        "on": "going"
+       },
+       {
+        "from": "kaiser",
+        "to": "openai"
+       }
+      ]
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/altman-1.mp4",
+      "start": 2.2,
+      "on": "behind",
+      "focus": "52% 50%"
+     }
+    ]
+   },
+   "audio": "videos/google-eight-transformer/scene-12.mp3",
+   "words": [
+    {
+     "text": "This",
+     "startMs": 90,
+     "endMs": 283
+    },
+    {
+     "text": "June,",
+     "startMs": 294,
+     "endMs": 635
+    },
+    {
+     "text": "Noam",
+     "startMs": 658,
+     "endMs": 897
+    },
+    {
+     "text": "said",
+     "startMs": 908,
+     "endMs": 1124
+    },
+    {
+     "text": "he",
+     "startMs": 1135,
+     "endMs": 1272
+    },
+    {
+     "text": "was",
+     "startMs": 1283,
+     "endMs": 1465
+    },
+    {
+     "text": "leaving",
+     "startMs": 1476,
+     "endMs": 1772
+    },
+    {
+     "text": "again.",
+     "startMs": 1783,
+     "endMs": 2260
+    },
+    {
+     "text": "And",
+     "startMs": 2460,
+     "endMs": 2568
+    },
+    {
+     "text": "guess",
+     "startMs": 2580,
+     "endMs": 2857
+    },
+    {
+     "text": "where",
+     "startMs": 2869,
+     "endMs": 3001
+    },
+    {
+     "text": "he's",
+     "startMs": 3013,
+     "endMs": 3241
+    },
+    {
+     "text": "going?",
+     "startMs": 3253,
+     "endMs": 3698
+    },
+    {
+     "text": "OpenAI.",
+     "startMs": 4018,
+     "endMs": 4725
+    },
+    {
+     "text": "The",
+     "startMs": 4885,
+     "endMs": 4960
+    },
+    {
+     "text": "company",
+     "startMs": 4971,
+     "endMs": 5348
+    },
+    {
+     "text": "behind",
+     "startMs": 5359,
+     "endMs": 5725
+    },
+    {
+     "text": "ChatGPT!",
+     "startMs": 5736,
+     "endMs": 6630
+    }
+   ],
+   "durationMs": 6760,
+   "voiced": "directed2|en-US-EmmaMultilingualNeural|['plain', 'question', 'punch', 'hype']|False|None|This June, Noam said he was leaving again. And guess where he's going? OpenAI. The company behind ChatGPT!"
+  },
+  {
+   "type": "doc",
+   "narration": "Google invented the engine. It just couldn't keep the people. Because in A.I., the most valuable thing was never the code. It was...",
+   "emphasis": [],
+   "tone": [
+    "serious",
+    "low",
+    "plain",
+    "low"
+   ],
+   "props": {
+    "shots": [
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/google-g-sign.mp4",
+      "start": 1.8
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/box-walk.mp4",
+      "start": 1.6,
+      "on": "just",
+      "big": [
+       {
+        "t": "COULDN'T",
+        "on": "couldn't"
+       },
+       {
+        "t": "KEEP",
+        "on": "keep"
+       },
+       {
+        "t": "THE PEOPLE",
+        "on": "people",
+        "hide": [
+         "people"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "video",
+      "src": "videos/google-eight-transformer/media/chess-close.mp4",
+      "start": 0.3,
+      "focus": "62% 50%",
+      "on": "Because"
+     },
+     {
+      "kind": "board",
+      "board": "eight",
+      "cam": [
+       {
+        "to": "google",
+        "zoom": 1.8
+       },
+       {
+        "to": [
+         540,
+         1010
+        ],
+        "zoom": 0.94,
+        "on": "code"
+       }
+      ],
+      "on": "valuable",
+      "steady": true,
+      "drift": 0
+     }
+    ]
+   },
+   "tail_ms": 40,
+   "audio": "videos/google-eight-transformer/scene-13.mp3",
+   "words": [
+    {
+     "text": "Google",
+     "startMs": 120,
+     "endMs": 426
+    },
+    {
+     "text": "invented",
+     "startMs": 438,
+     "endMs": 929
+    },
+    {
+     "text": "the",
+     "startMs": 941,
+     "endMs": 1002
+    },
+    {
+     "text": "engine.",
+     "startMs": 1014,
+     "endMs": 1590
+    },
+    {
+     "text": "It",
+     "startMs": 1830,
+     "endMs": 1870
+    },
+    {
+     "text": "just",
+     "startMs": 1884,
+     "endMs": 2123
+    },
+    {
+     "text": "couldn't",
+     "startMs": 2136,
+     "endMs": 2429
+    },
+    {
+     "text": "keep",
+     "startMs": 2442,
+     "endMs": 2682
+    },
+    {
+     "text": "the",
+     "startMs": 2695,
+     "endMs": 2801
+    },
+    {
+     "text": "people.",
+     "startMs": 2815,
+     "endMs": 3413
+    },
+    {
+     "text": "Because",
+     "startMs": 3593,
+     "endMs": 3832
+    },
+    {
+     "text": "in",
+     "startMs": 3843,
+     "endMs": 3980
+    },
+    {
+     "text": "A.I.,",
+     "startMs": 3991,
+     "endMs": 4423
+    },
+    {
+     "text": "the",
+     "startMs": 4445,
+     "endMs": 4525
+    },
+    {
+     "text": "most",
+     "startMs": 4536,
+     "endMs": 4764
+    },
+    {
+     "text": "valuable",
+     "startMs": 4775,
+     "endMs": 5230
+    },
+    {
+     "text": "thing",
+     "startMs": 5241,
+     "endMs": 5457
+    },
+    {
+     "text": "was",
+     "startMs": 5468,
+     "endMs": 5616
+    },
+    {
+     "text": "never",
+     "startMs": 5627,
+     "endMs": 5900
+    },
+    {
+     "text": "the",
+     "startMs": 5911,
+     "endMs": 6002
+    },
+    {
+     "text": "code.",
+     "startMs": 6014,
+     "endMs": 6480
+    },
+    {
+     "text": "It",
+     "startMs": 6720,
+     "endMs": 6853
+    },
+    {
+     "text": "was...",
+     "startMs": 6867,
+     "endMs": 7159
+    }
+   ],
+   "durationMs": 7199,
+   "voiced": "directed2|en-US-EmmaMultilingualNeural|['serious', 'low', 'plain', 'low']|False|40|Google invented the engine. It just couldn't keep the people. Because in A.I., the most valuable thing was never the code. It was..."
+  }
+ ]
+}

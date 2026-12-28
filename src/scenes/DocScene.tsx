@@ -1,7 +1,17 @@
-import React from 'react';
+import {sfxLevel} from '../sfx';
+import React, {createContext, useContext} from 'react';
 import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, Easing, random, staticFile, useCurrentFrame} from 'remotion';
 import type {SceneProps} from '../types';
 import {clamp} from '../theme';
+import {BigWords, Board, Count, Film, Letters, Page, Paper, type Timed} from './DocSets';
+
+import {CASE, Cold} from './DocCase';
+import {CRT} from './DocCrt';
+import {REEL, ReelVideo, Smear} from './DocReel';
+
+const SETS: Record<string, React.FC<{s: any; frames: number; words: Timed; from: number}>> = {board: Board, letters: Letters, page: Page, count: Count, paper: Paper, ...CASE, ...CRT, ...REEL};
+/** The look of the whole video: "" (sets and footage), "case" (cold investigation) or "crt" (glowing old screen) or "reel" (layered footage, words behind the subject). */
+export const Look = createContext<string>('');
 
 /**
  * Documentary scene: real footage cut fast, like news-explainer shorts.
@@ -246,9 +256,9 @@ const Word: React.FC<{s: any; frames: number}> = ({s, frames}) => {
 };
 
 /** Film look over every shot: grain, vignette and a 2-frame flash on each cut. */
-export const FilmLook: React.FC<{cut: number}> = ({cut}) => {
+export const FilmLook: React.FC<{cut: number; soft?: boolean}> = ({cut, soft}) => {
   const f = useCurrentFrame();
-  const flash = interpolate(f - cut, [0, 3], [0.1, 0], clamp);
+  const flash = cut === 0 ? 0 : interpolate(f - cut, [0, 3], [0.1, 0], clamp);   // never on a first frame: it must be crisp
   return (
     <AbsoluteFill style={{pointerEvents: 'none'}}>
       <svg width="1080" height="1920" style={{position: 'absolute', inset: 0, opacity: 0.16, mixBlendMode: 'overlay'}}>
@@ -257,8 +267,8 @@ export const FilmLook: React.FC<{cut: number}> = ({cut}) => {
         </filter>
         <rect width="1080" height="1920" filter={`url(#grain${f % 4})`} />
       </svg>
-      <AbsoluteFill style={{background: 'radial-gradient(1100px 1500px at 50% 45%, transparent 50%, rgba(0,0,0,0.75) 100%)'}} />
-      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.45) 0%, transparent 18%, transparent 62%, rgba(0,0,0,0.55) 100%)'}} />
+      {soft ? null : <AbsoluteFill style={{background: 'radial-gradient(1100px 1500px at 50% 45%, transparent 50%, rgba(0,0,0,0.75) 100%)'}} />}
+      {soft ? null : <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.45) 0%, transparent 18%, transparent 62%, rgba(0,0,0,0.55) 100%)'}} />}
       <AbsoluteFill style={{backgroundColor: '#fff', opacity: flash}} />
     </AbsoluteFill>
   );
@@ -295,31 +305,25 @@ const shotStarts = (shots: any[], frames: number, words: {text: string; startMs:
 
 const kindOf = (s: any) => s.kind ?? (s.src && /\.(mp4|webm|mov)$/i.test(s.src) ? 'video' : s.src ? 'photo' : 'word');
 
-const transitionOf = (s: any, k: number) =>
-  s.transition ?? (kindOf(s) === 'word' ? 'zoom' : ['headline', 'quote'].includes(kindOf(s)) ? 'slide' : ['whip', 'spin', 'zoom', 'flash'][k % 4]);
+const transitionOf = (s: any, k: number, look = '') =>
+  s.transition ?? (look === 'reel' ? (['cutout', 'versus'].includes(kindOf(s)) ? 'cut' : s.tint === 'red' ? 'cut' : ['drop', 'split', 'push', 'dive'][k % 4]) : (['glow', 'gauge', 'calendar', 'ratio', 'tv'].includes(kindOf(s)) ? 'cut' : ['article', 'file'].includes(kindOf(s)) ? 'slide' : kindOf(s) === 'word' ? 'zoom' : ['headline', 'quote', 'page'].includes(kindOf(s)) ? 'slide' : kindOf(s) === 'letters' ? 'cut' : ['whip', 'spin', 'zoom', 'flash'][k % 4]));
 
-/** Sounds for one shot: a soft swish on every cut (three variants so it never repeats), a sub drop on the
- * scene's first big number or punch word, paper for headline and card shots. */
-const sounds = (shots: any[], k: number, seed: number) => {
-  const out: [string, number][] = [];
-  out.push([`sfx/cut${((k + seed) % 3) + 1}.wav`, 0.3]);
+/** The one sound of a shot: what the picture does, or else a soft swish on the cut. Never two at once, all at one level. */
+const soundOf = (shots: any[], k: number, seed: number, look = '') => {
   const s = shots[k];
   const kind = kindOf(s);
   const firstNumber = shots.findIndex((x) => x.text && /\d/.test(x.text));
-  if (s.hit ?? (kind === 'word' || firstNumber === k)) out.push(['sfx/sub.wav', 0.55]);
-  if (kind === 'headline' || kind === 'card') out.push(['sfx/paper.wav', 0.4]);
-  if (kind === 'quote') out.push(['sfx/typing.wav', 0.5]);
-  if (kind === 'grid') out.push(['sfx/shutter.wav', 0.5]);
-  if (kind === 'split') out.push(['sfx/boom.wav', 0.45]);
-  if (s.circle) out.push(['sfx/scribble.wav', 0.5]);
-  if (k > 0 && transitionOf(s, k) === 'flash') out.push(['sfx/shutter.wav', 0.35]);
-  if (k > 0 && transitionOf(s, k) === 'whip') out.push(['sfx/whoosh.wav', 0.3]);
-  if (s.sfx) out.push([`sfx/${s.sfx}.wav`, s.sfxVolume ?? 0.5]);
-  return out;
+  const t = k > 0 ? transitionOf(s, k, look) : '';
+  if (look === 'reel') return s.sfx ?? (kind === 'headline' ? 'paper' : ['whoosh', 'swish1', 'suck', 'swish2', 'cut2', 'swish3'][(k + seed) % 6]);
+  return s.sfx ?? (s.circle ? 'scribble' : kind === 'quote' ? 'typing' : kind === 'grid' ? 'shutter'
+    : ['headline', 'card', 'page', 'paper', 'letters'].includes(kind) ? 'paper'
+    : s.hit ?? (kind === 'word' || firstNumber === k) ? 'sub' : t === 'flash' ? 'shutter' : t === 'whip' ? 'whoosh' : `cut${((k + seed) % 3) + 1}`);
 };
 
 export const DocScene: React.FC<SceneProps> = ({props, frames, words}) => {
   const f = useCurrentFrame();
+  const look = useContext(Look);
+  const reel = look === 'reel';
   const shots: any[] = props.shots ?? [];
   if (!shots.length) return null;
   const starts = shotStarts(shots, frames, words ?? []);
@@ -327,14 +331,39 @@ export const DocScene: React.FC<SceneProps> = ({props, frames, words}) => {
   while (i > 0 && f < starts[i]) i--;
   const end = (k: number) => (k + 1 < starts.length ? starts[k + 1] : frames);
   const lf = f - starts[i];
-  const tr = transitionOf(shots[i], i);
-  const inTrans = i > 0 && lf < TRANS;
-  const p = ease(lf / TRANS);
+  const tr = transitionOf(shots[i], reel ? i + (props._i ?? 0) : i, look);
+  const T = reel ? 9 : TRANS;
+  const inTrans = i > 0 && lf < T && (!reel || tr !== 'cut');
+  const p = ease(lf / T);
+  // In the reel look a new scene also arrives with the camera still moving (the first frame of the video stays crisp).
+  const enter = reel && i === 0 && (props._i ?? 0) > 0 && lf < T && !['cutout', 'versus'].includes(kindOf(shots[0]));
   const dir = i % 2 ? 1 : -1;
 
   let curStyle: React.CSSProperties = {};
   let prevStyle: React.CSSProperties = {};
-  if (inTrans) {
+  const m = 1 - p;                                                   // how much of the move is left
+  let smear = {x: 0, y: 0, split: 0};
+  if (enter) {
+    const up = (props._i ?? 0) % 2;
+    smear = {x: up ? 0 : m * 60, y: up ? m * 70 : 0, split: m * 26};
+    curStyle = {transform: `scale(${1 + m * 0.45}) translate(${up ? 0 : m * 150}px, ${up ? m * 210 : 0}px)`, filter: `url(#${m > 0.35 ? 'smear' : 'split'}) brightness(${1 + m * 0.5})`};
+  } else if (inTrans && reel && ['drop', 'push', 'split', 'dive'].includes(tr)) {
+    if (tr === 'drop') {                                             // the old picture is thrown up, the new one rushes in from below
+      smear = {x: 0, y: m * 80, split: 0};
+      curStyle = {transform: `translateY(${m * 1920}px)`, filter: 'url(#smear)'};
+      prevStyle = {transform: `translateY(${-p * 1920}px)`, filter: 'url(#smear)'};
+    } else if (tr === 'push') {
+      smear = {x: m * 80, y: 0, split: 0};
+      curStyle = {transform: `translateX(${dir * m * 1080}px)`, filter: 'url(#smear)'};
+      prevStyle = {transform: `translateX(${-dir * p * 1080}px)`, filter: 'url(#smear)'};
+    } else if (tr === 'split') {                                     // colours tear apart and snap together
+      smear = {x: 0, y: 0, split: m * 70};
+      curStyle = {filter: `url(#split) brightness(${1 + m * 0.7})`, transform: `scale(${1 + m * 0.16}) translateX(${(random(`t${f}`) - 0.5) * 50 * m}px)`};
+    } else {                                                         // dive: through the old picture into the new one
+      curStyle = {transform: `scale(${1.7 - 0.7 * p})`, filter: `blur(${m * 14}px)`, opacity: Math.min(1, p * 1.8)};
+      prevStyle = {transform: `scale(${1 + p * 1.4})`, filter: `blur(${p * 16}px)`};
+    }
+  } else if (inTrans) {
     if (tr === 'whip') {
       curStyle = {transform: `translateX(${dir * (1 - p) * 1080}px)`, filter: `blur(${(1 - p) * 22}px)`};
       prevStyle = {transform: `translateX(${-dir * p * 1080}px)`, filter: `blur(${p * 22}px)`};
@@ -346,6 +375,8 @@ export const DocScene: React.FC<SceneProps> = ({props, frames, words}) => {
       prevStyle = {opacity: 1 - p};
     } else if (tr === 'flash') {
       curStyle = {filter: `brightness(${1 + (1 - p) * 2.6})`, transform: `scale(${1.12 - 0.12 * p})`};
+    } else if (tr === 'cut') {
+      curStyle = {};
     } else if (tr === 'slide') {
       curStyle = {transform: `translateY(${(1 - p) * 1920}px)`};
       prevStyle = {transform: `translateY(${-p * 500}px)`, filter: `brightness(${1 - p * 0.6})`};
@@ -359,18 +390,19 @@ export const DocScene: React.FC<SceneProps> = ({props, frames, words}) => {
   }
   return (
     <AbsoluteFill style={{backgroundColor: '#000', overflow: 'hidden'}}>
+      {smear.x || smear.y || smear.split ? <Smear {...smear} /> : null}
       {inTrans ? (
         <AbsoluteFill style={prevStyle}>
-          <ShotAt s={shots[i - 1]} len={end(i - 1) - starts[i - 1] + TRANS} seed={i - 1} from={starts[i - 1]} />
+          <ShotAt s={shots[i - 1]} len={end(i - 1) - starts[i - 1] + T} seed={i - 1} from={starts[i - 1]} words={words ?? []} />
         </AbsoluteFill>
       ) : null}
       <AbsoluteFill style={curStyle}>
-        <ShotAt s={shots[i]} len={end(i) - starts[i]} seed={i} from={starts[i]} />
+        <ShotAt s={shots[i]} len={end(i) - starts[i]} seed={i} from={starts[i]} words={words ?? []} />
       </AbsoluteFill>
-      <FilmLook cut={starts[i]} />
+      <FilmLook cut={reel ? 0 : starts[i]} soft={reel} />
       {starts.map((st, k) => (
         <Sequence key={k} from={st} durationInFrames={75} layout="none">
-          {sounds(shots, k, frames).map(([src, v], j) => <Audio key={j} src={staticFile(src)} volume={v} />)}
+          <Audio src={staticFile(`sfx/${soundOf(shots, k, reel ? props._i ?? 0 : frames, look)}.wav`)} volume={sfxLevel(soundOf(shots, k, reel ? props._i ?? 0 : frames, look))} />
         </Sequence>
       ))}
     </AbsoluteFill>
@@ -378,10 +410,13 @@ export const DocScene: React.FC<SceneProps> = ({props, frames, words}) => {
 };
 
 /** Renders one shot with its own clock starting at its start frame. */
-const ShotAt: React.FC<{s: any; len: number; seed: number; from: number}> = ({s, len, seed, from}) => {
+const ShotAt: React.FC<{s: any; len: number; seed: number; from: number; words: Timed}> = ({s, len, seed, from, words}) => {
   const kind = kindOf(s);
+  const look = useContext(Look);
+  const Set = SETS[kind];
+  if (Set) return <Sequence from={from} durationInFrames={len} layout="none"><Set s={s} frames={len} words={words} from={from} /></Sequence>;
   const Comp =
-    kind === 'video' ? <Video s={s} frames={len} /> :
+    kind === 'video' ? (look === 'reel' ? <><ReelVideo s={s} frames={len} />{s.who ? <NameTag who={s.who} role={s.role} /> : null}</> : <Video s={s} frames={len} />) :
     kind === 'card' ? <Card s={s} frames={len} seed={seed} /> :
     kind === 'headline' ? <Headline s={s} frames={len} /> :
     kind === 'word' ? <Word s={s} frames={len} /> :
@@ -389,5 +424,5 @@ const ShotAt: React.FC<{s: any; len: number; seed: number; from: number}> = ({s,
     kind === 'split' ? <Split s={s} frames={len} /> :
     kind === 'quote' ? <Quote s={s} frames={len} /> :
     <Photo s={s} frames={len} />;
-  return <Sequence from={from} durationInFrames={len} layout="none">{Comp}</Sequence>;
+  return <Sequence from={from} durationInFrames={len} layout="none">{s.look === 'film' ? <Film>{Comp}</Film> : look === 'case' && s.look !== 'plain' && ['video', 'photo', 'grid', 'split'].includes(kind) ? <Cold look={s.look}>{Comp}</Cold> : Comp}<BigWords s={s} words={words} from={from} /></Sequence>;
 };

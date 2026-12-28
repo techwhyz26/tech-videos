@@ -1,0 +1,1175 @@
+{
+  "slug": "north-korea-facestealer",
+  "title": "North Korea stole a man's face, then called his friend",
+  "style": "doc",
+  "look": "case",
+  "status": "rendered",
+  "kind": "news",
+  "theme": "crimson",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "North Korea's FaceStealer hackers recorded a crypto founder's face, then used it to call a friend.\n\nThe fake video call has no sound. The \"fix\" is malware, and the webcam records you while you talk. The FBI recovered more than 900 webcam videos and says over $400 million in crypto was stolen. The Wall Street Journal reports the hackers also used ChatGPT, Gemini, Claude and Grok; some requests were refused, and OpenAI and Anthropic say they banned the accounts.\n\nWould you notice if a friend's video call was a recording?\n\n#northkorea #facestealer #fbi #crypto #cybersecurity #technews #shorts\nThe people on the calls are illustrations. Photos (CC BY / BY-SA, Wikimedia Commons): Alexei Nikolsky, The Presidential Press and Information Office, Uwe Brodrecht, WalterFish.\n\nPhotos & footage: Alexei Nikolsky, The Presidential Press  (CC BY 4.0); Uwe Brodrecht (CC BY-SA 2.0); WalterFish (CC BY-SA 4.0), via Wikimedia Commons",
+  "source": {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+  },
+  "thumbnail": {
+    "text": "THEY STOLE HIS FACE",
+    "highlight": [
+      "FACE"
+    ],
+    "src": "videos/north-korea-facestealer/media/cover.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "North Korea stole this man's face.",
+      "tone": "hook",
+      "emphasis": [
+        "North",
+        "Korea",
+        "man's"
+      ],
+      "red": [
+        "face"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "face",
+            "seed": 7,
+            "label": "FACE COPIED",
+            "instant": true
+          }
+        ],
+        "cap": "low"
+      },
+      "audio": "videos/north-korea-facestealer/scene-01.mp3",
+      "words": [
+        {
+          "text": "North",
+          "startMs": 30,
+          "endMs": 309
+        },
+        {
+          "text": "Korea",
+          "startMs": 320,
+          "endMs": 655
+        },
+        {
+          "text": "stole",
+          "startMs": 666,
+          "endMs": 956
+        },
+        {
+          "text": "this",
+          "startMs": 968,
+          "endMs": 1168
+        },
+        {
+          "text": "man's",
+          "startMs": 1180,
+          "endMs": 1470
+        },
+        {
+          "text": "face.",
+          "startMs": 1481,
+          "endMs": 1905
+        }
+      ],
+      "durationMs": 2035,
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|hook|True|None|North Korea stole this man's face."
+    },
+    {
+      "type": "doc",
+      "narration": "Robin Philip runs a crypto company in South Africa.",
+      "tone": "plain",
+      "emphasis": [
+        "Robin",
+        "Philip"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "dossier",
+            "nobody": true,
+            "seed": 7,
+            "box": {
+              "x": 50,
+              "y": 42,
+              "w": 46,
+              "h": 26
+            },
+            "cardTitle": "CASE FILE 01",
+            "card": [
+              [
+                "Name",
+                "Robin Philip",
+                "Robin"
+              ],
+              [
+                "Job",
+                "Crypto founder",
+                "crypto"
+              ],
+              [
+                "Place",
+                "South Africa",
+                "South"
+              ]
+            ]
+          }
+        ]
+      },
+      "audio": "videos/north-korea-facestealer/scene-02.mp3",
+      "words": [
+        {
+          "text": "Robin",
+          "startMs": 90,
+          "endMs": 419
+        },
+        {
+          "text": "Philip",
+          "startMs": 430,
+          "endMs": 771
+        },
+        {
+          "text": "runs",
+          "startMs": 783,
+          "endMs": 1010
+        },
+        {
+          "text": "a",
+          "startMs": 1021,
+          "endMs": 1078
+        },
+        {
+          "text": "crypto",
+          "startMs": 1090,
+          "endMs": 1465
+        },
+        {
+          "text": "company",
+          "startMs": 1476,
+          "endMs": 1908
+        },
+        {
+          "text": "in",
+          "startMs": 1919,
+          "endMs": 2033
+        },
+        {
+          "text": "South",
+          "startMs": 2044,
+          "endMs": 2317
+        },
+        {
+          "text": "Africa.",
+          "startMs": 2328,
+          "endMs": 2862
+        }
+      ],
+      "durationMs": 2992,
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|plain|False|None|Robin Philip runs a crypto company in South Africa."
+    },
+    {
+      "type": "doc",
+      "narration": "In August, he joined a normal video call. But there was no sound.",
+      "tone": [
+        "plain",
+        "serious"
+      ],
+      "emphasis": [
+        "no",
+        "sound"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "call",
+            "people": [
+              "Robin",
+              "Business contact"
+            ],
+            "seeds": [
+              7,
+              11
+            ],
+            "soundOn": "no"
+          }
+        ]
+      },
+      "heartbeat": true,
+      "audio": "videos/north-korea-facestealer/scene-03.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 90,
+          "endMs": 203
+        },
+        {
+          "text": "August,",
+          "startMs": 215,
+          "endMs": 613
+        },
+        {
+          "text": "he",
+          "startMs": 635,
+          "endMs": 772
+        },
+        {
+          "text": "joined",
+          "startMs": 783,
+          "endMs": 1044
+        },
+        {
+          "text": "a",
+          "startMs": 1056,
+          "endMs": 1101
+        },
+        {
+          "text": "normal",
+          "startMs": 1113,
+          "endMs": 1442
+        },
+        {
+          "text": "video",
+          "startMs": 1453,
+          "endMs": 1817
+        },
+        {
+          "text": "call.",
+          "startMs": 1828,
+          "endMs": 2226
+        },
+        {
+          "text": "But",
+          "startMs": 2436,
+          "endMs": 2534
+        },
+        {
+          "text": "there",
+          "startMs": 2546,
+          "endMs": 2693
+        },
+        {
+          "text": "was",
+          "startMs": 2705,
+          "endMs": 2864
+        },
+        {
+          "text": "no",
+          "startMs": 2877,
+          "endMs": 3073
+        },
+        {
+          "text": "sound.",
+          "startMs": 3085,
+          "endMs": 3661
+        }
+      ],
+      "durationMs": 3791,
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['plain', 'serious']|False|None|In August, he joined a normal video call. But there was no sound."
+    },
+    {
+      "type": "doc",
+      "narration": "So he clicked the fix. It was malware. And the whole time, they were recording him.",
+      "tone": [
+        "plain",
+        "punch",
+        "low"
+      ],
+      "emphasis": [
+        "fix"
+      ],
+      "red": [
+        "malware",
+        "recording"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "call",
+            "people": [
+              "Robin",
+              "Business contact"
+            ],
+            "seeds": [
+              7,
+              11
+            ],
+            "muted": true,
+            "popup": {
+              "title": "No sound?",
+              "button": "Fix audio",
+              "on": "So",
+              "clickOn": "fix"
+            }
+          },
+          {
+            "kind": "video",
+            "src": "videos/north-korea-facestealer/media/cc-code.mp4",
+            "on": "It",
+            "start": 0.3,
+            "look": "night"
+          },
+          {
+            "kind": "face",
+            "seed": 7,
+            "hot": true,
+            "stolenOn": "whole",
+            "drop": 200,
+            "label": "WEBCAM",
+            "on": "And",
+            "transition": "glitch"
+          }
+        ]
+      },
+      "audio": "videos/north-korea-facestealer/scene-04.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 90,
+          "endMs": 192
+        },
+        {
+          "text": "he",
+          "startMs": 203,
+          "endMs": 340
+        },
+        {
+          "text": "clicked",
+          "startMs": 351,
+          "endMs": 624
+        },
+        {
+          "text": "the",
+          "startMs": 635,
+          "endMs": 726
+        },
+        {
+          "text": "fix.",
+          "startMs": 737,
+          "endMs": 1237
+        },
+        {
+          "text": "It",
+          "startMs": 1557,
+          "endMs": 1625
+        },
+        {
+          "text": "was",
+          "startMs": 1639,
+          "endMs": 1815
+        },
+        {
+          "text": "malware.",
+          "startMs": 1829,
+          "endMs": 2522
+        },
+        {
+          "text": "And",
+          "startMs": 2762,
+          "endMs": 2868
+        },
+        {
+          "text": "the",
+          "startMs": 2882,
+          "endMs": 2962
+        },
+        {
+          "text": "whole",
+          "startMs": 2975,
+          "endMs": 3241
+        },
+        {
+          "text": "time,",
+          "startMs": 3254,
+          "endMs": 3640
+        },
+        {
+          "text": "they",
+          "startMs": 3666,
+          "endMs": 3813
+        },
+        {
+          "text": "were",
+          "startMs": 3826,
+          "endMs": 3985
+        },
+        {
+          "text": "recording",
+          "startMs": 3999,
+          "endMs": 4557
+        },
+        {
+          "text": "him.",
+          "startMs": 4571,
+          "endMs": 4969
+        }
+      ],
+      "durationMs": 5099,
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['plain', 'punch', 'low']|False|None|So he clicked the fix. It was malware. And the whole time, they were recording him."
+    },
+    {
+      "type": "doc",
+      "narration": "Then a friend got a call... from Robin.",
+      "tone": "low",
+      "emphasis": [
+        "friend"
+      ],
+      "red": [
+        "Robin"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "ring",
+            "name": "Robin",
+            "sub": "Video call",
+            "seed": 7
+          }
+        ]
+      },
+      "audio": "videos/north-korea-facestealer/scene-05.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 150,
+          "endMs": 283
+        },
+        {
+          "text": "a",
+          "startMs": 296,
+          "endMs": 376
+        },
+        {
+          "text": "friend",
+          "startMs": 389,
+          "endMs": 722
+        },
+        {
+          "text": "got",
+          "startMs": 735,
+          "endMs": 921
+        },
+        {
+          "text": "a",
+          "startMs": 934,
+          "endMs": 1001
+        },
+        {
+          "text": "call...",
+          "startMs": 1014,
+          "endMs": 1546
+        },
+        {
+          "text": "from",
+          "startMs": 2277,
+          "endMs": 2543
+        },
+        {
+          "text": "Robin.",
+          "startMs": 2557,
+          "endMs": 3102
+        }
+      ],
+      "durationMs": 3232,
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|low|False|None|Then a friend got a call... from Robin."
+    },
+    {
+      "type": "doc",
+      "narration": "That friend told him later: you were on the other side of the screen, literally moving.",
+      "tone": [
+        "serious"
+      ],
+      "emphasis": [
+        "literally",
+        "moving"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "call",
+            "people": [
+              "Friend",
+              "Robin"
+            ],
+            "seeds": [
+              15,
+              7
+            ],
+            "victim": 1
+          },
+          {
+            "kind": "face",
+            "seed": 7,
+            "label": "LIVE?",
+            "stolenOn": "literally",
+            "drop": 260,
+            "on": "other",
+            "transition": "zoom"
+          }
+        ]
+      },
+      "audio": "videos/north-korea-facestealer/scene-06.mp3",
+      "words": [
+        {
+          "text": "That",
+          "startMs": 120,
+          "endMs": 304
+        },
+        {
+          "text": "friend",
+          "startMs": 316,
+          "endMs": 586
+        },
+        {
+          "text": "told",
+          "startMs": 598,
+          "endMs": 818
+        },
+        {
+          "text": "him",
+          "startMs": 831,
+          "endMs": 965
+        },
+        {
+          "text": "later:",
+          "startMs": 978,
+          "endMs": 1333
+        },
+        {
+          "text": "you",
+          "startMs": 2068,
+          "endMs": 2166
+        },
+        {
+          "text": "were",
+          "startMs": 2179,
+          "endMs": 2326
+        },
+        {
+          "text": "on",
+          "startMs": 2338,
+          "endMs": 2448
+        },
+        {
+          "text": "the",
+          "startMs": 2460,
+          "endMs": 2558
+        },
+        {
+          "text": "other",
+          "startMs": 2571,
+          "endMs": 2828
+        },
+        {
+          "text": "side",
+          "startMs": 2840,
+          "endMs": 3073
+        },
+        {
+          "text": "of",
+          "startMs": 3085,
+          "endMs": 3171
+        },
+        {
+          "text": "the",
+          "startMs": 3184,
+          "endMs": 3269
+        },
+        {
+          "text": "screen,",
+          "startMs": 3282,
+          "endMs": 3674
+        },
+        {
+          "text": "literally",
+          "startMs": 3698,
+          "endMs": 4139
+        },
+        {
+          "text": "moving.",
+          "startMs": 4152,
+          "endMs": 4666
+        }
+      ],
+      "durationMs": 4796,
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['serious']|False|None|That friend told him later: you were on the other side of the screen, literally moving."
+    },
+    {
+      "type": "doc",
+      "narration": "But it wasn't Robin. It was the recording.",
+      "tone": [
+        "low",
+        "punch"
+      ],
+      "emphasis": [
+        "wasn't",
+        "Robin"
+      ],
+      "red": [
+        "recording"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/north-korea-facestealer/media/window-man.mp4",
+            "start": 0.4,
+            "focus": "82% 50%"
+          },
+          {
+            "kind": "face",
+            "seed": 7,
+            "hot": true,
+            "stolenOn": "It",
+            "drop": 200,
+            "label": "PLAYBACK",
+            "on": "recording",
+            "transition": "glitch"
+          }
+        ]
+      },
+      "quiet": true,
+      "audio": "videos/north-korea-facestealer/scene-07.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 150,
+          "endMs": 256
+        },
+        {
+          "text": "it",
+          "startMs": 269,
+          "endMs": 389
+        },
+        {
+          "text": "wasn't",
+          "startMs": 402,
+          "endMs": 828
+        },
+        {
+          "text": "Robin.",
+          "startMs": 841,
+          "endMs": 1413
+        },
+        {
+          "text": "It",
+          "startMs": 1733,
+          "endMs": 1842
+        },
+        {
+          "text": "was",
+          "startMs": 1855,
+          "endMs": 2046
+        },
+        {
+          "text": "the",
+          "startMs": 2059,
+          "endMs": 2181
+        },
+        {
+          "text": "recording.",
+          "startMs": 2195,
+          "endMs": 2970
+        }
+      ],
+      "durationMs": 3100,
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['low', 'punch']|False|None|But it wasn't Robin. It was the recording."
+    },
+    {
+      "type": "doc",
+      "narration": "The FBI calls it: Face Stealer. Agents recovered more than nine hundred webcam videos. Over four hundred million dollars... gone.",
+      "tone": [
+        "serious",
+        "hype",
+        "punch"
+      ],
+      "emphasis": [
+        "nine",
+        "hundred",
+        "four",
+        "million"
+      ],
+      "red": [
+        "gone"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/north-korea-facestealer/media/fbi-sunset.jpg",
+            "move": "in"
+          },
+          {
+            "kind": "file",
+            "on": "calls",
+            "head": "CASE NOTES",
+            "rows": [
+              [
+                "Named by",
+                "FBI",
+                "FBI"
+              ],
+              [
+                "Videos",
+                "900+",
+                ""
+              ],
+              [
+                "Stolen",
+                "$400 million+",
+                ""
+              ]
+            ],
+            "stamp": "FACESTEALER",
+            "stampOn": "Face"
+          },
+          {
+            "kind": "wall",
+            "on": "Agents"
+          },
+          {
+            "kind": "video",
+            "src": "videos/north-korea-facestealer/media/cash-hands.mp4",
+            "on": "Over",
+            "start": 0.4
+          }
+        ],
+        "hide": [
+          "Face",
+          "Stealer"
+        ]
+      },
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['serious', 'hype', 'punch']|False|None|The FBI calls it: Face Stealer. Agents recovered more than nine hundred webcam videos. Over four hundred million dollars... gone.",
+      "audio": "videos/north-korea-facestealer/scene-08.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 120,
+          "endMs": 182
+        },
+        {
+          "text": "FBI",
+          "startMs": 194,
+          "endMs": 672
+        },
+        {
+          "text": "calls",
+          "startMs": 684,
+          "endMs": 1052
+        },
+        {
+          "text": "it:",
+          "startMs": 1064,
+          "endMs": 1284
+        },
+        {
+          "text": "Face",
+          "startMs": 1444,
+          "endMs": 1670
+        },
+        {
+          "text": "Stealer.",
+          "startMs": 1681,
+          "endMs": 2123
+        },
+        {
+          "text": "Agents",
+          "startMs": 2443,
+          "endMs": 2891
+        },
+        {
+          "text": "recovered",
+          "startMs": 2904,
+          "endMs": 3407
+        },
+        {
+          "text": "more",
+          "startMs": 3421,
+          "endMs": 3652
+        },
+        {
+          "text": "than",
+          "startMs": 3665,
+          "endMs": 3815
+        },
+        {
+          "text": "nine",
+          "startMs": 3828,
+          "endMs": 4087
+        },
+        {
+          "text": "hundred",
+          "startMs": 4100,
+          "endMs": 4494
+        },
+        {
+          "text": "webcam",
+          "startMs": 4508,
+          "endMs": 5051
+        },
+        {
+          "text": "videos.",
+          "startMs": 5065,
+          "endMs": 5717
+        },
+        {
+          "text": "Over",
+          "startMs": 5927,
+          "endMs": 6147
+        },
+        {
+          "text": "four",
+          "startMs": 6159,
+          "endMs": 6417
+        },
+        {
+          "text": "hundred",
+          "startMs": 6429,
+          "endMs": 6748
+        },
+        {
+          "text": "million",
+          "startMs": 6760,
+          "endMs": 7128
+        },
+        {
+          "text": "dollars...",
+          "startMs": 7140,
+          "endMs": 7642
+        },
+        {
+          "text": "gone.",
+          "startMs": 8071,
+          "endMs": 8488
+        }
+      ],
+      "durationMs": 8618
+    },
+    {
+      "type": "doc",
+      "narration": "And the hackers had help. The Wall Street Journal says they used ChatGPT, Gemini, Claude and Grok.",
+      "tone": [
+        "question",
+        "plain"
+      ],
+      "emphasis": [
+        "help"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/north-korea-facestealer/media/py-street.jpg",
+            "move": "in"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/north-korea-facestealer/media/kim.jpg",
+            "focus": "50% 25%",
+            "on": "hackers",
+            "move": "out"
+          },
+          {
+            "kind": "article",
+            "source": "TechCrunch",
+            "date": "December 26, 2026",
+            "text": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+            "mark": "powered by AI",
+            "on": "The"
+          },
+          {
+            "kind": "bars",
+            "title": "AI chatbots the hackers used",
+            "source": "Days of use, records seen by the WSJ",
+            "unit": "days",
+            "rows": [
+              [
+                "Gemini",
+                121,
+                "Gemini"
+              ],
+              [
+                "ChatGPT",
+                107,
+                "ChatGPT"
+              ],
+              [
+                "Claude",
+                49,
+                "Claude"
+              ],
+              [
+                "Grok",
+                39,
+                "Grok"
+              ]
+            ],
+            "on": "they"
+          }
+        ],
+        "hide": [
+          "ChatGPT",
+          "Gemini",
+          "Claude",
+          "and",
+          "Grok"
+        ]
+      },
+      "audio": "videos/north-korea-facestealer/scene-09.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 110,
+          "endMs": 182
+        },
+        {
+          "text": "the",
+          "startMs": 194,
+          "endMs": 278
+        },
+        {
+          "text": "hackers",
+          "startMs": 290,
+          "endMs": 735
+        },
+        {
+          "text": "had",
+          "startMs": 747,
+          "endMs": 927
+        },
+        {
+          "text": "help.",
+          "startMs": 939,
+          "endMs": 1420
+        },
+        {
+          "text": "The",
+          "startMs": 1600,
+          "endMs": 2145
+        },
+        {
+          "text": "Wall",
+          "startMs": 2156,
+          "endMs": 2452
+        },
+        {
+          "text": "Street",
+          "startMs": 2463,
+          "endMs": 2838
+        },
+        {
+          "text": "Journal",
+          "startMs": 2850,
+          "endMs": 3850
+        },
+        {
+          "text": "says",
+          "startMs": 3872,
+          "endMs": 4384
+        },
+        {
+          "text": "they",
+          "startMs": 4406,
+          "endMs": 4713
+        },
+        {
+          "text": "used",
+          "startMs": 4725,
+          "endMs": 5315
+        },
+        {
+          "text": "ChatGPT,",
+          "startMs": 4827,
+          "endMs": 5315
+        },
+        {
+          "text": "Gemini,",
+          "startMs": 4827,
+          "endMs": 5315
+        },
+        {
+          "text": "Claude",
+          "startMs": 4827,
+          "endMs": 5315
+        },
+        {
+          "text": "and",
+          "startMs": 4827,
+          "endMs": 5315
+        },
+        {
+          "text": "Grok.",
+          "startMs": 4827,
+          "endMs": 5315
+        }
+      ],
+      "durationMs": 5445,
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['question', 'plain']|False|None|And the hackers had help. The Wall Street Journal says they used ChatGPT, Gemini, Claude and Grok."
+    },
+    {
+      "type": "doc",
+      "narration": "So if a friend calls, and there's no sound? Don't click. Hang up, and phone them. Because",
+      "tone": [
+        "question",
+        "punch",
+        "plain",
+        "low"
+      ],
+      "emphasis": [
+        "no",
+        "sound",
+        "hang",
+        "up"
+      ],
+      "red": [
+        "Don't",
+        "click"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "ring",
+            "name": "A friend",
+            "sub": "Video call",
+            "seed": 15
+          },
+          {
+            "kind": "call",
+            "people": [
+              "A friend",
+              "You"
+            ],
+            "seeds": [
+              15,
+              19
+            ],
+            "muted": true,
+            "popup": {
+              "title": "No sound?",
+              "button": "Fix audio",
+              "on": "Don't",
+              "clickOn": "never"
+            },
+            "on": "Don't"
+          },
+          {
+            "kind": "ring",
+            "name": "Call ended",
+            "sub": "",
+            "seed": 15,
+            "hot": true,
+            "on": "Hang"
+          },
+          {
+            "kind": "face",
+            "seed": 7,
+            "label": "FACE COPIED",
+            "instant": true,
+            "on": "Because",
+            "drift": 0
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "audio": "videos/north-korea-facestealer/scene-10.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 110,
+          "endMs": 242
+        },
+        {
+          "text": "if",
+          "startMs": 254,
+          "endMs": 362
+        },
+        {
+          "text": "a",
+          "startMs": 374,
+          "endMs": 447
+        },
+        {
+          "text": "friend",
+          "startMs": 459,
+          "endMs": 759
+        },
+        {
+          "text": "calls,",
+          "startMs": 771,
+          "endMs": 1132
+        },
+        {
+          "text": "and",
+          "startMs": 1156,
+          "endMs": 1240
+        },
+        {
+          "text": "there's",
+          "startMs": 1252,
+          "endMs": 1456
+        },
+        {
+          "text": "no",
+          "startMs": 1468,
+          "endMs": 1624
+        },
+        {
+          "text": "sound?",
+          "startMs": 1636,
+          "endMs": 2177
+        },
+        {
+          "text": "Don't",
+          "startMs": 2497,
+          "endMs": 2768
+        },
+        {
+          "text": "click.",
+          "startMs": 2782,
+          "endMs": 3298
+        },
+        {
+          "text": "Hang",
+          "startMs": 3478,
+          "endMs": 3660
+        },
+        {
+          "text": "up,",
+          "startMs": 3671,
+          "endMs": 3830
+        },
+        {
+          "text": "and",
+          "startMs": 3853,
+          "endMs": 3944
+        },
+        {
+          "text": "phone",
+          "startMs": 3955,
+          "endMs": 4228
+        },
+        {
+          "text": "them.",
+          "startMs": 4240,
+          "endMs": 4524
+        },
+        {
+          "text": "Because",
+          "startMs": 4764,
+          "endMs": 5216
+        }
+      ],
+      "durationMs": 5256,
+      "voiced": "directed2|en-US-EmmaMultilingualNeural|['question', 'punch', 'plain', 'low']|False|40|So if a friend calls, and there's no sound? Don't click. Hang up, and phone them. Because"
+    }
+  ]
+}

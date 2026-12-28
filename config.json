@@ -8,8 +8,9 @@
     "pitch": "+2Hz"
   },
   "doc_voice": {
-    "engine": "directed",
-    "name": "en-US-EmmaMultilingualNeural"
+    "engine": "kokoro",
+    "name": "af_heart",
+    "speed": 1.05
   },
   "script_model": "claude-opus-5-5",
   "automation": {
