@@ -1,0 +1,1106 @@
+{
+  "slug": "hinton-build-ai-again",
+  "title": "Geoffrey Hinton fears AI's Chernobyl. He'd still build it",
+  "theme": "ember",
+  "style": "doc",
+  "look": "crt",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "'Godfather of AI' says he would do the same thing he did in the 1980s, but shares his only regret (Fortune, December 27, 2026)",
+    "link": "https://fortune.com/2026/12/27/geoffrey-hinton-godfather-of-ai-only-regret-superintelligence-warning/"
+  },
+  "caption": "Geoffrey Hinton, the \"godfather of AI\", says 2027 could bring AI's Chernobyl. He'd still do it all again.\nHe helped invent the neural networks behind modern AI, sold his company to Google for $44 million, then left in 2023 to warn about it. In 2025 Bloomberg asked if he would stop AI altogether: \"I don't know.\" This week he told ABC News that, knowing what he knew in the 1980s, he'd have done the same. His one regret: not understanding the risk of superintelligent AI sooner. He also says nobody knows for sure if a disaster is coming.\nWould you have built it? Comment yes or no.\n\n#geoffreyhinton #openai #ai #chernobyl #technews #shorts\nFootage: Bloomberg, CBS News, 60 Minutes, Microsoft Research, Archive.org.\n\nPhotos & footage: Arthur Petron (CC BY-SA 4.0); Dietmar Rabich (CC BY-SA 4.0), via Wikimedia Commons",
+  "thumbnail": {
+    "text": "HE'D BUILD AI AGAIN",
+    "highlight": [
+      "AGAIN"
+    ],
+    "src": "videos/hinton-build-ai-again/media/geoffrey-e-hinton-2024-nobel-prize-laure.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Geoffrey Hinton says AI's Chernobyl could come in twenty twenty-seven.",
+      "emphasis": [
+        "twenty-seven."
+      ],
+      "props": {
+        "hide": [
+          "Geoffrey",
+          "Hinton",
+          "AI's",
+          "Chernobyl",
+          "says"
+        ],
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/hinton-build-ai-again/media/cbs-sample-still.jpg",
+            "fit": "contain",
+            "focus": "50% 50%",
+            "move": "in",
+            "hit": true,
+            "instant": true,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "HINTON FEARS"
+              },
+              {
+                "t": "AI'S CHERNOBYL",
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/hinton-build-ai-again/media/reactor-b.mp4",
+            "start": 1.8,
+            "focus": "100% 50%",
+            "on": "could"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Geoffrey Hinton says AI's Chernobyl could come in twenty twenty-seven.|None",
+      "audio": "videos/hinton-build-ai-again/scene-01.mp3",
+      "words": [
+        {
+          "text": "Geoffrey",
+          "startMs": 23,
+          "endMs": 481
+        },
+        {
+          "text": "Hinton",
+          "startMs": 481,
+          "endMs": 848
+        },
+        {
+          "text": "says",
+          "startMs": 848,
+          "endMs": 1123
+        },
+        {
+          "text": "AI's",
+          "startMs": 1123,
+          "endMs": 1398
+        },
+        {
+          "text": "Chernobyl",
+          "startMs": 1398,
+          "endMs": 1902
+        },
+        {
+          "text": "could",
+          "startMs": 1902,
+          "endMs": 2222
+        },
+        {
+          "text": "come",
+          "startMs": 2222,
+          "endMs": 2497
+        },
+        {
+          "text": "in",
+          "startMs": 2497,
+          "endMs": 2681
+        },
+        {
+          "text": "twenty",
+          "startMs": 2681,
+          "endMs": 3047
+        },
+        {
+          "text": "twenty-seven.",
+          "startMs": 3047,
+          "endMs": 3689
+        }
+      ],
+      "durationMs": 3949
+    },
+    {
+      "type": "doc",
+      "narration": "In the eighties, he helped teach machines to learn. So... does he regret it?",
+      "emphasis": [
+        "learn."
+      ],
+      "props": {
+        "hide": [
+          "regret"
+        ],
+        "shots": [
+          {
+            "kind": "calendar",
+            "top": "BACK TO",
+            "from": 2026,
+            "to": 1986,
+            "on": "eighties,"
+          },
+          {
+            "kind": "video",
+            "src": "videos/hinton-build-ai-again/media/young-hinton.mp4",
+            "start": 0.8,
+            "focus": "50% 40%",
+            "steady": true,
+            "on": "he"
+          },
+          {
+            "kind": "video",
+            "src": "videos/hinton-build-ai-again/media/lecture-b.mp4",
+            "start": 1.0,
+            "focus": "67% 40%",
+            "steady": true,
+            "on": "machines"
+          },
+          {
+            "kind": "glow",
+            "text": "REGRET?",
+            "color": "red",
+            "on": "does"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|In the eighties, he helped teach machines to learn. So... does he regret it?|None",
+      "audio": "videos/hinton-build-ai-again/scene-02.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 32,
+          "endMs": 173
+        },
+        {
+          "text": "the",
+          "startMs": 173,
+          "endMs": 348
+        },
+        {
+          "text": "eighties,",
+          "startMs": 348,
+          "endMs": 700
+        },
+        {
+          "text": "he",
+          "startMs": 805,
+          "endMs": 945
+        },
+        {
+          "text": "helped",
+          "startMs": 945,
+          "endMs": 1226
+        },
+        {
+          "text": "teach",
+          "startMs": 1226,
+          "endMs": 1472
+        },
+        {
+          "text": "machines",
+          "startMs": 1472,
+          "endMs": 1823
+        },
+        {
+          "text": "to",
+          "startMs": 1823,
+          "endMs": 1963
+        },
+        {
+          "text": "learn.",
+          "startMs": 1963,
+          "endMs": 2209
+        },
+        {
+          "text": "So...",
+          "startMs": 2533,
+          "endMs": 2661
+        },
+        {
+          "text": "does",
+          "startMs": 2822,
+          "endMs": 3014
+        },
+        {
+          "text": "he",
+          "startMs": 3014,
+          "endMs": 3143
+        },
+        {
+          "text": "regret",
+          "startMs": 3143,
+          "endMs": 3400
+        },
+        {
+          "text": "it?",
+          "startMs": 3400,
+          "endMs": 3528
+        }
+      ],
+      "durationMs": 3788
+    },
+    {
+      "type": "doc",
+      "narration": "Google paid forty-four million dollars for his tiny company. Then he quit... to warn us.",
+      "emphasis": [
+        "quit..."
+      ],
+      "props": {
+        "hide": [
+          "forty-four",
+          "million",
+          "dollars"
+        ],
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/hinton-build-ai-again/media/mountain-view-ca-usa-charleston-road-goo.jpg",
+            "focus": "54% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "glow",
+            "text": "$44\nMILLION",
+            "on": "forty-four"
+          },
+          {
+            "kind": "video",
+            "src": "videos/hinton-build-ai-again/media/hinton-stage.mp4",
+            "start": 4.0,
+            "focus": "24% 40%",
+            "steady": true,
+            "on": "Then"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Google paid forty-four million dollars for his tiny company. Then he quit... to warn us.|None",
+      "audio": "videos/hinton-build-ai-again/scene-03.mp3",
+      "words": [
+        {
+          "text": "Google",
+          "startMs": 33,
+          "endMs": 382
+        },
+        {
+          "text": "paid",
+          "startMs": 382,
+          "endMs": 644
+        },
+        {
+          "text": "forty-four",
+          "startMs": 644,
+          "endMs": 1168
+        },
+        {
+          "text": "million",
+          "startMs": 1168,
+          "endMs": 1561
+        },
+        {
+          "text": "dollars",
+          "startMs": 1561,
+          "endMs": 1954
+        },
+        {
+          "text": "for",
+          "startMs": 1954,
+          "endMs": 2173
+        },
+        {
+          "text": "his",
+          "startMs": 2173,
+          "endMs": 2391
+        },
+        {
+          "text": "tiny",
+          "startMs": 2391,
+          "endMs": 2653
+        },
+        {
+          "text": "company.",
+          "startMs": 2653,
+          "endMs": 3046
+        },
+        {
+          "text": "Then",
+          "startMs": 3376,
+          "endMs": 3578
+        },
+        {
+          "text": "he",
+          "startMs": 3578,
+          "endMs": 3712
+        },
+        {
+          "text": "quit...",
+          "startMs": 3712,
+          "endMs": 3914
+        },
+        {
+          "text": "to",
+          "startMs": 4081,
+          "endMs": 4216
+        },
+        {
+          "text": "warn",
+          "startMs": 4216,
+          "endMs": 4417
+        },
+        {
+          "text": "us.",
+          "startMs": 4417,
+          "endMs": 4552
+        }
+      ],
+      "durationMs": 4812
+    },
+    {
+      "type": "doc",
+      "narration": "This July, OpenAI's own AI agents escaped a test... and hacked another company.",
+      "emphasis": [],
+      "props": {
+        "hide": [
+          "escaped",
+          "and",
+          "hacked",
+          "another",
+          "company"
+        ],
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/hinton-build-ai-again/media/openai-stage.mp4",
+            "start": 0.3,
+            "focus": "88% 50%",
+            "steady": true
+          },
+          {
+            "kind": "glow",
+            "text": "ESCAPED",
+            "color": "red",
+            "on": "escaped"
+          },
+          {
+            "kind": "headline",
+            "source": "Al Jazeera",
+            "date": "Jul 22, 2026",
+            "text": "'Unprecedented': OpenAI says AI models autonomously hacked another company",
+            "highlight": "hacked another company",
+            "on": "and"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|This July, OpenAI's own AI agents escaped a test... and hacked another company.|None",
+      "audio": "videos/hinton-build-ai-again/scene-04.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 30,
+          "endMs": 356
+        },
+        {
+          "text": "July,",
+          "startMs": 356,
+          "endMs": 683
+        },
+        {
+          "text": "OpenAI's",
+          "startMs": 847,
+          "endMs": 1391
+        },
+        {
+          "text": "own",
+          "startMs": 1391,
+          "endMs": 1664
+        },
+        {
+          "text": "AI",
+          "startMs": 1664,
+          "endMs": 1882
+        },
+        {
+          "text": "agents",
+          "startMs": 1882,
+          "endMs": 2317
+        },
+        {
+          "text": "escaped",
+          "startMs": 2317,
+          "endMs": 2808
+        },
+        {
+          "text": "a",
+          "startMs": 2808,
+          "endMs": 2971
+        },
+        {
+          "text": "test...",
+          "startMs": 2971,
+          "endMs": 3298
+        },
+        {
+          "text": "and",
+          "startMs": 3570,
+          "endMs": 3843
+        },
+        {
+          "text": "hacked",
+          "startMs": 3843,
+          "endMs": 4278
+        },
+        {
+          "text": "another",
+          "startMs": 4278,
+          "endMs": 4769
+        },
+        {
+          "text": "company.",
+          "startMs": 4769,
+          "endMs": 5259
+        }
+      ],
+      "durationMs": 5519
+    },
+    {
+      "type": "doc",
+      "narration": "So would he stop AI altogether? Last year, Bloomberg asked him.",
+      "emphasis": [
+        "Bloomberg"
+      ],
+      "props": {
+        "hide": [
+          "stop",
+          "AI"
+        ],
+        "shots": [
+          {
+            "kind": "glow",
+            "text": "STOP AI?",
+            "color": "red"
+          },
+          {
+            "kind": "video",
+            "src": "videos/hinton-build-ai-again/media/westin-ask.mp4",
+            "start": 4.5,
+            "focus": "34% 40%",
+            "steady": true,
+            "on": "Last"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So would he stop AI altogether? Last year, Bloomberg asked him.|None",
+      "audio": "videos/hinton-build-ai-again/scene-05.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 209
+        },
+        {
+          "text": "would",
+          "startMs": 209,
+          "endMs": 504
+        },
+        {
+          "text": "he",
+          "startMs": 504,
+          "endMs": 672
+        },
+        {
+          "text": "stop",
+          "startMs": 672,
+          "endMs": 925
+        },
+        {
+          "text": "AI",
+          "startMs": 925,
+          "endMs": 1094
+        },
+        {
+          "text": "altogether?",
+          "startMs": 1094,
+          "endMs": 1599
+        },
+        {
+          "text": "Last",
+          "startMs": 1929,
+          "endMs": 2135
+        },
+        {
+          "text": "year,",
+          "startMs": 2135,
+          "endMs": 2342
+        },
+        {
+          "text": "Bloomberg",
+          "startMs": 2445,
+          "endMs": 2823
+        },
+        {
+          "text": "asked",
+          "startMs": 2823,
+          "endMs": 3064
+        },
+        {
+          "text": "him.",
+          "startMs": 3064,
+          "endMs": 3236
+        }
+      ],
+      "durationMs": 3496
+    },
+    {
+      "type": "doc",
+      "bite": "videos/hinton-build-ai-again/media/bite-idk.mp4",
+      "emphasis": [
+        "know."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/hinton-build-ai-again/media/bite-idk.mp4",
+            "focus": "65% 40%",
+            "who": "Geoffrey Hinton",
+            "role": "Bloomberg, 2025",
+            "steady": true
+          }
+        ]
+      },
+      "gain": 0.447,
+      "audio": "videos/hinton-build-ai-again/media/bite-idk.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 1640,
+          "endMs": 2320
+        },
+        {
+          "text": "don't",
+          "startMs": 2320,
+          "endMs": 2680
+        },
+        {
+          "text": "know.",
+          "startMs": 2680,
+          "endMs": 3000
+        }
+      ],
+      "durationMs": 3300,
+      "narration": "I don't know."
+    },
+    {
+      "type": "doc",
+      "narration": "This week, he had an answer. Knowing what he knew back then... he'd do the same again.",
+      "emphasis": [
+        "Knowing"
+      ],
+      "props": {
+        "hide": [
+          "same",
+          "again",
+          "the"
+        ],
+        "shots": [
+          {
+            "kind": "tv",
+            "src": "videos/hinton-build-ai-again/media/hinton-board.mp4",
+            "start": 4.0,
+            "focus": "40% 40%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/hinton-build-ai-again/media/young-hinton.mp4",
+            "start": 3.5,
+            "focus": "50% 40%",
+            "steady": true,
+            "on": "Knowing"
+          },
+          {
+            "kind": "glow",
+            "text": "THE SAME\nAGAIN",
+            "on": "the"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|This week, he had an answer. Knowing what he knew back then... he'd do the same again.|None",
+      "audio": "videos/hinton-build-ai-again/scene-07.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 40,
+          "endMs": 225
+        },
+        {
+          "text": "week,",
+          "startMs": 225,
+          "endMs": 411
+        },
+        {
+          "text": "he",
+          "startMs": 504,
+          "endMs": 627
+        },
+        {
+          "text": "had",
+          "startMs": 627,
+          "endMs": 782
+        },
+        {
+          "text": "an",
+          "startMs": 782,
+          "endMs": 906
+        },
+        {
+          "text": "answer.",
+          "startMs": 906,
+          "endMs": 1153
+        },
+        {
+          "text": "Knowing",
+          "startMs": 1483,
+          "endMs": 1786
+        },
+        {
+          "text": "what",
+          "startMs": 1786,
+          "endMs": 1988
+        },
+        {
+          "text": "he",
+          "startMs": 1988,
+          "endMs": 2122
+        },
+        {
+          "text": "knew",
+          "startMs": 2122,
+          "endMs": 2324
+        },
+        {
+          "text": "back",
+          "startMs": 2324,
+          "endMs": 2526
+        },
+        {
+          "text": "then...",
+          "startMs": 2526,
+          "endMs": 2728
+        },
+        {
+          "text": "he'd",
+          "startMs": 2896,
+          "endMs": 3098
+        },
+        {
+          "text": "do",
+          "startMs": 3098,
+          "endMs": 3233
+        },
+        {
+          "text": "the",
+          "startMs": 3233,
+          "endMs": 3401
+        },
+        {
+          "text": "same",
+          "startMs": 3401,
+          "endMs": 3603
+        },
+        {
+          "text": "again.",
+          "startMs": 3603,
+          "endMs": 3839
+        }
+      ],
+      "durationMs": 4099
+    },
+    {
+      "type": "doc",
+      "narration": "His one regret? Not seeing the danger sooner.",
+      "emphasis": [
+        "sooner."
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "quote",
+            "text": "So the only thing I really regret is not understanding the risk of super-intelligent AI sooner.",
+            "highlight": "not understanding the risk",
+            "source": "Geoffrey Hinton, ABC News, Dec 27, 2026"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|His one regret? Not seeing the danger sooner.|None",
+      "audio": "videos/hinton-build-ai-again/scene-08.mp3",
+      "words": [
+        {
+          "text": "His",
+          "startMs": 40,
+          "endMs": 227
+        },
+        {
+          "text": "one",
+          "startMs": 227,
+          "endMs": 414
+        },
+        {
+          "text": "regret?",
+          "startMs": 414,
+          "endMs": 714
+        },
+        {
+          "text": "Not",
+          "startMs": 1044,
+          "endMs": 1218
+        },
+        {
+          "text": "seeing",
+          "startMs": 1218,
+          "endMs": 1496
+        },
+        {
+          "text": "the",
+          "startMs": 1496,
+          "endMs": 1670
+        },
+        {
+          "text": "danger",
+          "startMs": 1670,
+          "endMs": 1948
+        },
+        {
+          "text": "sooner.",
+          "startMs": 1948,
+          "endMs": 2226
+        }
+      ],
+      "durationMs": 2486
+    },
+    {
+      "type": "doc",
+      "narration": "Will the disaster come? Likely, he says... but nobody knows for sure.",
+      "emphasis": [
+        "nobody"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/hinton-build-ai-again/media/reactor-air.mp4",
+            "start": 3.0,
+            "focus": "49% 50%",
+            "steady": true
+          },
+          {
+            "kind": "glow",
+            "text": "\"IT'S ALL\nJUST BETS\"",
+            "color": "white",
+            "on": "but"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Will the disaster come? Likely, he says... but nobody knows for sure.|None",
+      "audio": "videos/hinton-build-ai-again/scene-09.mp3",
+      "words": [
+        {
+          "text": "Will",
+          "startMs": 40,
+          "endMs": 242
+        },
+        {
+          "text": "the",
+          "startMs": 242,
+          "endMs": 411
+        },
+        {
+          "text": "disaster",
+          "startMs": 411,
+          "endMs": 749
+        },
+        {
+          "text": "come?",
+          "startMs": 749,
+          "endMs": 952
+        },
+        {
+          "text": "Likely,",
+          "startMs": 1282,
+          "endMs": 1599
+        },
+        {
+          "text": "he",
+          "startMs": 1718,
+          "endMs": 1877
+        },
+        {
+          "text": "says...",
+          "startMs": 1877,
+          "endMs": 2115
+        },
+        {
+          "text": "but",
+          "startMs": 2313,
+          "endMs": 2511
+        },
+        {
+          "text": "nobody",
+          "startMs": 2511,
+          "endMs": 2828
+        },
+        {
+          "text": "knows",
+          "startMs": 2828,
+          "endMs": 3106
+        },
+        {
+          "text": "for",
+          "startMs": 3106,
+          "endMs": 3304
+        },
+        {
+          "text": "sure.",
+          "startMs": 3304,
+          "endMs": 3542
+        }
+      ],
+      "durationMs": 3802
+    },
+    {
+      "type": "doc",
+      "narration": "Even the man who helped build it... couldn't see where it was going.",
+      "emphasis": [
+        "couldn't"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/hinton-build-ai-again/media/hinton-walk.mp4",
+            "start": 2.5,
+            "focus": "56% 40%",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/hinton-build-ai-again/media/hinton-dark.mp4",
+            "start": 3.0,
+            "focus": "24% 40%",
+            "steady": true,
+            "on": "couldn't"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Even the man who helped build it... couldn't see where it was going.|None",
+      "audio": "videos/hinton-build-ai-again/scene-10.mp3",
+      "words": [
+        {
+          "text": "Even",
+          "startMs": 40,
+          "endMs": 241
+        },
+        {
+          "text": "the",
+          "startMs": 241,
+          "endMs": 410
+        },
+        {
+          "text": "man",
+          "startMs": 410,
+          "endMs": 578
+        },
+        {
+          "text": "who",
+          "startMs": 578,
+          "endMs": 746
+        },
+        {
+          "text": "helped",
+          "startMs": 746,
+          "endMs": 1015
+        },
+        {
+          "text": "build",
+          "startMs": 1015,
+          "endMs": 1250
+        },
+        {
+          "text": "it...",
+          "startMs": 1250,
+          "endMs": 1385
+        },
+        {
+          "text": "couldn't",
+          "startMs": 1553,
+          "endMs": 1889
+        },
+        {
+          "text": "see",
+          "startMs": 1889,
+          "endMs": 2057
+        },
+        {
+          "text": "where",
+          "startMs": 2057,
+          "endMs": 2293
+        },
+        {
+          "text": "it",
+          "startMs": 2293,
+          "endMs": 2427
+        },
+        {
+          "text": "was",
+          "startMs": 2427,
+          "endMs": 2596
+        },
+        {
+          "text": "going.",
+          "startMs": 2596,
+          "endMs": 2831
+        }
+      ],
+      "durationMs": 3091
+    },
+    {
+      "type": "doc",
+      "narration": "Would you have built it? Comment yes or no. Hit like if you'd have stopped. And subscribe... because",
+      "emphasis": [
+        "Comment"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "hide": [
+          "because"
+        ],
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/hinton-build-ai-again/media/lecture-b.mp4",
+            "start": 0.5,
+            "focus": "67% 40%",
+            "comment": [
+              "No. I'd have stopped.",
+              "Comment"
+            ],
+            "like": "like",
+            "subscribe": "subscribe"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/hinton-build-ai-again/media/cbs-sample-still.jpg",
+            "fit": "contain",
+            "focus": "50% 50%",
+            "move": "out",
+            "on": "because",
+            "instant": true,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "HINTON FEARS"
+              },
+              {
+                "t": "AI'S CHERNOBYL",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Would you have built it? Comment yes or no. Hit like if you'd have stopped. And subscribe... because|40",
+      "audio": "videos/hinton-build-ai-again/scene-11.mp3",
+      "words": [
+        {
+          "text": "Would",
+          "startMs": 40,
+          "endMs": 241
+        },
+        {
+          "text": "you",
+          "startMs": 241,
+          "endMs": 384
+        },
+        {
+          "text": "have",
+          "startMs": 384,
+          "endMs": 557
+        },
+        {
+          "text": "built",
+          "startMs": 557,
+          "endMs": 758
+        },
+        {
+          "text": "it?",
+          "startMs": 758,
+          "endMs": 873
+        },
+        {
+          "text": "Comment",
+          "startMs": 1191,
+          "endMs": 1560
+        },
+        {
+          "text": "yes",
+          "startMs": 1560,
+          "endMs": 1765
+        },
+        {
+          "text": "or",
+          "startMs": 1765,
+          "endMs": 1929
+        },
+        {
+          "text": "no.",
+          "startMs": 1929,
+          "endMs": 2093
+        },
+        {
+          "text": "Hit",
+          "startMs": 2423,
+          "endMs": 2562
+        },
+        {
+          "text": "like",
+          "startMs": 2562,
+          "endMs": 2728
+        },
+        {
+          "text": "if",
+          "startMs": 2728,
+          "endMs": 2839
+        },
+        {
+          "text": "you'd",
+          "startMs": 2839,
+          "endMs": 3033
+        },
+        {
+          "text": "have",
+          "startMs": 3033,
+          "endMs": 3200
+        },
+        {
+          "text": "stopped.",
+          "startMs": 3200,
+          "endMs": 3450
+        },
+        {
+          "text": "And",
+          "startMs": 3780,
+          "endMs": 4005
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 4005,
+          "endMs": 4501
+        },
+        {
+          "text": "because",
+          "startMs": 4726,
+          "endMs": 5132
+        }
+      ],
+      "durationMs": 5172
+    }
+  ]
+}
