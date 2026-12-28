@@ -1,0 +1,1621 @@
+{
+  "slug": "elon-ai-2027",
+  "title": "Elon Musk: AI beats you at everything in 2027. Or not?",
+  "style": "doc",
+  "look": "case",
+  "kind": "news",
+  "status": "rendered",
+  "theme": "ember",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "breaking": true,
+  "caption": "Elon Musk says AI will beat almost all humans at everything in 2027. He has moved that date before.\n\nOn December 25, Musk posted on X that digital super intelligence \"will exceed almost all (maybe all) humans at everything in 2027\". He gave no test and no proof. In 2024 the date was the end of 2025, then 2026. AI scientist Gary Marcus predicts we won't get there in 2027.\n\nWill AI beat you in 2027? Yes or no?\n\n#elonmusk #ai #superintelligence #agi #technews #shorts\nFootage: World Economic Forum via Business Insider, The Economist, SALT, Rai, Tesla, Google DeepMind via SciNews.",
+  "source": {
+    "title": "Elon Musk Says Superintelligence Will Beat Almost All Humans at Everything in 2027, but Skeptics Push Back",
+    "link": "https://www.ibtimes.com.au/elon-musk-digital-superintelligence-2027-prediction-1881899"
+  },
+  "thumbnail": {
+    "text": "AI BEATS YOU IN 2027?",
+    "highlight": [
+      "2027?"
+    ],
+    "src": "videos/elon-ai-2027/media/cover.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Elon Musk says AI will beat you at everything... in twenty twenty-seven.",
+      "emphasis": [
+        "everything"
+      ],
+      "red": [
+        "beat"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "depth",
+            "src": "videos/elon-ai-2027/media/musk.mp4",
+            "fg": "videos/elon-ai-2027/media/musk-fg.webm",
+            "rows": [
+              {
+                "t": "MUSK: IN 2027",
+                "on": 0
+              },
+              {
+                "t": "AI BEATS YOU",
+                "on": 0,
+                "color": "red"
+              }
+            ],
+            "y": 150,
+            "zoom": 1.02,
+            "push": 0.05,
+            "start": 0
+          },
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/opti.mp4",
+            "on": "everything",
+            "start": 0.6
+          }
+        ],
+        "cap": "low",
+        "hide": [
+          "Elon",
+          "Musk",
+          "twenty",
+          "twenty-seven",
+          "in"
+        ]
+      },
+      "audio": "videos/elon-ai-2027/scene-01.mp3",
+      "words": [
+        {
+          "text": "Elon",
+          "startMs": 31,
+          "endMs": 312
+        },
+        {
+          "text": "Musk",
+          "startMs": 312,
+          "endMs": 594
+        },
+        {
+          "text": "says",
+          "startMs": 594,
+          "endMs": 875
+        },
+        {
+          "text": "AI",
+          "startMs": 875,
+          "endMs": 1063
+        },
+        {
+          "text": "will",
+          "startMs": 1063,
+          "endMs": 1344
+        },
+        {
+          "text": "beat",
+          "startMs": 1344,
+          "endMs": 1626
+        },
+        {
+          "text": "you",
+          "startMs": 1626,
+          "endMs": 1861
+        },
+        {
+          "text": "at",
+          "startMs": 1861,
+          "endMs": 2048
+        },
+        {
+          "text": "everything...",
+          "startMs": 2048,
+          "endMs": 2611
+        },
+        {
+          "text": "in",
+          "startMs": 2846,
+          "endMs": 3034
+        },
+        {
+          "text": "twenty",
+          "startMs": 3034,
+          "endMs": 3409
+        },
+        {
+          "text": "twenty-seven.",
+          "startMs": 3409,
+          "endMs": 4066
+        }
+      ],
+      "durationMs": 4326,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Elon Musk says AI will beat you at everything... in twenty twenty-seven.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "Not just chess. Not just Go. Everything.",
+      "emphasis": [
+        "chess",
+        "Go"
+      ],
+      "red": [
+        "Everything"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/kasp1.mp4",
+            "start": 0.4
+          },
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/sedol.mp4",
+            "on": "Go",
+            "start": 0.5
+          },
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/kasp2.mp4",
+            "on": "Everything",
+            "start": 0.5
+          }
+        ],
+        "cap": "low",
+        "hide": []
+      },
+      "audio": "videos/elon-ai-2027/scene-02.mp3",
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 40,
+          "endMs": 231
+        },
+        {
+          "text": "just",
+          "startMs": 231,
+          "endMs": 461
+        },
+        {
+          "text": "chess.",
+          "startMs": 461,
+          "endMs": 728
+        },
+        {
+          "text": "Not",
+          "startMs": 1058,
+          "endMs": 1257
+        },
+        {
+          "text": "just",
+          "startMs": 1257,
+          "endMs": 1495
+        },
+        {
+          "text": "Go.",
+          "startMs": 1495,
+          "endMs": 1654
+        },
+        {
+          "text": "Everything.",
+          "startMs": 1984,
+          "endMs": 2388
+        }
+      ],
+      "durationMs": 2648,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Not just chess. Not just Go. Everything.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "He posted it on Christmas Day. In his words: almost all, maybe all, humans.",
+      "emphasis": [
+        "Christmas",
+        "Day"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/tsla1.mp4",
+            "start": 0.3
+          },
+          {
+            "kind": "quote",
+            "on": "words",
+            "text": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027.",
+            "source": "Elon Musk on X, December 25, 2026",
+            "highlight": "almost all (maybe all) humans"
+          }
+        ],
+        "cap": "low",
+        "hide": [
+          "words",
+          "almost",
+          "all",
+          "maybe",
+          "humans",
+          "in",
+          "his"
+        ]
+      },
+      "audio": "videos/elon-ai-2027/scene-03.mp3",
+      "words": [
+        {
+          "text": "He",
+          "startMs": 40,
+          "endMs": 189
+        },
+        {
+          "text": "posted",
+          "startMs": 189,
+          "endMs": 487
+        },
+        {
+          "text": "it",
+          "startMs": 487,
+          "endMs": 637
+        },
+        {
+          "text": "on",
+          "startMs": 637,
+          "endMs": 786
+        },
+        {
+          "text": "Christmas",
+          "startMs": 786,
+          "endMs": 1196
+        },
+        {
+          "text": "Day.",
+          "startMs": 1196,
+          "endMs": 1382
+        },
+        {
+          "text": "In",
+          "startMs": 1707,
+          "endMs": 1870
+        },
+        {
+          "text": "his",
+          "startMs": 1870,
+          "endMs": 2074
+        },
+        {
+          "text": "words:",
+          "startMs": 2074,
+          "endMs": 2359
+        },
+        {
+          "text": "almost",
+          "startMs": 2482,
+          "endMs": 2808
+        },
+        {
+          "text": "all,",
+          "startMs": 2808,
+          "endMs": 3011
+        },
+        {
+          "text": "maybe",
+          "startMs": 3134,
+          "endMs": 3419
+        },
+        {
+          "text": "all,",
+          "startMs": 3419,
+          "endMs": 3623
+        },
+        {
+          "text": "humans.",
+          "startMs": 3745,
+          "endMs": 4071
+        }
+      ],
+      "durationMs": 4331,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|He posted it on Christmas Day. In his words: almost all, maybe all, humans.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "He was answering a warning. Physicist Max Tegmark says people inside AI companies told him: that could be the year we lose control.",
+      "emphasis": [
+        "lose"
+      ],
+      "red": [
+        "control"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "dossier",
+            "src": "videos/elon-ai-2027/media/tegm.mp4",
+            "start": 0.2,
+            "box": {
+              "x": 50,
+              "y": 36,
+              "w": 70,
+              "h": 38
+            },
+            "cardTitle": "THE WARNING",
+            "cardTop": 1430,
+            "card": [
+              [
+                "Name",
+                "Max Tegmark",
+                "Max"
+              ],
+              [
+                "Job",
+                "MIT physicist",
+                "Physicist"
+              ],
+              [
+                "Told",
+                "by AI workers",
+                "companies"
+              ]
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/side.mp4",
+            "on": "year",
+            "start": 0.0
+          }
+        ],
+        "cap": "top",
+        "hide": [
+          "Max",
+          "Tegmark",
+          "Physicist"
+        ]
+      },
+      "audio": "videos/elon-ai-2027/scene-04.mp3",
+      "words": [
+        {
+          "text": "He",
+          "startMs": 40,
+          "endMs": 182
+        },
+        {
+          "text": "was",
+          "startMs": 182,
+          "endMs": 358
+        },
+        {
+          "text": "answering",
+          "startMs": 358,
+          "endMs": 747
+        },
+        {
+          "text": "a",
+          "startMs": 747,
+          "endMs": 853
+        },
+        {
+          "text": "warning.",
+          "startMs": 853,
+          "endMs": 1171
+        },
+        {
+          "text": "Physicist",
+          "startMs": 1501,
+          "endMs": 2044
+        },
+        {
+          "text": "Max",
+          "startMs": 2044,
+          "endMs": 2290
+        },
+        {
+          "text": "Tegmark",
+          "startMs": 2290,
+          "endMs": 2734
+        },
+        {
+          "text": "says",
+          "startMs": 2734,
+          "endMs": 3030
+        },
+        {
+          "text": "people",
+          "startMs": 3030,
+          "endMs": 3424
+        },
+        {
+          "text": "inside",
+          "startMs": 3424,
+          "endMs": 3819
+        },
+        {
+          "text": "AI",
+          "startMs": 3819,
+          "endMs": 4016
+        },
+        {
+          "text": "companies",
+          "startMs": 4016,
+          "endMs": 4558
+        },
+        {
+          "text": "told",
+          "startMs": 4558,
+          "endMs": 4854
+        },
+        {
+          "text": "him:",
+          "startMs": 4854,
+          "endMs": 5101
+        },
+        {
+          "text": "that",
+          "startMs": 5249,
+          "endMs": 5545
+        },
+        {
+          "text": "could",
+          "startMs": 5545,
+          "endMs": 5890
+        },
+        {
+          "text": "be",
+          "startMs": 5890,
+          "endMs": 6087
+        },
+        {
+          "text": "the",
+          "startMs": 6087,
+          "endMs": 6334
+        },
+        {
+          "text": "year",
+          "startMs": 6334,
+          "endMs": 6630
+        },
+        {
+          "text": "we",
+          "startMs": 6630,
+          "endMs": 6827
+        },
+        {
+          "text": "lose",
+          "startMs": 6827,
+          "endMs": 7123
+        },
+        {
+          "text": "control.",
+          "startMs": 7123,
+          "endMs": 7567
+        }
+      ],
+      "durationMs": 7827,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|He was answering a warning. Physicist Max Tegmark says people inside AI companies told him: that could be the year we lose control.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "Scary. But look at the dates.",
+      "emphasis": [
+        "dates"
+      ],
+      "red": [
+        "Scary"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/musk2.mp4",
+            "start": 0.5,
+            "push": 0.2
+          }
+        ],
+        "cap": "low",
+        "hide": []
+      },
+      "audio": "videos/elon-ai-2027/scene-05.mp3",
+      "words": [
+        {
+          "text": "Scary.",
+          "startMs": 40,
+          "endMs": 314
+        },
+        {
+          "text": "But",
+          "startMs": 644,
+          "endMs": 786
+        },
+        {
+          "text": "look",
+          "startMs": 786,
+          "endMs": 957
+        },
+        {
+          "text": "at",
+          "startMs": 957,
+          "endMs": 1070
+        },
+        {
+          "text": "the",
+          "startMs": 1070,
+          "endMs": 1212
+        },
+        {
+          "text": "dates.",
+          "startMs": 1212,
+          "endMs": 1411
+        }
+      ],
+      "durationMs": 1671,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Scary. But look at the dates.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "In twenty twenty-four, he said AI would pass us by the end of twenty twenty-five. Then he said twenty twenty-six... for sure.",
+      "emphasis": [
+        "pass",
+        "us"
+      ],
+      "red": [
+        "sure"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "file",
+            "head": "MUSK'S PREDICTIONS",
+            "top": 560,
+            "rows": [
+              [
+                "Said 2024",
+                "end of 2025",
+                "twenty-five"
+              ],
+              [
+                "Said 2025",
+                "2026, for sure",
+                "twenty-six"
+              ],
+              [
+                "Said now",
+                "2027",
+                "sure"
+              ]
+            ],
+            "stamp": "MOVED",
+            "stampOn": "sure"
+          }
+        ],
+        "cap": "top",
+        "hide": [
+          "twenty",
+          "twenty-five",
+          "twenty-six"
+        ]
+      },
+      "audio": "videos/elon-ai-2027/scene-06.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 36,
+          "endMs": 209
+        },
+        {
+          "text": "twenty",
+          "startMs": 209,
+          "endMs": 555
+        },
+        {
+          "text": "twenty-four,",
+          "startMs": 555,
+          "endMs": 1117
+        },
+        {
+          "text": "he",
+          "startMs": 1247,
+          "endMs": 1420
+        },
+        {
+          "text": "said",
+          "startMs": 1420,
+          "endMs": 1680
+        },
+        {
+          "text": "AI",
+          "startMs": 1680,
+          "endMs": 1853
+        },
+        {
+          "text": "would",
+          "startMs": 1853,
+          "endMs": 2155
+        },
+        {
+          "text": "pass",
+          "startMs": 2155,
+          "endMs": 2415
+        },
+        {
+          "text": "us",
+          "startMs": 2415,
+          "endMs": 2588
+        },
+        {
+          "text": "by",
+          "startMs": 2588,
+          "endMs": 2761
+        },
+        {
+          "text": "the",
+          "startMs": 2761,
+          "endMs": 2977
+        },
+        {
+          "text": "end",
+          "startMs": 2977,
+          "endMs": 3193
+        },
+        {
+          "text": "of",
+          "startMs": 3193,
+          "endMs": 3366
+        },
+        {
+          "text": "twenty",
+          "startMs": 3366,
+          "endMs": 3712
+        },
+        {
+          "text": "twenty-five.",
+          "startMs": 3712,
+          "endMs": 4275
+        },
+        {
+          "text": "Then",
+          "startMs": 4605,
+          "endMs": 4841
+        },
+        {
+          "text": "he",
+          "startMs": 4841,
+          "endMs": 4999
+        },
+        {
+          "text": "said",
+          "startMs": 4999,
+          "endMs": 5235
+        },
+        {
+          "text": "twenty",
+          "startMs": 5235,
+          "endMs": 5550
+        },
+        {
+          "text": "twenty-six...",
+          "startMs": 5550,
+          "endMs": 6023
+        },
+        {
+          "text": "for",
+          "startMs": 6220,
+          "endMs": 6417
+        },
+        {
+          "text": "sure.",
+          "startMs": 6417,
+          "endMs": 6653
+        }
+      ],
+      "durationMs": 6913,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|In twenty twenty-four, he said AI would pass us by the end of twenty twenty-five. Then he said twenty twenty-six... for sure.|None"
+    },
+    {
+      "type": "doc",
+      "emphasis": [
+        "smarter",
+        "human",
+        "later"
+      ],
+      "red": [
+        "this",
+        "year"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/bite-davos.mp4",
+            "who": "Elon Musk",
+            "role": "Davos, January 2026",
+            "steady": true,
+            "whoY": 1040
+          }
+        ],
+        "cap": "low",
+        "hide": []
+      },
+      "bite": "videos/elon-ai-2027/media/bite-davos.mp4",
+      "audio": "videos/elon-ai-2027/media/bite-davos.mp4",
+      "words": [
+        {
+          "text": "We",
+          "startMs": 109,
+          "endMs": 150
+        },
+        {
+          "text": "might",
+          "startMs": 150,
+          "endMs": 290
+        },
+        {
+          "text": "have",
+          "startMs": 290,
+          "endMs": 630
+        },
+        {
+          "text": "AI",
+          "startMs": 630,
+          "endMs": 1710
+        },
+        {
+          "text": "that",
+          "startMs": 1710,
+          "endMs": 1930
+        },
+        {
+          "text": "is",
+          "startMs": 1930,
+          "endMs": 2130
+        },
+        {
+          "text": "smarter",
+          "startMs": 2130,
+          "endMs": 2410
+        },
+        {
+          "text": "than",
+          "startMs": 2410,
+          "endMs": 2609
+        },
+        {
+          "text": "any",
+          "startMs": 2609,
+          "endMs": 2830
+        },
+        {
+          "text": "human",
+          "startMs": 2830,
+          "endMs": 3150
+        },
+        {
+          "text": "by",
+          "startMs": 3150,
+          "endMs": 3609
+        },
+        {
+          "text": "the",
+          "startMs": 3609,
+          "endMs": 3710
+        },
+        {
+          "text": "end",
+          "startMs": 3710,
+          "endMs": 3790
+        },
+        {
+          "text": "of",
+          "startMs": 3790,
+          "endMs": 3870
+        },
+        {
+          "text": "this",
+          "startMs": 3870,
+          "endMs": 4030
+        },
+        {
+          "text": "year,",
+          "startMs": 4030,
+          "endMs": 4330
+        },
+        {
+          "text": "and",
+          "startMs": 5290,
+          "endMs": 5350
+        },
+        {
+          "text": "I'd",
+          "startMs": 5350,
+          "endMs": 5690
+        },
+        {
+          "text": "say",
+          "startMs": 5690,
+          "endMs": 5850
+        },
+        {
+          "text": "no",
+          "startMs": 5850,
+          "endMs": 6050
+        },
+        {
+          "text": "later",
+          "startMs": 6050,
+          "endMs": 6290
+        },
+        {
+          "text": "than",
+          "startMs": 6290,
+          "endMs": 6430
+        },
+        {
+          "text": "next",
+          "startMs": 6430,
+          "endMs": 6670
+        },
+        {
+          "text": "year.",
+          "startMs": 6670,
+          "endMs": 6890
+        }
+      ],
+      "durationMs": 7100,
+      "gain": 1.675,
+      "narration": "We might have AI that is smarter than any human by the end of this year, and I'd say no later than next year."
+    },
+    {
+      "type": "doc",
+      "narration": "This year is almost over. And his new post came with no test, and no proof.",
+      "emphasis": [
+        "over",
+        "test"
+      ],
+      "red": [
+        "no",
+        "proof"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "calendar",
+            "top": "DECEMBER",
+            "from": 25,
+            "to": 31,
+            "on": "year"
+          },
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/tsla2.mp4",
+            "on": "And",
+            "start": 0.3
+          }
+        ],
+        "cap": "low",
+        "hide": []
+      },
+      "audio": "videos/elon-ai-2027/scene-08.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 40,
+          "endMs": 271
+        },
+        {
+          "text": "year",
+          "startMs": 271,
+          "endMs": 501
+        },
+        {
+          "text": "is",
+          "startMs": 501,
+          "endMs": 654
+        },
+        {
+          "text": "almost",
+          "startMs": 654,
+          "endMs": 961
+        },
+        {
+          "text": "over.",
+          "startMs": 961,
+          "endMs": 1191
+        },
+        {
+          "text": "And",
+          "startMs": 1520,
+          "endMs": 1721
+        },
+        {
+          "text": "his",
+          "startMs": 1721,
+          "endMs": 1922
+        },
+        {
+          "text": "new",
+          "startMs": 1922,
+          "endMs": 2123
+        },
+        {
+          "text": "post",
+          "startMs": 2123,
+          "endMs": 2364
+        },
+        {
+          "text": "came",
+          "startMs": 2364,
+          "endMs": 2605
+        },
+        {
+          "text": "with",
+          "startMs": 2605,
+          "endMs": 2846
+        },
+        {
+          "text": "no",
+          "startMs": 2846,
+          "endMs": 3007
+        },
+        {
+          "text": "test,",
+          "startMs": 3007,
+          "endMs": 3248
+        },
+        {
+          "text": "and",
+          "startMs": 3369,
+          "endMs": 3570
+        },
+        {
+          "text": "no",
+          "startMs": 3570,
+          "endMs": 3730
+        },
+        {
+          "text": "proof.",
+          "startMs": 3730,
+          "endMs": 4012
+        }
+      ],
+      "durationMs": 4272,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|This year is almost over. And his new post came with no test, and no proof.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "Gary Marcus, who studies AI, made a prediction too.",
+      "emphasis": [
+        "prediction",
+        "too"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "dossier",
+            "src": "videos/elon-ai-2027/media/marcus1.mp4",
+            "start": 0.9,
+            "box": {
+              "x": 54,
+              "y": 30,
+              "w": 66,
+              "h": 38
+            },
+            "cardTitle": "THE SKEPTIC",
+            "cardTop": 1430,
+            "card": [
+              [
+                "Name",
+                "Gary Marcus",
+                "Marcus"
+              ],
+              [
+                "Job",
+                "AI scientist",
+                "studies"
+              ],
+              [
+                "Says",
+                "LISTEN",
+                "prediction"
+              ]
+            ]
+          }
+        ],
+        "cap": "top",
+        "hide": [
+          "Gary",
+          "Marcus"
+        ]
+      },
+      "audio": "videos/elon-ai-2027/scene-09.mp3",
+      "words": [
+        {
+          "text": "Gary",
+          "startMs": 28,
+          "endMs": 294
+        },
+        {
+          "text": "Marcus,",
+          "startMs": 294,
+          "endMs": 649
+        },
+        {
+          "text": "who",
+          "startMs": 782,
+          "endMs": 1004
+        },
+        {
+          "text": "studies",
+          "startMs": 1004,
+          "endMs": 1403
+        },
+        {
+          "text": "AI,",
+          "startMs": 1403,
+          "endMs": 1581
+        },
+        {
+          "text": "made",
+          "startMs": 1714,
+          "endMs": 1980
+        },
+        {
+          "text": "a",
+          "startMs": 1980,
+          "endMs": 2113
+        },
+        {
+          "text": "prediction",
+          "startMs": 2113,
+          "endMs": 2645
+        },
+        {
+          "text": "too.",
+          "startMs": 2645,
+          "endMs": 2867
+        }
+      ],
+      "durationMs": 3127,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Gary Marcus, who studies AI, made a prediction too.|None"
+    },
+    {
+      "type": "doc",
+      "emphasis": [
+        "number",
+        "one"
+      ],
+      "red": [
+        "won't"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/bite-marcus.mp4",
+            "who": "Gary Marcus",
+            "role": "AI scientist",
+            "start": 0,
+            "steady": true,
+            "whoY": 1060
+          },
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/marcus2.mp4",
+            "on": "that",
+            "start": 0,
+            "transition": "zoom"
+          }
+        ],
+        "cap": "low",
+        "hide": []
+      },
+      "bite": "videos/elon-ai-2027/media/bite-marcus.mp4",
+      "audio": "videos/elon-ai-2027/media/bite-marcus.mp4",
+      "words": [
+        {
+          "text": "My",
+          "startMs": 140,
+          "endMs": 280
+        },
+        {
+          "text": "number",
+          "startMs": 280,
+          "endMs": 480
+        },
+        {
+          "text": "one",
+          "startMs": 480,
+          "endMs": 720
+        },
+        {
+          "text": "prediction",
+          "startMs": 720,
+          "endMs": 1140
+        },
+        {
+          "text": "for",
+          "startMs": 1140,
+          "endMs": 1680
+        },
+        {
+          "text": "2027",
+          "startMs": 1680,
+          "endMs": 2780
+        },
+        {
+          "text": "is",
+          "startMs": 2860,
+          "endMs": 3139
+        },
+        {
+          "text": "that",
+          "startMs": 3139,
+          "endMs": 3280
+        },
+        {
+          "text": "we",
+          "startMs": 3280,
+          "endMs": 3420
+        },
+        {
+          "text": "won't",
+          "startMs": 3420,
+          "endMs": 3660
+        },
+        {
+          "text": "get",
+          "startMs": 3660,
+          "endMs": 3780
+        },
+        {
+          "text": "there",
+          "startMs": 3780,
+          "endMs": 4000
+        },
+        {
+          "text": "in",
+          "startMs": 4000,
+          "endMs": 4120
+        },
+        {
+          "text": "2027.",
+          "startMs": 4120,
+          "endMs": 5080
+        }
+      ],
+      "durationMs": 5267,
+      "gain": 2.206,
+      "narration": "My number one prediction for 2027 is that we won't get there in 2027."
+    },
+    {
+      "type": "doc",
+      "narration": "Some forecasters do expect a giant leap. The truth is, nobody knows.",
+      "emphasis": [
+        "giant",
+        "leap"
+      ],
+      "red": [
+        "nobody",
+        "knows"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/opti.mp4",
+            "start": 2.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/sedol.mp4",
+            "on": "truth",
+            "start": 2.2
+          }
+        ],
+        "cap": "low",
+        "hide": []
+      },
+      "audio": "videos/elon-ai-2027/scene-11.mp3",
+      "words": [
+        {
+          "text": "Some",
+          "startMs": 33,
+          "endMs": 291
+        },
+        {
+          "text": "forecasters",
+          "startMs": 291,
+          "endMs": 850
+        },
+        {
+          "text": "do",
+          "startMs": 850,
+          "endMs": 1022
+        },
+        {
+          "text": "expect",
+          "startMs": 1022,
+          "endMs": 1366
+        },
+        {
+          "text": "a",
+          "startMs": 1366,
+          "endMs": 1496
+        },
+        {
+          "text": "giant",
+          "startMs": 1496,
+          "endMs": 1797
+        },
+        {
+          "text": "leap.",
+          "startMs": 1797,
+          "endMs": 2055
+        },
+        {
+          "text": "The",
+          "startMs": 2385,
+          "endMs": 2599
+        },
+        {
+          "text": "truth",
+          "startMs": 2599,
+          "endMs": 2897
+        },
+        {
+          "text": "is,",
+          "startMs": 2897,
+          "endMs": 3068
+        },
+        {
+          "text": "nobody",
+          "startMs": 3196,
+          "endMs": 3537
+        },
+        {
+          "text": "knows.",
+          "startMs": 3537,
+          "endMs": 3835
+        }
+      ],
+      "durationMs": 4095,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Some forecasters do expect a giant leap. The truth is, nobody knows.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "So next time AI news scares you, ask one thing. How many times has the date moved?",
+      "emphasis": [
+        "ask",
+        "one",
+        "thing"
+      ],
+      "red": [
+        "date",
+        "moved"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/stage.mp4",
+            "start": 0.4
+          },
+          {
+            "kind": "video",
+            "src": "videos/elon-ai-2027/media/tsla2.mp4",
+            "on": "ask",
+            "start": 1.6
+          }
+        ],
+        "cap": "low",
+        "hide": []
+      },
+      "audio": "videos/elon-ai-2027/scene-12.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 34,
+          "endMs": 209
+        },
+        {
+          "text": "next",
+          "startMs": 209,
+          "endMs": 471
+        },
+        {
+          "text": "time",
+          "startMs": 471,
+          "endMs": 733
+        },
+        {
+          "text": "AI",
+          "startMs": 733,
+          "endMs": 908
+        },
+        {
+          "text": "news",
+          "startMs": 908,
+          "endMs": 1170
+        },
+        {
+          "text": "scares",
+          "startMs": 1170,
+          "endMs": 1520
+        },
+        {
+          "text": "you,",
+          "startMs": 1520,
+          "endMs": 1739
+        },
+        {
+          "text": "ask",
+          "startMs": 1870,
+          "endMs": 2088
+        },
+        {
+          "text": "one",
+          "startMs": 2088,
+          "endMs": 2307
+        },
+        {
+          "text": "thing.",
+          "startMs": 2307,
+          "endMs": 2613
+        },
+        {
+          "text": "How",
+          "startMs": 2943,
+          "endMs": 3125
+        },
+        {
+          "text": "many",
+          "startMs": 3125,
+          "endMs": 3345
+        },
+        {
+          "text": "times",
+          "startMs": 3345,
+          "endMs": 3601
+        },
+        {
+          "text": "has",
+          "startMs": 3601,
+          "endMs": 3784
+        },
+        {
+          "text": "the",
+          "startMs": 3784,
+          "endMs": 3966
+        },
+        {
+          "text": "date",
+          "startMs": 3966,
+          "endMs": 4186
+        },
+        {
+          "text": "moved?",
+          "startMs": 4186,
+          "endMs": 4442
+        }
+      ],
+      "durationMs": 4702,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So next time AI news scares you, ask one thing. How many times has the date moved?|None"
+    },
+    {
+      "type": "doc",
+      "narration": "Will AI beat you in twenty twenty-seven? Comment yes or no. Hit like if you've heard this before. And subscribe... we'll check his date.",
+      "emphasis": [
+        "yes",
+        "no",
+        "subscribe"
+      ],
+      "red": [
+        "date"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/elon-ai-2027/media/tsla1.mp4",
+            "start": 0,
+            "comment": [
+              "No. Ask me in 2028",
+              "Comment"
+            ],
+            "like": "like",
+            "subscribe": "subscribe",
+            "push": 0.12
+          }
+        ],
+        "cap": "low",
+        "hide": [
+          "twenty",
+          "twenty-seven"
+        ]
+      },
+      "audio": "videos/elon-ai-2027/scene-13.mp3",
+      "words": [
+        {
+          "text": "Will",
+          "startMs": 40,
+          "endMs": 275
+        },
+        {
+          "text": "AI",
+          "startMs": 275,
+          "endMs": 431
+        },
+        {
+          "text": "beat",
+          "startMs": 431,
+          "endMs": 665
+        },
+        {
+          "text": "you",
+          "startMs": 665,
+          "endMs": 861
+        },
+        {
+          "text": "in",
+          "startMs": 861,
+          "endMs": 1017
+        },
+        {
+          "text": "twenty",
+          "startMs": 1017,
+          "endMs": 1329
+        },
+        {
+          "text": "twenty-seven?",
+          "startMs": 1329,
+          "endMs": 1876
+        },
+        {
+          "text": "Comment",
+          "startMs": 2192,
+          "endMs": 2570
+        },
+        {
+          "text": "yes",
+          "startMs": 2570,
+          "endMs": 2780
+        },
+        {
+          "text": "or",
+          "startMs": 2780,
+          "endMs": 2947
+        },
+        {
+          "text": "no.",
+          "startMs": 2947,
+          "endMs": 3115
+        },
+        {
+          "text": "Hit",
+          "startMs": 3445,
+          "endMs": 3599
+        },
+        {
+          "text": "like",
+          "startMs": 3599,
+          "endMs": 3784
+        },
+        {
+          "text": "if",
+          "startMs": 3784,
+          "endMs": 3907
+        },
+        {
+          "text": "you've",
+          "startMs": 3907,
+          "endMs": 4154
+        },
+        {
+          "text": "heard",
+          "startMs": 4154,
+          "endMs": 4370
+        },
+        {
+          "text": "this",
+          "startMs": 4370,
+          "endMs": 4555
+        },
+        {
+          "text": "before.",
+          "startMs": 4555,
+          "endMs": 4801
+        },
+        {
+          "text": "And",
+          "startMs": 5131,
+          "endMs": 5314
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 5314,
+          "endMs": 5715
+        },
+        {
+          "text": "we'll",
+          "startMs": 5898,
+          "endMs": 6153
+        },
+        {
+          "text": "check",
+          "startMs": 6153,
+          "endMs": 6409
+        },
+        {
+          "text": "his",
+          "startMs": 6409,
+          "endMs": 6592
+        },
+        {
+          "text": "date.",
+          "startMs": 6592,
+          "endMs": 6811
+        }
+      ],
+      "durationMs": 7071,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Will AI beat you in twenty twenty-seven? Comment yes or no. Hit like if you've heard this before. And subscribe... we'll check his date.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "Because once again,",
+      "emphasis": [
+        "once",
+        "again"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "depth",
+            "src": "videos/elon-ai-2027/media/musk.mp4",
+            "fg": "videos/elon-ai-2027/media/musk-fg.webm",
+            "rows": [
+              {
+                "t": "MUSK: IN 2027",
+                "on": 0
+              },
+              {
+                "t": "AI BEATS YOU",
+                "on": 0,
+                "color": "red"
+              }
+            ],
+            "y": 150,
+            "zoom": 1.07,
+            "push": -0.05,
+            "start": 0
+          }
+        ],
+        "cap": "low",
+        "hide": []
+      },
+      "tail_ms": 40,
+      "audio": "videos/elon-ai-2027/scene-14.mp3",
+      "words": [
+        {
+          "text": "Because",
+          "startMs": 35,
+          "endMs": 362
+        },
+        {
+          "text": "once",
+          "startMs": 362,
+          "endMs": 580
+        },
+        {
+          "text": "again,",
+          "startMs": 580,
+          "endMs": 834
+        }
+      ],
+      "durationMs": 874,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Because once again,|40"
+    }
+  ]
+}

@@ -133,11 +133,11 @@ const Quote: React.FC<{s: any; frames: number}> = ({s, frames}) => {
 };
 
 /** Lower-third name tag for a person speaking in their own voice. */
-const NameTag: React.FC<{who: string; role?: string}> = ({who, role}) => {
+const NameTag: React.FC<{who: string; role?: string; y?: number}> = ({who, role, y}) => {
   const f = useCurrentFrame();
   const x = interpolate(f, [2, 12], [-700, 0], {...clamp, easing: Easing.out(Easing.cubic)});
   return (
-    <div style={{position: 'absolute', left: 60, top: 1180, transform: `translateX(${x}px)`}}>
+    <div style={{position: 'absolute', left: 60, top: y ?? 1180, transform: `translateX(${x}px)`}}>
       <div style={{display: 'inline-block', background: 'var(--accent)', color: '#fff', fontFamily: 'var(--display)', fontSize: 64,
         padding: '6px 22px', textTransform: 'uppercase', letterSpacing: 1}}>{who}</div>
       {role ? <div style={{marginTop: 6, display: 'inline-block', background: 'rgba(0,0,0,0.75)', color: '#fff', fontSize: 38,
@@ -164,7 +164,7 @@ const Video: React.FC<{s: any; frames: number}> = ({s, frames}) => {
       />
       {s.circle ? <Ring c={s.circle} /> : null}
       <Overlay s={s} />
-      {s.who ? <NameTag who={s.who} role={s.role} /> : null}
+      {s.who ? <NameTag who={s.who} role={s.role} y={s.whoY} /> : null}
     </AbsoluteFill>
   );
 };
@@ -416,7 +416,7 @@ const ShotAt: React.FC<{s: any; len: number; seed: number; from: number; words: 
   const Set = SETS[kind];
   if (Set) return <Sequence from={from} durationInFrames={len} layout="none"><Set s={s} frames={len} words={words} from={from} /></Sequence>;
   const Comp =
-    kind === 'video' ? (look === 'reel' ? <><ReelVideo s={s} frames={len} />{s.who ? <NameTag who={s.who} role={s.role} /> : null}</> : <Video s={s} frames={len} />) :
+    kind === 'video' ? (look === 'reel' ? <><ReelVideo s={s} frames={len} />{s.who ? <NameTag who={s.who} role={s.role} y={s.whoY} /> : null}</> : <Video s={s} frames={len} />) :
     kind === 'card' ? <Card s={s} frames={len} seed={seed} /> :
     kind === 'headline' ? <Headline s={s} frames={len} /> :
     kind === 'word' ? <Word s={s} frames={len} /> :
