@@ -1,0 +1,1824 @@
+{
+  "slug": "holmes-28-million-files",
+  "title": "Elizabeth Holmes says her jury never saw 28 million files",
+  "style": "doc",
+  "look": "reel",
+  "kind": "story",
+  "status": "rendered",
+  "theme": "ember",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "Elizabeth Holmes says 28 million Theranos files were kept from her jury.\n\nOn December 17 her new lawyers at Kasowitz LLP asked a judge to throw out her 2022 fraud conviction. They say 17.9 terabytes of Theranos lab data turned up in January, and that prosecutors falsely claimed it was destroyed. These are her lawyers' claims, not findings: a former prosecutor says she could have used the files at trial.\n\nReopen the case or keep it closed?\n\n#elizabethholmes #theranos #startups #tech #technews #shorts\nFootage: AP, KPIX CBS News Bay Area, The Independent, 60 Minutes, CNBC, ABC News, NewsNation.",
+  "source": {
+    "title": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence (CNN)",
+    "link": "https://abc7news.com/post/imprisoned-former-theranos-ceo-elizabeth-holmes-says-she-should-released-prison-alleges-prosecutors-concealed-evidence/20173800/"
+  },
+  "thumbnail": {
+    "text": "28 MILLION HIDDEN FILES?",
+    "highlight": [
+      "HIDDEN"
+    ],
+    "src": "videos/holmes-28-million-files/media/walk-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Twenty-eight million files Elizabeth Holmes says her jury never saw.",
+      "emphasis": [
+        "never"
+      ],
+      "red": [
+        "jury"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "depth",
+            "src": "videos/holmes-28-million-files/media/crush.mp4",
+            "fg": "videos/holmes-28-million-files/media/crush-fg.webm",
+            "rows": [
+              {
+                "t": "28 MILLION",
+                "on": 0
+              },
+              {
+                "t": "FILES HIDDEN?",
+                "on": 0,
+                "color": "red"
+              }
+            ],
+            "y": 130,
+            "hide": [
+              "twentyeight",
+              "million",
+              "files"
+            ],
+            "zoom": 1.02,
+            "push": 0.05,
+            "start": 1.0
+          },
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/cross.mp4",
+            "on": "Holmes",
+            "start": 0.2,
+            "focus": "47% 45%",
+            "push": 0.12,
+            "sfx": "whoosh"
+          }
+        ],
+        "cap": {
+          "y": 1450,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Twenty-eight million files Elizabeth Holmes says her jury never saw.|None",
+      "audio": "videos/holmes-28-million-files/scene-01.mp3",
+      "words": [
+        {
+          "text": "Twenty-eight",
+          "startMs": 34,
+          "endMs": 675
+        },
+        {
+          "text": "million",
+          "startMs": 675,
+          "endMs": 1086
+        },
+        {
+          "text": "files",
+          "startMs": 1086,
+          "endMs": 1406
+        },
+        {
+          "text": "Elizabeth",
+          "startMs": 1406,
+          "endMs": 1909
+        },
+        {
+          "text": "Holmes",
+          "startMs": 1909,
+          "endMs": 2275
+        },
+        {
+          "text": "says",
+          "startMs": 2275,
+          "endMs": 2549
+        },
+        {
+          "text": "her",
+          "startMs": 2549,
+          "endMs": 2778
+        },
+        {
+          "text": "jury",
+          "startMs": 2778,
+          "endMs": 3052
+        },
+        {
+          "text": "never",
+          "startMs": 3052,
+          "endMs": 3372
+        },
+        {
+          "text": "saw.",
+          "startMs": 3372,
+          "endMs": 3601
+        }
+      ],
+      "durationMs": 3861
+    },
+    {
+      "type": "doc",
+      "narration": "She founded Theranos. Now she's serving time for fraud.",
+      "emphasis": [
+        "theranos"
+      ],
+      "red": [
+        "fraud"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "cutout",
+            "bg": "videos/holmes-28-million-files/media/bryan.mp4",
+            "bgStart": 0.2,
+            "fg": "videos/holmes-28-million-files/media/holmes-fg.png",
+            "tag": "ELIZABETH",
+            "name": [
+              "HOLMES"
+            ],
+            "nameOn": "She",
+            "role": "THERANOS FOUNDER",
+            "roleOn": "Theranos",
+            "size": 3000,
+            "x": -960,
+            "y": 230,
+            "roleY": 1330,
+            "red": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/prison.mp4",
+            "on": "Now",
+            "start": 0.5,
+            "focus": "48% 50%",
+            "push": 0.2,
+            "transition": "drop"
+          }
+        ],
+        "cap": {
+          "y": 1450,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|She founded Theranos. Now she's serving time for fraud.|None",
+      "audio": "videos/holmes-28-million-files/scene-02.mp3",
+      "words": [
+        {
+          "text": "She",
+          "startMs": 40,
+          "endMs": 239
+        },
+        {
+          "text": "founded",
+          "startMs": 239,
+          "endMs": 598
+        },
+        {
+          "text": "Theranos.",
+          "startMs": 598,
+          "endMs": 997
+        },
+        {
+          "text": "Now",
+          "startMs": 1327,
+          "endMs": 1511
+        },
+        {
+          "text": "she's",
+          "startMs": 1511,
+          "endMs": 1769
+        },
+        {
+          "text": "serving",
+          "startMs": 1769,
+          "endMs": 2100
+        },
+        {
+          "text": "time",
+          "startMs": 2100,
+          "endMs": 2321
+        },
+        {
+          "text": "for",
+          "startMs": 2321,
+          "endMs": 2505
+        },
+        {
+          "text": "fraud.",
+          "startMs": 2505,
+          "endMs": 2763
+        }
+      ],
+      "durationMs": 3023
+    },
+    {
+      "type": "doc",
+      "narration": "Theranos promised blood tests from a finger prick... and hit a nine billion dollar valuation.",
+      "emphasis": [
+        "finger",
+        "prick"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/edison.mp4",
+            "start": 0.2,
+            "focus": "45% 50%",
+            "tint": "bw",
+            "transition": "cut"
+          },
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/lab.mp4",
+            "on": "and",
+            "start": 0.3,
+            "focus": "33% 50%",
+            "push": 0.15
+          },
+          {
+            "kind": "count",
+            "src": "videos/holmes-28-million-files/media/stage.mp4",
+            "on": "nine",
+            "start": 0.3,
+            "focus": "58% 50%",
+            "from": 0,
+            "to": 9,
+            "prefix": "$",
+            "suffix": "BILLION",
+            "on2": "dollar",
+            "hide": [
+              "nine",
+              "billion",
+              "dollar"
+            ]
+          }
+        ],
+        "cap": "low"
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Theranos promised blood tests from a finger prick... and hit a nine billion dollar valuation.|None",
+      "audio": "videos/holmes-28-million-files/scene-03.mp3",
+      "words": [
+        {
+          "text": "Theranos",
+          "startMs": 40,
+          "endMs": 491
+        },
+        {
+          "text": "promised",
+          "startMs": 491,
+          "endMs": 943
+        },
+        {
+          "text": "blood",
+          "startMs": 943,
+          "endMs": 1259
+        },
+        {
+          "text": "tests",
+          "startMs": 1259,
+          "endMs": 1575
+        },
+        {
+          "text": "from",
+          "startMs": 1575,
+          "endMs": 1846
+        },
+        {
+          "text": "a",
+          "startMs": 1846,
+          "endMs": 1982
+        },
+        {
+          "text": "finger",
+          "startMs": 1982,
+          "endMs": 2343
+        },
+        {
+          "text": "prick...",
+          "startMs": 2343,
+          "endMs": 2659
+        },
+        {
+          "text": "and",
+          "startMs": 2885,
+          "endMs": 3111
+        },
+        {
+          "text": "hit",
+          "startMs": 3111,
+          "endMs": 3337
+        },
+        {
+          "text": "a",
+          "startMs": 3337,
+          "endMs": 3472
+        },
+        {
+          "text": "nine",
+          "startMs": 3472,
+          "endMs": 3743
+        },
+        {
+          "text": "billion",
+          "startMs": 3743,
+          "endMs": 4150
+        },
+        {
+          "text": "dollar",
+          "startMs": 4150,
+          "endMs": 4511
+        },
+        {
+          "text": "valuation.",
+          "startMs": 4511,
+          "endMs": 5008
+        }
+      ],
+      "durationMs": 5268
+    },
+    {
+      "type": "doc",
+      "narration": "Then the Wall Street Journal reported most tests ran on ordinary lab machines.",
+      "emphasis": [
+        "most",
+        "ordinary"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/wsj.mp4",
+            "start": 0.0,
+            "focus": "33% 50%",
+            "hud": {
+              "x": 40,
+              "y": 56,
+              "w": 70,
+              "h": 22,
+              "label": "THE JOURNAL"
+            },
+            "push": 0.15
+          },
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/wsj.mp4",
+            "on": "ordinary",
+            "start": 2.4,
+            "focus": "74% 35%",
+            "zoom": 1.3,
+            "at": "74% 32%",
+            "transition": "push"
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Then the Wall Street Journal reported most tests ran on ordinary lab machines.|None",
+      "audio": "videos/holmes-28-million-files/scene-04.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 40,
+          "endMs": 308
+        },
+        {
+          "text": "the",
+          "startMs": 308,
+          "endMs": 531
+        },
+        {
+          "text": "Wall",
+          "startMs": 531,
+          "endMs": 798
+        },
+        {
+          "text": "Street",
+          "startMs": 798,
+          "endMs": 1154
+        },
+        {
+          "text": "Journal",
+          "startMs": 1154,
+          "endMs": 1555
+        },
+        {
+          "text": "reported",
+          "startMs": 1555,
+          "endMs": 2001
+        },
+        {
+          "text": "most",
+          "startMs": 2001,
+          "endMs": 2268
+        },
+        {
+          "text": "tests",
+          "startMs": 2268,
+          "endMs": 2580
+        },
+        {
+          "text": "ran",
+          "startMs": 2580,
+          "endMs": 2803
+        },
+        {
+          "text": "on",
+          "startMs": 2803,
+          "endMs": 2981
+        },
+        {
+          "text": "ordinary",
+          "startMs": 2981,
+          "endMs": 3427
+        },
+        {
+          "text": "lab",
+          "startMs": 3427,
+          "endMs": 3650
+        },
+        {
+          "text": "machines.",
+          "startMs": 3650,
+          "endMs": 4095
+        }
+      ],
+      "durationMs": 4355
+    },
+    {
+      "type": "doc",
+      "bite": "videos/holmes-28-million-files/media/bite-holmes.mp4",
+      "emphasis": [
+        "crazy",
+        "world"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/bite-holmes.mp4",
+            "start": 0,
+            "focus": "50% 40%",
+            "who": "Elizabeth Holmes",
+            "role": "On CNBC, the day the story ran (2015)",
+            "push": 0.1
+          },
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/stage.mp4",
+            "on": "change",
+            "start": 1.5,
+            "focus": "55% 50%",
+            "transition": "split"
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "gain": 0.628,
+      "audio": "videos/holmes-28-million-files/media/bite-holmes.mp4",
+      "words": [
+        {
+          "text": "First,",
+          "startMs": 0,
+          "endMs": 720
+        },
+        {
+          "text": "they",
+          "startMs": 960,
+          "endMs": 980
+        },
+        {
+          "text": "think",
+          "startMs": 980,
+          "endMs": 1160
+        },
+        {
+          "text": "you're",
+          "startMs": 1160,
+          "endMs": 1380
+        },
+        {
+          "text": "crazy,",
+          "startMs": 1380,
+          "endMs": 1580
+        },
+        {
+          "text": "then",
+          "startMs": 1900,
+          "endMs": 1960
+        },
+        {
+          "text": "they",
+          "startMs": 1960,
+          "endMs": 2140
+        },
+        {
+          "text": "fight",
+          "startMs": 2140,
+          "endMs": 2340
+        },
+        {
+          "text": "you,",
+          "startMs": 2340,
+          "endMs": 2580
+        },
+        {
+          "text": "and",
+          "startMs": 2860,
+          "endMs": 3020
+        },
+        {
+          "text": "then",
+          "startMs": 3020,
+          "endMs": 3180
+        },
+        {
+          "text": "all",
+          "startMs": 3180,
+          "endMs": 3340
+        },
+        {
+          "text": "of",
+          "startMs": 3340,
+          "endMs": 3460
+        },
+        {
+          "text": "a",
+          "startMs": 3460,
+          "endMs": 3500
+        },
+        {
+          "text": "sudden",
+          "startMs": 3500,
+          "endMs": 3700
+        },
+        {
+          "text": "you",
+          "startMs": 3700,
+          "endMs": 3880
+        },
+        {
+          "text": "change",
+          "startMs": 3880,
+          "endMs": 4080
+        },
+        {
+          "text": "the",
+          "startMs": 4080,
+          "endMs": 4280
+        },
+        {
+          "text": "world.",
+          "startMs": 4280,
+          "endMs": 4480
+        }
+      ],
+      "durationMs": 4705,
+      "narration": "First, they think you're crazy, then they fight you, and then all of a sudden you change the world."
+    },
+    {
+      "type": "doc",
+      "narration": "In twenty twenty-two, a jury found her guilty of defrauding investors.",
+      "emphasis": [
+        "investors"
+      ],
+      "red": [
+        "guilty"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/sketch.mp4",
+            "start": 0.2,
+            "focus": "55% 50%",
+            "push": 0.2,
+            "transition": "cut"
+          },
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/apwalk.mp4",
+            "on": "guilty",
+            "start": 0.3,
+            "focus": "58% 40%",
+            "tint": "red",
+            "shake": true,
+            "sfx": "impact"
+          }
+        ],
+        "cap": "low"
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|In twenty twenty-two, a jury found her guilty of defrauding investors.|None",
+      "audio": "videos/holmes-28-million-files/scene-06.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 39,
+          "endMs": 227
+        },
+        {
+          "text": "twenty",
+          "startMs": 227,
+          "endMs": 601
+        },
+        {
+          "text": "twenty-two,",
+          "startMs": 601,
+          "endMs": 1163
+        },
+        {
+          "text": "a",
+          "startMs": 1304,
+          "endMs": 1444
+        },
+        {
+          "text": "jury",
+          "startMs": 1444,
+          "endMs": 1725
+        },
+        {
+          "text": "found",
+          "startMs": 1725,
+          "endMs": 2053
+        },
+        {
+          "text": "her",
+          "startMs": 2053,
+          "endMs": 2287
+        },
+        {
+          "text": "guilty",
+          "startMs": 2287,
+          "endMs": 2661
+        },
+        {
+          "text": "of",
+          "startMs": 2661,
+          "endMs": 2849
+        },
+        {
+          "text": "defrauding",
+          "startMs": 2849,
+          "endMs": 3410
+        },
+        {
+          "text": "investors.",
+          "startMs": 3410,
+          "endMs": 3925
+        }
+      ],
+      "durationMs": 4185
+    },
+    {
+      "type": "doc",
+      "narration": "So where was Theranos' lab data? Her lawyers say prosecutors falsely claimed it was destroyed.",
+      "emphasis": [
+        "where"
+      ],
+      "red": [
+        "destroyed"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/sign.mp4",
+            "start": 0.2,
+            "focus": "50% 40%",
+            "push": 0.15
+          },
+          {
+            "kind": "quote",
+            "on": "Her",
+            "text": "inexcusably failed to collect critical data and falsely claimed that Theranos had destroyed critical data",
+            "source": "Holmes' motion, December 17, 2026",
+            "highlight": "falsely claimed",
+            "sfx": "typing"
+          }
+        ],
+        "cap": "low"
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So where was Theranos' lab data? Her lawyers say prosecutors falsely claimed it was destroyed.|None",
+      "audio": "videos/holmes-28-million-files/scene-07.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 188
+        },
+        {
+          "text": "where",
+          "startMs": 188,
+          "endMs": 447
+        },
+        {
+          "text": "was",
+          "startMs": 447,
+          "endMs": 632
+        },
+        {
+          "text": "Theranos'",
+          "startMs": 632,
+          "endMs": 1038
+        },
+        {
+          "text": "lab",
+          "startMs": 1038,
+          "endMs": 1223
+        },
+        {
+          "text": "data?",
+          "startMs": 1223,
+          "endMs": 1444
+        },
+        {
+          "text": "Her",
+          "startMs": 1774,
+          "endMs": 1992
+        },
+        {
+          "text": "lawyers",
+          "startMs": 1992,
+          "endMs": 2384
+        },
+        {
+          "text": "say",
+          "startMs": 2384,
+          "endMs": 2602
+        },
+        {
+          "text": "prosecutors",
+          "startMs": 2602,
+          "endMs": 3168
+        },
+        {
+          "text": "falsely",
+          "startMs": 3168,
+          "endMs": 3559
+        },
+        {
+          "text": "claimed",
+          "startMs": 3559,
+          "endMs": 3951
+        },
+        {
+          "text": "it",
+          "startMs": 3951,
+          "endMs": 4125
+        },
+        {
+          "text": "was",
+          "startMs": 4125,
+          "endMs": 4343
+        },
+        {
+          "text": "destroyed.",
+          "startMs": 4343,
+          "endMs": 4822
+        }
+      ],
+      "durationMs": 5082
+    },
+    {
+      "type": "doc",
+      "narration": "This January, they say, it turned up. Seventeen point nine terabytes of test results and lab records.",
+      "emphasis": [
+        "january",
+        "records"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/exit.mp4",
+            "start": 0.2,
+            "focus": "70% 40%",
+            "push": 0.15
+          },
+          {
+            "kind": "count",
+            "src": "videos/holmes-28-million-files/media/edison.mp4",
+            "on": "Seventeen",
+            "start": 1.5,
+            "focus": "50% 50%",
+            "from": 0,
+            "to": 17.9,
+            "decimals": 1,
+            "suffix": "TERABYTES",
+            "on2": "terabytes",
+            "hide": [
+              "seventeen",
+              "point",
+              "nine",
+              "terabytes"
+            ]
+          }
+        ],
+        "cap": "low"
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|This January, they say, it turned up. Seventeen point nine terabytes of test results and lab records.|None",
+      "audio": "videos/holmes-28-million-files/scene-08.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 40,
+          "endMs": 252
+        },
+        {
+          "text": "January,",
+          "startMs": 252,
+          "endMs": 570
+        },
+        {
+          "text": "they",
+          "startMs": 675,
+          "endMs": 887
+        },
+        {
+          "text": "say,",
+          "startMs": 887,
+          "endMs": 1064
+        },
+        {
+          "text": "it",
+          "startMs": 1170,
+          "endMs": 1311
+        },
+        {
+          "text": "turned",
+          "startMs": 1311,
+          "endMs": 1594
+        },
+        {
+          "text": "up.",
+          "startMs": 1594,
+          "endMs": 1735
+        },
+        {
+          "text": "Seventeen",
+          "startMs": 2065,
+          "endMs": 2589
+        },
+        {
+          "text": "point",
+          "startMs": 2589,
+          "endMs": 2922
+        },
+        {
+          "text": "nine",
+          "startMs": 2922,
+          "endMs": 3208
+        },
+        {
+          "text": "terabytes",
+          "startMs": 3208,
+          "endMs": 3732
+        },
+        {
+          "text": "of",
+          "startMs": 3732,
+          "endMs": 3922
+        },
+        {
+          "text": "test",
+          "startMs": 3922,
+          "endMs": 4208
+        },
+        {
+          "text": "results",
+          "startMs": 4208,
+          "endMs": 4637
+        },
+        {
+          "text": "and",
+          "startMs": 4637,
+          "endMs": 4875
+        },
+        {
+          "text": "lab",
+          "startMs": 4875,
+          "endMs": 5113
+        },
+        {
+          "text": "records.",
+          "startMs": 5113,
+          "endMs": 5542
+        }
+      ],
+      "durationMs": 5802
+    },
+    {
+      "type": "doc",
+      "narration": "Theranos ran eight million tests, they say. But the case against her rested on about seven failed ones.",
+      "emphasis": [
+        "eight",
+        "million"
+      ],
+      "red": [
+        "seven"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/cross.mp4",
+            "start": 0.2,
+            "focus": "50% 50%",
+            "big": [
+              {
+                "t": "8 MILLION",
+                "on": "eight"
+              },
+              {
+                "t": "TESTS",
+                "on": "tests"
+              }
+            ],
+            "bigPos": "top",
+            "push": 0.15
+          },
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/peckham.mp4",
+            "on": "But",
+            "start": 0.3,
+            "focus": "48% 50%",
+            "big": [
+              {
+                "t": "ABOUT 7",
+                "on": "seven",
+                "color": "red"
+              },
+              {
+                "t": "FAILED",
+                "on": "failed",
+                "color": "red"
+              }
+            ],
+            "bigPos": "top",
+            "transition": "drop"
+          }
+        ],
+        "cap": "low"
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Theranos ran eight million tests, they say. But the case against her rested on about seven failed ones.|None",
+      "audio": "videos/holmes-28-million-files/scene-09.mp3",
+      "words": [
+        {
+          "text": "Theranos",
+          "startMs": 40,
+          "endMs": 439
+        },
+        {
+          "text": "ran",
+          "startMs": 439,
+          "endMs": 639
+        },
+        {
+          "text": "eight",
+          "startMs": 639,
+          "endMs": 919
+        },
+        {
+          "text": "million",
+          "startMs": 919,
+          "endMs": 1278
+        },
+        {
+          "text": "tests,",
+          "startMs": 1278,
+          "endMs": 1558
+        },
+        {
+          "text": "they",
+          "startMs": 1678,
+          "endMs": 1918
+        },
+        {
+          "text": "say.",
+          "startMs": 1918,
+          "endMs": 2117
+        },
+        {
+          "text": "But",
+          "startMs": 2447,
+          "endMs": 2650
+        },
+        {
+          "text": "the",
+          "startMs": 2650,
+          "endMs": 2852
+        },
+        {
+          "text": "case",
+          "startMs": 2852,
+          "endMs": 3094
+        },
+        {
+          "text": "against",
+          "startMs": 3094,
+          "endMs": 3458
+        },
+        {
+          "text": "her",
+          "startMs": 3458,
+          "endMs": 3661
+        },
+        {
+          "text": "rested",
+          "startMs": 3661,
+          "endMs": 3984
+        },
+        {
+          "text": "on",
+          "startMs": 3984,
+          "endMs": 4146
+        },
+        {
+          "text": "about",
+          "startMs": 4146,
+          "endMs": 4429
+        },
+        {
+          "text": "seven",
+          "startMs": 4429,
+          "endMs": 4712
+        },
+        {
+          "text": "failed",
+          "startMs": 4712,
+          "endMs": 5036
+        },
+        {
+          "text": "ones.",
+          "startMs": 5036,
+          "endMs": 5278
+        }
+      ],
+      "durationMs": 5538
+    },
+    {
+      "type": "doc",
+      "narration": "Her new law firm was founded by Marc Kasowitz... once Donald Trump's personal lawyer. But a former prosecutor sees a problem.",
+      "emphasis": [
+        "trump's"
+      ],
+      "red": [
+        "problem"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "cutout",
+            "bg": "videos/holmes-28-million-files/media/kasowitz.mp4",
+            "bgStart": 0.2,
+            "fg": "videos/holmes-28-million-files/media/kasowitz-fg.png",
+            "tag": "MARC",
+            "name": [
+              "KASOWITZ"
+            ],
+            "nameOn": "Kasowitz",
+            "role": "TRUMP'S FORMER LAWYER",
+            "roleOn": "Trump's",
+            "size": 3000,
+            "x": -960,
+            "y": 200,
+            "roleY": 1330,
+            "hide": [
+              "marc",
+              "kasowitz"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/kasowitz.mp4",
+            "on": "But",
+            "start": 2.0,
+            "focus": "47% 40%",
+            "tint": "bw",
+            "transition": "push"
+          }
+        ],
+        "cap": {
+          "y": 1480,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Her new law firm was founded by Marc Kasowitz... once Donald Trump's personal lawyer. But a former prosecutor sees a problem.|None",
+      "audio": "videos/holmes-28-million-files/scene-10.mp3",
+      "words": [
+        {
+          "text": "Her",
+          "startMs": 40,
+          "endMs": 264
+        },
+        {
+          "text": "new",
+          "startMs": 264,
+          "endMs": 487
+        },
+        {
+          "text": "law",
+          "startMs": 487,
+          "endMs": 710
+        },
+        {
+          "text": "firm",
+          "startMs": 710,
+          "endMs": 977
+        },
+        {
+          "text": "was",
+          "startMs": 977,
+          "endMs": 1200
+        },
+        {
+          "text": "founded",
+          "startMs": 1200,
+          "endMs": 1602
+        },
+        {
+          "text": "by",
+          "startMs": 1602,
+          "endMs": 1780
+        },
+        {
+          "text": "Marc",
+          "startMs": 1780,
+          "endMs": 2048
+        },
+        {
+          "text": "Kasowitz...",
+          "startMs": 2048,
+          "endMs": 2494
+        },
+        {
+          "text": "once",
+          "startMs": 2717,
+          "endMs": 2985
+        },
+        {
+          "text": "Donald",
+          "startMs": 2985,
+          "endMs": 3341
+        },
+        {
+          "text": "Trump's",
+          "startMs": 3341,
+          "endMs": 3743
+        },
+        {
+          "text": "personal",
+          "startMs": 3743,
+          "endMs": 4189
+        },
+        {
+          "text": "lawyer.",
+          "startMs": 4189,
+          "endMs": 4546
+        },
+        {
+          "text": "But",
+          "startMs": 4876,
+          "endMs": 5083
+        },
+        {
+          "text": "a",
+          "startMs": 5083,
+          "endMs": 5207
+        },
+        {
+          "text": "former",
+          "startMs": 5207,
+          "endMs": 5539
+        },
+        {
+          "text": "prosecutor",
+          "startMs": 5539,
+          "endMs": 6036
+        },
+        {
+          "text": "sees",
+          "startMs": 6036,
+          "endMs": 6284
+        },
+        {
+          "text": "a",
+          "startMs": 6284,
+          "endMs": 6409
+        },
+        {
+          "text": "problem.",
+          "startMs": 6409,
+          "endMs": 6781
+        }
+      ],
+      "durationMs": 7041
+    },
+    {
+      "type": "doc",
+      "bite": "videos/holmes-28-million-files/media/bite-rice.mp4",
+      "emphasis": [
+        "control"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/rice.mp4",
+            "start": 0.5,
+            "focus": "82% 38%",
+            "zoom": 1.8,
+            "at": "82% 38%",
+            "who": "Randolph Rice",
+            "role": "Former prosecutor, on NewsNation",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/apwalk.mp4",
+            "on": "introduced",
+            "start": 1.8,
+            "focus": "58% 40%",
+            "transition": "split"
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "gain": 0.722,
+      "audio": "videos/holmes-28-million-files/media/bite-rice.mp4",
+      "words": [
+        {
+          "text": "Presumably,",
+          "startMs": 0,
+          "endMs": 360
+        },
+        {
+          "text": "she",
+          "startMs": 720,
+          "endMs": 780
+        },
+        {
+          "text": "had",
+          "startMs": 780,
+          "endMs": 940
+        },
+        {
+          "text": "control",
+          "startMs": 940,
+          "endMs": 1280
+        },
+        {
+          "text": "of",
+          "startMs": 1280,
+          "endMs": 1440
+        },
+        {
+          "text": "all",
+          "startMs": 1440,
+          "endMs": 1540
+        },
+        {
+          "text": "these",
+          "startMs": 1540,
+          "endMs": 1680
+        },
+        {
+          "text": "documents",
+          "startMs": 1680,
+          "endMs": 2100
+        },
+        {
+          "text": "and",
+          "startMs": 2100,
+          "endMs": 2300
+        },
+        {
+          "text": "she",
+          "startMs": 2300,
+          "endMs": 2440
+        },
+        {
+          "text": "could",
+          "startMs": 2440,
+          "endMs": 2800
+        },
+        {
+          "text": "have",
+          "startMs": 2800,
+          "endMs": 2920
+        },
+        {
+          "text": "introduced",
+          "startMs": 2920,
+          "endMs": 3260
+        },
+        {
+          "text": "them",
+          "startMs": 3260,
+          "endMs": 3460
+        },
+        {
+          "text": "at",
+          "startMs": 3460,
+          "endMs": 3560
+        },
+        {
+          "text": "trial.",
+          "startMs": 3560,
+          "endMs": 3780
+        }
+      ],
+      "durationMs": 4137,
+      "narration": "Presumably, she had control of all these documents and she could have introduced them at trial."
+    },
+    {
+      "type": "doc",
+      "narration": "Her lawyers' claims are not proven. A judge hears the case this week. Would you reopen it... or keep it closed?",
+      "emphasis": [
+        "would",
+        "you"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "choice",
+            "a": {
+              "src": "videos/holmes-28-million-files/media/sign.mp4",
+              "start": 1.0,
+              "t": "REOPEN",
+              "on": "reopen"
+            },
+            "b": {
+              "src": "videos/holmes-28-million-files/media/prison.mp4",
+              "start": 2.0,
+              "t": "CLOSED",
+              "on": "closed"
+            },
+            "hide": [
+              "reopen",
+              "closed"
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Her lawyers' claims are not proven. A judge hears the case this week. Would you reopen it... or keep it closed?|None",
+      "audio": "videos/holmes-28-million-files/scene-12.mp3",
+      "words": [
+        {
+          "text": "Her",
+          "startMs": 40,
+          "endMs": 220
+        },
+        {
+          "text": "lawyers'",
+          "startMs": 220,
+          "endMs": 580
+        },
+        {
+          "text": "claims",
+          "startMs": 580,
+          "endMs": 867
+        },
+        {
+          "text": "are",
+          "startMs": 867,
+          "endMs": 1047
+        },
+        {
+          "text": "not",
+          "startMs": 1047,
+          "endMs": 1227
+        },
+        {
+          "text": "proven.",
+          "startMs": 1227,
+          "endMs": 1515
+        },
+        {
+          "text": "A",
+          "startMs": 1838,
+          "endMs": 1946
+        },
+        {
+          "text": "judge",
+          "startMs": 1946,
+          "endMs": 2199
+        },
+        {
+          "text": "hears",
+          "startMs": 2199,
+          "endMs": 2452
+        },
+        {
+          "text": "the",
+          "startMs": 2452,
+          "endMs": 2632
+        },
+        {
+          "text": "case",
+          "startMs": 2632,
+          "endMs": 2849
+        },
+        {
+          "text": "this",
+          "startMs": 2849,
+          "endMs": 3066
+        },
+        {
+          "text": "week.",
+          "startMs": 3066,
+          "endMs": 3283
+        },
+        {
+          "text": "Would",
+          "startMs": 3613,
+          "endMs": 3862
+        },
+        {
+          "text": "you",
+          "startMs": 3862,
+          "endMs": 4039
+        },
+        {
+          "text": "reopen",
+          "startMs": 4039,
+          "endMs": 4323
+        },
+        {
+          "text": "it...",
+          "startMs": 4323,
+          "endMs": 4466
+        },
+        {
+          "text": "or",
+          "startMs": 4643,
+          "endMs": 4785
+        },
+        {
+          "text": "keep",
+          "startMs": 4785,
+          "endMs": 4998
+        },
+        {
+          "text": "it",
+          "startMs": 4998,
+          "endMs": 5140
+        },
+        {
+          "text": "closed?",
+          "startMs": 5140,
+          "endMs": 5425
+        }
+      ],
+      "durationMs": 5685
+    },
+    {
+      "type": "doc",
+      "narration": "Remember this: \"destroyed\" files can sit on someone else's server for years.",
+      "emphasis": [
+        "someone",
+        "else's"
+      ],
+      "red": [
+        "years"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/mm.mp4",
+            "start": 0.3,
+            "focus": "50% 40%",
+            "tint": "bw",
+            "push": 0.15,
+            "transition": "cut"
+          },
+          {
+            "kind": "video",
+            "src": "videos/holmes-28-million-files/media/peckham.mp4",
+            "on": "server",
+            "start": 1.8,
+            "focus": "50% 50%",
+            "big": [
+              {
+                "t": "FOR YEARS",
+                "on": "years",
+                "color": "red"
+              }
+            ],
+            "bigPos": "top",
+            "transition": "dive"
+          }
+        ],
+        "cap": "low"
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Remember this: \"destroyed\" files can sit on someone else's server for years.|None",
+      "audio": "videos/holmes-28-million-files/scene-13.mp3",
+      "words": [
+        {
+          "text": "Remember",
+          "startMs": 40,
+          "endMs": 425
+        },
+        {
+          "text": "this:",
+          "startMs": 425,
+          "endMs": 656
+        },
+        {
+          "text": "\"destroyed\"",
+          "startMs": 986,
+          "endMs": 1562
+        },
+        {
+          "text": "files",
+          "startMs": 1562,
+          "endMs": 1873
+        },
+        {
+          "text": "can",
+          "startMs": 1873,
+          "endMs": 2094
+        },
+        {
+          "text": "sit",
+          "startMs": 2094,
+          "endMs": 2316
+        },
+        {
+          "text": "on",
+          "startMs": 2316,
+          "endMs": 2493
+        },
+        {
+          "text": "someone",
+          "startMs": 2493,
+          "endMs": 2892
+        },
+        {
+          "text": "else's",
+          "startMs": 2892,
+          "endMs": 3247
+        },
+        {
+          "text": "server",
+          "startMs": 3247,
+          "endMs": 3601
+        },
+        {
+          "text": "for",
+          "startMs": 3601,
+          "endMs": 3823
+        },
+        {
+          "text": "years.",
+          "startMs": 3823,
+          "endMs": 4133
+        }
+      ],
+      "durationMs": 4393
+    },
+    {
+      "type": "doc",
+      "narration": "So, reopen or closed? Comment your call. Hit like if you'd read every file. And subscribe... because a judge now decides who's telling",
+      "emphasis": [
+        "reopen",
+        "closed",
+        "subscribe"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/holmes-28-million-files/media/exit.mp4",
+            "start": 1.0,
+            "comment": [
+              "Reopen it. Read the files.",
+              "Comment"
+            ],
+            "like": "like",
+            "subscribe": "subscribe",
+            "push": 0.12
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So, reopen or closed? Comment your call. Hit like if you'd read every file. And subscribe... because a judge now decides who's telling|None",
+      "audio": "videos/holmes-28-million-files/scene-14.mp3",
+      "words": [
+        {
+          "text": "So,",
+          "startMs": 40,
+          "endMs": 213
+        },
+        {
+          "text": "reopen",
+          "startMs": 342,
+          "endMs": 688
+        },
+        {
+          "text": "or",
+          "startMs": 688,
+          "endMs": 861
+        },
+        {
+          "text": "closed?",
+          "startMs": 861,
+          "endMs": 1207
+        },
+        {
+          "text": "Comment",
+          "startMs": 1524,
+          "endMs": 1795
+        },
+        {
+          "text": "your",
+          "startMs": 1795,
+          "endMs": 1975
+        },
+        {
+          "text": "call.",
+          "startMs": 1975,
+          "endMs": 2155
+        },
+        {
+          "text": "Hit",
+          "startMs": 2485,
+          "endMs": 2655
+        },
+        {
+          "text": "like",
+          "startMs": 2655,
+          "endMs": 2859
+        },
+        {
+          "text": "if",
+          "startMs": 2859,
+          "endMs": 2995
+        },
+        {
+          "text": "you'd",
+          "startMs": 2995,
+          "endMs": 3233
+        },
+        {
+          "text": "read",
+          "startMs": 3233,
+          "endMs": 3437
+        },
+        {
+          "text": "every",
+          "startMs": 3437,
+          "endMs": 3674
+        },
+        {
+          "text": "file.",
+          "startMs": 3674,
+          "endMs": 3878
+        },
+        {
+          "text": "And",
+          "startMs": 4203,
+          "endMs": 4418
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 4418,
+          "endMs": 4892
+        },
+        {
+          "text": "because",
+          "startMs": 5107,
+          "endMs": 5494
+        },
+        {
+          "text": "a",
+          "startMs": 5494,
+          "endMs": 5623
+        },
+        {
+          "text": "judge",
+          "startMs": 5623,
+          "endMs": 5924
+        },
+        {
+          "text": "now",
+          "startMs": 5924,
+          "endMs": 6139
+        },
+        {
+          "text": "decides",
+          "startMs": 6139,
+          "endMs": 6527
+        },
+        {
+          "text": "who's",
+          "startMs": 6527,
+          "endMs": 6828
+        },
+        {
+          "text": "telling",
+          "startMs": 6828,
+          "endMs": 7215
+        }
+      ],
+      "durationMs": 7475
+    },
+    {
+      "type": "doc",
+      "narration": "the truth about",
+      "emphasis": [
+        "truth"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "depth",
+            "src": "videos/holmes-28-million-files/media/crush.mp4",
+            "fg": "videos/holmes-28-million-files/media/crush-fg.webm",
+            "rows": [
+              {
+                "t": "28 MILLION",
+                "on": 0
+              },
+              {
+                "t": "FILES HIDDEN?",
+                "on": 0,
+                "color": "red"
+              }
+            ],
+            "y": 130,
+            "hide": [
+              "none"
+            ],
+            "zoom": 1.02,
+            "push": 0.05,
+            "start": 0.0
+          }
+        ],
+        "cap": {
+          "y": 1530,
+          "align": "center"
+        }
+      },
+      "tail_ms": 40,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|the truth about|40",
+      "audio": "videos/holmes-28-million-files/scene-15.mp3",
+      "words": [
+        {
+          "text": "the",
+          "startMs": 40,
+          "endMs": 264
+        },
+        {
+          "text": "truth",
+          "startMs": 264,
+          "endMs": 578
+        },
+        {
+          "text": "about",
+          "startMs": 578,
+          "endMs": 892
+        }
+      ],
+      "durationMs": 932
+    }
+  ]
+}
