@@ -1,0 +1,1775 @@
+{
+  "slug": "trump-chip-bill-ww3",
+  "title": "Trump warned of World War III. The chip bill wins anyway",
+  "style": "doc",
+  "kind": "story",
+  "status": "rendered",
+  "theme": "crimson",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "boards": {
+    "war": {
+      "items": [
+        {
+          "id": "trump",
+          "kind": "photo",
+          "name": "D. TRUMP",
+          "x": 540,
+          "y": 520,
+          "rot": -2,
+          "src": "videos/trump-chip-bill-ww3/media/p-trump.jpg"
+        },
+        {
+          "id": "jensen",
+          "kind": "photo",
+          "name": "J. HUANG",
+          "x": 190,
+          "y": 930,
+          "rot": 3,
+          "src": "videos/trump-chip-bill-ww3/media/p-jensen.jpg"
+        },
+        {
+          "id": "bill",
+          "kind": "logo",
+          "name": "CHIP BILL",
+          "x": 540,
+          "y": 1000,
+          "w": 330,
+          "h": 170,
+          "rot": -3,
+          "color": "#b3201f"
+        },
+        {
+          "id": "xi",
+          "kind": "photo",
+          "name": "XI JINPING",
+          "x": 890,
+          "y": 930,
+          "rot": 2,
+          "src": "videos/trump-chip-bill-ww3/media/p-xi.jpg"
+        },
+        {
+          "id": "alice",
+          "kind": "photo",
+          "name": "A. HUANG",
+          "x": 190,
+          "y": 1360,
+          "rot": -3,
+          "initials": "AH"
+        },
+        {
+          "id": "congress",
+          "kind": "logo",
+          "name": "331 - 0",
+          "x": 890,
+          "y": 1360,
+          "w": 300,
+          "h": 170,
+          "rot": 3,
+          "color": "#161412"
+        }
+      ],
+      "strings": [
+        {
+          "from": "bill",
+          "to": "trump"
+        },
+        {
+          "from": "bill",
+          "to": "congress"
+        }
+      ]
+    }
+  },
+  "caption": "Trump warned that a chip bill against China could end in World War III. Congress passed it 331 to 0 anyway.\n\nThe Export Controls Modernization Act bans Nvidia's Blackwell chips for China and makes advanced AI chips shipped abroad trackable. It grew out of the scandal around Nvidia CEO Jensen Huang. On Christmas Eve Trump said \"I'll sign it\". Three days later he wrote that he won't, but he won't veto it either, so it becomes law without his signature.\n\nShould he have signed it: yes or no?\n\n#trump #nvidia #jensenhuang #ai #technews #shorts\nFootage: AP, AFP, Reuters, Anadolu, PBS NewsHour, NVIDIA, CGTN, Magno News, Andrew Norton/CRS. DOJ photo: Sdkb, CC BY-SA 4.0, Wikimedia Commons.\n\nPhotos & footage: Sdkb (CC BY-SA 4.0), via Wikimedia Commons",
+  "source": {
+    "title": "Trump says he will let export-control bill become law without his signature (CNBC)",
+    "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+  },
+  "thumbnail": {
+    "text": "WORLD WAR III OVER CHIPS?",
+    "highlight": [
+      "CHIPS?"
+    ],
+    "src": "videos/trump-chip-bill-ww3/media/p-trump.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "World War Three. Trump warned his party this chip bill could start it.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "war",
+            "cam": [
+              {
+                "to": [
+                  540,
+                  940
+                ],
+                "zoom": 0.94
+              },
+              {
+                "to": "trump",
+                "zoom": 1.5,
+                "on": "Trump"
+              }
+            ],
+            "ring": "trump",
+            "big": [
+              {
+                "t": "WORLD WAR III?",
+                "on": "World",
+                "color": "red"
+              }
+            ],
+            "bigPos": "bottom",
+            "bigPad": 230,
+            "steady": true,
+            "hit": true,
+            "opening": true
+          },
+          {
+            "kind": "headline",
+            "on": "chip",
+            "source": "TechCrunch",
+            "date": "Dec 27, 2026",
+            "text": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+            "highlight": "attack on Taiwan"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|World War Three. Trump warned his party this chip bill could start it.|None",
+      "audio": "videos/trump-chip-bill-ww3/scene-01.mp3",
+      "words": [
+        {
+          "text": "World",
+          "startMs": 40,
+          "endMs": 308
+        },
+        {
+          "text": "War",
+          "startMs": 308,
+          "endMs": 499
+        },
+        {
+          "text": "Three.",
+          "startMs": 499,
+          "endMs": 767
+        },
+        {
+          "text": "Trump",
+          "startMs": 1085,
+          "endMs": 1343
+        },
+        {
+          "text": "warned",
+          "startMs": 1343,
+          "endMs": 1638
+        },
+        {
+          "text": "his",
+          "startMs": 1638,
+          "endMs": 1822
+        },
+        {
+          "text": "party",
+          "startMs": 1822,
+          "endMs": 2081
+        },
+        {
+          "text": "this",
+          "startMs": 2081,
+          "endMs": 2302
+        },
+        {
+          "text": "chip",
+          "startMs": 2302,
+          "endMs": 2523
+        },
+        {
+          "text": "bill",
+          "startMs": 2523,
+          "endMs": 2744
+        },
+        {
+          "text": "could",
+          "startMs": 2744,
+          "endMs": 3003
+        },
+        {
+          "text": "start",
+          "startMs": 3003,
+          "endMs": 3261
+        },
+        {
+          "text": "it.",
+          "startMs": 3261,
+          "endMs": 3408
+        }
+      ],
+      "durationMs": 3668
+    },
+    {
+      "type": "doc",
+      "narration": "Congress passed it anyway. Three hundred thirty-one... to zero.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/house-tally.mp4",
+            "start": 0.3,
+            "focus": "47% 50%",
+            "steady": true,
+            "circle": {
+              "x": 52,
+              "y": 73,
+              "w": 40,
+              "h": 9
+            }
+          },
+          {
+            "kind": "count",
+            "src": "videos/trump-chip-bill-ww3/media/house-gavel.mp4",
+            "on": "Three",
+            "on2": "zero",
+            "start": 0.5,
+            "focus": "50% 40%",
+            "from": 0,
+            "to": 331,
+            "suffix": "TO 0"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Congress passed it anyway. Three hundred thirty-one... to zero.|None",
+      "audio": "videos/trump-chip-bill-ww3/scene-02.mp3",
+      "words": [
+        {
+          "text": "Congress",
+          "startMs": 31,
+          "endMs": 422
+        },
+        {
+          "text": "passed",
+          "startMs": 422,
+          "endMs": 734
+        },
+        {
+          "text": "it",
+          "startMs": 734,
+          "endMs": 890
+        },
+        {
+          "text": "anyway.",
+          "startMs": 890,
+          "endMs": 1202
+        },
+        {
+          "text": "Three",
+          "startMs": 1532,
+          "endMs": 1799
+        },
+        {
+          "text": "hundred",
+          "startMs": 1799,
+          "endMs": 2143
+        },
+        {
+          "text": "thirty-one...",
+          "startMs": 2143,
+          "endMs": 2602
+        },
+        {
+          "text": "to",
+          "startMs": 2794,
+          "endMs": 2947
+        },
+        {
+          "text": "zero.",
+          "startMs": 2947,
+          "endMs": 3176
+        }
+      ],
+      "durationMs": 3436
+    },
+    {
+      "type": "doc",
+      "narration": "So would Trump sign it? In five days... he gave three different answers.",
+      "emphasis": [
+        "three"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/capitol.mp4",
+            "start": 0.2,
+            "focus": "30% 50%"
+          },
+          {
+            "kind": "letters",
+            "src": "videos/trump-chip-bill-ww3/media/g20-line.mp4",
+            "on": "five",
+            "start": 0.5,
+            "focus": "38% 30%",
+            "lines": [
+              "3",
+              "ANSWERS"
+            ],
+            "on2": [
+              "three",
+              "answers"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So would Trump sign it? In five days... he gave three different answers.|None",
+      "audio": "videos/trump-chip-bill-ww3/scene-03.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 160
+        },
+        {
+          "text": "would",
+          "startMs": 160,
+          "endMs": 369
+        },
+        {
+          "text": "Trump",
+          "startMs": 369,
+          "endMs": 579
+        },
+        {
+          "text": "sign",
+          "startMs": 579,
+          "endMs": 759
+        },
+        {
+          "text": "it?",
+          "startMs": 759,
+          "endMs": 879
+        },
+        {
+          "text": "In",
+          "startMs": 1200,
+          "endMs": 1359
+        },
+        {
+          "text": "five",
+          "startMs": 1359,
+          "endMs": 1598
+        },
+        {
+          "text": "days...",
+          "startMs": 1598,
+          "endMs": 1836
+        },
+        {
+          "text": "he",
+          "startMs": 2035,
+          "endMs": 2194
+        },
+        {
+          "text": "gave",
+          "startMs": 2194,
+          "endMs": 2433
+        },
+        {
+          "text": "three",
+          "startMs": 2433,
+          "endMs": 2711
+        },
+        {
+          "text": "different",
+          "startMs": 2711,
+          "endMs": 3149
+        },
+        {
+          "text": "answers.",
+          "startMs": 3149,
+          "endMs": 3507
+        }
+      ],
+      "durationMs": 3767
+    },
+    {
+      "type": "doc",
+      "narration": "It began with Nvidia's boss, Jensen Huang.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/jensen-stage.mp4",
+            "start": 0.3,
+            "focus": "50% 40%"
+          },
+          {
+            "kind": "page",
+            "src": "videos/trump-chip-bill-ww3/media/jensen-sit-still.jpg",
+            "on": "Jensen",
+            "focus": "57% 25%",
+            "name": [
+              "JENSEN",
+              "HUANG"
+            ],
+            "text": "Sells the chips",
+            "mark": "the chips",
+            "markOn": "Huang"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|It began with Nvidia's boss, Jensen Huang.|None",
+      "audio": "videos/trump-chip-bill-ww3/scene-04.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 39,
+          "endMs": 207
+        },
+        {
+          "text": "began",
+          "startMs": 207,
+          "endMs": 500
+        },
+        {
+          "text": "with",
+          "startMs": 500,
+          "endMs": 752
+        },
+        {
+          "text": "Nvidia's",
+          "startMs": 752,
+          "endMs": 1170
+        },
+        {
+          "text": "boss,",
+          "startMs": 1170,
+          "endMs": 1422
+        },
+        {
+          "text": "Jensen",
+          "startMs": 1547,
+          "endMs": 1882
+        },
+        {
+          "text": "Huang.",
+          "startMs": 1882,
+          "endMs": 2176
+        }
+      ],
+      "durationMs": 2436
+    },
+    {
+      "type": "doc",
+      "narration": "US officials believe a woman close to him is a Chinese spy. He told senators he never knew.",
+      "emphasis": [
+        "never"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "war",
+            "cam": [
+              {
+                "to": "jensen",
+                "zoom": 1.6
+              },
+              {
+                "to": "alice",
+                "zoom": 1.7,
+                "on": "woman"
+              }
+            ],
+            "strings": [
+              {
+                "from": "jensen",
+                "to": "alice",
+                "on": "woman"
+              }
+            ],
+            "ring": "alice",
+            "big": [
+              {
+                "t": "SPY?",
+                "on": "spy",
+                "color": "red"
+              }
+            ],
+            "bigPos": "top"
+          },
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/kennedy.mp4",
+            "on": "told",
+            "start": 0.3,
+            "focus": "45% 40%"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|US officials believe a woman close to him is a Chinese spy. He told senators he never knew.|None",
+      "audio": "videos/trump-chip-bill-ww3/scene-05.mp3",
+      "words": [
+        {
+          "text": "US",
+          "startMs": 40,
+          "endMs": 232
+        },
+        {
+          "text": "officials",
+          "startMs": 232,
+          "endMs": 758
+        },
+        {
+          "text": "believe",
+          "startMs": 758,
+          "endMs": 1188
+        },
+        {
+          "text": "a",
+          "startMs": 1188,
+          "endMs": 1332
+        },
+        {
+          "text": "woman",
+          "startMs": 1332,
+          "endMs": 1666
+        },
+        {
+          "text": "close",
+          "startMs": 1666,
+          "endMs": 2001
+        },
+        {
+          "text": "to",
+          "startMs": 2001,
+          "endMs": 2192
+        },
+        {
+          "text": "him",
+          "startMs": 2192,
+          "endMs": 2431
+        },
+        {
+          "text": "is",
+          "startMs": 2431,
+          "endMs": 2623
+        },
+        {
+          "text": "a",
+          "startMs": 2623,
+          "endMs": 2766
+        },
+        {
+          "text": "Chinese",
+          "startMs": 2766,
+          "endMs": 3196
+        },
+        {
+          "text": "spy.",
+          "startMs": 3196,
+          "endMs": 3436
+        },
+        {
+          "text": "He",
+          "startMs": 3766,
+          "endMs": 3915
+        },
+        {
+          "text": "told",
+          "startMs": 3915,
+          "endMs": 4138
+        },
+        {
+          "text": "senators",
+          "startMs": 4138,
+          "endMs": 4511
+        },
+        {
+          "text": "he",
+          "startMs": 4511,
+          "endMs": 4660
+        },
+        {
+          "text": "never",
+          "startMs": 4660,
+          "endMs": 4920
+        },
+        {
+          "text": "knew.",
+          "startMs": 4920,
+          "endMs": 5144
+        }
+      ],
+      "durationMs": 5404
+    },
+    {
+      "type": "doc",
+      "bite": "videos/trump-chip-bill-ww3/media/bite-jensen.mp4",
+      "emphasis": [
+        "careful"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/jensen-sit.mp4",
+            "start": 0.5,
+            "focus": "56% 35%",
+            "steady": true,
+            "who": "Jensen Huang",
+            "role": "Nvidia CEO, to the Senate, Dec. 3"
+          }
+        ]
+      },
+      "gain": 0.704,
+      "audio": "videos/trump-chip-bill-ww3/media/bite-jensen.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 640
+        },
+        {
+          "text": "should",
+          "startMs": 640,
+          "endMs": 900
+        },
+        {
+          "text": "have",
+          "startMs": 900,
+          "endMs": 1040
+        },
+        {
+          "text": "been",
+          "startMs": 1040,
+          "endMs": 1240
+        },
+        {
+          "text": "more",
+          "startMs": 1240,
+          "endMs": 1460
+        },
+        {
+          "text": "careful.",
+          "startMs": 1460,
+          "endMs": 1720
+        }
+      ],
+      "durationMs": 2002,
+      "narration": "I should have been more careful."
+    },
+    {
+      "type": "doc",
+      "narration": "Then prosecutors charged three men with sneaking Nvidia chips into China.",
+      "emphasis": [
+        "charged"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/trump-chip-bill-ww3/media/robert-f-kennedy-department-of-justice-b.jpg",
+            "focus": "45% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/blackwell.mp4",
+            "on": "sneaking",
+            "start": 0.5,
+            "focus": "47% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/china-flag.mp4",
+            "on": "China",
+            "start": 0.3,
+            "focus": "50% 40%",
+            "big": [
+              {
+                "t": "INTO CHINA",
+                "on": "China",
+                "color": "red"
+              }
+            ],
+            "bigPos": "bottom"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Then prosecutors charged three men with sneaking Nvidia chips into China.|None",
+      "audio": "videos/trump-chip-bill-ww3/scene-07.mp3",
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 32,
+          "endMs": 322
+        },
+        {
+          "text": "prosecutors",
+          "startMs": 322,
+          "endMs": 951
+        },
+        {
+          "text": "charged",
+          "startMs": 951,
+          "endMs": 1387
+        },
+        {
+          "text": "three",
+          "startMs": 1387,
+          "endMs": 1725
+        },
+        {
+          "text": "men",
+          "startMs": 1725,
+          "endMs": 1967
+        },
+        {
+          "text": "with",
+          "startMs": 1967,
+          "endMs": 2258
+        },
+        {
+          "text": "sneaking",
+          "startMs": 2258,
+          "endMs": 2742
+        },
+        {
+          "text": "Nvidia",
+          "startMs": 2742,
+          "endMs": 3129
+        },
+        {
+          "text": "chips",
+          "startMs": 3129,
+          "endMs": 3468
+        },
+        {
+          "text": "into",
+          "startMs": 3468,
+          "endMs": 3758
+        },
+        {
+          "text": "China.",
+          "startMs": 3758,
+          "endMs": 4097
+        }
+      ],
+      "durationMs": 4357
+    },
+    {
+      "type": "doc",
+      "narration": "So Congress wrote a bill. No top Nvidia chips for China. And advanced chips shipped abroad must be tracked.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/house-tally.mp4",
+            "start": 3.0,
+            "focus": "60% 30%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/jensen-chip.mp4",
+            "on": "No",
+            "start": 0.8,
+            "focus": "62% 40%",
+            "big": [
+              {
+                "t": "NOT FOR CHINA",
+                "on": "China",
+                "color": "red"
+              }
+            ],
+            "bigPos": "bottom"
+          },
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/racks.mp4",
+            "on": "advanced",
+            "start": 0.5,
+            "focus": "40% 50%",
+            "big": [
+              {
+                "t": "TRACKED",
+                "on": "tracked"
+              }
+            ],
+            "bigPos": "middle"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So Congress wrote a bill. No top Nvidia chips for China. And advanced chips shipped abroad must be tracked.|None",
+      "audio": "videos/trump-chip-bill-ww3/scene-08.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 37,
+          "endMs": 176
+        },
+        {
+          "text": "Congress",
+          "startMs": 176,
+          "endMs": 524
+        },
+        {
+          "text": "wrote",
+          "startMs": 524,
+          "endMs": 768
+        },
+        {
+          "text": "a",
+          "startMs": 768,
+          "endMs": 872
+        },
+        {
+          "text": "bill.",
+          "startMs": 872,
+          "endMs": 1081
+        },
+        {
+          "text": "No",
+          "startMs": 1411,
+          "endMs": 1594
+        },
+        {
+          "text": "top",
+          "startMs": 1594,
+          "endMs": 1822
+        },
+        {
+          "text": "Nvidia",
+          "startMs": 1822,
+          "endMs": 2188
+        },
+        {
+          "text": "chips",
+          "startMs": 2188,
+          "endMs": 2508
+        },
+        {
+          "text": "for",
+          "startMs": 2508,
+          "endMs": 2736
+        },
+        {
+          "text": "China.",
+          "startMs": 2736,
+          "endMs": 3056
+        },
+        {
+          "text": "And",
+          "startMs": 3386,
+          "endMs": 3560
+        },
+        {
+          "text": "advanced",
+          "startMs": 3560,
+          "endMs": 3910
+        },
+        {
+          "text": "chips",
+          "startMs": 3910,
+          "endMs": 4154
+        },
+        {
+          "text": "shipped",
+          "startMs": 4154,
+          "endMs": 4469
+        },
+        {
+          "text": "abroad",
+          "startMs": 4469,
+          "endMs": 4748
+        },
+        {
+          "text": "must",
+          "startMs": 4748,
+          "endMs": 4958
+        },
+        {
+          "text": "be",
+          "startMs": 4958,
+          "endMs": 5097
+        },
+        {
+          "text": "tracked.",
+          "startMs": 5097,
+          "endMs": 5412
+        }
+      ],
+      "durationMs": 5672
+    },
+    {
+      "type": "doc",
+      "narration": "But why would a president fight a bill against China? Look who he hosted a week before the vote... China's leader, Xi Jinping.",
+      "emphasis": [
+        "why"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "war",
+            "cam": [
+              {
+                "to": "trump",
+                "zoom": 1.5
+              },
+              {
+                "to": "xi",
+                "zoom": 1.6,
+                "on": "hosted"
+              }
+            ],
+            "strings": [
+              {
+                "from": "trump",
+                "to": "xi",
+                "on": "hosted"
+              }
+            ],
+            "big": [
+              {
+                "t": "WHY?",
+                "on": "why",
+                "color": "red"
+              }
+            ],
+            "bigPos": "bottom"
+          },
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/dinner.mp4",
+            "on": "week",
+            "start": 0.5,
+            "focus": "52% 35%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/xi-walk.mp4",
+            "on": "Xi",
+            "start": 0.3,
+            "focus": "45% 50%",
+            "big": [
+              {
+                "t": "XI JINPING",
+                "on": "Xi"
+              }
+            ],
+            "bigPos": "top"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But why would a president fight a bill against China? Look who he hosted a week before the vote... China's leader, Xi Jinping.|None",
+      "audio": "videos/trump-chip-bill-ww3/scene-09.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 38,
+          "endMs": 213
+        },
+        {
+          "text": "why",
+          "startMs": 213,
+          "endMs": 387
+        },
+        {
+          "text": "would",
+          "startMs": 387,
+          "endMs": 631
+        },
+        {
+          "text": "a",
+          "startMs": 631,
+          "endMs": 735
+        },
+        {
+          "text": "president",
+          "startMs": 735,
+          "endMs": 1119
+        },
+        {
+          "text": "fight",
+          "startMs": 1119,
+          "endMs": 1362
+        },
+        {
+          "text": "a",
+          "startMs": 1362,
+          "endMs": 1467
+        },
+        {
+          "text": "bill",
+          "startMs": 1467,
+          "endMs": 1676
+        },
+        {
+          "text": "against",
+          "startMs": 1676,
+          "endMs": 1990
+        },
+        {
+          "text": "China?",
+          "startMs": 1990,
+          "endMs": 2234
+        },
+        {
+          "text": "Look",
+          "startMs": 2560,
+          "endMs": 2781
+        },
+        {
+          "text": "who",
+          "startMs": 2781,
+          "endMs": 2965
+        },
+        {
+          "text": "he",
+          "startMs": 2965,
+          "endMs": 3112
+        },
+        {
+          "text": "hosted",
+          "startMs": 3112,
+          "endMs": 3406
+        },
+        {
+          "text": "a",
+          "startMs": 3406,
+          "endMs": 3516
+        },
+        {
+          "text": "week",
+          "startMs": 3516,
+          "endMs": 3737
+        },
+        {
+          "text": "before",
+          "startMs": 3737,
+          "endMs": 4031
+        },
+        {
+          "text": "the",
+          "startMs": 4031,
+          "endMs": 4215
+        },
+        {
+          "text": "vote...",
+          "startMs": 4215,
+          "endMs": 4436
+        },
+        {
+          "text": "China's",
+          "startMs": 4757,
+          "endMs": 5136
+        },
+        {
+          "text": "leader,",
+          "startMs": 5136,
+          "endMs": 5473
+        },
+        {
+          "text": "Xi",
+          "startMs": 5599,
+          "endMs": 5768
+        },
+        {
+          "text": "Jinping.",
+          "startMs": 5768,
+          "endMs": 6147
+        }
+      ],
+      "durationMs": 6407
+    },
+    {
+      "type": "doc",
+      "bite": "videos/trump-chip-bill-ww3/media/bite-trump.mp4",
+      "emphasis": [
+        "sign"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "cutout",
+            "bg": "videos/trump-chip-bill-ww3/media/capitol.mp4",
+            "bgStart": 2.0,
+            "fg": "videos/trump-chip-bill-ww3/media/trump-fg.png",
+            "tag": "CHRISTMAS EVE",
+            "name": [
+              "TRUMP"
+            ],
+            "nameOn": "reading",
+            "role": "DONALD TRUMP, TO REPORTERS",
+            "roleOn": "Christmas",
+            "size": 2600,
+            "x": -828,
+            "y": 260,
+            "drop": 200,
+            "roleY": 1250
+          },
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/g20-pose.mp4",
+            "on": "sign",
+            "start": 0.5,
+            "focus": "38% 25%",
+            "big": [
+              {
+                "t": "I'LL SIGN IT",
+                "on": "sign"
+              }
+            ],
+            "bigPos": "bottom"
+          }
+        ]
+      },
+      "gain": 0.655,
+      "audio": "videos/trump-chip-bill-ww3/media/bite-trump.mp4",
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 0,
+          "endMs": 700
+        },
+        {
+          "text": "be",
+          "startMs": 700,
+          "endMs": 800
+        },
+        {
+          "text": "reading",
+          "startMs": 800,
+          "endMs": 1060
+        },
+        {
+          "text": "it",
+          "startMs": 1060,
+          "endMs": 1320
+        },
+        {
+          "text": "shortly",
+          "startMs": 1320,
+          "endMs": 2740
+        },
+        {
+          "text": "before",
+          "startMs": 2740,
+          "endMs": 3220
+        },
+        {
+          "text": "Christmas,",
+          "startMs": 3220,
+          "endMs": 3660
+        },
+        {
+          "text": "and",
+          "startMs": 4700,
+          "endMs": 5060
+        },
+        {
+          "text": "you",
+          "startMs": 5060,
+          "endMs": 5820
+        },
+        {
+          "text": "know,",
+          "startMs": 5820,
+          "endMs": 5960
+        },
+        {
+          "text": "I'll",
+          "startMs": 6220,
+          "endMs": 6420
+        },
+        {
+          "text": "sign",
+          "startMs": 6420,
+          "endMs": 6660
+        },
+        {
+          "text": "it.",
+          "startMs": 6660,
+          "endMs": 6780
+        }
+      ],
+      "durationMs": 6800,
+      "narration": "I'll be reading it shortly before Christmas, and you know, I'll sign it."
+    },
+    {
+      "type": "doc",
+      "narration": "Three days later, he posted the opposite. His bond with China, he wrote, is now dead.",
+      "emphasis": [
+        "opposite"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "quote",
+            "text": "I am not going to sign the Export Controls Modernization Act of 2026",
+            "source": "Donald Trump, Truth Social, Dec. 27",
+            "highlight": "not going to sign"
+          },
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/tiananmen.mp4",
+            "on": "China",
+            "start": 0.3,
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "quote",
+            "on": "now",
+            "text": "Now, all of that is DEAD.",
+            "source": "Donald Trump, Truth Social, Dec. 27",
+            "highlight": "DEAD"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Three days later, he posted the opposite. His bond with China, he wrote, is now dead.|None",
+      "audio": "videos/trump-chip-bill-ww3/scene-11.mp3",
+      "words": [
+        {
+          "text": "Three",
+          "startMs": 40,
+          "endMs": 300
+        },
+        {
+          "text": "days",
+          "startMs": 300,
+          "endMs": 523
+        },
+        {
+          "text": "later,",
+          "startMs": 523,
+          "endMs": 783
+        },
+        {
+          "text": "he",
+          "startMs": 894,
+          "endMs": 1043
+        },
+        {
+          "text": "posted",
+          "startMs": 1043,
+          "endMs": 1340
+        },
+        {
+          "text": "the",
+          "startMs": 1340,
+          "endMs": 1525
+        },
+        {
+          "text": "opposite.",
+          "startMs": 1525,
+          "endMs": 1896
+        },
+        {
+          "text": "His",
+          "startMs": 2226,
+          "endMs": 2417
+        },
+        {
+          "text": "bond",
+          "startMs": 2417,
+          "endMs": 2647
+        },
+        {
+          "text": "with",
+          "startMs": 2647,
+          "endMs": 2877
+        },
+        {
+          "text": "China,",
+          "startMs": 2877,
+          "endMs": 3146
+        },
+        {
+          "text": "he",
+          "startMs": 3261,
+          "endMs": 3414
+        },
+        {
+          "text": "wrote,",
+          "startMs": 3414,
+          "endMs": 3682
+        },
+        {
+          "text": "is",
+          "startMs": 3798,
+          "endMs": 3951
+        },
+        {
+          "text": "now",
+          "startMs": 3951,
+          "endMs": 4143
+        },
+        {
+          "text": "dead.",
+          "startMs": 4143,
+          "endMs": 4373
+        }
+      ],
+      "durationMs": 4633
+    },
+    {
+      "type": "doc",
+      "narration": "But he won't veto it. So it becomes law anyway... without his name. And China has promised countermeasures.",
+      "emphasis": [
+        "anyway"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/capitol.mp4",
+            "start": 3.0,
+            "focus": "60% 50%"
+          },
+          {
+            "kind": "board",
+            "board": "war",
+            "on": "without",
+            "cam": [
+              {
+                "to": "bill",
+                "zoom": 1.3
+              },
+              {
+                "to": "trump",
+                "zoom": 1.6,
+                "on": "name"
+              }
+            ],
+            "cross": [
+              "trump"
+            ],
+            "big": [
+              {
+                "t": "LAW ANYWAY",
+                "on": "without"
+              }
+            ],
+            "bigPos": "bottom"
+          },
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/china-flag.mp4",
+            "on": "China",
+            "start": 2.5,
+            "focus": "55% 40%"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But he won't veto it. So it becomes law anyway... without his name. And China has promised countermeasures.|None",
+      "audio": "videos/trump-chip-bill-ww3/scene-12.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 40,
+          "endMs": 218
+        },
+        {
+          "text": "he",
+          "startMs": 218,
+          "endMs": 360
+        },
+        {
+          "text": "won't",
+          "startMs": 360,
+          "endMs": 609
+        },
+        {
+          "text": "veto",
+          "startMs": 609,
+          "endMs": 822
+        },
+        {
+          "text": "it.",
+          "startMs": 822,
+          "endMs": 965
+        },
+        {
+          "text": "So",
+          "startMs": 1295,
+          "endMs": 1451
+        },
+        {
+          "text": "it",
+          "startMs": 1451,
+          "endMs": 1607
+        },
+        {
+          "text": "becomes",
+          "startMs": 1607,
+          "endMs": 1957
+        },
+        {
+          "text": "law",
+          "startMs": 1957,
+          "endMs": 2152
+        },
+        {
+          "text": "anyway...",
+          "startMs": 2152,
+          "endMs": 2464
+        },
+        {
+          "text": "without",
+          "startMs": 2658,
+          "endMs": 3009
+        },
+        {
+          "text": "his",
+          "startMs": 3009,
+          "endMs": 3204
+        },
+        {
+          "text": "name.",
+          "startMs": 3204,
+          "endMs": 3438
+        },
+        {
+          "text": "And",
+          "startMs": 3763,
+          "endMs": 3966
+        },
+        {
+          "text": "China",
+          "startMs": 3966,
+          "endMs": 4251
+        },
+        {
+          "text": "has",
+          "startMs": 4251,
+          "endMs": 4454
+        },
+        {
+          "text": "promised",
+          "startMs": 4454,
+          "endMs": 4860
+        },
+        {
+          "text": "countermeasures.",
+          "startMs": 4860,
+          "endMs": 5551
+        }
+      ],
+      "durationMs": 5811
+    },
+    {
+      "type": "doc",
+      "narration": "Remember this: the chips behind your favourite AI apps... now have to be tracked like weapons.",
+      "emphasis": [
+        "weapons"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/jensen-stage.mp4",
+            "start": 2.5,
+            "focus": "50% 40%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/trump-chip-bill-ww3/media/racks.mp4",
+            "on": "now",
+            "start": 3.0,
+            "focus": "60% 50%",
+            "big": [
+              {
+                "t": "LIKE WEAPONS",
+                "on": "weapons",
+                "color": "red"
+              }
+            ],
+            "bigPos": "middle"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Remember this: the chips behind your favourite AI apps... now have to be tracked like weapons.|None",
+      "audio": "videos/trump-chip-bill-ww3/scene-13.mp3",
+      "words": [
+        {
+          "text": "Remember",
+          "startMs": 40,
+          "endMs": 463
+        },
+        {
+          "text": "this:",
+          "startMs": 463,
+          "endMs": 718
+        },
+        {
+          "text": "the",
+          "startMs": 845,
+          "endMs": 1056
+        },
+        {
+          "text": "chips",
+          "startMs": 1056,
+          "endMs": 1353
+        },
+        {
+          "text": "behind",
+          "startMs": 1353,
+          "endMs": 1691
+        },
+        {
+          "text": "your",
+          "startMs": 1691,
+          "endMs": 1946
+        },
+        {
+          "text": "favourite",
+          "startMs": 1946,
+          "endMs": 2411
+        },
+        {
+          "text": "AI",
+          "startMs": 2411,
+          "endMs": 2581
+        },
+        {
+          "text": "apps...",
+          "startMs": 2581,
+          "endMs": 2835
+        },
+        {
+          "text": "now",
+          "startMs": 3047,
+          "endMs": 3258
+        },
+        {
+          "text": "have",
+          "startMs": 3258,
+          "endMs": 3512
+        },
+        {
+          "text": "to",
+          "startMs": 3512,
+          "endMs": 3682
+        },
+        {
+          "text": "be",
+          "startMs": 3682,
+          "endMs": 3851
+        },
+        {
+          "text": "tracked",
+          "startMs": 3851,
+          "endMs": 4232
+        },
+        {
+          "text": "like",
+          "startMs": 4232,
+          "endMs": 4486
+        },
+        {
+          "text": "weapons.",
+          "startMs": 4486,
+          "endMs": 4867
+        }
+      ],
+      "durationMs": 5127
+    },
+    {
+      "type": "doc",
+      "narration": "Should he have signed it? Comment yes or no. Hit like if you'd have signed it. And subscribe... because Congress just bet against a warning of",
+      "emphasis": [
+        "subscribe"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/trump-chip-bill-ww3/media/g20-pose.mp4",
+            "start": 2.0,
+            "comment": [
+              "Yes. Sign it.",
+              "Comment"
+            ],
+            "like": "like",
+            "subscribe": "subscribe"
+          },
+          {
+            "kind": "board",
+            "board": "war",
+            "on": "Congress",
+            "cam": [
+              {
+                "to": "trump",
+                "zoom": 1.5
+              },
+              {
+                "to": [
+                  540,
+                  940
+                ],
+                "zoom": 0.94,
+                "on": "warning"
+              }
+            ],
+            "big": [
+              {
+                "t": "WORLD WAR III?",
+                "on": "warning",
+                "color": "red"
+              }
+            ],
+            "bigPos": "bottom",
+            "bigPad": 230,
+            "steady": true,
+            "drift": 0
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Should he have signed it? Comment yes or no. Hit like if you'd have signed it. And subscribe... because Congress just bet against a warning of|40",
+      "audio": "videos/trump-chip-bill-ww3/scene-14.mp3",
+      "words": [
+        {
+          "text": "Should",
+          "startMs": 40,
+          "endMs": 241
+        },
+        {
+          "text": "he",
+          "startMs": 241,
+          "endMs": 342
+        },
+        {
+          "text": "have",
+          "startMs": 342,
+          "endMs": 493
+        },
+        {
+          "text": "signed",
+          "startMs": 493,
+          "endMs": 695
+        },
+        {
+          "text": "it?",
+          "startMs": 695,
+          "endMs": 796
+        },
+        {
+          "text": "Comment",
+          "startMs": 1112,
+          "endMs": 1490
+        },
+        {
+          "text": "yes",
+          "startMs": 1490,
+          "endMs": 1700
+        },
+        {
+          "text": "or",
+          "startMs": 1700,
+          "endMs": 1867
+        },
+        {
+          "text": "no.",
+          "startMs": 1867,
+          "endMs": 2035
+        },
+        {
+          "text": "Hit",
+          "startMs": 2365,
+          "endMs": 2502
+        },
+        {
+          "text": "like",
+          "startMs": 2502,
+          "endMs": 2667
+        },
+        {
+          "text": "if",
+          "startMs": 2667,
+          "endMs": 2776
+        },
+        {
+          "text": "you'd",
+          "startMs": 2776,
+          "endMs": 2968
+        },
+        {
+          "text": "have",
+          "startMs": 2968,
+          "endMs": 3133
+        },
+        {
+          "text": "signed",
+          "startMs": 3133,
+          "endMs": 3352
+        },
+        {
+          "text": "it.",
+          "startMs": 3352,
+          "endMs": 3462
+        },
+        {
+          "text": "And",
+          "startMs": 3785,
+          "endMs": 3988
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 3988,
+          "endMs": 4434
+        },
+        {
+          "text": "because",
+          "startMs": 4637,
+          "endMs": 5002
+        },
+        {
+          "text": "Congress",
+          "startMs": 5002,
+          "endMs": 5407
+        },
+        {
+          "text": "just",
+          "startMs": 5407,
+          "endMs": 5651
+        },
+        {
+          "text": "bet",
+          "startMs": 5651,
+          "endMs": 5853
+        },
+        {
+          "text": "against",
+          "startMs": 5853,
+          "endMs": 6219
+        },
+        {
+          "text": "a",
+          "startMs": 6219,
+          "endMs": 6340
+        },
+        {
+          "text": "warning",
+          "startMs": 6340,
+          "endMs": 6705
+        },
+        {
+          "text": "of",
+          "startMs": 6705,
+          "endMs": 6867
+        }
+      ],
+      "durationMs": 6907
+    }
+  ]
+}
