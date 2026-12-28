@@ -1972,7 +1972,8 @@
   ],
   "post_at": "2026-12-28T19:55:00-05:00",
   "posts": {
-    "youtube": "scheduled https://www.youtube.com/shorts/RtlEeuz2XtA"
+    "youtube": "scheduled https://www.youtube.com/shorts/RtlEeuz2XtA",
+    "instagram": "queued"
   },
-  "scheduled_for": "2026-12-28T20:00:00-05:00"
+  "scheduled_for": "2026-12-28T19:55:00-05:00"
 }
