@@ -1,0 +1,326 @@
+[
+ {
+  "title": "lab",
+  "source": "https://www.youtube.com/watch?v=G2i_6j55bS0",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/lab.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "keys",
+  "source": "https://www.youtube.com/watch?v=G2i_6j55bS0",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/keys.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "students",
+  "source": "https://www.youtube.com/watch?v=G2i_6j55bS0",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/students.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "cbs-walk",
+  "source": "https://www.youtube.com/watch?v=7TsT46z9EfI",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/cbs-walk.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "cbs-face",
+  "source": "https://www.youtube.com/watch?v=7TsT46z9EfI",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/cbs-face.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "vax",
+  "source": "https://www.youtube.com/watch?v=DMytxetOPNk",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/vax.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "reel",
+  "source": "https://www.youtube.com/watch?v=eCBxNhEzIfc",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/reel.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "garcia",
+  "source": "http://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3056-eng-Hunting_for_the_Worm_The_Recovery_of_the_Morris_Worms_Original_Source_Code_After_38_Years.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/garcia.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "finger",
+  "source": "http://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3056-eng-Hunting_for_the_Worm_The_Recovery_of_the_Morris_Worms_Original_Source_Code_After_38_Years.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/finger.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-died",
+  "source": "http://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3056-eng-Hunting_for_the_Worm_The_Recovery_of_the_Morris_Worms_Original_Source_Code_After_38_Years.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/bite-died.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "sim",
+  "source": "http://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3056-eng-Hunting_for_the_Worm_The_Recovery_of_the_Morris_Worms_Original_Source_Code_After_38_Years.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/sim.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-failed",
+  "source": "http://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3056-eng-Hunting_for_the_Worm_The_Recovery_of_the_Morris_Worms_Original_Source_Code_After_38_Years.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/bite-failed.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of garcia",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/garcia-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of finger",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/finger-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of sim",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/sim-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-died",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/bite-died-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-failed",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/bite-failed-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of cbs-walk",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/cbs-walk-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of keys",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/keys-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of reel",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/reel-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of vax",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/vax-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of cbs-face",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/cbs-face-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "ps",
+  "source": "https://www.youtube.com/watch?v=G2i_6j55bS0",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/ps.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "tapes",
+  "source": "http://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3056-eng-Hunting_for_the_Worm_The_Recovery_of_the_Morris_Worms_Original_Source_Code_After_38_Years.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/tapes.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "stage",
+  "source": "http://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3056-eng-Hunting_for_the_Worm_The_Recovery_of_the_Morris_Worms_Original_Source_Code_After_38_Years.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/stage.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "sim2",
+  "source": "http://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3056-eng-Hunting_for_the_Worm_The_Recovery_of_the_Morris_Worms_Original_Source_Code_After_38_Years.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/sim2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of tapes",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/tapes-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of stage",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/stage-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of sim2",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/sim2-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of ps",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/ps-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of lab",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/lab-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "ps2",
+  "source": "https://www.youtube.com/watch?v=G2i_6j55bS0",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/ps2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of ps2",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/ps2-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "mit",
+  "source": "https://www.youtube.com/watch?v=cQP8WApzIQQ",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/mit.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of mit",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/mit-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of students",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/morris-worm-code-found/media/students-still.jpg",
+  "kind": "photo"
+ }
+]

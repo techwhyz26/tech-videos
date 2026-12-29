@@ -1,0 +1,1024 @@
+{
+  "slug": "morris-worm-code-found",
+  "title": "The Morris Worm's lost code shows the wrong bug got blamed",
+  "theme": "ocean",
+  "style": "doc",
+  "look": "crt",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Hunting for the Worm: the recovery of the Morris Worm's original source code, after 38 years (Stratosphere Lab)",
+    "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+  },
+  "caption": "The Morris Worm crashed the internet in 1988, and the bug everyone blamed was not the real problem.\nSebastian Garcia of the Stratosphere Lab recovered Robert Morris's original worm source code from copies of old trial tapes and showed it at 40C3. Inside is the first buffer overflow used in the wild (536 bytes pushed into a 512-byte buffer). When he rebuilt the 1988 internet in a simulation and switched off the famous \"one copy in seven\" rule, the internet still went down: each copy took about 23 minutes to die while new ones kept arriving.\nBug or weak internet: who do you blame?\n\n#morrisworm #robertmorris #cybersecurity #hacking #technews #shorts\nFootage: 40C3 / media.ccc.de (Sebastian Garcia), WGBH, CBS News, CuriousMarc, VCF Midwest, MIT 6.824.",
+  "thumbnail": {
+    "text": "WRONG BUG",
+    "highlight": [
+      "WRONG"
+    ],
+    "src": "videos/morris-worm-code-found/media/ps2-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "The Morris Worm crashed the internet. Everyone blamed the wrong bug.",
+      "emphasis": [
+        "wrong"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/morris-worm-code-found/media/ps.mp4",
+            "start": 0.2,
+            "focus": "45% 50%",
+            "text": "THE MORRIS WORM",
+            "sub": "crashed the internet, 1988",
+            "pos": "top",
+            "hit": true,
+            "steady": true
+          },
+          {
+            "kind": "glow",
+            "text": "WRONG\nBUG?",
+            "color": "red",
+            "on": "Everyone"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The Morris Worm crashed the internet. Everyone blamed the wrong bug.|None",
+      "audio": "videos/morris-worm-code-found/scene-01.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40,
+          "endMs": 206
+        },
+        {
+          "text": "Morris",
+          "startMs": 206,
+          "endMs": 473
+        },
+        {
+          "text": "Worm",
+          "startMs": 473,
+          "endMs": 674
+        },
+        {
+          "text": "crashed",
+          "startMs": 674,
+          "endMs": 974
+        },
+        {
+          "text": "the",
+          "startMs": 974,
+          "endMs": 1141
+        },
+        {
+          "text": "internet.",
+          "startMs": 1141,
+          "endMs": 1474
+        },
+        {
+          "text": "Everyone",
+          "startMs": 1801,
+          "endMs": 2176
+        },
+        {
+          "text": "blamed",
+          "startMs": 2176,
+          "endMs": 2476
+        },
+        {
+          "text": "the",
+          "startMs": 2476,
+          "endMs": 2664
+        },
+        {
+          "text": "wrong",
+          "startMs": 2664,
+          "endMs": 2926
+        },
+        {
+          "text": "bug.",
+          "startMs": 2926,
+          "endMs": 3114
+        }
+      ],
+      "durationMs": 3374
+    },
+    {
+      "type": "doc",
+      "narration": "Nineteen eighty-eight: student Robert Morris sets it loose. Thousands of computers freeze.",
+      "emphasis": [
+        "freeze"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "calendar",
+            "top": "NOV 1988",
+            "from": 1,
+            "to": 2,
+            "on": "eighty-eight:"
+          },
+          {
+            "kind": "tv",
+            "src": "videos/morris-worm-code-found/media/cbs-walk.mp4",
+            "start": 0.5,
+            "focus": "45% 35%",
+            "on": "Robert"
+          },
+          {
+            "kind": "video",
+            "src": "videos/morris-worm-code-found/media/students.mp4",
+            "start": 2.0,
+            "focus": "35% 50%",
+            "on": "Thousands"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Nineteen eighty-eight: student Robert Morris sets it loose. Thousands of computers freeze.|None",
+      "audio": "videos/morris-worm-code-found/scene-02.mp3",
+      "words": [
+        {
+          "text": "Nineteen",
+          "startMs": 40,
+          "endMs": 441
+        },
+        {
+          "text": "eighty-eight:",
+          "startMs": 441,
+          "endMs": 1003
+        },
+        {
+          "text": "student",
+          "startMs": 1123,
+          "endMs": 1484
+        },
+        {
+          "text": "Robert",
+          "startMs": 1484,
+          "endMs": 1805
+        },
+        {
+          "text": "Morris",
+          "startMs": 1805,
+          "endMs": 2126
+        },
+        {
+          "text": "sets",
+          "startMs": 2126,
+          "endMs": 2367
+        },
+        {
+          "text": "it",
+          "startMs": 2367,
+          "endMs": 2528
+        },
+        {
+          "text": "loose.",
+          "startMs": 2528,
+          "endMs": 2809
+        },
+        {
+          "text": "Thousands",
+          "startMs": 3139,
+          "endMs": 3553
+        },
+        {
+          "text": "of",
+          "startMs": 3553,
+          "endMs": 3704
+        },
+        {
+          "text": "computers",
+          "startMs": 3704,
+          "endMs": 4117
+        },
+        {
+          "text": "freeze.",
+          "startMs": 4117,
+          "endMs": 4418
+        }
+      ],
+      "durationMs": 4678
+    },
+    {
+      "type": "doc",
+      "narration": "The blame: one copy in seven skipped the check.",
+      "emphasis": [
+        "seven"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "ratio",
+            "of": 7,
+            "hit": 1,
+            "label": "never checked if already there",
+            "on": "one"
+          },
+          {
+            "kind": "tv",
+            "src": "videos/morris-worm-code-found/media/sim.mp4",
+            "start": 0.5,
+            "focus": "12% 40%",
+            "on": "skipped"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The blame: one copy in seven skipped the check.|None",
+      "audio": "videos/morris-worm-code-found/scene-03.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40,
+          "endMs": 239
+        },
+        {
+          "text": "blame:",
+          "startMs": 239,
+          "endMs": 518
+        },
+        {
+          "text": "one",
+          "startMs": 638,
+          "endMs": 837
+        },
+        {
+          "text": "copy",
+          "startMs": 837,
+          "endMs": 1075
+        },
+        {
+          "text": "in",
+          "startMs": 1075,
+          "endMs": 1235
+        },
+        {
+          "text": "seven",
+          "startMs": 1235,
+          "endMs": 1513
+        },
+        {
+          "text": "skipped",
+          "startMs": 1513,
+          "endMs": 1871
+        },
+        {
+          "text": "the",
+          "startMs": 1871,
+          "endMs": 2070
+        },
+        {
+          "text": "check.",
+          "startMs": 2070,
+          "endMs": 2349
+        }
+      ],
+      "durationMs": 2609
+    },
+    {
+      "type": "doc",
+      "narration": "Sebastian Garcia found the original, on copies of old trial tapes.",
+      "emphasis": [
+        "original"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/morris-worm-code-found/media/stage.mp4",
+            "start": 0.5,
+            "focus": "50% 40%",
+            "text": "SEBASTIAN GARCIA",
+            "sub": "Stratosphere Lab",
+            "pos": "top"
+          },
+          {
+            "kind": "tv",
+            "src": "videos/morris-worm-code-found/media/tapes.mp4",
+            "start": 0.5,
+            "focus": "12% 55%",
+            "on": "copies"
+          },
+          {
+            "kind": "video",
+            "src": "videos/morris-worm-code-found/media/reel.mp4",
+            "start": 0.5,
+            "focus": "40% 40%",
+            "on": "trial"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Sebastian Garcia found the original, on copies of old trial tapes.|None",
+      "audio": "videos/morris-worm-code-found/scene-04.mp3",
+      "words": [
+        {
+          "text": "Sebastian",
+          "startMs": 40,
+          "endMs": 578
+        },
+        {
+          "text": "Garcia",
+          "startMs": 578,
+          "endMs": 970
+        },
+        {
+          "text": "found",
+          "startMs": 970,
+          "endMs": 1312
+        },
+        {
+          "text": "the",
+          "startMs": 1312,
+          "endMs": 1557
+        },
+        {
+          "text": "original,",
+          "startMs": 1557,
+          "endMs": 2047
+        },
+        {
+          "text": "on",
+          "startMs": 2194,
+          "endMs": 2389
+        },
+        {
+          "text": "copies",
+          "startMs": 2389,
+          "endMs": 2781
+        },
+        {
+          "text": "of",
+          "startMs": 2781,
+          "endMs": 2977
+        },
+        {
+          "text": "old",
+          "startMs": 2977,
+          "endMs": 3222
+        },
+        {
+          "text": "trial",
+          "startMs": 3222,
+          "endMs": 3564
+        },
+        {
+          "text": "tapes.",
+          "startMs": 3564,
+          "endMs": 3907
+        }
+      ],
+      "durationMs": 4167
+    },
+    {
+      "type": "doc",
+      "narration": "Inside: the first buffer overflow in the wild. Five hundred thirty-six bytes, forced into five hundred twelve.",
+      "emphasis": [
+        "overflow"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "tv",
+            "src": "videos/morris-worm-code-found/media/garcia.mp4",
+            "start": 0.5,
+            "focus": "10% 45%"
+          },
+          {
+            "kind": "gauge",
+            "to": 105,
+            "color": "red",
+            "on": "Five"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Inside: the first buffer overflow in the wild. Five hundred thirty-six bytes, forced into five hundred twelve.|None",
+      "audio": "videos/morris-worm-code-found/scene-05.mp3",
+      "words": [
+        {
+          "text": "Inside:",
+          "startMs": 40,
+          "endMs": 389
+        },
+        {
+          "text": "the",
+          "startMs": 519,
+          "endMs": 737
+        },
+        {
+          "text": "first",
+          "startMs": 737,
+          "endMs": 1042
+        },
+        {
+          "text": "buffer",
+          "startMs": 1042,
+          "endMs": 1391
+        },
+        {
+          "text": "overflow",
+          "startMs": 1391,
+          "endMs": 1826
+        },
+        {
+          "text": "in",
+          "startMs": 1826,
+          "endMs": 2001
+        },
+        {
+          "text": "the",
+          "startMs": 2001,
+          "endMs": 2218
+        },
+        {
+          "text": "wild.",
+          "startMs": 2218,
+          "endMs": 2480
+        },
+        {
+          "text": "Five",
+          "startMs": 2810,
+          "endMs": 3065
+        },
+        {
+          "text": "hundred",
+          "startMs": 3065,
+          "endMs": 3448
+        },
+        {
+          "text": "thirty-six",
+          "startMs": 3448,
+          "endMs": 3958
+        },
+        {
+          "text": "bytes,",
+          "startMs": 3958,
+          "endMs": 4256
+        },
+        {
+          "text": "forced",
+          "startMs": 4383,
+          "endMs": 4724
+        },
+        {
+          "text": "into",
+          "startMs": 4724,
+          "endMs": 4979
+        },
+        {
+          "text": "five",
+          "startMs": 4979,
+          "endMs": 5234
+        },
+        {
+          "text": "hundred",
+          "startMs": 5234,
+          "endMs": 5617
+        },
+        {
+          "text": "twelve.",
+          "startMs": 5617,
+          "endMs": 5957
+        }
+      ],
+      "durationMs": 6217
+    },
+    {
+      "type": "doc",
+      "narration": "So he replayed nineteen eighty-eight... with that rule off.",
+      "emphasis": [
+        "off"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "tv",
+            "src": "videos/morris-worm-code-found/media/sim2.mp4",
+            "start": 0.5,
+            "focus": "28% 55%"
+          },
+          {
+            "kind": "glow",
+            "text": "0 IN 7",
+            "on": "rule"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So he replayed nineteen eighty-eight... with that rule off.|None",
+      "audio": "videos/morris-worm-code-found/scene-06.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 190
+        },
+        {
+          "text": "he",
+          "startMs": 190,
+          "endMs": 341
+        },
+        {
+          "text": "replayed",
+          "startMs": 341,
+          "endMs": 717
+        },
+        {
+          "text": "nineteen",
+          "startMs": 717,
+          "endMs": 1093
+        },
+        {
+          "text": "eighty-eight...",
+          "startMs": 1093,
+          "endMs": 1620
+        },
+        {
+          "text": "with",
+          "startMs": 1809,
+          "endMs": 2034
+        },
+        {
+          "text": "that",
+          "startMs": 2034,
+          "endMs": 2260
+        },
+        {
+          "text": "rule",
+          "startMs": 2260,
+          "endMs": 2486
+        },
+        {
+          "text": "off.",
+          "startMs": 2486,
+          "endMs": 2674
+        }
+      ],
+      "durationMs": 2934
+    },
+    {
+      "type": "doc",
+      "bite": "videos/morris-worm-code-found/media/bite-died.mp4",
+      "emphasis": [
+        "died"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/morris-worm-code-found/media/bite-died.mp4",
+            "focus": "88% 55%",
+            "who": "Sebastian Garcia",
+            "role": "Recovered the code"
+          },
+          {
+            "kind": "video",
+            "src": "videos/morris-worm-code-found/media/keys.mp4",
+            "start": 0.5,
+            "focus": "40% 50%",
+            "on": "internet"
+          }
+        ]
+      },
+      "gain": 0.715,
+      "audio": "videos/morris-worm-code-found/media/bite-died.mp4",
+      "words": [
+        {
+          "text": "0",
+          "startMs": 0,
+          "endMs": 280
+        },
+        {
+          "text": "over",
+          "startMs": 280,
+          "endMs": 480
+        },
+        {
+          "text": "7,",
+          "startMs": 480,
+          "endMs": 780
+        },
+        {
+          "text": "1",
+          "startMs": 1040,
+          "endMs": 1080
+        },
+        {
+          "text": "over",
+          "startMs": 1080,
+          "endMs": 1300
+        },
+        {
+          "text": "7,",
+          "startMs": 1300,
+          "endMs": 1560
+        },
+        {
+          "text": "whatever",
+          "startMs": 1720,
+          "endMs": 2060
+        },
+        {
+          "text": "is",
+          "startMs": 2060,
+          "endMs": 2220
+        },
+        {
+          "text": "1",
+          "startMs": 2220,
+          "endMs": 2360
+        },
+        {
+          "text": "over",
+          "startMs": 2360,
+          "endMs": 2500
+        },
+        {
+          "text": "7,",
+          "startMs": 2500,
+          "endMs": 2880
+        },
+        {
+          "text": "the",
+          "startMs": 3200,
+          "endMs": 3300
+        },
+        {
+          "text": "internet",
+          "startMs": 3300,
+          "endMs": 3640
+        },
+        {
+          "text": "still",
+          "startMs": 3640,
+          "endMs": 4040
+        },
+        {
+          "text": "died.",
+          "startMs": 4040,
+          "endMs": 4360
+        }
+      ],
+      "durationMs": 4520,
+      "narration": "0 over 7, 1 over 7, whatever is 1 over 7, the internet still died."
+    },
+    {
+      "type": "doc",
+      "narration": "The real bug: each copy took twenty-three minutes to die. New ones came faster.",
+      "emphasis": [
+        "faster"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/morris-worm-code-found/media/vax.mp4",
+            "start": 0.3,
+            "focus": "30% 40%"
+          },
+          {
+            "kind": "glow",
+            "text": "23 MIN\nTO DIE",
+            "on": "twenty-three"
+          },
+          {
+            "kind": "video",
+            "src": "videos/morris-worm-code-found/media/ps2.mp4",
+            "start": 0.5,
+            "focus": "40% 75%",
+            "on": "New"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The real bug: each copy took twenty-three minutes to die. New ones came faster.|None",
+      "audio": "videos/morris-worm-code-found/scene-08.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40,
+          "endMs": 246
+        },
+        {
+          "text": "real",
+          "startMs": 246,
+          "endMs": 495
+        },
+        {
+          "text": "bug:",
+          "startMs": 495,
+          "endMs": 702
+        },
+        {
+          "text": "each",
+          "startMs": 826,
+          "endMs": 1074
+        },
+        {
+          "text": "copy",
+          "startMs": 1074,
+          "endMs": 1322
+        },
+        {
+          "text": "took",
+          "startMs": 1322,
+          "endMs": 1570
+        },
+        {
+          "text": "twenty-three",
+          "startMs": 1570,
+          "endMs": 2150
+        },
+        {
+          "text": "minutes",
+          "startMs": 2150,
+          "endMs": 2522
+        },
+        {
+          "text": "to",
+          "startMs": 2522,
+          "endMs": 2687
+        },
+        {
+          "text": "die.",
+          "startMs": 2687,
+          "endMs": 2894
+        },
+        {
+          "text": "New",
+          "startMs": 3224,
+          "endMs": 3415
+        },
+        {
+          "text": "ones",
+          "startMs": 3415,
+          "endMs": 3643
+        },
+        {
+          "text": "came",
+          "startMs": 3643,
+          "endMs": 3872
+        },
+        {
+          "text": "faster.",
+          "startMs": 3872,
+          "endMs": 4177
+        }
+      ],
+      "durationMs": 4437
+    },
+    {
+      "type": "doc",
+      "bite": "videos/morris-worm-code-found/media/bite-failed.mp4",
+      "emphasis": [
+        "failed"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/morris-worm-code-found/media/bite-failed.mp4",
+            "focus": "55% 40%",
+            "who": "Sebastian Garcia",
+            "role": "40C3, December 28"
+          },
+          {
+            "kind": "tv",
+            "src": "videos/morris-worm-code-found/media/cbs-face.mp4",
+            "start": 0.2,
+            "focus": "50% 40%",
+            "on": "failed"
+          }
+        ]
+      },
+      "gain": 0.603,
+      "audio": "videos/morris-worm-code-found/media/bite-failed.mp4",
+      "words": [
+        {
+          "text": "Maybe",
+          "startMs": 0,
+          "endMs": 300
+        },
+        {
+          "text": "it",
+          "startMs": 300,
+          "endMs": 440
+        },
+        {
+          "text": "was",
+          "startMs": 440,
+          "endMs": 520
+        },
+        {
+          "text": "not",
+          "startMs": 520,
+          "endMs": 840
+        },
+        {
+          "text": "Robert",
+          "startMs": 840,
+          "endMs": 1340
+        },
+        {
+          "text": "that",
+          "startMs": 1340,
+          "endMs": 2080
+        },
+        {
+          "text": "broke",
+          "startMs": 2080,
+          "endMs": 2360
+        },
+        {
+          "text": "the",
+          "startMs": 2360,
+          "endMs": 2600
+        },
+        {
+          "text": "Internet,",
+          "startMs": 2600,
+          "endMs": 2980
+        },
+        {
+          "text": "but",
+          "startMs": 3500,
+          "endMs": 3720
+        },
+        {
+          "text": "the",
+          "startMs": 3720,
+          "endMs": 3940
+        },
+        {
+          "text": "Internet",
+          "startMs": 3940,
+          "endMs": 4460
+        },
+        {
+          "text": "failed",
+          "startMs": 4460,
+          "endMs": 5080
+        },
+        {
+          "text": "him.",
+          "startMs": 5080,
+          "endMs": 5500
+        }
+      ],
+      "durationMs": 6100,
+      "narration": "Maybe it was not Robert that broke the Internet, but the Internet failed him."
+    },
+    {
+      "type": "doc",
+      "narration": "Today, Morris teaches at MIT. Bug, or weak internet? Comment. Like if you'd forgive him. Subscribe, because thirty-eight years ago,",
+      "emphasis": [
+        "forgive"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/morris-worm-code-found/media/mit.mp4",
+            "start": 0.3,
+            "focus": "45% 40%",
+            "text": "ROBERT MORRIS",
+            "sub": "MIT professor today"
+          },
+          {
+            "kind": "cta",
+            "src": "videos/morris-worm-code-found/media/reel.mp4",
+            "start": 2.5,
+            "comment": [
+              "Weak internet. Not his fault",
+              "Comment."
+            ],
+            "like": "Like",
+            "subscribe": "Subscribe,",
+            "on": "Bug,"
+          },
+          {
+            "kind": "video",
+            "src": "videos/morris-worm-code-found/media/ps.mp4",
+            "start": 0.2,
+            "focus": "45% 50%",
+            "text": "THE MORRIS WORM",
+            "sub": "crashed the internet, 1988",
+            "pos": "top",
+            "steady": true,
+            "on": "because"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Today, Morris teaches at MIT. Bug, or weak internet? Comment. Like if you'd forgive him. Subscribe, because thirty-eight years ago,|40",
+      "audio": "videos/morris-worm-code-found/scene-10.mp3",
+      "words": [
+        {
+          "text": "Today,",
+          "startMs": 35,
+          "endMs": 355
+        },
+        {
+          "text": "Morris",
+          "startMs": 493,
+          "endMs": 859
+        },
+        {
+          "text": "teaches",
+          "startMs": 859,
+          "endMs": 1270
+        },
+        {
+          "text": "at",
+          "startMs": 1270,
+          "endMs": 1453
+        },
+        {
+          "text": "MIT.",
+          "startMs": 1453,
+          "endMs": 1682
+        },
+        {
+          "text": "Bug,",
+          "startMs": 2007,
+          "endMs": 2200
+        },
+        {
+          "text": "or",
+          "startMs": 2316,
+          "endMs": 2470
+        },
+        {
+          "text": "weak",
+          "startMs": 2470,
+          "endMs": 2701
+        },
+        {
+          "text": "internet?",
+          "startMs": 2701,
+          "endMs": 3087
+        },
+        {
+          "text": "Comment.",
+          "startMs": 3411,
+          "endMs": 3741
+        },
+        {
+          "text": "Like",
+          "startMs": 4071,
+          "endMs": 4260
+        },
+        {
+          "text": "if",
+          "startMs": 4260,
+          "endMs": 4385
+        },
+        {
+          "text": "you'd",
+          "startMs": 4385,
+          "endMs": 4605
+        },
+        {
+          "text": "forgive",
+          "startMs": 4605,
+          "endMs": 4887
+        },
+        {
+          "text": "him.",
+          "startMs": 4887,
+          "endMs": 5044
+        },
+        {
+          "text": "Subscribe,",
+          "startMs": 5374,
+          "endMs": 5795
+        },
+        {
+          "text": "because",
+          "startMs": 5910,
+          "endMs": 6255
+        },
+        {
+          "text": "thirty-eight",
+          "startMs": 6255,
+          "endMs": 6791
+        },
+        {
+          "text": "years",
+          "startMs": 6791,
+          "endMs": 7059
+        },
+        {
+          "text": "ago,",
+          "startMs": 7059,
+          "endMs": 7251
+        }
+      ],
+      "durationMs": 7291
+    }
+  ]
+}
