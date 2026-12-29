@@ -1,0 +1,2001 @@
+{
+  "slug": "google-gemini-christmas",
+  "title": "Gemini code stolen at Christmas. Google's been here before",
+  "theme": "crimson",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "boards": {
+    "twice": {
+      "items": [
+        {
+          "id": "heather",
+          "kind": "photo",
+          "name": "HEATHER ADKINS",
+          "x": 540,
+          "y": 330,
+          "w": 360,
+          "h": 430,
+          "rot": -2,
+          "src": "videos/google-gemini-christmas/media/p-heather.jpg"
+        },
+        {
+          "id": "y2009",
+          "kind": "logo",
+          "name": "2009",
+          "x": 250,
+          "y": 790,
+          "w": 330,
+          "h": 180,
+          "rot": -4
+        },
+        {
+          "id": "y2026",
+          "kind": "logo",
+          "name": "2026",
+          "x": 830,
+          "y": 790,
+          "w": 330,
+          "h": 180,
+          "rot": 3,
+          "color": "#c8101f"
+        },
+        {
+          "id": "employee",
+          "kind": "logo",
+          "name": "ONE EMPLOYEE",
+          "x": 540,
+          "y": 1060,
+          "w": 520,
+          "h": 150,
+          "rot": 2
+        },
+        {
+          "id": "test",
+          "kind": "logo",
+          "name": "TEST SYSTEM",
+          "x": 540,
+          "y": 1290,
+          "w": 520,
+          "h": 150,
+          "rot": -2
+        },
+        {
+          "id": "december",
+          "kind": "logo",
+          "name": "DECEMBER",
+          "x": 540,
+          "y": 1520,
+          "w": 520,
+          "h": 150,
+          "rot": 1
+        },
+        {
+          "id": "link",
+          "kind": "logo",
+          "name": "LINKED?",
+          "x": 540,
+          "y": 790,
+          "w": 210,
+          "h": 110,
+          "rot": 1
+        }
+      ],
+      "strings": [
+        {
+          "from": "heather",
+          "to": "y2009"
+        },
+        {
+          "from": "heather",
+          "to": "y2026"
+        }
+      ]
+    }
+  },
+  "caption": "Google says an attacker stole Gemini code over Christmas: copies from Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nThe way in was a weakness involving one employee's credential, into a cloud test system, on December 24 and 25. The post is signed by Heather Adkins, who also helped fight Operation Aurora, the hack that hit Google in December 2009. That one also started with one employee, and also reached a test server. Google sees no sign that customer or user data was touched, has not named the attacker, and nobody has linked the two attacks.\n\nHonest answer: would you have clicked the link?\n\n#google #gemini #heatheradkins #cybersecurity #ai #technews #shorts\nFootage: Google (HACKING GOOGLE, 2022) and Google Cloud.",
+  "source": {
+    "title": "Unauthorized exfiltration from a testing environment (Google, December 29, 2026)",
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
+  "thumbnail": {
+    "text": "GOOGLE ROBBED AT CHRISTMAS",
+    "highlight": [
+      "ROBBED"
+    ],
+    "src": "videos/google-gemini-christmas/media/heather-window-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Somebody stole Google's Gemini code on Christmas.",
+      "emphasis": [
+        "Christmas"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/stockings.mp4",
+            "steady": true,
+            "hit": true,
+            "opening": true,
+            "instant": true,
+            "bigPos": "middle",
+            "big": [
+              {
+                "t": "GEMINI CODE"
+              },
+              {
+                "t": "STOLEN"
+              }
+            ],
+            "hide": []
+          },
+          {
+            "kind": "split",
+            "on": "Google's",
+            "srcs": [
+              "videos/google-gemini-christmas/media/xmas-sign.mp4",
+              "videos/google-gemini-christmas/media/login-fail.mp4"
+            ],
+            "starts": [
+              0.4,
+              0.7
+            ],
+            "focuses": [
+              "48% 50%",
+              "45% 50%"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/stocking-row.mp4",
+            "start": 0.6,
+            "on": "Christmas"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Somebody stole Google's Gemini code on Christmas.|None",
+      "audio": "videos/google-gemini-christmas/scene-01.mp3",
+      "words": [
+        {
+          "text": "Somebody",
+          "startMs": 36,
+          "endMs": 464
+        },
+        {
+          "text": "stole",
+          "startMs": 464,
+          "endMs": 764
+        },
+        {
+          "text": "Google's",
+          "startMs": 764,
+          "endMs": 1192
+        },
+        {
+          "text": "Gemini",
+          "startMs": 1192,
+          "endMs": 1534
+        },
+        {
+          "text": "code",
+          "startMs": 1534,
+          "endMs": 1791
+        },
+        {
+          "text": "on",
+          "startMs": 1791,
+          "endMs": 1962
+        },
+        {
+          "text": "Christmas.",
+          "startMs": 1962,
+          "endMs": 2433
+        }
+      ],
+      "durationMs": 2693
+    },
+    {
+      "type": "doc",
+      "narration": "Google just confirmed it. The way in? One employee's login. The target? A test system, with two Gemini models inside.",
+      "emphasis": [
+        "login"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "CNBC",
+            "date": "Dec 29, 2026",
+            "text": "Google says attacker stole code of Gemini AI models in cyber breach",
+            "highlight": "stole code of Gemini"
+          },
+          {
+            "kind": "quote",
+            "on": "way",
+            "source": "Google, Dec 29, 2026",
+            "text": "The attacker exploited a vulnerability involving an employee credential",
+            "highlight": "an employee credential"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/racks.mp4",
+            "start": 0,
+            "on": "target",
+            "steady": true
+          },
+          {
+            "kind": "split",
+            "on": "with",
+            "srcs": [
+              "videos/google-gemini-christmas/media/pichai.mp4",
+              "videos/google-gemini-christmas/media/neon.mp4"
+            ],
+            "starts": [
+              0.5,
+              1.2
+            ],
+            "focuses": [
+              "45% 30%",
+              "50% 50%"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Google just confirmed it. The way in? One employee's login. The target? A test system, with two Gemini models inside.|None",
+      "audio": "videos/google-gemini-christmas/scene-02.mp3",
+      "words": [
+        {
+          "text": "Google",
+          "startMs": 40,
+          "endMs": 332
+        },
+        {
+          "text": "just",
+          "startMs": 332,
+          "endMs": 550
+        },
+        {
+          "text": "confirmed",
+          "startMs": 550,
+          "endMs": 951
+        },
+        {
+          "text": "it.",
+          "startMs": 951,
+          "endMs": 1097
+        },
+        {
+          "text": "The",
+          "startMs": 1427,
+          "endMs": 1574
+        },
+        {
+          "text": "way",
+          "startMs": 1574,
+          "endMs": 1721
+        },
+        {
+          "text": "in?",
+          "startMs": 1721,
+          "endMs": 1839
+        },
+        {
+          "text": "One",
+          "startMs": 2169,
+          "endMs": 2367
+        },
+        {
+          "text": "employee's",
+          "startMs": 2367,
+          "endMs": 2842
+        },
+        {
+          "text": "login.",
+          "startMs": 2842,
+          "endMs": 3119
+        },
+        {
+          "text": "The",
+          "startMs": 3447,
+          "endMs": 3622
+        },
+        {
+          "text": "target?",
+          "startMs": 3622,
+          "endMs": 3903
+        },
+        {
+          "text": "A",
+          "startMs": 4228,
+          "endMs": 4361
+        },
+        {
+          "text": "test",
+          "startMs": 4361,
+          "endMs": 4628
+        },
+        {
+          "text": "system,",
+          "startMs": 4628,
+          "endMs": 4985
+        },
+        {
+          "text": "with",
+          "startMs": 5118,
+          "endMs": 5385
+        },
+        {
+          "text": "two",
+          "startMs": 5385,
+          "endMs": 5608
+        },
+        {
+          "text": "Gemini",
+          "startMs": 5608,
+          "endMs": 5964
+        },
+        {
+          "text": "models",
+          "startMs": 5964,
+          "endMs": 6320
+        },
+        {
+          "text": "inside.",
+          "startMs": 6320,
+          "endMs": 6676
+        }
+      ],
+      "durationMs": 6936
+    },
+    {
+      "type": "doc",
+      "narration": "The warning is signed by Heather Adkins. At Google, she has one job.",
+      "emphasis": [
+        "job"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/heather-walk.mp4",
+            "start": 2.6,
+            "steady": true
+          },
+          {
+            "kind": "page",
+            "on": "Heather",
+            "src": "videos/google-gemini-christmas/media/heather-studio-still.jpg",
+            "focus": "38% 20%",
+            "name": [
+              "HEATHER",
+              "ADKINS"
+            ],
+            "text": "At Google, she has one job.",
+            "mark": "one job.",
+            "markOn": "job",
+            "hide": [
+              "Heather",
+              "Adkins",
+              "At",
+              "Google",
+              "she",
+              "has",
+              "one",
+              "job"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The warning is signed by Heather Adkins. At Google, she has one job.|None",
+      "audio": "videos/google-gemini-christmas/scene-03.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40,
+          "endMs": 237
+        },
+        {
+          "text": "warning",
+          "startMs": 237,
+          "endMs": 591
+        },
+        {
+          "text": "is",
+          "startMs": 591,
+          "endMs": 748
+        },
+        {
+          "text": "signed",
+          "startMs": 748,
+          "endMs": 1063
+        },
+        {
+          "text": "by",
+          "startMs": 1063,
+          "endMs": 1221
+        },
+        {
+          "text": "Heather",
+          "startMs": 1221,
+          "endMs": 1575
+        },
+        {
+          "text": "Adkins.",
+          "startMs": 1575,
+          "endMs": 1890
+        },
+        {
+          "text": "At",
+          "startMs": 2220,
+          "endMs": 2377
+        },
+        {
+          "text": "Google,",
+          "startMs": 2377,
+          "endMs": 2689
+        },
+        {
+          "text": "she",
+          "startMs": 2806,
+          "endMs": 3001
+        },
+        {
+          "text": "has",
+          "startMs": 3001,
+          "endMs": 3197
+        },
+        {
+          "text": "one",
+          "startMs": 3197,
+          "endMs": 3392
+        },
+        {
+          "text": "job.",
+          "startMs": 3392,
+          "endMs": 3587
+        }
+      ],
+      "durationMs": 3847
+    },
+    {
+      "type": "doc",
+      "bite": "videos/google-gemini-christmas/media/bite-hackers.mp4",
+      "emphasis": [
+        "hackers"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/bite-hackers.mp4",
+            "steady": true,
+            "who": "Heather Adkins",
+            "role": "Google security, in 2022"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/g-security.mp4",
+            "start": 0.5,
+            "on": "hackers",
+            "steady": true
+          }
+        ]
+      },
+      "gain": 0.698,
+      "audio": "videos/google-gemini-christmas/media/bite-hackers.mp4",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 0,
+          "endMs": 120
+        },
+        {
+          "text": "I",
+          "startMs": 120,
+          "endMs": 300
+        },
+        {
+          "text": "usually",
+          "startMs": 300,
+          "endMs": 580
+        },
+        {
+          "text": "just",
+          "startMs": 580,
+          "endMs": 820
+        },
+        {
+          "text": "tell",
+          "startMs": 820,
+          "endMs": 1060
+        },
+        {
+          "text": "them",
+          "startMs": 1060,
+          "endMs": 1240
+        },
+        {
+          "text": "that",
+          "startMs": 1240,
+          "endMs": 1400
+        },
+        {
+          "text": "I",
+          "startMs": 1400,
+          "endMs": 1520
+        },
+        {
+          "text": "keep",
+          "startMs": 1520,
+          "endMs": 1680
+        },
+        {
+          "text": "the",
+          "startMs": 1680,
+          "endMs": 1820
+        },
+        {
+          "text": "hackers",
+          "startMs": 1820,
+          "endMs": 2120
+        },
+        {
+          "text": "out",
+          "startMs": 2120,
+          "endMs": 2320
+        },
+        {
+          "text": "of",
+          "startMs": 2320,
+          "endMs": 2460
+        },
+        {
+          "text": "Google.",
+          "startMs": 2460,
+          "endMs": 2580
+        }
+      ],
+      "durationMs": 2900,
+      "narration": "So I usually just tell them that I keep the hackers out of Google."
+    },
+    {
+      "type": "doc",
+      "narration": "But rewind to December, two thousand nine. One Google employee clicked one link. And hackers were inside. Guess where they set up?",
+      "emphasis": [
+        "link"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "count",
+            "src": "videos/google-gemini-christmas/media/neon.mp4",
+            "start": 1.2,
+            "from": 2026,
+            "to": 2009,
+            "on2": "nine"
+          },
+          {
+            "kind": "split",
+            "on": "One",
+            "srcs": [
+              "videos/google-gemini-christmas/media/chat-link.mp4",
+              "videos/google-gemini-christmas/media/skulls.mp4"
+            ],
+            "starts": [
+              13,
+              2.4
+            ],
+            "focuses": [
+              "50% 50%",
+              "50% 50%"
+            ],
+            "labels": [
+              "One click",
+              "They're in"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/aerial.mp4",
+            "start": 1.6,
+            "on": "Guess"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But rewind to December, two thousand nine. One Google employee clicked one link. And hackers were inside. Guess where they set up?|None",
+      "audio": "videos/google-gemini-christmas/scene-05.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 35,
+          "endMs": 237
+        },
+        {
+          "text": "rewind",
+          "startMs": 237,
+          "endMs": 561
+        },
+        {
+          "text": "to",
+          "startMs": 561,
+          "endMs": 722
+        },
+        {
+          "text": "December,",
+          "startMs": 722,
+          "endMs": 1127
+        },
+        {
+          "text": "two",
+          "startMs": 1248,
+          "endMs": 1450
+        },
+        {
+          "text": "thousand",
+          "startMs": 1450,
+          "endMs": 1855
+        },
+        {
+          "text": "nine.",
+          "startMs": 1855,
+          "endMs": 2097
+        },
+        {
+          "text": "One",
+          "startMs": 2427,
+          "endMs": 2612
+        },
+        {
+          "text": "Google",
+          "startMs": 2612,
+          "endMs": 2906
+        },
+        {
+          "text": "employee",
+          "startMs": 2906,
+          "endMs": 3274
+        },
+        {
+          "text": "clicked",
+          "startMs": 3274,
+          "endMs": 3606
+        },
+        {
+          "text": "one",
+          "startMs": 3606,
+          "endMs": 3790
+        },
+        {
+          "text": "link.",
+          "startMs": 3790,
+          "endMs": 4010
+        },
+        {
+          "text": "And",
+          "startMs": 4340,
+          "endMs": 4520
+        },
+        {
+          "text": "hackers",
+          "startMs": 4520,
+          "endMs": 4842
+        },
+        {
+          "text": "were",
+          "startMs": 4842,
+          "endMs": 5057
+        },
+        {
+          "text": "inside.",
+          "startMs": 5057,
+          "endMs": 5343
+        },
+        {
+          "text": "Guess",
+          "startMs": 5673,
+          "endMs": 5877
+        },
+        {
+          "text": "where",
+          "startMs": 5877,
+          "endMs": 6081
+        },
+        {
+          "text": "they",
+          "startMs": 6081,
+          "endMs": 6256
+        },
+        {
+          "text": "set",
+          "startMs": 6256,
+          "endMs": 6402
+        },
+        {
+          "text": "up?",
+          "startMs": 6402,
+          "endMs": 6518
+        }
+      ],
+      "durationMs": 6778
+    },
+    {
+      "type": "doc",
+      "bite": "videos/google-gemini-christmas/media/bite-testing.mp4",
+      "emphasis": [
+        "testing"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/nguyen-stare.mp4",
+            "start": 0.9,
+            "steady": true,
+            "who": "Tim Nguyen",
+            "role": "On Google's 2009 team"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/bite-testing.mp4",
+            "start": 1.2,
+            "on": "that"
+          }
+        ]
+      },
+      "gain": 0.718,
+      "audio": "videos/google-gemini-christmas/media/bite-testing.mp4",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 0,
+          "endMs": 300
+        },
+        {
+          "text": "was",
+          "startMs": 300,
+          "endMs": 460
+        },
+        {
+          "text": "a",
+          "startMs": 460,
+          "endMs": 580
+        },
+        {
+          "text": "server",
+          "startMs": 580,
+          "endMs": 1120
+        },
+        {
+          "text": "that",
+          "startMs": 1120,
+          "endMs": 2140
+        },
+        {
+          "text": "was",
+          "startMs": 2140,
+          "endMs": 2280
+        },
+        {
+          "text": "meant",
+          "startMs": 2280,
+          "endMs": 2500
+        },
+        {
+          "text": "for",
+          "startMs": 2500,
+          "endMs": 2680
+        },
+        {
+          "text": "testing.",
+          "startMs": 2680,
+          "endMs": 3100
+        }
+      ],
+      "durationMs": 3300,
+      "narration": "It was a server that was meant for testing."
+    },
+    {
+      "type": "doc",
+      "narration": "So, both times: one employee. A test system. December.",
+      "emphasis": [
+        "December"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "twice",
+            "cam": [
+              {
+                "to": [
+                  540,
+                  560
+                ],
+                "zoom": 0.95
+              },
+              {
+                "on": "one",
+                "to": "employee",
+                "zoom": 1.25
+              },
+              {
+                "on": "test",
+                "to": "test",
+                "zoom": 1.25
+              },
+              {
+                "on": "December",
+                "to": "december",
+                "zoom": 1.3
+              }
+            ],
+            "strings": [
+              {
+                "from": "y2009",
+                "to": "employee",
+                "on": "one"
+              },
+              {
+                "from": "y2026",
+                "to": "employee",
+                "on": "employee"
+              },
+              {
+                "from": "y2009",
+                "to": "test",
+                "on": "test"
+              },
+              {
+                "from": "y2026",
+                "to": "test",
+                "on": "system"
+              },
+              {
+                "from": "y2009",
+                "to": "december",
+                "on": "December"
+              },
+              {
+                "from": "y2026",
+                "to": "december",
+                "on": "December"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So, both times: one employee. A test system. December.|None",
+      "audio": "videos/google-gemini-christmas/scene-07.mp3",
+      "words": [
+        {
+          "text": "So,",
+          "startMs": 40,
+          "endMs": 209
+        },
+        {
+          "text": "both",
+          "startMs": 336,
+          "endMs": 591
+        },
+        {
+          "text": "times:",
+          "startMs": 591,
+          "endMs": 887
+        },
+        {
+          "text": "one",
+          "startMs": 1014,
+          "endMs": 1226
+        },
+        {
+          "text": "employee.",
+          "startMs": 1226,
+          "endMs": 1650
+        },
+        {
+          "text": "A",
+          "startMs": 1980,
+          "endMs": 2090
+        },
+        {
+          "text": "test",
+          "startMs": 2090,
+          "endMs": 2309
+        },
+        {
+          "text": "system.",
+          "startMs": 2309,
+          "endMs": 2601
+        },
+        {
+          "text": "December.",
+          "startMs": 2931,
+          "endMs": 3288
+        }
+      ],
+      "durationMs": 3548
+    },
+    {
+      "type": "doc",
+      "narration": "So do hackers wait for Christmas?",
+      "emphasis": [
+        "wait"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/tinsel.mp4",
+            "start": 1.05,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/stocking-row.mp4",
+            "start": 0.6,
+            "on": "Christmas"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So do hackers wait for Christmas?|None",
+      "audio": "videos/google-gemini-christmas/scene-08.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 35,
+          "endMs": 185
+        },
+        {
+          "text": "do",
+          "startMs": 185,
+          "endMs": 334
+        },
+        {
+          "text": "hackers",
+          "startMs": 334,
+          "endMs": 670
+        },
+        {
+          "text": "wait",
+          "startMs": 670,
+          "endMs": 894
+        },
+        {
+          "text": "for",
+          "startMs": 894,
+          "endMs": 1081
+        },
+        {
+          "text": "Christmas?",
+          "startMs": 1081,
+          "endMs": 1492
+        }
+      ],
+      "durationMs": 1752
+    },
+    {
+      "type": "doc",
+      "bite": "videos/google-gemini-christmas/media/bite-holidays.mp4",
+      "emphasis": [
+        "purpose"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/bite-holidays.mp4",
+            "steady": true,
+            "who": "Heather Adkins",
+            "role": "Google security, in 2022"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/heather-window.mp4",
+            "start": 2.6,
+            "on": "holidays",
+            "steady": true
+          }
+        ]
+      },
+      "gain": 0.688,
+      "audio": "videos/google-gemini-christmas/media/bite-holidays.mp4",
+      "words": [
+        {
+          "text": "We",
+          "startMs": 0,
+          "endMs": 200
+        },
+        {
+          "text": "always",
+          "startMs": 200,
+          "endMs": 440
+        },
+        {
+          "text": "wonder",
+          "startMs": 440,
+          "endMs": 700
+        },
+        {
+          "text": "if",
+          "startMs": 700,
+          "endMs": 1120
+        },
+        {
+          "text": "the",
+          "startMs": 1120,
+          "endMs": 1300
+        },
+        {
+          "text": "attackers",
+          "startMs": 1300,
+          "endMs": 1640
+        },
+        {
+          "text": "picked",
+          "startMs": 1640,
+          "endMs": 1940
+        },
+        {
+          "text": "the",
+          "startMs": 1940,
+          "endMs": 2120
+        },
+        {
+          "text": "holidays",
+          "startMs": 2120,
+          "endMs": 2500
+        },
+        {
+          "text": "on",
+          "startMs": 2500,
+          "endMs": 3580
+        },
+        {
+          "text": "purpose.",
+          "startMs": 3580,
+          "endMs": 3800
+        }
+      ],
+      "durationMs": 4150,
+      "narration": "We always wonder if the attackers picked the holidays on purpose."
+    },
+    {
+      "type": "doc",
+      "narration": "Back in two thousand nine, the fix was brutal.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/meeting.mp4",
+            "start": 1.4,
+            "look": "film",
+            "steady": true
+          },
+          {
+            "kind": "letters",
+            "on": "brutal",
+            "src": "videos/google-gemini-christmas/media/skulls.mp4",
+            "start": 7,
+            "lines": [
+              "BRUTAL"
+            ],
+            "hide": [
+              "brutal"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Back in two thousand nine, the fix was brutal.|None",
+      "audio": "videos/google-gemini-christmas/scene-10.mp3",
+      "words": [
+        {
+          "text": "Back",
+          "startMs": 40,
+          "endMs": 270
+        },
+        {
+          "text": "in",
+          "startMs": 270,
+          "endMs": 424
+        },
+        {
+          "text": "two",
+          "startMs": 424,
+          "endMs": 616
+        },
+        {
+          "text": "thousand",
+          "startMs": 616,
+          "endMs": 1001
+        },
+        {
+          "text": "nine,",
+          "startMs": 1001,
+          "endMs": 1232
+        },
+        {
+          "text": "the",
+          "startMs": 1347,
+          "endMs": 1539
+        },
+        {
+          "text": "fix",
+          "startMs": 1539,
+          "endMs": 1732
+        },
+        {
+          "text": "was",
+          "startMs": 1732,
+          "endMs": 1924
+        },
+        {
+          "text": "brutal.",
+          "startMs": 1924,
+          "endMs": 2232
+        }
+      ],
+      "durationMs": 2492
+    },
+    {
+      "type": "doc",
+      "bite": "videos/google-gemini-christmas/media/bite-cutoff.mp4",
+      "emphasis": [
+        "everybody"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/bite-cutoff.mp4",
+            "steady": true,
+            "who": "Tim Nguyen",
+            "role": "On Google's 2009 team"
+          },
+          {
+            "kind": "split",
+            "on": "everybody",
+            "srcs": [
+              "videos/google-gemini-christmas/media/login-fail.mp4",
+              "videos/google-gemini-christmas/media/offices.mp4"
+            ],
+            "starts": [
+              1.5,
+              1.4
+            ],
+            "focuses": [
+              "40% 50%",
+              "50% 50%"
+            ]
+          }
+        ]
+      },
+      "gain": 0.694,
+      "audio": "videos/google-gemini-christmas/media/bite-cutoff.mp4",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 0,
+          "endMs": 240
+        },
+        {
+          "text": "part",
+          "startMs": 240,
+          "endMs": 380
+        },
+        {
+          "text": "of",
+          "startMs": 380,
+          "endMs": 500
+        },
+        {
+          "text": "my",
+          "startMs": 500,
+          "endMs": 680
+        },
+        {
+          "text": "role",
+          "startMs": 680,
+          "endMs": 1040
+        },
+        {
+          "text": "was",
+          "startMs": 1040,
+          "endMs": 1620
+        },
+        {
+          "text": "really",
+          "startMs": 1620,
+          "endMs": 1920
+        },
+        {
+          "text": "to",
+          "startMs": 1920,
+          "endMs": 2120
+        },
+        {
+          "text": "cut",
+          "startMs": 2120,
+          "endMs": 2360
+        },
+        {
+          "text": "off",
+          "startMs": 2360,
+          "endMs": 2600
+        },
+        {
+          "text": "everybody",
+          "startMs": 2600,
+          "endMs": 3060
+        },
+        {
+          "text": "from",
+          "startMs": 3060,
+          "endMs": 3320
+        },
+        {
+          "text": "the",
+          "startMs": 3320,
+          "endMs": 3440
+        },
+        {
+          "text": "network.",
+          "startMs": 3440,
+          "endMs": 3600
+        }
+      ],
+      "durationMs": 3867,
+      "narration": "So part of my role was really to cut off everybody from the network."
+    },
+    {
+      "type": "doc",
+      "narration": "This time, Google says it blocked the attacker, and sees no sign your data was touched. But who did it? How much did they take? It hasn't said. And nobody has linked the two attacks.",
+      "emphasis": [
+        "blocked"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/building.mp4",
+            "start": 1.45,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/g-security.mp4",
+            "start": 0.8,
+            "on": "blocked",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/phone-hands.mp4",
+            "start": 4.4,
+            "on": "sign"
+          },
+          {
+            "kind": "letters",
+            "on": "who",
+            "src": "videos/google-gemini-christmas/media/aerial.mp4",
+            "start": 5,
+            "lines": [
+              "WHO?"
+            ],
+            "hide": []
+          },
+          {
+            "kind": "quote",
+            "on": "How",
+            "source": "Google, Dec 29, 2026",
+            "text": "copies of code from versions of two widely available AI models",
+            "highlight": "copies of code"
+          },
+          {
+            "kind": "board",
+            "board": "twice",
+            "on": "nobody",
+            "ring": "link",
+            "cam": [
+              {
+                "to": "heather",
+                "zoom": 1.1
+              },
+              {
+                "on": "linked",
+                "to": "link",
+                "zoom": 1.25
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|This time, Google says it blocked the attacker, and sees no sign your data was touched. But who did it? How much did they take? It hasn't said. And nobody has linked the two attacks.|None",
+      "audio": "videos/google-gemini-christmas/scene-12.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 29,
+          "endMs": 274
+        },
+        {
+          "text": "time,",
+          "startMs": 274,
+          "endMs": 519
+        },
+        {
+          "text": "Google",
+          "startMs": 642,
+          "endMs": 969
+        },
+        {
+          "text": "says",
+          "startMs": 969,
+          "endMs": 1214
+        },
+        {
+          "text": "it",
+          "startMs": 1214,
+          "endMs": 1377
+        },
+        {
+          "text": "blocked",
+          "startMs": 1377,
+          "endMs": 1745
+        },
+        {
+          "text": "the",
+          "startMs": 1745,
+          "endMs": 1949
+        },
+        {
+          "text": "attacker,",
+          "startMs": 1949,
+          "endMs": 2357
+        },
+        {
+          "text": "and",
+          "startMs": 2480,
+          "endMs": 2684
+        },
+        {
+          "text": "sees",
+          "startMs": 2684,
+          "endMs": 2929
+        },
+        {
+          "text": "no",
+          "startMs": 2929,
+          "endMs": 3092
+        },
+        {
+          "text": "sign",
+          "startMs": 3092,
+          "endMs": 3337
+        },
+        {
+          "text": "your",
+          "startMs": 3337,
+          "endMs": 3582
+        },
+        {
+          "text": "data",
+          "startMs": 3582,
+          "endMs": 3827
+        },
+        {
+          "text": "was",
+          "startMs": 3827,
+          "endMs": 4032
+        },
+        {
+          "text": "touched.",
+          "startMs": 4032,
+          "endMs": 4399
+        },
+        {
+          "text": "But",
+          "startMs": 4729,
+          "endMs": 4881
+        },
+        {
+          "text": "who",
+          "startMs": 4881,
+          "endMs": 5033
+        },
+        {
+          "text": "did",
+          "startMs": 5033,
+          "endMs": 5185
+        },
+        {
+          "text": "it?",
+          "startMs": 5185,
+          "endMs": 5307
+        },
+        {
+          "text": "How",
+          "startMs": 5637,
+          "endMs": 5806
+        },
+        {
+          "text": "much",
+          "startMs": 5806,
+          "endMs": 6008
+        },
+        {
+          "text": "did",
+          "startMs": 6008,
+          "endMs": 6177
+        },
+        {
+          "text": "they",
+          "startMs": 6177,
+          "endMs": 6380
+        },
+        {
+          "text": "take?",
+          "startMs": 6380,
+          "endMs": 6583
+        },
+        {
+          "text": "It",
+          "startMs": 6911,
+          "endMs": 7037
+        },
+        {
+          "text": "hasn't",
+          "startMs": 7037,
+          "endMs": 7290
+        },
+        {
+          "text": "said.",
+          "startMs": 7290,
+          "endMs": 7479
+        },
+        {
+          "text": "And",
+          "startMs": 7805,
+          "endMs": 7991
+        },
+        {
+          "text": "nobody",
+          "startMs": 7991,
+          "endMs": 8290
+        },
+        {
+          "text": "has",
+          "startMs": 8290,
+          "endMs": 8477
+        },
+        {
+          "text": "linked",
+          "startMs": 8477,
+          "endMs": 8776
+        },
+        {
+          "text": "the",
+          "startMs": 8776,
+          "endMs": 8962
+        },
+        {
+          "text": "two",
+          "startMs": 8962,
+          "endMs": 9149
+        },
+        {
+          "text": "attacks.",
+          "startMs": 9149,
+          "endMs": 9485
+        }
+      ],
+      "durationMs": 9745
+    },
+    {
+      "type": "doc",
+      "narration": "And if they ever came back? Heather had a message.",
+      "emphasis": [
+        "back"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/phone-heather.mp4",
+            "start": 5.6,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/heather-window.mp4",
+            "start": 0,
+            "on": "Heather",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And if they ever came back? Heather had a message.|None",
+      "audio": "videos/google-gemini-christmas/scene-13.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 40,
+          "endMs": 199
+        },
+        {
+          "text": "if",
+          "startMs": 199,
+          "endMs": 325
+        },
+        {
+          "text": "they",
+          "startMs": 325,
+          "endMs": 516
+        },
+        {
+          "text": "ever",
+          "startMs": 516,
+          "endMs": 706
+        },
+        {
+          "text": "came",
+          "startMs": 706,
+          "endMs": 896
+        },
+        {
+          "text": "back?",
+          "startMs": 896,
+          "endMs": 1086
+        },
+        {
+          "text": "Heather",
+          "startMs": 1416,
+          "endMs": 1710
+        },
+        {
+          "text": "had",
+          "startMs": 1710,
+          "endMs": 1874
+        },
+        {
+          "text": "a",
+          "startMs": 1874,
+          "endMs": 1972
+        },
+        {
+          "text": "message.",
+          "startMs": 1972,
+          "endMs": 2266
+        }
+      ],
+      "durationMs": 2526
+    },
+    {
+      "type": "doc",
+      "bite": "videos/google-gemini-christmas/media/bite-badday.mp4",
+      "emphasis": [
+        "bad"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/bite-badday.mp4",
+            "who": "Heather Adkins",
+            "role": "Google security, in 2022"
+          }
+        ]
+      },
+      "gain": 0.658,
+      "audio": "videos/google-gemini-christmas/media/bite-badday.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 420
+        },
+        {
+          "text": "want",
+          "startMs": 420,
+          "endMs": 540
+        },
+        {
+          "text": "them",
+          "startMs": 540,
+          "endMs": 700
+        },
+        {
+          "text": "to",
+          "startMs": 700,
+          "endMs": 840
+        },
+        {
+          "text": "have",
+          "startMs": 840,
+          "endMs": 1240
+        },
+        {
+          "text": "a",
+          "startMs": 1240,
+          "endMs": 2140
+        },
+        {
+          "text": "very",
+          "startMs": 2140,
+          "endMs": 2400
+        },
+        {
+          "text": "bad",
+          "startMs": 2400,
+          "endMs": 2680
+        },
+        {
+          "text": "day.",
+          "startMs": 2680,
+          "endMs": 3020
+        }
+      ],
+      "durationMs": 3767,
+      "narration": "I want them to have a very bad day."
+    },
+    {
+      "type": "doc",
+      "narration": "Billions spent on AI... and the way in was one person. At your job, that could be you.",
+      "emphasis": [
+        "person"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "split",
+            "srcs": [
+              "videos/google-gemini-christmas/media/pichai.mp4",
+              "videos/google-gemini-christmas/media/racks.mp4"
+            ],
+            "starts": [
+              2.5,
+              0
+            ],
+            "focuses": [
+              "50% 30%",
+              "50% 50%"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/offices.mp4",
+            "start": 1.4,
+            "on": "way",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/phone-hands.mp4",
+            "start": 6.2,
+            "on": "your",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Billions spent on AI... and the way in was one person. At your job, that could be you.|None",
+      "audio": "videos/google-gemini-christmas/scene-15.mp3",
+      "words": [
+        {
+          "text": "Billions",
+          "startMs": 32,
+          "endMs": 458
+        },
+        {
+          "text": "spent",
+          "startMs": 458,
+          "endMs": 756
+        },
+        {
+          "text": "on",
+          "startMs": 756,
+          "endMs": 927
+        },
+        {
+          "text": "AI...",
+          "startMs": 927,
+          "endMs": 1097
+        },
+        {
+          "text": "and",
+          "startMs": 1310,
+          "endMs": 1523
+        },
+        {
+          "text": "the",
+          "startMs": 1523,
+          "endMs": 1736
+        },
+        {
+          "text": "way",
+          "startMs": 1736,
+          "endMs": 1949
+        },
+        {
+          "text": "in",
+          "startMs": 1949,
+          "endMs": 2120
+        },
+        {
+          "text": "was",
+          "startMs": 2120,
+          "endMs": 2333
+        },
+        {
+          "text": "one",
+          "startMs": 2333,
+          "endMs": 2546
+        },
+        {
+          "text": "person.",
+          "startMs": 2546,
+          "endMs": 2887
+        },
+        {
+          "text": "At",
+          "startMs": 3217,
+          "endMs": 3348
+        },
+        {
+          "text": "your",
+          "startMs": 3348,
+          "endMs": 3544
+        },
+        {
+          "text": "job,",
+          "startMs": 3544,
+          "endMs": 3707
+        },
+        {
+          "text": "that",
+          "startMs": 3805,
+          "endMs": 4001
+        },
+        {
+          "text": "could",
+          "startMs": 4001,
+          "endMs": 4230
+        },
+        {
+          "text": "be",
+          "startMs": 4230,
+          "endMs": 4361
+        },
+        {
+          "text": "you.",
+          "startMs": 4361,
+          "endMs": 4524
+        }
+      ],
+      "durationMs": 4784
+    },
+    {
+      "type": "doc",
+      "narration": "So, be honest: would you have clicked? Hit like if you'd have thought twice. And subscribe... because the thief still has no name.",
+      "emphasis": [
+        "honest"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/google-gemini-christmas/media/bike.mp4",
+            "start": 4.3,
+            "comment": [
+              "I would've clicked it",
+              "clicked"
+            ],
+            "like": "like",
+            "subscribe": "subscribe"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So, be honest: would you have clicked? Hit like if you'd have thought twice. And subscribe... because the thief still has no name.|None",
+      "audio": "videos/google-gemini-christmas/scene-16.mp3",
+      "words": [
+        {
+          "text": "So,",
+          "startMs": 34,
+          "endMs": 158
+        },
+        {
+          "text": "be",
+          "startMs": 251,
+          "endMs": 375
+        },
+        {
+          "text": "honest:",
+          "startMs": 375,
+          "endMs": 623
+        },
+        {
+          "text": "would",
+          "startMs": 716,
+          "endMs": 932
+        },
+        {
+          "text": "you",
+          "startMs": 932,
+          "endMs": 1087
+        },
+        {
+          "text": "have",
+          "startMs": 1087,
+          "endMs": 1273
+        },
+        {
+          "text": "clicked?",
+          "startMs": 1273,
+          "endMs": 1552
+        },
+        {
+          "text": "Hit",
+          "startMs": 1882,
+          "endMs": 2025
+        },
+        {
+          "text": "like",
+          "startMs": 2025,
+          "endMs": 2196
+        },
+        {
+          "text": "if",
+          "startMs": 2196,
+          "endMs": 2310
+        },
+        {
+          "text": "you'd",
+          "startMs": 2310,
+          "endMs": 2509
+        },
+        {
+          "text": "have",
+          "startMs": 2509,
+          "endMs": 2681
+        },
+        {
+          "text": "thought",
+          "startMs": 2681,
+          "endMs": 2937
+        },
+        {
+          "text": "twice.",
+          "startMs": 2937,
+          "endMs": 3137
+        },
+        {
+          "text": "And",
+          "startMs": 3460,
+          "endMs": 3656
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 3656,
+          "endMs": 4087
+        },
+        {
+          "text": "because",
+          "startMs": 4283,
+          "endMs": 4636
+        },
+        {
+          "text": "the",
+          "startMs": 4636,
+          "endMs": 4832
+        },
+        {
+          "text": "thief",
+          "startMs": 4832,
+          "endMs": 5106
+        },
+        {
+          "text": "still",
+          "startMs": 5106,
+          "endMs": 5381
+        },
+        {
+          "text": "has",
+          "startMs": 5381,
+          "endMs": 5577
+        },
+        {
+          "text": "no",
+          "startMs": 5577,
+          "endMs": 5733
+        },
+        {
+          "text": "name.",
+          "startMs": 5733,
+          "endMs": 5969
+        }
+      ],
+      "durationMs": 6229
+    },
+    {
+      "type": "doc",
+      "narration": "And remember... while you were opening presents,",
+      "emphasis": [
+        "presents"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/gifts.mp4",
+            "start": 0.6,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-christmas/media/stockings.mp4",
+            "on": "presents",
+            "steady": true,
+            "transition": "cut",
+            "instant": true,
+            "bigPos": "middle",
+            "big": [
+              {
+                "t": "GEMINI CODE"
+              },
+              {
+                "t": "STOLEN"
+              }
+            ],
+            "hide": []
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And remember... while you were opening presents,|40",
+      "audio": "videos/google-gemini-christmas/scene-17.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 40,
+          "endMs": 227
+        },
+        {
+          "text": "remember...",
+          "startMs": 227,
+          "endMs": 600
+        },
+        {
+          "text": "while",
+          "startMs": 786,
+          "endMs": 1047
+        },
+        {
+          "text": "you",
+          "startMs": 1047,
+          "endMs": 1234
+        },
+        {
+          "text": "were",
+          "startMs": 1234,
+          "endMs": 1458
+        },
+        {
+          "text": "opening",
+          "startMs": 1458,
+          "endMs": 1793
+        },
+        {
+          "text": "presents,",
+          "startMs": 1793,
+          "endMs": 2166
+        }
+      ],
+      "durationMs": 2206
+    }
+  ]
+}
