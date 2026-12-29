@@ -1,0 +1,1948 @@
+{
+  "slug": "x59-no-front-window",
+  "title": "NASA's X-59 has no front window. Its pilot is \"Clue\" Less",
+  "style": "doc",
+  "look": "reel",
+  "kind": "explainer",
+  "status": "rendered",
+  "theme": "ocean",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "NASA's X-59 supersonic jet has no front window, and test pilot Jim \"Clue\" Less flies it by looking at a screen.\n\nIts long nose blocks the view, so cameras feed a 4K monitor in the cockpit. The shape is meant to turn the sonic boom into a quiet thump, which NASA still has to prove. The jet made its 50th flight on December 15, just after Congress passed a bill to replace the 1973 ban on civil supersonic flight over US land. The FAA still has to write the noise rules.\n\nWould you fly in a plane with no front window?\n\n#x59 #nasa #supersonic #aviation #technews #shorts\nFootage: NASA. Map: NASA Blue Marble.",
+  "source": {
+    "title": "NASA's X-59 Completes 50th Flight",
+    "link": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/"
+  },
+  "thumbnail": {
+    "text": "NO FRONT WINDOW",
+    "highlight": [
+      "NO"
+    ],
+    "src": "videos/x59-no-front-window/media/open-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "NASA's X fifty-nine has no front window.",
+      "emphasis": [],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/open.mp4",
+            "start": 1.0,
+            "zoom": 1.02,
+            "push": 0.05,
+            "instant": true,
+            "bigPad": 300,
+            "big": [
+              {
+                "t": "X-59"
+              },
+              {
+                "t": "NO FRONT"
+              },
+              {
+                "t": "WINDOW.",
+                "color": "red"
+              }
+            ],
+            "hide": [
+              "nasa's",
+              "x",
+              "fifty-nine",
+              "has",
+              "no",
+              "front",
+              "window"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|NASA's X fifty-nine has no front window.|None",
+      "audio": "videos/x59-no-front-window/scene-01.mp3",
+      "words": [
+        {
+          "text": "NASA's",
+          "startMs": 40,
+          "endMs": 408
+        },
+        {
+          "text": "X",
+          "startMs": 408,
+          "endMs": 547
+        },
+        {
+          "text": "fifty-nine",
+          "startMs": 547,
+          "endMs": 1099
+        },
+        {
+          "text": "has",
+          "startMs": 1099,
+          "endMs": 1330
+        },
+        {
+          "text": "no",
+          "startMs": 1330,
+          "endMs": 1514
+        },
+        {
+          "text": "front",
+          "startMs": 1514,
+          "endMs": 1836
+        },
+        {
+          "text": "window.",
+          "startMs": 1836,
+          "endMs": 2205
+        }
+      ],
+      "durationMs": 2465
+    },
+    {
+      "type": "doc",
+      "narration": "It has hit a thousand miles an hour. And the pilot can't look straight ahead.",
+      "emphasis": [
+        "straight",
+        "ahead"
+      ],
+      "red": [
+        "can't"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/twin.mp4",
+            "start": 0.2,
+            "shake": true,
+            "read": {
+              "label": "TOP SPEED SO FAR",
+              "from": 700,
+              "to": 1010,
+              "unit": "MPH",
+              "decimals": 0
+            }
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/canopy.mp4",
+            "on": "pilot",
+            "start": 0.6,
+            "lift": 1.6
+          }
+        ],
+        "cap": {
+          "y": 1330,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|It has hit a thousand miles an hour. And the pilot can't look straight ahead.|None",
+      "audio": "videos/x59-no-front-window/scene-02.mp3",
+      "words": [
+        {
+          "text": "It",
+          "startMs": 40,
+          "endMs": 180
+        },
+        {
+          "text": "has",
+          "startMs": 180,
+          "endMs": 354
+        },
+        {
+          "text": "hit",
+          "startMs": 354,
+          "endMs": 529
+        },
+        {
+          "text": "a",
+          "startMs": 529,
+          "endMs": 634
+        },
+        {
+          "text": "thousand",
+          "startMs": 634,
+          "endMs": 983
+        },
+        {
+          "text": "miles",
+          "startMs": 983,
+          "endMs": 1228
+        },
+        {
+          "text": "an",
+          "startMs": 1228,
+          "endMs": 1368
+        },
+        {
+          "text": "hour.",
+          "startMs": 1368,
+          "endMs": 1577
+        },
+        {
+          "text": "And",
+          "startMs": 1907,
+          "endMs": 2059
+        },
+        {
+          "text": "the",
+          "startMs": 2059,
+          "endMs": 2211
+        },
+        {
+          "text": "pilot",
+          "startMs": 2211,
+          "endMs": 2424
+        },
+        {
+          "text": "can't",
+          "startMs": 2424,
+          "endMs": 2637
+        },
+        {
+          "text": "look",
+          "startMs": 2637,
+          "endMs": 2820
+        },
+        {
+          "text": "straight",
+          "startMs": 2820,
+          "endMs": 3125
+        },
+        {
+          "text": "ahead.",
+          "startMs": 3125,
+          "endMs": 3338
+        }
+      ],
+      "durationMs": 3598
+    },
+    {
+      "type": "doc",
+      "bite": "videos/x59-no-front-window/media/bite-window.mp4",
+      "emphasis": [
+        "don't",
+        "forward",
+        "windscreen"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/less-stand.mp4",
+            "start": 0,
+            "who": "Jim Less",
+            "role": "NASA test pilot, X-59",
+            "whoY": 1080
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/climb.mp4",
+            "on": "cockpit",
+            "start": 0.3,
+            "lift": 1.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/cockpit.mp4",
+            "on": "don't",
+            "start": 0.5,
+            "hud": {
+              "x": 19,
+              "y": 50,
+              "w": 30,
+              "h": 14,
+              "label": "NO WINDOW HERE"
+            }
+          }
+        ],
+        "cap": {
+          "y": 1400,
+          "align": "center"
+        }
+      },
+      "gain": 0.65,
+      "audio": "videos/x59-no-front-window/media/bite-window.mp4",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 0,
+          "endMs": 220
+        },
+        {
+          "text": "of",
+          "startMs": 220,
+          "endMs": 320
+        },
+        {
+          "text": "the",
+          "startMs": 320,
+          "endMs": 460
+        },
+        {
+          "text": "unique",
+          "startMs": 460,
+          "endMs": 780
+        },
+        {
+          "text": "aspects",
+          "startMs": 780,
+          "endMs": 1480
+        },
+        {
+          "text": "of",
+          "startMs": 1480,
+          "endMs": 1840
+        },
+        {
+          "text": "the",
+          "startMs": 1840,
+          "endMs": 1980
+        },
+        {
+          "text": "X59",
+          "startMs": 1980,
+          "endMs": 2600
+        },
+        {
+          "text": "cockpit",
+          "startMs": 2600,
+          "endMs": 3120
+        },
+        {
+          "text": "is",
+          "startMs": 3120,
+          "endMs": 3580
+        },
+        {
+          "text": "that",
+          "startMs": 3580,
+          "endMs": 3900
+        },
+        {
+          "text": "we",
+          "startMs": 3900,
+          "endMs": 4100
+        },
+        {
+          "text": "don't",
+          "startMs": 4100,
+          "endMs": 4440
+        },
+        {
+          "text": "have",
+          "startMs": 4440,
+          "endMs": 4840
+        },
+        {
+          "text": "a",
+          "startMs": 4840,
+          "endMs": 5040
+        },
+        {
+          "text": "forward",
+          "startMs": 5040,
+          "endMs": 5380
+        },
+        {
+          "text": "windscreen.",
+          "startMs": 5380,
+          "endMs": 6000
+        }
+      ],
+      "durationMs": 6300,
+      "narration": "One of the unique aspects of the X59 cockpit is that we don't have a forward windscreen."
+    },
+    {
+      "type": "doc",
+      "narration": "Jim Less. Remember that last name.",
+      "emphasis": [
+        "last",
+        "name"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/less-face.mp4",
+            "start": 0.5,
+            "lift": 1.4,
+            "zoom": 1.02,
+            "push": 0.05,
+            "big": [
+              {
+                "t": "LESS",
+                "on": "Less",
+                "color": "red"
+              }
+            ],
+            "bigPad": 540
+          }
+        ],
+        "cap": {
+          "y": 1430,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Jim Less. Remember that last name.|None",
+      "audio": "videos/x59-no-front-window/scene-04.mp3",
+      "words": [
+        {
+          "text": "Jim",
+          "startMs": 39,
+          "endMs": 237
+        },
+        {
+          "text": "Less.",
+          "startMs": 237,
+          "endMs": 474
+        },
+        {
+          "text": "Remember",
+          "startMs": 804,
+          "endMs": 1161
+        },
+        {
+          "text": "that",
+          "startMs": 1161,
+          "endMs": 1375
+        },
+        {
+          "text": "last",
+          "startMs": 1375,
+          "endMs": 1589
+        },
+        {
+          "text": "name.",
+          "startMs": 1589,
+          "endMs": 1803
+        }
+      ],
+      "durationMs": 2063
+    },
+    {
+      "type": "doc",
+      "narration": "So how does he see? On a screen. Cameras feed it live, right where the window should be.",
+      "emphasis": [
+        "see",
+        "cameras",
+        "live",
+        "window"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/roll.mp4",
+            "start": 0.3
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/seat.mp4",
+            "on": "screen",
+            "start": 0,
+            "lift": 1.2,
+            "hud": {
+              "x": 53,
+              "y": 36,
+              "w": 78,
+              "h": 36,
+              "label": "THE WINDOW IS A MONITOR",
+              "color": "#46e6ff"
+            }
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/screen-roll.mp4",
+            "on": "Cameras",
+            "start": 1.5,
+            "lift": 1.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/screen-land.mp4",
+            "on": "right",
+            "start": 1.0,
+            "lift": 1.2
+          }
+        ],
+        "cap": {
+          "y": 1330,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So how does he see? On a screen. Cameras feed it live, right where the window should be.|None",
+      "audio": "videos/x59-no-front-window/scene-05.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 161
+        },
+        {
+          "text": "how",
+          "startMs": 161,
+          "endMs": 311
+        },
+        {
+          "text": "does",
+          "startMs": 311,
+          "endMs": 492
+        },
+        {
+          "text": "he",
+          "startMs": 492,
+          "endMs": 613
+        },
+        {
+          "text": "see?",
+          "startMs": 613,
+          "endMs": 763
+        },
+        {
+          "text": "On",
+          "startMs": 1091,
+          "endMs": 1238
+        },
+        {
+          "text": "a",
+          "startMs": 1238,
+          "endMs": 1348
+        },
+        {
+          "text": "screen.",
+          "startMs": 1348,
+          "endMs": 1642
+        },
+        {
+          "text": "Cameras",
+          "startMs": 1955,
+          "endMs": 2262
+        },
+        {
+          "text": "feed",
+          "startMs": 2262,
+          "endMs": 2466
+        },
+        {
+          "text": "it",
+          "startMs": 2466,
+          "endMs": 2603
+        },
+        {
+          "text": "live,",
+          "startMs": 2603,
+          "endMs": 2807
+        },
+        {
+          "text": "right",
+          "startMs": 2910,
+          "endMs": 3148
+        },
+        {
+          "text": "where",
+          "startMs": 3148,
+          "endMs": 3387
+        },
+        {
+          "text": "the",
+          "startMs": 3387,
+          "endMs": 3557
+        },
+        {
+          "text": "window",
+          "startMs": 3557,
+          "endMs": 3830
+        },
+        {
+          "text": "should",
+          "startMs": 3830,
+          "endMs": 4103
+        },
+        {
+          "text": "be.",
+          "startMs": 4103,
+          "endMs": 4239
+        }
+      ],
+      "durationMs": 4499
+    },
+    {
+      "type": "doc",
+      "narration": "But why give up a window? For this nose. Thirty feet of it.",
+      "emphasis": [
+        "why",
+        "nose"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/sunset.mp4",
+            "start": 0.3,
+            "lift": 1.3
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/nose.mp4",
+            "on": "this",
+            "start": 0.6,
+            "push": 0.02,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "30 FEET",
+                "on": "Thirty"
+              }
+            ],
+            "hide": [
+              "thirty",
+              "feet",
+              "of",
+              "it"
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1330,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But why give up a window? For this nose. Thirty feet of it.|None",
+      "audio": "videos/x59-no-front-window/scene-06.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 40,
+          "endMs": 197
+        },
+        {
+          "text": "why",
+          "startMs": 197,
+          "endMs": 354
+        },
+        {
+          "text": "give",
+          "startMs": 354,
+          "endMs": 543
+        },
+        {
+          "text": "up",
+          "startMs": 543,
+          "endMs": 669
+        },
+        {
+          "text": "a",
+          "startMs": 669,
+          "endMs": 763
+        },
+        {
+          "text": "window?",
+          "startMs": 763,
+          "endMs": 1015
+        },
+        {
+          "text": "For",
+          "startMs": 1345,
+          "endMs": 1513
+        },
+        {
+          "text": "this",
+          "startMs": 1513,
+          "endMs": 1714
+        },
+        {
+          "text": "nose.",
+          "startMs": 1714,
+          "endMs": 1915
+        },
+        {
+          "text": "Thirty",
+          "startMs": 2245,
+          "endMs": 2479
+        },
+        {
+          "text": "feet",
+          "startMs": 2479,
+          "endMs": 2654
+        },
+        {
+          "text": "of",
+          "startMs": 2654,
+          "endMs": 2771
+        },
+        {
+          "text": "it.",
+          "startMs": 2771,
+          "endMs": 2888
+        }
+      ],
+      "durationMs": 3148
+    },
+    {
+      "type": "doc",
+      "narration": "Normal supersonic jets drag a boom behind them. The government once tested it... on a whole city.",
+      "emphasis": [
+        "whole",
+        "city"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/blackbird.mp4",
+            "start": 0,
+            "tint": "bw",
+            "transition": "cut"
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/contrail.mp4",
+            "on": "boom",
+            "start": 0.5,
+            "shake": true,
+            "sfx": "boom",
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "BOOM!",
+                "on": "boom",
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/sign.mp4",
+            "on": "government",
+            "start": 0,
+            "zoom": 1.0,
+            "push": 0.03
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/houses.mp4",
+            "on": "on",
+            "start": 0.2,
+            "lift": 1.2
+          }
+        ],
+        "cap": {
+          "y": 1430,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Normal supersonic jets drag a boom behind them. The government once tested it... on a whole city.|None",
+      "audio": "videos/x59-no-front-window/scene-07.mp3",
+      "words": [
+        {
+          "text": "Normal",
+          "startMs": 40,
+          "endMs": 420
+        },
+        {
+          "text": "supersonic",
+          "startMs": 420,
+          "endMs": 990
+        },
+        {
+          "text": "jets",
+          "startMs": 990,
+          "endMs": 1275
+        },
+        {
+          "text": "drag",
+          "startMs": 1275,
+          "endMs": 1560
+        },
+        {
+          "text": "a",
+          "startMs": 1560,
+          "endMs": 1703
+        },
+        {
+          "text": "boom",
+          "startMs": 1703,
+          "endMs": 1988
+        },
+        {
+          "text": "behind",
+          "startMs": 1988,
+          "endMs": 2368
+        },
+        {
+          "text": "them.",
+          "startMs": 2368,
+          "endMs": 2653
+        },
+        {
+          "text": "The",
+          "startMs": 2983,
+          "endMs": 3169
+        },
+        {
+          "text": "government",
+          "startMs": 3169,
+          "endMs": 3615
+        },
+        {
+          "text": "once",
+          "startMs": 3615,
+          "endMs": 3838
+        },
+        {
+          "text": "tested",
+          "startMs": 3838,
+          "endMs": 4136
+        },
+        {
+          "text": "it...",
+          "startMs": 4136,
+          "endMs": 4284
+        },
+        {
+          "text": "on",
+          "startMs": 4470,
+          "endMs": 4619
+        },
+        {
+          "text": "a",
+          "startMs": 4619,
+          "endMs": 4731
+        },
+        {
+          "text": "whole",
+          "startMs": 4731,
+          "endMs": 4991
+        },
+        {
+          "text": "city.",
+          "startMs": 4991,
+          "endMs": 5214
+        }
+      ],
+      "durationMs": 5474
+    },
+    {
+      "type": "doc",
+      "narration": "Oklahoma City, nineteen sixty-four. Two towers lost a hundred and forty-seven windows.",
+      "emphasis": [
+        "two",
+        "towers",
+        "oklahoma",
+        "city"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/f22.mp4",
+            "start": 0.6,
+            "lift": 1.5,
+            "shake": true
+          },
+          {
+            "kind": "map",
+            "on": "nineteen",
+            "src": "videos/x59-no-front-window/media/usmap-light.jpg",
+            "box": [
+              -114,
+              22,
+              -82,
+              50
+            ],
+            "route": [
+              [
+                -97.52,
+                35.4
+              ],
+              [
+                -97.52,
+                35.47
+              ]
+            ],
+            "cam": [
+              [
+                -98.5,
+                37.5
+              ],
+              [
+                -97.5,
+                36.2
+              ]
+            ],
+            "zoom": [
+              0.95,
+              2.0
+            ],
+            "pins": [
+              {
+                "lon": -97.5,
+                "lat": 39.2,
+                "t": "147",
+                "on": "hundred"
+              },
+              {
+                "lon": -97.5,
+                "lat": 37.3,
+                "t": "WINDOWS",
+                "on": "windows"
+              }
+            ],
+            "target": {
+              "lon": -97.52,
+              "lat": 35.47,
+              "t": "OKLAHOMA CITY, 1964",
+              "on": 0
+            },
+            "hide": [
+              "a",
+              "hundred",
+              "and",
+              "forty-seven",
+              "windows"
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1400,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Oklahoma City, nineteen sixty-four. Two towers lost a hundred and forty-seven windows.|None",
+      "audio": "videos/x59-no-front-window/scene-08.mp3",
+      "words": [
+        {
+          "text": "Oklahoma",
+          "startMs": 39,
+          "endMs": 513
+        },
+        {
+          "text": "City,",
+          "startMs": 513,
+          "endMs": 798
+        },
+        {
+          "text": "nineteen",
+          "startMs": 940,
+          "endMs": 1414
+        },
+        {
+          "text": "sixty-four.",
+          "startMs": 1414,
+          "endMs": 1984
+        },
+        {
+          "text": "Two",
+          "startMs": 2309,
+          "endMs": 2518
+        },
+        {
+          "text": "towers",
+          "startMs": 2518,
+          "endMs": 2852
+        },
+        {
+          "text": "lost",
+          "startMs": 2852,
+          "endMs": 3103
+        },
+        {
+          "text": "a",
+          "startMs": 3103,
+          "endMs": 3228
+        },
+        {
+          "text": "hundred",
+          "startMs": 3228,
+          "endMs": 3604
+        },
+        {
+          "text": "and",
+          "startMs": 3604,
+          "endMs": 3812
+        },
+        {
+          "text": "forty-seven",
+          "startMs": 3812,
+          "endMs": 4355
+        },
+        {
+          "text": "windows.",
+          "startMs": 4355,
+          "endMs": 4731
+        }
+      ],
+      "durationMs": 4991
+    },
+    {
+      "type": "doc",
+      "narration": "This shape is built to break that boom up... into a thump. Like a car door across the street.",
+      "emphasis": [
+        "break",
+        "car",
+        "door"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/belly.mp4",
+            "start": 0.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/mic.mp4",
+            "on": "into",
+            "start": 0.3,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "THUMP",
+                "on": "thump"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/suv.mp4",
+            "on": "car",
+            "start": 0.4,
+            "lift": 1.8
+          }
+        ],
+        "cap": {
+          "y": 1360,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|This shape is built to break that boom up... into a thump. Like a car door across the street.|None",
+      "audio": "videos/x59-no-front-window/scene-09.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 40,
+          "endMs": 255
+        },
+        {
+          "text": "shape",
+          "startMs": 255,
+          "endMs": 507
+        },
+        {
+          "text": "is",
+          "startMs": 507,
+          "endMs": 650
+        },
+        {
+          "text": "built",
+          "startMs": 650,
+          "endMs": 902
+        },
+        {
+          "text": "to",
+          "startMs": 902,
+          "endMs": 1046
+        },
+        {
+          "text": "break",
+          "startMs": 1046,
+          "endMs": 1297
+        },
+        {
+          "text": "that",
+          "startMs": 1297,
+          "endMs": 1513
+        },
+        {
+          "text": "boom",
+          "startMs": 1513,
+          "endMs": 1728
+        },
+        {
+          "text": "up...",
+          "startMs": 1728,
+          "endMs": 1872
+        },
+        {
+          "text": "into",
+          "startMs": 2051,
+          "endMs": 2267
+        },
+        {
+          "text": "a",
+          "startMs": 2267,
+          "endMs": 2375
+        },
+        {
+          "text": "thump.",
+          "startMs": 2375,
+          "endMs": 2626
+        },
+        {
+          "text": "Like",
+          "startMs": 2956,
+          "endMs": 3161
+        },
+        {
+          "text": "a",
+          "startMs": 3161,
+          "endMs": 3264
+        },
+        {
+          "text": "car",
+          "startMs": 3264,
+          "endMs": 3435
+        },
+        {
+          "text": "door",
+          "startMs": 3435,
+          "endMs": 3641
+        },
+        {
+          "text": "across",
+          "startMs": 3641,
+          "endMs": 3915
+        },
+        {
+          "text": "the",
+          "startMs": 3915,
+          "endMs": 4086
+        },
+        {
+          "text": "street.",
+          "startMs": 4086,
+          "endMs": 4360
+        }
+      ],
+      "durationMs": 4620
+    },
+    {
+      "type": "doc",
+      "narration": "Supersonic passenger flights over America? Banned since nineteen seventy-three. This month, Congress voted to change that.",
+      "emphasis": [
+        "america"
+      ],
+      "red": [
+        "banned"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/town.mp4",
+            "start": 0.3,
+            "lift": 1.2
+          },
+          {
+            "kind": "photo",
+            "src": "videos/x59-no-front-window/media/usmap-light.jpg",
+            "on": "America",
+            "focus": "60% 40%",
+            "move": "in"
+          },
+          {
+            "kind": "headline",
+            "on": "This",
+            "source": "AVweb",
+            "date": "Dec 15, 2026",
+            "text": "Congress Passes Supersonic Flight Legislation",
+            "highlight": "Congress Passes",
+            "hide": [
+              "this",
+              "month",
+              "congress",
+              "voted",
+              "to",
+              "change",
+              "that"
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1330,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Supersonic passenger flights over America? Banned since nineteen seventy-three. This month, Congress voted to change that.|None",
+      "audio": "videos/x59-no-front-window/scene-10.mp3",
+      "words": [
+        {
+          "text": "Supersonic",
+          "startMs": 40,
+          "endMs": 580
+        },
+        {
+          "text": "passenger",
+          "startMs": 580,
+          "endMs": 1075
+        },
+        {
+          "text": "flights",
+          "startMs": 1075,
+          "endMs": 1481
+        },
+        {
+          "text": "over",
+          "startMs": 1481,
+          "endMs": 1751
+        },
+        {
+          "text": "America?",
+          "startMs": 1751,
+          "endMs": 2156
+        },
+        {
+          "text": "Banned",
+          "startMs": 2481,
+          "endMs": 2775
+        },
+        {
+          "text": "since",
+          "startMs": 2775,
+          "endMs": 3033
+        },
+        {
+          "text": "nineteen",
+          "startMs": 3033,
+          "endMs": 3400
+        },
+        {
+          "text": "seventy-three.",
+          "startMs": 3400,
+          "endMs": 3952
+        },
+        {
+          "text": "This",
+          "startMs": 4282,
+          "endMs": 4507
+        },
+        {
+          "text": "month,",
+          "startMs": 4507,
+          "endMs": 4769
+        },
+        {
+          "text": "Congress",
+          "startMs": 4881,
+          "endMs": 5255
+        },
+        {
+          "text": "voted",
+          "startMs": 5255,
+          "endMs": 5516
+        },
+        {
+          "text": "to",
+          "startMs": 5516,
+          "endMs": 5666
+        },
+        {
+          "text": "change",
+          "startMs": 5666,
+          "endMs": 5965
+        },
+        {
+          "text": "that.",
+          "startMs": 5965,
+          "endMs": 6189
+        }
+      ],
+      "durationMs": 6449
+    },
+    {
+      "type": "doc",
+      "narration": "Now... that name. Air Force pilots get a call sign.",
+      "emphasis": [
+        "name",
+        "call",
+        "sign"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/less-face.mp4",
+            "start": 2.8,
+            "lift": 1.4,
+            "zoom": 1.01,
+            "push": 0.03,
+            "hud": {
+              "x": 77,
+              "y": 88,
+              "w": 38,
+              "h": 12
+            }
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/less-sit.mp4",
+            "on": "Air",
+            "start": 0.3
+          }
+        ],
+        "cap": {
+          "y": 1400,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Now... that name. Air Force pilots get a call sign.|None",
+      "audio": "videos/x59-no-front-window/scene-11.mp3",
+      "words": [
+        {
+          "text": "Now...",
+          "startMs": 36,
+          "endMs": 233
+        },
+        {
+          "text": "that",
+          "startMs": 429,
+          "endMs": 665
+        },
+        {
+          "text": "name.",
+          "startMs": 665,
+          "endMs": 901
+        },
+        {
+          "text": "Air",
+          "startMs": 1230,
+          "endMs": 1420
+        },
+        {
+          "text": "Force",
+          "startMs": 1420,
+          "endMs": 1686
+        },
+        {
+          "text": "pilots",
+          "startMs": 1686,
+          "endMs": 1990
+        },
+        {
+          "text": "get",
+          "startMs": 1990,
+          "endMs": 2180
+        },
+        {
+          "text": "a",
+          "startMs": 2180,
+          "endMs": 2294
+        },
+        {
+          "text": "call",
+          "startMs": 2294,
+          "endMs": 2523
+        },
+        {
+          "text": "sign.",
+          "startMs": 2523,
+          "endMs": 2751
+        }
+      ],
+      "durationMs": 3011
+    },
+    {
+      "type": "doc",
+      "bite": "videos/x59-no-front-window/media/bite-clue.mp4",
+      "emphasis": [
+        "squadron",
+        "stuck"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/less-young.mp4",
+            "start": 0.2,
+            "tint": "bw",
+            "who": "Jim Less",
+            "role": "in his Air Force days",
+            "whoY": 1080,
+            "push": 0.18,
+            "lift": 1.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/clue.mp4",
+            "on": "Clue",
+            "start": 0.5,
+            "zoom": 1.0,
+            "push": 0.05,
+            "lift": 1.7,
+            "sfx": "impact"
+          }
+        ],
+        "cap": {
+          "y": 1400,
+          "align": "center"
+        }
+      },
+      "gain": 0.644,
+      "audio": "videos/x59-no-front-window/media/bite-clue.mp4",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 0,
+          "endMs": 160
+        },
+        {
+          "text": "sure",
+          "startMs": 160,
+          "endMs": 580
+        },
+        {
+          "text": "enough,",
+          "startMs": 580,
+          "endMs": 820
+        },
+        {
+          "text": "I",
+          "startMs": 860,
+          "endMs": 1020
+        },
+        {
+          "text": "showed",
+          "startMs": 1020,
+          "endMs": 1220
+        },
+        {
+          "text": "up",
+          "startMs": 1220,
+          "endMs": 1400
+        },
+        {
+          "text": "to",
+          "startMs": 1400,
+          "endMs": 1540
+        },
+        {
+          "text": "my",
+          "startMs": 1540,
+          "endMs": 1660
+        },
+        {
+          "text": "very",
+          "startMs": 1660,
+          "endMs": 1880
+        },
+        {
+          "text": "first",
+          "startMs": 1880,
+          "endMs": 2180
+        },
+        {
+          "text": "squadron.",
+          "startMs": 2180,
+          "endMs": 2620
+        },
+        {
+          "text": "Clue",
+          "startMs": 3080,
+          "endMs": 3380
+        },
+        {
+          "text": "was",
+          "startMs": 3380,
+          "endMs": 3620
+        },
+        {
+          "text": "picked",
+          "startMs": 3620,
+          "endMs": 3860
+        },
+        {
+          "text": "and",
+          "startMs": 3860,
+          "endMs": 4120
+        },
+        {
+          "text": "it",
+          "startMs": 4120,
+          "endMs": 4320
+        },
+        {
+          "text": "kind",
+          "startMs": 4320,
+          "endMs": 4680
+        },
+        {
+          "text": "of",
+          "startMs": 4680,
+          "endMs": 4820
+        },
+        {
+          "text": "stuck.",
+          "startMs": 4820,
+          "endMs": 5120
+        }
+      ],
+      "durationMs": 5600,
+      "narration": "And sure enough, I showed up to my very first squadron. Clue was picked and it kind of stuck."
+    },
+    {
+      "type": "doc",
+      "narration": "Clue... Less. And Clueless was the first to take it supersonic.",
+      "emphasis": [
+        "first",
+        "supersonic"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/less-stand.mp4",
+            "start": 0.5,
+            "bigPad": 520,
+            "big": [
+              {
+                "t": "CLUE",
+                "on": "Clue"
+              },
+              {
+                "t": "LESS",
+                "on": "Less",
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/twin.mp4",
+            "on": "first",
+            "start": 2.6,
+            "shake": true
+          }
+        ],
+        "cap": {
+          "y": 1430,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Clue... Less. And Clueless was the first to take it supersonic.|None",
+      "audio": "videos/x59-no-front-window/scene-13.mp3",
+      "words": [
+        {
+          "text": "Clue...",
+          "startMs": 38,
+          "endMs": 281
+        },
+        {
+          "text": "Less.",
+          "startMs": 611,
+          "endMs": 837
+        },
+        {
+          "text": "And",
+          "startMs": 1167,
+          "endMs": 1354
+        },
+        {
+          "text": "Clueless",
+          "startMs": 1354,
+          "endMs": 1728
+        },
+        {
+          "text": "was",
+          "startMs": 1728,
+          "endMs": 1915
+        },
+        {
+          "text": "the",
+          "startMs": 1915,
+          "endMs": 2101
+        },
+        {
+          "text": "first",
+          "startMs": 2101,
+          "endMs": 2363
+        },
+        {
+          "text": "to",
+          "startMs": 2363,
+          "endMs": 2512
+        },
+        {
+          "text": "take",
+          "startMs": 2512,
+          "endMs": 2737
+        },
+        {
+          "text": "it",
+          "startMs": 2737,
+          "endMs": 2886
+        },
+        {
+          "text": "supersonic.",
+          "startMs": 2886,
+          "endMs": 3335
+        }
+      ],
+      "durationMs": 3595
+    },
+    {
+      "type": "doc",
+      "narration": "So if this works... NASA gave up one window, to save all of yours.",
+      "emphasis": [
+        "one",
+        "window",
+        "yours"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/cockpit.mp4",
+            "start": 1.2,
+            "push": 0.16
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/houses.mp4",
+            "on": "save",
+            "start": 1.5,
+            "lift": 1.3
+          }
+        ],
+        "cap": {
+          "y": 1330,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So if this works... NASA gave up one window, to save all of yours.|None",
+      "audio": "videos/x59-no-front-window/scene-14.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 189
+        },
+        {
+          "text": "if",
+          "startMs": 189,
+          "endMs": 337
+        },
+        {
+          "text": "this",
+          "startMs": 337,
+          "endMs": 559
+        },
+        {
+          "text": "works...",
+          "startMs": 559,
+          "endMs": 819
+        },
+        {
+          "text": "NASA",
+          "startMs": 1149,
+          "endMs": 1407
+        },
+        {
+          "text": "gave",
+          "startMs": 1407,
+          "endMs": 1665
+        },
+        {
+          "text": "up",
+          "startMs": 1665,
+          "endMs": 1838
+        },
+        {
+          "text": "one",
+          "startMs": 1838,
+          "endMs": 2053
+        },
+        {
+          "text": "window,",
+          "startMs": 2053,
+          "endMs": 2397
+        },
+        {
+          "text": "to",
+          "startMs": 2526,
+          "endMs": 2699
+        },
+        {
+          "text": "save",
+          "startMs": 2699,
+          "endMs": 2957
+        },
+        {
+          "text": "all",
+          "startMs": 2957,
+          "endMs": 3172
+        },
+        {
+          "text": "of",
+          "startMs": 3172,
+          "endMs": 3344
+        },
+        {
+          "text": "yours.",
+          "startMs": 3344,
+          "endMs": 3645
+        }
+      ],
+      "durationMs": 3905
+    },
+    {
+      "type": "doc",
+      "narration": "Would you fly in it? Comment yes or no. Hit like for Clueless. And subscribe... because next, they listen for that thump.",
+      "emphasis": [
+        "would",
+        "you",
+        "subscribe"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/x59-no-front-window/media/shadow.mp4",
+            "start": 0,
+            "comment": [
+              "Yes. Window seat!",
+              "Comment"
+            ],
+            "like": "like",
+            "subscribe": "subscribe",
+            "push": 0.12,
+            "lift": 1.3
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Would you fly in it? Comment yes or no. Hit like for Clueless. And subscribe... because next, they listen for that thump.|None",
+      "audio": "videos/x59-no-front-window/scene-15.mp3",
+      "words": [
+        {
+          "text": "Would",
+          "startMs": 40,
+          "endMs": 242
+        },
+        {
+          "text": "you",
+          "startMs": 242,
+          "endMs": 386
+        },
+        {
+          "text": "fly",
+          "startMs": 386,
+          "endMs": 531
+        },
+        {
+          "text": "in",
+          "startMs": 531,
+          "endMs": 646
+        },
+        {
+          "text": "it?",
+          "startMs": 646,
+          "endMs": 762
+        },
+        {
+          "text": "Comment",
+          "startMs": 1080,
+          "endMs": 1449
+        },
+        {
+          "text": "yes",
+          "startMs": 1449,
+          "endMs": 1654
+        },
+        {
+          "text": "or",
+          "startMs": 1654,
+          "endMs": 1818
+        },
+        {
+          "text": "no.",
+          "startMs": 1818,
+          "endMs": 1982
+        },
+        {
+          "text": "Hit",
+          "startMs": 2312,
+          "endMs": 2470
+        },
+        {
+          "text": "like",
+          "startMs": 2470,
+          "endMs": 2660
+        },
+        {
+          "text": "for",
+          "startMs": 2660,
+          "endMs": 2818
+        },
+        {
+          "text": "Clueless.",
+          "startMs": 2818,
+          "endMs": 3135
+        },
+        {
+          "text": "And",
+          "startMs": 3458,
+          "endMs": 3644
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 3644,
+          "endMs": 4054
+        },
+        {
+          "text": "because",
+          "startMs": 4240,
+          "endMs": 4575
+        },
+        {
+          "text": "next,",
+          "startMs": 4575,
+          "endMs": 4799
+        },
+        {
+          "text": "they",
+          "startMs": 4910,
+          "endMs": 5134
+        },
+        {
+          "text": "listen",
+          "startMs": 5134,
+          "endMs": 5432
+        },
+        {
+          "text": "for",
+          "startMs": 5432,
+          "endMs": 5618
+        },
+        {
+          "text": "that",
+          "startMs": 5618,
+          "endMs": 5841
+        },
+        {
+          "text": "thump.",
+          "startMs": 5841,
+          "endMs": 6102
+        }
+      ],
+      "durationMs": 6362
+    },
+    {
+      "type": "doc",
+      "narration": "So next time you pick a window seat, remember...",
+      "emphasis": [],
+      "red": [],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/chase.mp4",
+            "start": 0.3,
+            "push": 0.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/x59-no-front-window/media/open.mp4",
+            "on": "window",
+            "start": 0,
+            "zoom": 1.06,
+            "push": -0.04,
+            "instant": true,
+            "bigPad": 300,
+            "big": [
+              {
+                "t": "X-59"
+              },
+              {
+                "t": "NO FRONT"
+              },
+              {
+                "t": "WINDOW.",
+                "color": "red"
+              }
+            ],
+            "hide": [
+              "window",
+              "seat",
+              "remember"
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1330,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So next time you pick a window seat, remember...|40",
+      "audio": "videos/x59-no-front-window/scene-16.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 184
+        },
+        {
+          "text": "next",
+          "startMs": 184,
+          "endMs": 400
+        },
+        {
+          "text": "time",
+          "startMs": 400,
+          "endMs": 615
+        },
+        {
+          "text": "you",
+          "startMs": 615,
+          "endMs": 795
+        },
+        {
+          "text": "pick",
+          "startMs": 795,
+          "endMs": 1010
+        },
+        {
+          "text": "a",
+          "startMs": 1010,
+          "endMs": 1118
+        },
+        {
+          "text": "window",
+          "startMs": 1118,
+          "endMs": 1406
+        },
+        {
+          "text": "seat,",
+          "startMs": 1406,
+          "endMs": 1621
+        },
+        {
+          "text": "remember...",
+          "startMs": 1729,
+          "endMs": 2088
+        }
+      ],
+      "durationMs": 2128
+    }
+  ]
+}
