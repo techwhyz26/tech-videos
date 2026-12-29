@@ -1,0 +1,191 @@
+[
+ {
+  "title": "app-sim",
+  "source": "https://www.youtube.com/watch?v=HFM3se4lNiw",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/app-sim.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "picture-day",
+  "source": "https://www.youtube.com/watch?v=HFM3se4lNiw",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/picture-day.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "phone-codex",
+  "source": "https://www.youtube.com/watch?v=MPIAB-8VmCo",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/phone-codex.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "brockman",
+  "source": "https://www.youtube.com/watch?v=hhdpnbfH6NU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/brockman.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "bite-brockman",
+  "source": "https://www.youtube.com/watch?v=hhdpnbfH6NU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/bite-brockman.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "env-select",
+  "source": "https://www.youtube.com/watch?v=hhdpnbfH6NU",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/env-select.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "xcode-icon",
+  "source": "https://www.youtube.com/watch?v=oV6mC8Rt1kY",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/xcode-icon.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "iphone17",
+  "source": "https://www.youtube.com/watch?v=TNhX1uR2vO8",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/iphone17.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "swift-code",
+  "source": "https://www.youtube.com/watch?v=HFM3se4lNiw",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/swift-code.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "mac-desk",
+  "source": "https://www.youtube.com/watch?v=HFM3se4lNiw",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/mac-desk.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "xcode-screen",
+  "source": "https://www.youtube.com/watch?v=oV6mC8Rt1kY",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/xcode-screen.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "iphones-trio",
+  "source": "https://www.youtube.com/watch?v=TNhX1uR2vO8",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/iphones-trio.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of app-sim",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/app-sim-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-brockman",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/bite-brockman-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of phone-codex",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/phone-codex-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of env-select",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/env-select-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of xcode-screen",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/xcode-screen-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of swift-code",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/swift-code-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of iphone17",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/iphone17-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of picture-day",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/picture-day-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of codex-iphone-app-preview",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/codex-iphone-app-preview/media/codex-iphone-app-preview-still.jpg",
+  "kind": "photo"
+ }
+]

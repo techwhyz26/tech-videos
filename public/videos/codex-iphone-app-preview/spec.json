@@ -1,0 +1,1019 @@
+{
+  "slug": "codex-iphone-app-preview",
+  "title": "OpenAI's Codex now builds iPhone apps on your iPhone",
+  "theme": "violet",
+  "style": "doc",
+  "look": "crt",
+  "status": "rendered",
+  "kind": "news",
+  "breaking": true,
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "Using Codex Cloud (OpenAI Help Center, December 28, 2026)",
+    "link": "https://help.openai.com/en/articles/20001545-using-codex-cloud"
+  },
+  "caption": "OpenAI's Codex can now build and preview iPhone apps from your iPhone.\nSince December 28, ChatGPT Plus, Pro and Business users with Codex Cloud can describe an iPhone or iPad app and try a live preview in the browser, with no Xcode setup. The catch: opening the link doesn't install the app. To build, sign and install it, OpenAI says you still need a Mac with Xcode, and Android previews aren't supported yet.\nWhat app would you build first? Tell us in the comments.\n\n#codex #openai #iphone #chatgpt #technews #shorts\nFootage: OpenAI, Apple, Apple Developer.",
+  "thumbnail": {
+    "text": "AN IPHONE APP FROM A PHONE",
+    "highlight": [
+      "PHONE"
+    ],
+    "src": "videos/codex-iphone-app-preview/media/app-sim-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "OpenAI's Codex now builds iPhone apps... on your iPhone.",
+      "emphasis": [
+        "Codex"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/codex-iphone-app-preview/media/app-sim.mp4",
+            "start": 1.5,
+            "focus": "50% 50%",
+            "text": "CODEX MAKES IPHONE APPS",
+            "sub": "on your iPhone",
+            "pos": "top",
+            "hit": true,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/codex-iphone-app-preview/media/iphone17.mp4",
+            "focus": "50% 50%",
+            "steady": true,
+            "on": "on"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|OpenAI's Codex now builds iPhone apps... on your iPhone.|None",
+      "audio": "videos/codex-iphone-app-preview/scene-01.mp3",
+      "words": [
+        {
+          "text": "OpenAI's",
+          "startMs": 32,
+          "endMs": 572
+        },
+        {
+          "text": "Codex",
+          "startMs": 572,
+          "endMs": 951
+        },
+        {
+          "text": "now",
+          "startMs": 951,
+          "endMs": 1221
+        },
+        {
+          "text": "builds",
+          "startMs": 1221,
+          "endMs": 1654
+        },
+        {
+          "text": "iPhone",
+          "startMs": 1654,
+          "endMs": 2086
+        },
+        {
+          "text": "apps...",
+          "startMs": 2086,
+          "endMs": 2411
+        },
+        {
+          "text": "on",
+          "startMs": 2681,
+          "endMs": 2897
+        },
+        {
+          "text": "your",
+          "startMs": 2897,
+          "endMs": 3222
+        },
+        {
+          "text": "iPhone.",
+          "startMs": 3222,
+          "endMs": 3654
+        }
+      ],
+      "durationMs": 3914
+    },
+    {
+      "type": "doc",
+      "narration": "No Xcode setup. You just type: add backflips to my game...",
+      "emphasis": [
+        "backflips"
+      ],
+      "props": {
+        "hide": [
+          "Xcode",
+          "add",
+          "backflips",
+          "to",
+          "my",
+          "game..."
+        ],
+        "shots": [
+          {
+            "kind": "glow",
+            "text": "NO XCODE",
+            "color": "red"
+          },
+          {
+            "kind": "video",
+            "src": "videos/codex-iphone-app-preview/media/swift-code.mp4",
+            "focus": "50% 8%",
+            "steady": true,
+            "on": "type:"
+          },
+          {
+            "kind": "glow",
+            "text": "ADD BACKFLIPS\nTO MY GAME",
+            "on": "add"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|No Xcode setup. You just type: add backflips to my game...|None",
+      "audio": "videos/codex-iphone-app-preview/scene-02.mp3",
+      "words": [
+        {
+          "text": "No",
+          "startMs": 40,
+          "endMs": 236
+        },
+        {
+          "text": "Xcode",
+          "startMs": 236,
+          "endMs": 581
+        },
+        {
+          "text": "setup.",
+          "startMs": 581,
+          "endMs": 925
+        },
+        {
+          "text": "You",
+          "startMs": 1255,
+          "endMs": 1449
+        },
+        {
+          "text": "just",
+          "startMs": 1449,
+          "endMs": 1682
+        },
+        {
+          "text": "type:",
+          "startMs": 1682,
+          "endMs": 1916
+        },
+        {
+          "text": "add",
+          "startMs": 2032,
+          "endMs": 2227
+        },
+        {
+          "text": "backflips",
+          "startMs": 2227,
+          "endMs": 2654
+        },
+        {
+          "text": "to",
+          "startMs": 2654,
+          "endMs": 2810
+        },
+        {
+          "text": "my",
+          "startMs": 2810,
+          "endMs": 2965
+        },
+        {
+          "text": "game...",
+          "startMs": 2965,
+          "endMs": 3198
+        }
+      ],
+      "durationMs": 3458
+    },
+    {
+      "type": "doc",
+      "narration": "...and a working preview opens, right from the chat.",
+      "emphasis": [
+        "preview"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "tv",
+            "src": "videos/codex-iphone-app-preview/media/picture-day.mp4",
+            "start": 3.3,
+            "focus": "50% 45%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/codex-iphone-app-preview/media/xcode-screen.mp4",
+            "focus": "84% 50%",
+            "steady": true,
+            "on": "right"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|...and a working preview opens, right from the chat.|None",
+      "audio": "videos/codex-iphone-app-preview/scene-03.mp3",
+      "words": [
+        {
+          "text": "...and",
+          "startMs": 40,
+          "endMs": 240
+        },
+        {
+          "text": "a",
+          "startMs": 240,
+          "endMs": 360
+        },
+        {
+          "text": "working",
+          "startMs": 360,
+          "endMs": 720
+        },
+        {
+          "text": "preview",
+          "startMs": 720,
+          "endMs": 1081
+        },
+        {
+          "text": "opens,",
+          "startMs": 1081,
+          "endMs": 1361
+        },
+        {
+          "text": "right",
+          "startMs": 1481,
+          "endMs": 1761
+        },
+        {
+          "text": "from",
+          "startMs": 1761,
+          "endMs": 2001
+        },
+        {
+          "text": "the",
+          "startMs": 2001,
+          "endMs": 2201
+        },
+        {
+          "text": "chat.",
+          "startMs": 2201,
+          "endMs": 2441
+        }
+      ],
+      "durationMs": 2701
+    },
+    {
+      "type": "doc",
+      "narration": "Since yesterday, it's in ChatGPT Plus, Pro and Business.",
+      "emphasis": [
+        "yesterday,"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "calendar",
+            "top": "DEC",
+            "from": 27,
+            "to": 28,
+            "on": "yesterday,"
+          },
+          {
+            "kind": "video",
+            "src": "videos/codex-iphone-app-preview/media/env-select.mp4",
+            "focus": "50% 50%",
+            "steady": true,
+            "on": "ChatGPT"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Since yesterday, it's in ChatGPT Plus, Pro and Business.|None",
+      "audio": "videos/codex-iphone-app-preview/scene-04.mp3",
+      "words": [
+        {
+          "text": "Since",
+          "startMs": 40,
+          "endMs": 382
+        },
+        {
+          "text": "yesterday,",
+          "startMs": 382,
+          "endMs": 920
+        },
+        {
+          "text": "it's",
+          "startMs": 1066,
+          "endMs": 1360
+        },
+        {
+          "text": "in",
+          "startMs": 1360,
+          "endMs": 1555
+        },
+        {
+          "text": "ChatGPT",
+          "startMs": 1555,
+          "endMs": 1995
+        },
+        {
+          "text": "Plus,",
+          "startMs": 1995,
+          "endMs": 2288
+        },
+        {
+          "text": "Pro",
+          "startMs": 2435,
+          "endMs": 2679
+        },
+        {
+          "text": "and",
+          "startMs": 2679,
+          "endMs": 2924
+        },
+        {
+          "text": "Business.",
+          "startMs": 2924,
+          "endMs": 3412
+        }
+      ],
+      "durationMs": 3672
+    },
+    {
+      "type": "doc",
+      "narration": "So how does a phone run an app it never installed? Greg Brockman explained it at launch.",
+      "emphasis": [
+        "never"
+      ],
+      "props": {
+        "hide": [
+          "never",
+          "installed?"
+        ],
+        "shots": [
+          {
+            "kind": "glow",
+            "text": "NEVER\nINSTALLED?",
+            "color": "red"
+          },
+          {
+            "kind": "tv",
+            "src": "videos/codex-iphone-app-preview/media/brockman.mp4",
+            "focus": "45% 35%",
+            "on": "Greg"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So how does a phone run an app it never installed? Greg Brockman explained it at launch.|None",
+      "audio": "videos/codex-iphone-app-preview/scene-05.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 34,
+          "endMs": 176
+        },
+        {
+          "text": "how",
+          "startMs": 176,
+          "endMs": 354
+        },
+        {
+          "text": "does",
+          "startMs": 354,
+          "endMs": 568
+        },
+        {
+          "text": "a",
+          "startMs": 568,
+          "endMs": 674
+        },
+        {
+          "text": "phone",
+          "startMs": 674,
+          "endMs": 923
+        },
+        {
+          "text": "run",
+          "startMs": 923,
+          "endMs": 1101
+        },
+        {
+          "text": "an",
+          "startMs": 1101,
+          "endMs": 1244
+        },
+        {
+          "text": "app",
+          "startMs": 1244,
+          "endMs": 1421
+        },
+        {
+          "text": "it",
+          "startMs": 1421,
+          "endMs": 1564
+        },
+        {
+          "text": "never",
+          "startMs": 1564,
+          "endMs": 1813
+        },
+        {
+          "text": "installed?",
+          "startMs": 1813,
+          "endMs": 2204
+        },
+        {
+          "text": "Greg",
+          "startMs": 2534,
+          "endMs": 2760
+        },
+        {
+          "text": "Brockman",
+          "startMs": 2760,
+          "endMs": 3137
+        },
+        {
+          "text": "explained",
+          "startMs": 3137,
+          "endMs": 3552
+        },
+        {
+          "text": "it",
+          "startMs": 3552,
+          "endMs": 3703
+        },
+        {
+          "text": "at",
+          "startMs": 3703,
+          "endMs": 3854
+        },
+        {
+          "text": "launch.",
+          "startMs": 3854,
+          "endMs": 4155
+        }
+      ],
+      "durationMs": 4415
+    },
+    {
+      "type": "doc",
+      "bite": "videos/codex-iphone-app-preview/media/bite-brockman.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/codex-iphone-app-preview/media/bite-brockman.mp4",
+            "focus": "45% 40%",
+            "steady": true,
+            "who": "Greg Brockman",
+            "role": "OpenAI president"
+          }
+        ]
+      },
+      "gain": 0.64,
+      "audio": "videos/codex-iphone-app-preview/media/bite-brockman.mp4",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 0,
+          "endMs": 360
+        },
+        {
+          "text": "thing",
+          "startMs": 360,
+          "endMs": 480
+        },
+        {
+          "text": "that",
+          "startMs": 480,
+          "endMs": 640
+        },
+        {
+          "text": "is",
+          "startMs": 640,
+          "endMs": 840
+        },
+        {
+          "text": "exciting",
+          "startMs": 840,
+          "endMs": 1180
+        },
+        {
+          "text": "about",
+          "startMs": 1180,
+          "endMs": 1440
+        },
+        {
+          "text": "Codex",
+          "startMs": 1440,
+          "endMs": 1760
+        },
+        {
+          "text": "is",
+          "startMs": 1760,
+          "endMs": 2160
+        },
+        {
+          "text": "that",
+          "startMs": 2160,
+          "endMs": 2340
+        },
+        {
+          "text": "it",
+          "startMs": 2340,
+          "endMs": 2480
+        },
+        {
+          "text": "runs",
+          "startMs": 2480,
+          "endMs": 2720
+        },
+        {
+          "text": "with",
+          "startMs": 2720,
+          "endMs": 2980
+        },
+        {
+          "text": "your",
+          "startMs": 2980,
+          "endMs": 3220
+        },
+        {
+          "text": "repository,",
+          "startMs": 3220,
+          "endMs": 3680
+        },
+        {
+          "text": "your",
+          "startMs": 4480,
+          "endMs": 4620
+        },
+        {
+          "text": "environment",
+          "startMs": 4620,
+          "endMs": 5000
+        },
+        {
+          "text": "on",
+          "startMs": 5000,
+          "endMs": 5980
+        },
+        {
+          "text": "OpenAI",
+          "startMs": 5980,
+          "endMs": 6560
+        },
+        {
+          "text": "Compute.",
+          "startMs": 6560,
+          "endMs": 6920
+        }
+      ],
+      "durationMs": 7000,
+      "narration": "The thing that is exciting about Codex is that it runs with your repository, your environment on OpenAI Compute."
+    },
+    {
+      "type": "doc",
+      "narration": "The catch: it's only a preview in your browser. Opening the link doesn't install it.",
+      "emphasis": [
+        "catch:"
+      ],
+      "props": {
+        "hide": [
+          "doesn't",
+          "install"
+        ],
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/codex-iphone-app-preview/media/picture-day.mp4",
+            "start": 3.0,
+            "focus": "50% 50%",
+            "steady": true
+          },
+          {
+            "kind": "glow",
+            "text": "NOT\nINSTALLED",
+            "color": "red",
+            "on": "doesn't"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The catch: it's only a preview in your browser. Opening the link doesn't install it.|None",
+      "audio": "videos/codex-iphone-app-preview/scene-07.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40,
+          "endMs": 214
+        },
+        {
+          "text": "catch:",
+          "startMs": 214,
+          "endMs": 459
+        },
+        {
+          "text": "it's",
+          "startMs": 564,
+          "endMs": 773
+        },
+        {
+          "text": "only",
+          "startMs": 773,
+          "endMs": 983
+        },
+        {
+          "text": "a",
+          "startMs": 983,
+          "endMs": 1088
+        },
+        {
+          "text": "preview",
+          "startMs": 1088,
+          "endMs": 1402
+        },
+        {
+          "text": "in",
+          "startMs": 1402,
+          "endMs": 1542
+        },
+        {
+          "text": "your",
+          "startMs": 1542,
+          "endMs": 1751
+        },
+        {
+          "text": "browser.",
+          "startMs": 1751,
+          "endMs": 2066
+        },
+        {
+          "text": "Opening",
+          "startMs": 2396,
+          "endMs": 2714
+        },
+        {
+          "text": "the",
+          "startMs": 2714,
+          "endMs": 2891
+        },
+        {
+          "text": "link",
+          "startMs": 2891,
+          "endMs": 3104
+        },
+        {
+          "text": "doesn't",
+          "startMs": 3104,
+          "endMs": 3423
+        },
+        {
+          "text": "install",
+          "startMs": 3423,
+          "endMs": 3742
+        },
+        {
+          "text": "it.",
+          "startMs": 3742,
+          "endMs": 3883
+        }
+      ],
+      "durationMs": 4143
+    },
+    {
+      "type": "doc",
+      "narration": "To put it on your phone, you still need a Mac with Xcode. Android previews? Not yet.",
+      "emphasis": [
+        "Mac"
+      ],
+      "props": {
+        "hide": [
+          "Android",
+          "Not",
+          "yet."
+        ],
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/codex-iphone-app-preview/media/mac-desk.mp4",
+            "focus": "52% 60%",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/codex-iphone-app-preview/media/xcode-icon.mp4",
+            "focus": "10% 50%",
+            "steady": true,
+            "on": "Xcode."
+          },
+          {
+            "kind": "glow",
+            "text": "ANDROID?\nNOT YET",
+            "on": "Android"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|To put it on your phone, you still need a Mac with Xcode. Android previews? Not yet.|None",
+      "audio": "videos/codex-iphone-app-preview/scene-08.mp3",
+      "words": [
+        {
+          "text": "To",
+          "startMs": 25,
+          "endMs": 172
+        },
+        {
+          "text": "put",
+          "startMs": 172,
+          "endMs": 356
+        },
+        {
+          "text": "it",
+          "startMs": 356,
+          "endMs": 503
+        },
+        {
+          "text": "on",
+          "startMs": 503,
+          "endMs": 650
+        },
+        {
+          "text": "your",
+          "startMs": 650,
+          "endMs": 871
+        },
+        {
+          "text": "phone,",
+          "startMs": 871,
+          "endMs": 1128
+        },
+        {
+          "text": "you",
+          "startMs": 1238,
+          "endMs": 1422
+        },
+        {
+          "text": "still",
+          "startMs": 1422,
+          "endMs": 1679
+        },
+        {
+          "text": "need",
+          "startMs": 1679,
+          "endMs": 1900
+        },
+        {
+          "text": "a",
+          "startMs": 1900,
+          "endMs": 2010
+        },
+        {
+          "text": "Mac",
+          "startMs": 2010,
+          "endMs": 2194
+        },
+        {
+          "text": "with",
+          "startMs": 2194,
+          "endMs": 2415
+        },
+        {
+          "text": "Xcode.",
+          "startMs": 2415,
+          "endMs": 2672
+        },
+        {
+          "text": "Android",
+          "startMs": 3002,
+          "endMs": 3397
+        },
+        {
+          "text": "previews?",
+          "startMs": 3397,
+          "endMs": 3835
+        },
+        {
+          "text": "Not",
+          "startMs": 4165,
+          "endMs": 4360
+        },
+        {
+          "text": "yet.",
+          "startMs": 4360,
+          "endMs": 4555
+        }
+      ],
+      "durationMs": 4815
+    },
+    {
+      "type": "doc",
+      "narration": "So trying an app idea now costs one sentence. Keeping it still costs a Mac.",
+      "emphasis": [
+        "sentence."
+      ],
+      "props": {
+        "hide": [
+          "one",
+          "sentence."
+        ],
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/codex-iphone-app-preview/media/iphones-trio.mp4",
+            "focus": "50% 50%",
+            "steady": true
+          },
+          {
+            "kind": "glow",
+            "text": "1 SENTENCE",
+            "on": "one"
+          },
+          {
+            "kind": "tv",
+            "src": "videos/codex-iphone-app-preview/media/xcode-screen.mp4",
+            "start": 1.0,
+            "focus": "50% 50%",
+            "on": "Keeping"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So trying an app idea now costs one sentence. Keeping it still costs a Mac.|None",
+      "audio": "videos/codex-iphone-app-preview/scene-09.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 211
+        },
+        {
+          "text": "trying",
+          "startMs": 211,
+          "endMs": 553
+        },
+        {
+          "text": "an",
+          "startMs": 553,
+          "endMs": 724
+        },
+        {
+          "text": "app",
+          "startMs": 724,
+          "endMs": 937
+        },
+        {
+          "text": "idea",
+          "startMs": 937,
+          "endMs": 1193
+        },
+        {
+          "text": "now",
+          "startMs": 1193,
+          "endMs": 1407
+        },
+        {
+          "text": "costs",
+          "startMs": 1407,
+          "endMs": 1706
+        },
+        {
+          "text": "one",
+          "startMs": 1706,
+          "endMs": 1920
+        },
+        {
+          "text": "sentence.",
+          "startMs": 1920,
+          "endMs": 2347
+        },
+        {
+          "text": "Keeping",
+          "startMs": 2674,
+          "endMs": 2996
+        },
+        {
+          "text": "it",
+          "startMs": 2996,
+          "endMs": 3140
+        },
+        {
+          "text": "still",
+          "startMs": 3140,
+          "endMs": 3390
+        },
+        {
+          "text": "costs",
+          "startMs": 3390,
+          "endMs": 3641
+        },
+        {
+          "text": "a",
+          "startMs": 3641,
+          "endMs": 3748
+        },
+        {
+          "text": "Mac.",
+          "startMs": 3748,
+          "endMs": 3927
+        }
+      ],
+      "durationMs": 4187
+    },
+    {
+      "type": "doc",
+      "narration": "What app would you build? Comment, like, and subscribe, because",
+      "emphasis": [
+        "Comment,"
+      ],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/codex-iphone-app-preview/media/iphone17.mp4",
+            "start": 1.5,
+            "comment": [
+              "A game for my kids",
+              "Comment,"
+            ],
+            "like": "like,",
+            "subscribe": "subscribe,"
+          },
+          {
+            "kind": "video",
+            "src": "videos/codex-iphone-app-preview/media/app-sim.mp4",
+            "start": 1.5,
+            "focus": "50% 50%",
+            "text": "CODEX MAKES IPHONE APPS",
+            "sub": "on your iPhone",
+            "pos": "top",
+            "steady": true,
+            "on": "because"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|What app would you build? Comment, like, and subscribe, because|40",
+      "audio": "videos/codex-iphone-app-preview/scene-10.mp3",
+      "words": [
+        {
+          "text": "What",
+          "startMs": 40,
+          "endMs": 210
+        },
+        {
+          "text": "app",
+          "startMs": 210,
+          "endMs": 352
+        },
+        {
+          "text": "would",
+          "startMs": 352,
+          "endMs": 551
+        },
+        {
+          "text": "you",
+          "startMs": 551,
+          "endMs": 693
+        },
+        {
+          "text": "build?",
+          "startMs": 693,
+          "endMs": 892
+        },
+        {
+          "text": "Comment,",
+          "startMs": 1208,
+          "endMs": 1561
+        },
+        {
+          "text": "like,",
+          "startMs": 1679,
+          "endMs": 1915
+        },
+        {
+          "text": "and",
+          "startMs": 2033,
+          "endMs": 2229
+        },
+        {
+          "text": "subscribe,",
+          "startMs": 2229,
+          "endMs": 2661
+        },
+        {
+          "text": "because",
+          "startMs": 2779,
+          "endMs": 3132
+        }
+      ],
+      "durationMs": 3172
+    }
+  ]
+}
