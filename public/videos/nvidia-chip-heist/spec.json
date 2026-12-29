@@ -1,0 +1,1214 @@
+{
+  "slug": "nvidia-chip-heist",
+  "title": "Nvidia chips worth $200M vanished during a food stop",
+  "theme": "ember",
+  "style": "doc",
+  "look": "case",
+  "status": "rendered",
+  "kind": "news",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "source": {
+    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California (CNBC, December 16, 2026)",
+    "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+  },
+  "caption": "Nvidia chips worth over $200 million were stolen in trucks in California, and prosecutors say it began with a food stop.\n\nIn court, prosecutors said the driver picked up the Nvidia load with a fake ID while a security car and two black SUVs followed. He didn't answer security's calls, said he'd stopped for food, and the truck was stolen. Police caught the second man after a short foot chase, found a second stolen trailer in Palmdale and stopped a third load. Both men, Bhanu Partap Rana and Amrinder Singh, pleaded not guilty; a judge raised bail to $500,000 each.\n\nWould you have noticed the SUVs? Tell us in the comments.\n\n#nvidia #cargotheft #california #aichips #technews #shorts\n\nThe person in the case file is an illustration.\nFootage: The Associated Press, NVIDIA.",
+  "thumbnail": {
+    "text": "$200M GONE AT A FOOD STOP",
+    "highlight": [
+      "FOOD"
+    ],
+    "src": "videos/nvidia-chip-heist/media/truck-leave-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "A driver stopped for food. His Nvidia chips drove away.",
+      "emphasis": [
+        "food"
+      ],
+      "red": [
+        "away"
+      ],
+      "props": {
+        "cap": "low",
+        "hide": [
+          "Nvidia",
+          "chips"
+        ],
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/truck-leave.mp4",
+            "focus": "53% 55%",
+            "text": "$200M NVIDIA CHIPS",
+            "sub": "gone at a food stop",
+            "pos": "top",
+            "hit": true,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/pallets.mp4",
+            "focus": "26% 50%",
+            "start": 0.4,
+            "text": "$200M NVIDIA CHIPS",
+            "sub": "found in a stolen truck",
+            "pos": "top",
+            "on": "His"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|A driver stopped for food. His Nvidia chips drove away.|None",
+      "audio": "videos/nvidia-chip-heist/scene-01.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 31,
+          "endMs": 140
+        },
+        {
+          "text": "driver",
+          "startMs": 140,
+          "endMs": 429
+        },
+        {
+          "text": "stopped",
+          "startMs": 429,
+          "endMs": 755
+        },
+        {
+          "text": "for",
+          "startMs": 755,
+          "endMs": 936
+        },
+        {
+          "text": "food.",
+          "startMs": 936,
+          "endMs": 1154
+        },
+        {
+          "text": "His",
+          "startMs": 1484,
+          "endMs": 1683
+        },
+        {
+          "text": "Nvidia",
+          "startMs": 1683,
+          "endMs": 2000
+        },
+        {
+          "text": "chips",
+          "startMs": 2000,
+          "endMs": 2278
+        },
+        {
+          "text": "drove",
+          "startMs": 2278,
+          "endMs": 2556
+        },
+        {
+          "text": "away.",
+          "startMs": 2556,
+          "endMs": 2795
+        }
+      ],
+      "durationMs": 3055
+    },
+    {
+      "type": "doc",
+      "narration": "Over two hundred million dollars' worth.",
+      "emphasis": [
+        "two",
+        "hundred",
+        "million"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "article",
+            "source": "CNBC",
+            "date": "December 16, 2026",
+            "text": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+            "mark": "$200 million worth of Nvidia chips"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/chip-display.mp4",
+            "focus": "51% 50%",
+            "start": 0.9,
+            "on": "dollars'"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Over two hundred million dollars' worth.|None",
+      "audio": "videos/nvidia-chip-heist/scene-02.mp3",
+      "words": [
+        {
+          "text": "Over",
+          "startMs": 40,
+          "endMs": 258
+        },
+        {
+          "text": "two",
+          "startMs": 258,
+          "endMs": 440
+        },
+        {
+          "text": "hundred",
+          "startMs": 440,
+          "endMs": 767
+        },
+        {
+          "text": "million",
+          "startMs": 767,
+          "endMs": 1094
+        },
+        {
+          "text": "dollars'",
+          "startMs": 1094,
+          "endMs": 1457
+        },
+        {
+          "text": "worth.",
+          "startMs": 1457,
+          "endMs": 1712
+        }
+      ],
+      "durationMs": 1972
+    },
+    {
+      "type": "doc",
+      "narration": "Prosecutors say a security car followed it. So did two black SUVs.",
+      "emphasis": [
+        "security"
+      ],
+      "red": [
+        "black",
+        "SUVs"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/freeway.mp4",
+            "focus": "50% 55%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/swift-truck.mp4",
+            "focus": "45% 60%",
+            "on": "So",
+            "transition": "whip"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Prosecutors say a security car followed it. So did two black SUVs.|None",
+      "audio": "videos/nvidia-chip-heist/scene-03.mp3",
+      "words": [
+        {
+          "text": "Prosecutors",
+          "startMs": 30,
+          "endMs": 553
+        },
+        {
+          "text": "say",
+          "startMs": 553,
+          "endMs": 754
+        },
+        {
+          "text": "a",
+          "startMs": 754,
+          "endMs": 874
+        },
+        {
+          "text": "security",
+          "startMs": 874,
+          "endMs": 1277
+        },
+        {
+          "text": "car",
+          "startMs": 1277,
+          "endMs": 1478
+        },
+        {
+          "text": "followed",
+          "startMs": 1478,
+          "endMs": 1880
+        },
+        {
+          "text": "it.",
+          "startMs": 1880,
+          "endMs": 2041
+        },
+        {
+          "text": "So",
+          "startMs": 2371,
+          "endMs": 2559
+        },
+        {
+          "text": "did",
+          "startMs": 2559,
+          "endMs": 2793
+        },
+        {
+          "text": "two",
+          "startMs": 2793,
+          "endMs": 3028
+        },
+        {
+          "text": "black",
+          "startMs": 3028,
+          "endMs": 3356
+        },
+        {
+          "text": "SUVs.",
+          "startMs": 3356,
+          "endMs": 3638
+        }
+      ],
+      "durationMs": 3898
+    },
+    {
+      "type": "doc",
+      "narration": "Security called. No answer.",
+      "emphasis": [],
+      "red": [
+        "No",
+        "answer"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "ring",
+            "name": "Driver",
+            "sub": "Security calling...",
+            "seed": 4
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Security called. No answer.|None",
+      "audio": "videos/nvidia-chip-heist/scene-04.mp3",
+      "words": [
+        {
+          "text": "Security",
+          "startMs": 34,
+          "endMs": 422
+        },
+        {
+          "text": "called.",
+          "startMs": 422,
+          "endMs": 733
+        },
+        {
+          "text": "No",
+          "startMs": 1063,
+          "endMs": 1231
+        },
+        {
+          "text": "answer.",
+          "startMs": 1231,
+          "endMs": 1567
+        }
+      ],
+      "durationMs": 1827
+    },
+    {
+      "type": "doc",
+      "narration": "He was inside, he said, getting food. Then the truck was stolen.",
+      "emphasis": [
+        "food"
+      ],
+      "red": [
+        "stolen"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/ta-sign.mp4",
+            "focus": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/ta-pumps.mp4",
+            "focus": "55% 60%",
+            "on": "Then",
+            "transition": "glitch"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|He was inside, he said, getting food. Then the truck was stolen.|None",
+      "audio": "videos/nvidia-chip-heist/scene-05.mp3",
+      "words": [
+        {
+          "text": "He",
+          "startMs": 40,
+          "endMs": 194
+        },
+        {
+          "text": "was",
+          "startMs": 194,
+          "endMs": 387
+        },
+        {
+          "text": "inside,",
+          "startMs": 387,
+          "endMs": 695
+        },
+        {
+          "text": "he",
+          "startMs": 811,
+          "endMs": 965
+        },
+        {
+          "text": "said,",
+          "startMs": 965,
+          "endMs": 1197
+        },
+        {
+          "text": "getting",
+          "startMs": 1312,
+          "endMs": 1659
+        },
+        {
+          "text": "food.",
+          "startMs": 1659,
+          "endMs": 1891
+        },
+        {
+          "text": "Then",
+          "startMs": 2221,
+          "endMs": 2406
+        },
+        {
+          "text": "the",
+          "startMs": 2406,
+          "endMs": 2560
+        },
+        {
+          "text": "truck",
+          "startMs": 2560,
+          "endMs": 2775
+        },
+        {
+          "text": "was",
+          "startMs": 2775,
+          "endMs": 2928
+        },
+        {
+          "text": "stolen.",
+          "startMs": 2928,
+          "endMs": 3174
+        }
+      ],
+      "durationMs": 3434
+    },
+    {
+      "type": "doc",
+      "narration": "Police found it. The new driver ran.",
+      "emphasis": [],
+      "red": [],
+      "props": {
+        "hide": [
+          "ran"
+        ],
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/freeway.mp4",
+            "focus": "60% 55%",
+            "start": 1.6
+          },
+          {
+            "kind": "file",
+            "on": "The",
+            "head": "CASE NOTES",
+            "rows": [
+              [
+                "Date",
+                "Dec 9, 2026",
+                ""
+              ],
+              [
+                "Place",
+                "Inland Empire, CA",
+                ""
+              ],
+              [
+                "Cargo",
+                "Nvidia chips",
+                ""
+              ]
+            ],
+            "stamp": "FLED",
+            "stampOn": "ran"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Police found it. The new driver ran.|None",
+      "audio": "videos/nvidia-chip-heist/scene-06.mp3",
+      "words": [
+        {
+          "text": "Police",
+          "startMs": 40,
+          "endMs": 340
+        },
+        {
+          "text": "found",
+          "startMs": 340,
+          "endMs": 603
+        },
+        {
+          "text": "it.",
+          "startMs": 603,
+          "endMs": 753
+        },
+        {
+          "text": "The",
+          "startMs": 1083,
+          "endMs": 1267
+        },
+        {
+          "text": "new",
+          "startMs": 1267,
+          "endMs": 1450
+        },
+        {
+          "text": "driver",
+          "startMs": 1450,
+          "endMs": 1743
+        },
+        {
+          "text": "ran.",
+          "startMs": 1743,
+          "endMs": 1926
+        }
+      ],
+      "durationMs": 2186
+    },
+    {
+      "type": "doc",
+      "bite": "videos/nvidia-chip-heist/media/bite-caught.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/bite-caught.mp4",
+            "who": "Sgt. Nathan Weiske",
+            "role": "Fontana Police Department",
+            "focus": "47% 40%",
+            "steady": true
+          }
+        ]
+      },
+      "gain": 0.644,
+      "audio": "videos/nvidia-chip-heist/media/bite-caught.mp4",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 0,
+          "endMs": 100
+        },
+        {
+          "text": "short",
+          "startMs": 100,
+          "endMs": 240
+        },
+        {
+          "text": "foot",
+          "startMs": 240,
+          "endMs": 400
+        },
+        {
+          "text": "pursuit",
+          "startMs": 400,
+          "endMs": 660
+        },
+        {
+          "text": "ensued.",
+          "startMs": 660,
+          "endMs": 1020
+        },
+        {
+          "text": "They",
+          "startMs": 1440,
+          "endMs": 1460
+        },
+        {
+          "text": "were",
+          "startMs": 1460,
+          "endMs": 1720
+        },
+        {
+          "text": "able",
+          "startMs": 1720,
+          "endMs": 1880
+        },
+        {
+          "text": "to",
+          "startMs": 1880,
+          "endMs": 2040
+        },
+        {
+          "text": "catch",
+          "startMs": 2040,
+          "endMs": 2180
+        },
+        {
+          "text": "him.",
+          "startMs": 2180,
+          "endMs": 2380
+        }
+      ],
+      "durationMs": 2840,
+      "narration": "A short foot pursuit ensued. They were able to catch him."
+    },
+    {
+      "type": "doc",
+      "narration": "So who helped the thieves? Prosecutors say: the driver. He'd picked up the load with a fake ID. Both men pleaded not guilty.",
+      "emphasis": [
+        "driver"
+      ],
+      "red": [
+        "fake"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "dossier",
+            "nobody": true,
+            "seed": 4,
+            "box": {
+              "x": 50,
+              "y": 42,
+              "w": 46,
+              "h": 26
+            },
+            "cardTitle": "CASE FILE 02",
+            "card": [
+              [
+                "Accused",
+                "The driver",
+                "driver"
+              ],
+              [
+                "ID",
+                "Fake, prosecutors say",
+                "fake"
+              ],
+              [
+                "Plea",
+                "Not guilty",
+                "Both"
+              ]
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/police-hq.mp4",
+            "focus": "50% 50%",
+            "on": "Both"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So who helped the thieves? Prosecutors say: the driver. He'd picked up the load with a fake ID. Both men pleaded not guilty.|None",
+      "audio": "videos/nvidia-chip-heist/scene-08.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 172
+        },
+        {
+          "text": "who",
+          "startMs": 172,
+          "endMs": 335
+        },
+        {
+          "text": "helped",
+          "startMs": 335,
+          "endMs": 598
+        },
+        {
+          "text": "the",
+          "startMs": 598,
+          "endMs": 762
+        },
+        {
+          "text": "thieves?",
+          "startMs": 762,
+          "endMs": 1057
+        },
+        {
+          "text": "Prosecutors",
+          "startMs": 1387,
+          "endMs": 1933
+        },
+        {
+          "text": "say:",
+          "startMs": 1933,
+          "endMs": 2143
+        },
+        {
+          "text": "the",
+          "startMs": 2269,
+          "endMs": 2479
+        },
+        {
+          "text": "driver.",
+          "startMs": 2479,
+          "endMs": 2816
+        },
+        {
+          "text": "He'd",
+          "startMs": 3146,
+          "endMs": 3341
+        },
+        {
+          "text": "picked",
+          "startMs": 3341,
+          "endMs": 3601
+        },
+        {
+          "text": "up",
+          "startMs": 3601,
+          "endMs": 3732
+        },
+        {
+          "text": "the",
+          "startMs": 3732,
+          "endMs": 3894
+        },
+        {
+          "text": "load",
+          "startMs": 3894,
+          "endMs": 4089
+        },
+        {
+          "text": "with",
+          "startMs": 4089,
+          "endMs": 4284
+        },
+        {
+          "text": "a",
+          "startMs": 4284,
+          "endMs": 4382
+        },
+        {
+          "text": "fake",
+          "startMs": 4382,
+          "endMs": 4577
+        },
+        {
+          "text": "ID.",
+          "startMs": 4577,
+          "endMs": 4707
+        },
+        {
+          "text": "Both",
+          "startMs": 5037,
+          "endMs": 5259
+        },
+        {
+          "text": "men",
+          "startMs": 5259,
+          "endMs": 5444
+        },
+        {
+          "text": "pleaded",
+          "startMs": 5444,
+          "endMs": 5777
+        },
+        {
+          "text": "not",
+          "startMs": 5777,
+          "endMs": 5962
+        },
+        {
+          "text": "guilty.",
+          "startMs": 5962,
+          "endMs": 6258
+        }
+      ],
+      "durationMs": 6518
+    },
+    {
+      "type": "doc",
+      "narration": "Police here have recovered two hundred seventy other stolen loads. All together? Over a hundred fifty million.",
+      "emphasis": [
+        "seventy"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/witte-truck.mp4",
+            "focus": "40% 60%"
+          },
+          {
+            "kind": "bars",
+            "on": "All",
+            "title": "Recovered by the local cargo theft task force ($ million)",
+            "source": "Fontana Police Department, via AP",
+            "unit": "M",
+            "rows": [
+              [
+                "270 other loads",
+                150
+              ],
+              [
+                "2 Nvidia trucks",
+                200
+              ]
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Police here have recovered two hundred seventy other stolen loads. All together? Over a hundred fifty million.|None",
+      "audio": "videos/nvidia-chip-heist/scene-09.mp3",
+      "words": [
+        {
+          "text": "Police",
+          "startMs": 25,
+          "endMs": 366
+        },
+        {
+          "text": "here",
+          "startMs": 366,
+          "endMs": 622
+        },
+        {
+          "text": "have",
+          "startMs": 622,
+          "endMs": 878
+        },
+        {
+          "text": "recovered",
+          "startMs": 878,
+          "endMs": 1347
+        },
+        {
+          "text": "two",
+          "startMs": 1347,
+          "endMs": 1560
+        },
+        {
+          "text": "hundred",
+          "startMs": 1560,
+          "endMs": 1944
+        },
+        {
+          "text": "seventy",
+          "startMs": 1944,
+          "endMs": 2328
+        },
+        {
+          "text": "other",
+          "startMs": 2328,
+          "endMs": 2626
+        },
+        {
+          "text": "stolen",
+          "startMs": 2626,
+          "endMs": 2967
+        },
+        {
+          "text": "loads.",
+          "startMs": 2967,
+          "endMs": 3266
+        },
+        {
+          "text": "All",
+          "startMs": 3594,
+          "endMs": 3757
+        },
+        {
+          "text": "together?",
+          "startMs": 3757,
+          "endMs": 4083
+        },
+        {
+          "text": "Over",
+          "startMs": 4408,
+          "endMs": 4619
+        },
+        {
+          "text": "a",
+          "startMs": 4619,
+          "endMs": 4725
+        },
+        {
+          "text": "hundred",
+          "startMs": 4725,
+          "endMs": 5042
+        },
+        {
+          "text": "fifty",
+          "startMs": 5042,
+          "endMs": 5289
+        },
+        {
+          "text": "million.",
+          "startMs": 5289,
+          "endMs": 5606
+        }
+      ],
+      "durationMs": 5866
+    },
+    {
+      "type": "doc",
+      "bite": "videos/nvidia-chip-heist/media/bite-biggest.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/bite-biggest.mp4",
+            "who": "Sgt. Nathan Weiske",
+            "role": "Fontana Police Department",
+            "focus": "47% 40%",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/nv-wafer.mp4",
+            "focus": "12% 45%",
+            "on": "high"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/nv-tray.mp4",
+            "focus": "85% 50%",
+            "on": "pretty"
+          }
+        ]
+      },
+      "gain": 0.731,
+      "audio": "videos/nvidia-chip-heist/media/bite-biggest.mp4",
+      "words": [
+        {
+          "text": "Obviously,",
+          "startMs": 0,
+          "endMs": 420
+        },
+        {
+          "text": "this",
+          "startMs": 560,
+          "endMs": 700
+        },
+        {
+          "text": "one's",
+          "startMs": 700,
+          "endMs": 940
+        },
+        {
+          "text": "probably",
+          "startMs": 940,
+          "endMs": 1160
+        },
+        {
+          "text": "the",
+          "startMs": 1160,
+          "endMs": 1380
+        },
+        {
+          "text": "biggest",
+          "startMs": 1380,
+          "endMs": 1660
+        },
+        {
+          "text": "for",
+          "startMs": 1660,
+          "endMs": 1900
+        },
+        {
+          "text": "a",
+          "startMs": 1900,
+          "endMs": 2040
+        },
+        {
+          "text": "single",
+          "startMs": 2040,
+          "endMs": 2280
+        },
+        {
+          "text": "value",
+          "startMs": 2280,
+          "endMs": 2700
+        },
+        {
+          "text": "just",
+          "startMs": 2700,
+          "endMs": 2920
+        },
+        {
+          "text": "because",
+          "startMs": 2920,
+          "endMs": 3100
+        },
+        {
+          "text": "it's",
+          "startMs": 3100,
+          "endMs": 3780
+        },
+        {
+          "text": "high",
+          "startMs": 3780,
+          "endMs": 4220
+        },
+        {
+          "text": "in",
+          "startMs": 4220,
+          "endMs": 4360
+        },
+        {
+          "text": "Nvidia",
+          "startMs": 4360,
+          "endMs": 4600
+        },
+        {
+          "text": "chips,",
+          "startMs": 4600,
+          "endMs": 4940
+        },
+        {
+          "text": "so",
+          "startMs": 4980,
+          "endMs": 5120
+        },
+        {
+          "text": "they're",
+          "startMs": 5120,
+          "endMs": 5300
+        },
+        {
+          "text": "pretty",
+          "startMs": 5300,
+          "endMs": 5440
+        },
+        {
+          "text": "pricey.",
+          "startMs": 5440,
+          "endMs": 5700
+        }
+      ],
+      "durationMs": 6200,
+      "narration": "Obviously, this one's probably the biggest for a single value just because it's high in Nvidia chips, so they're pretty pricey."
+    },
+    {
+      "type": "doc",
+      "narration": "So the richest truck on your freeway... looks like all the others.",
+      "emphasis": [
+        "richest"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/swift-truck.mp4",
+            "focus": "55% 60%",
+            "start": 1.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/witte-truck.mp4",
+            "focus": "45% 60%",
+            "start": 2.6,
+            "on": "looks"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So the richest truck on your freeway... looks like all the others.|None",
+      "audio": "videos/nvidia-chip-heist/scene-11.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 34,
+          "endMs": 178
+        },
+        {
+          "text": "the",
+          "startMs": 178,
+          "endMs": 358
+        },
+        {
+          "text": "richest",
+          "startMs": 358,
+          "endMs": 682
+        },
+        {
+          "text": "truck",
+          "startMs": 682,
+          "endMs": 934
+        },
+        {
+          "text": "on",
+          "startMs": 934,
+          "endMs": 1078
+        },
+        {
+          "text": "your",
+          "startMs": 1078,
+          "endMs": 1294
+        },
+        {
+          "text": "freeway...",
+          "startMs": 1294,
+          "endMs": 1618
+        },
+        {
+          "text": "looks",
+          "startMs": 1798,
+          "endMs": 2050
+        },
+        {
+          "text": "like",
+          "startMs": 2050,
+          "endMs": 2266
+        },
+        {
+          "text": "all",
+          "startMs": 2266,
+          "endMs": 2446
+        },
+        {
+          "text": "the",
+          "startMs": 2446,
+          "endMs": 2626
+        },
+        {
+          "text": "others.",
+          "startMs": 2626,
+          "endMs": 2914
+        }
+      ],
+      "durationMs": 3174
+    },
+    {
+      "type": "doc",
+      "narration": "Comment if you'd have noticed. Like if you'll look twice now. Subscribe, because it began when",
+      "emphasis": [
+        "noticed"
+      ],
+      "red": [],
+      "props": {
+        "cap": "low",
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/nvidia-chip-heist/media/nv-racks.mp4",
+            "focus": "85% 50%",
+            "comment": [
+              "Would you have noticed the SUVs?",
+              "Comment"
+            ],
+            "like": "Like",
+            "subscribe": "Subscribe"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nvidia-chip-heist/media/truck-leave.mp4",
+            "focus": "53% 55%",
+            "text": "$200M NVIDIA CHIPS",
+            "sub": "gone at a food stop",
+            "pos": "top",
+            "steady": true,
+            "on": "because"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Comment if you'd have noticed. Like if you'll look twice now. Subscribe, because it began when|40",
+      "audio": "videos/nvidia-chip-heist/scene-12.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 25,
+          "endMs": 343
+        },
+        {
+          "text": "if",
+          "startMs": 343,
+          "endMs": 485
+        },
+        {
+          "text": "you'd",
+          "startMs": 485,
+          "endMs": 732
+        },
+        {
+          "text": "have",
+          "startMs": 732,
+          "endMs": 944
+        },
+        {
+          "text": "noticed.",
+          "startMs": 944,
+          "endMs": 1262
+        },
+        {
+          "text": "Like",
+          "startMs": 1592,
+          "endMs": 1776
+        },
+        {
+          "text": "if",
+          "startMs": 1776,
+          "endMs": 1899
+        },
+        {
+          "text": "you'll",
+          "startMs": 1899,
+          "endMs": 2144
+        },
+        {
+          "text": "look",
+          "startMs": 2144,
+          "endMs": 2327
+        },
+        {
+          "text": "twice",
+          "startMs": 2327,
+          "endMs": 2542
+        },
+        {
+          "text": "now.",
+          "startMs": 2542,
+          "endMs": 2695
+        },
+        {
+          "text": "Subscribe,",
+          "startMs": 3024,
+          "endMs": 3503
+        },
+        {
+          "text": "because",
+          "startMs": 3633,
+          "endMs": 4025
+        },
+        {
+          "text": "it",
+          "startMs": 4025,
+          "endMs": 4199
+        },
+        {
+          "text": "began",
+          "startMs": 4199,
+          "endMs": 4504
+        },
+        {
+          "text": "when",
+          "startMs": 4504,
+          "endMs": 4765
+        }
+      ],
+      "durationMs": 4805
+    }
+  ]
+}
