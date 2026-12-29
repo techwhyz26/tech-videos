@@ -1,0 +1,1973 @@
+{
+  "slug": "nasa-skyfall-mars-helicopters",
+  "title": "NASA's SkyFall will drop 3 helicopters over Mars, no lander",
+  "theme": "gold",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "boards": {
+    "mars": {
+      "items": [
+        {
+          "id": "grip",
+          "kind": "photo",
+          "name": "H. GRIP",
+          "x": 235,
+          "y": 470,
+          "rot": -3,
+          "w": 330,
+          "h": 400,
+          "src": "videos/nasa-skyfall-mars-helicopters/media/p-grip.jpg"
+        },
+        {
+          "id": "aung",
+          "kind": "photo",
+          "name": "M. AUNG",
+          "x": 845,
+          "y": 490,
+          "rot": 3,
+          "w": 330,
+          "h": 400,
+          "src": "videos/nasa-skyfall-mars-helicopters/media/p-aung.jpg"
+        },
+        {
+          "id": "ingenuity",
+          "kind": "photo",
+          "name": "INGENUITY, 2021",
+          "x": 540,
+          "y": 925,
+          "rot": -2,
+          "w": 460,
+          "h": 360,
+          "src": "videos/nasa-skyfall-mars-helicopters/media/mars-closeup-still.jpg"
+        },
+        {
+          "id": "skyfall",
+          "kind": "photo",
+          "name": "SKYFALL",
+          "x": 270,
+          "y": 1370,
+          "rot": 3,
+          "w": 380,
+          "h": 440,
+          "src": "videos/nasa-skyfall-mars-helicopters/media/skyfall-real-131.jpg"
+        },
+        {
+          "id": "mars",
+          "kind": "logo",
+          "name": "MARS 2030",
+          "x": 830,
+          "y": 1330,
+          "rot": -4,
+          "w": 380,
+          "h": 190,
+          "color": "#b3201f"
+        }
+      ],
+      "strings": [
+        {
+          "from": "grip",
+          "to": "ingenuity"
+        },
+        {
+          "from": "aung",
+          "to": "ingenuity"
+        }
+      ]
+    }
+  },
+  "caption": "NASA's SkyFall mission will drop three helicopters into the sky of Mars, with no lander to carry them down.\n\nThe SkyFall helicopters start their rotors while still attached under a parachute, let go in midair and land by themselves. The man running it, Håvard Grip, was chief pilot of Ingenuity, the first helicopter on Mars: planned for 5 flights, it made 72. NASA is targeting launch in late 2028 and arrival in 2030.\n\nWould you drop all three at once? Yes or no?\n\n#nasa #skyfall #mars #ingenuity #space #technews #shorts\nFootage: NASA, JPL-Caltech (descent footage: Perseverance, 2021). The picture of three helicopters over Mars is a NASA illustration.",
+  "source": {
+    "title": "NASA's SkyFall Mission Completes Initial Wind Tunnel Rotor Testing (NASA)",
+    "link": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/"
+  },
+  "thumbnail": {
+    "text": "DROPPED ON MARS",
+    "highlight": [
+      "DROPPED"
+    ],
+    "src": "videos/nasa-skyfall-mars-helicopters/media/skyfall-real-09.jpg",
+    "focus": "24% 552px"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "NASA's SkyFall will drop three helicopters into Mars' sky. No lander. They have to catch themselves.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/skyfall-real-09.jpg",
+            "focus": "24% 0%",
+            "big": [
+              {
+                "t": "SKYFALL"
+              },
+              {
+                "t": "DROPPED ON MARS",
+                "color": "red"
+              }
+            ],
+            "bigPos": "bottom",
+            "instant": true,
+            "opening": true,
+            "hit": true,
+            "hide": []
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/shield.mp4",
+            "start": 1.6,
+            "on": "three",
+            "focus": "40% 50%",
+            "steady": true,
+            "transition": "zoom"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/crater.mp4",
+            "on": "No",
+            "big": [
+              {
+                "t": "NO",
+                "on": "No",
+                "color": "red"
+              },
+              {
+                "t": "LANDER",
+                "on": "lander",
+                "color": "red"
+              }
+            ],
+            "bigPos": "middle"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/new-rotor.mp4",
+            "on": "catch",
+            "focus": "52% 50%"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|NASA's SkyFall will drop three helicopters into Mars' sky. No lander. They have to catch themselves.|None",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-01.mp3",
+      "words": [
+        {
+          "text": "NASA's",
+          "startMs": 40,
+          "endMs": 428
+        },
+        {
+          "text": "SkyFall",
+          "startMs": 428,
+          "endMs": 865
+        },
+        {
+          "text": "will",
+          "startMs": 865,
+          "endMs": 1156
+        },
+        {
+          "text": "drop",
+          "startMs": 1156,
+          "endMs": 1447
+        },
+        {
+          "text": "three",
+          "startMs": 1447,
+          "endMs": 1786
+        },
+        {
+          "text": "helicopters",
+          "startMs": 1786,
+          "endMs": 2416
+        },
+        {
+          "text": "into",
+          "startMs": 2416,
+          "endMs": 2707
+        },
+        {
+          "text": "Mars'",
+          "startMs": 2707,
+          "endMs": 3047
+        },
+        {
+          "text": "sky.",
+          "startMs": 3047,
+          "endMs": 3289
+        },
+        {
+          "text": "No",
+          "startMs": 3619,
+          "endMs": 3763
+        },
+        {
+          "text": "lander.",
+          "startMs": 3763,
+          "endMs": 4050
+        },
+        {
+          "text": "They",
+          "startMs": 4380,
+          "endMs": 4583
+        },
+        {
+          "text": "have",
+          "startMs": 4583,
+          "endMs": 4785
+        },
+        {
+          "text": "to",
+          "startMs": 4785,
+          "endMs": 4920
+        },
+        {
+          "text": "catch",
+          "startMs": 4920,
+          "endMs": 5156
+        },
+        {
+          "text": "themselves.",
+          "startMs": 5156,
+          "endMs": 5561
+        }
+      ],
+      "durationMs": 5821
+    },
+    {
+      "type": "doc",
+      "narration": "The man in charge has flown on Mars before. From a desk in California.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "mars",
+            "cam": [
+              {
+                "to": [
+                  540,
+                  900
+                ],
+                "zoom": 0.95
+              },
+              {
+                "to": "grip",
+                "zoom": 1.9,
+                "on": "charge"
+              }
+            ],
+            "ring": "grip"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/grip-raw.mp4",
+            "start": 2.4,
+            "on": "From",
+            "focus": "28% 50%"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The man in charge has flown on Mars before. From a desk in California.|None",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-02.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40,
+          "endMs": 259
+        },
+        {
+          "text": "man",
+          "startMs": 259,
+          "endMs": 477
+        },
+        {
+          "text": "in",
+          "startMs": 477,
+          "endMs": 652
+        },
+        {
+          "text": "charge",
+          "startMs": 652,
+          "endMs": 1001
+        },
+        {
+          "text": "has",
+          "startMs": 1001,
+          "endMs": 1219
+        },
+        {
+          "text": "flown",
+          "startMs": 1219,
+          "endMs": 1525
+        },
+        {
+          "text": "on",
+          "startMs": 1525,
+          "endMs": 1700
+        },
+        {
+          "text": "Mars",
+          "startMs": 1700,
+          "endMs": 1962
+        },
+        {
+          "text": "before.",
+          "startMs": 1962,
+          "endMs": 2311
+        },
+        {
+          "text": "From",
+          "startMs": 2641,
+          "endMs": 2870
+        },
+        {
+          "text": "a",
+          "startMs": 2870,
+          "endMs": 2985
+        },
+        {
+          "text": "desk",
+          "startMs": 2985,
+          "endMs": 3214
+        },
+        {
+          "text": "in",
+          "startMs": 3214,
+          "endMs": 3367
+        },
+        {
+          "text": "California.",
+          "startMs": 3367,
+          "endMs": 3825
+        }
+      ],
+      "durationMs": 4085
+    },
+    {
+      "type": "doc",
+      "narration": "This is Havard Grip. Chief pilot of the first helicopter on another planet.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "page",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/p-grip.jpg",
+            "focus": "50% 20%",
+            "name": [
+              "HÅVARD",
+              "GRIP"
+            ],
+            "text": "Chief pilot of the first helicopter on Mars",
+            "mark": "first helicopter",
+            "markOn": "first",
+            "hide": [
+              "This",
+              "is",
+              "Havard",
+              "Grip",
+              "Chief",
+              "pilot",
+              "of",
+              "the",
+              "first",
+              "helicopter",
+              "on",
+              "another",
+              "planet"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|This is Havard Grip. Chief pilot of the first helicopter on another planet.|None",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-03.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 40,
+          "endMs": 263
+        },
+        {
+          "text": "is",
+          "startMs": 263,
+          "endMs": 412
+        },
+        {
+          "text": "Havard",
+          "startMs": 412,
+          "endMs": 710
+        },
+        {
+          "text": "Grip.",
+          "startMs": 710,
+          "endMs": 934
+        },
+        {
+          "text": "Chief",
+          "startMs": 1255,
+          "endMs": 1567
+        },
+        {
+          "text": "pilot",
+          "startMs": 1567,
+          "endMs": 1878
+        },
+        {
+          "text": "of",
+          "startMs": 1878,
+          "endMs": 2056
+        },
+        {
+          "text": "the",
+          "startMs": 2056,
+          "endMs": 2279
+        },
+        {
+          "text": "first",
+          "startMs": 2279,
+          "endMs": 2591
+        },
+        {
+          "text": "helicopter",
+          "startMs": 2591,
+          "endMs": 3125
+        },
+        {
+          "text": "on",
+          "startMs": 3125,
+          "endMs": 3303
+        },
+        {
+          "text": "another",
+          "startMs": 3303,
+          "endMs": 3704
+        },
+        {
+          "text": "planet.",
+          "startMs": 3704,
+          "endMs": 4060
+        }
+      ],
+      "durationMs": 4320
+    },
+    {
+      "type": "doc",
+      "narration": "On Mars, the air is one percent as thick as ours. So the blades spin over two thousand times a minute.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/evacuated.mp4",
+            "focus": "47% 50%"
+          },
+          {
+            "kind": "count",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/cliffs.mp4",
+            "from": 100,
+            "to": 1,
+            "suffix": "PERCENT",
+            "on": "one",
+            "on2": "percent",
+            "hide": [
+              "one",
+              "percent"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/chamber-fly.mp4",
+            "on": "So",
+            "focus": "58% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/build-hands.mp4",
+            "on": "thousand"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|On Mars, the air is one percent as thick as ours. So the blades spin over two thousand times a minute.|None",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-04.mp3",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 35,
+          "endMs": 202
+        },
+        {
+          "text": "Mars,",
+          "startMs": 202,
+          "endMs": 452
+        },
+        {
+          "text": "the",
+          "startMs": 577,
+          "endMs": 785
+        },
+        {
+          "text": "air",
+          "startMs": 785,
+          "endMs": 993
+        },
+        {
+          "text": "is",
+          "startMs": 993,
+          "endMs": 1160
+        },
+        {
+          "text": "one",
+          "startMs": 1160,
+          "endMs": 1368
+        },
+        {
+          "text": "percent",
+          "startMs": 1368,
+          "endMs": 1743
+        },
+        {
+          "text": "as",
+          "startMs": 1743,
+          "endMs": 1910
+        },
+        {
+          "text": "thick",
+          "startMs": 1910,
+          "endMs": 2202
+        },
+        {
+          "text": "as",
+          "startMs": 2202,
+          "endMs": 2368
+        },
+        {
+          "text": "ours.",
+          "startMs": 2368,
+          "endMs": 2618
+        },
+        {
+          "text": "So",
+          "startMs": 2947,
+          "endMs": 3088
+        },
+        {
+          "text": "the",
+          "startMs": 3088,
+          "endMs": 3266
+        },
+        {
+          "text": "blades",
+          "startMs": 3266,
+          "endMs": 3549
+        },
+        {
+          "text": "spin",
+          "startMs": 3549,
+          "endMs": 3762
+        },
+        {
+          "text": "over",
+          "startMs": 3762,
+          "endMs": 3975
+        },
+        {
+          "text": "two",
+          "startMs": 3975,
+          "endMs": 4152
+        },
+        {
+          "text": "thousand",
+          "startMs": 4152,
+          "endMs": 4507
+        },
+        {
+          "text": "times",
+          "startMs": 4507,
+          "endMs": 4755
+        },
+        {
+          "text": "a",
+          "startMs": 4755,
+          "endMs": 4862
+        },
+        {
+          "text": "minute.",
+          "startMs": 4862,
+          "endMs": 5145
+        }
+      ],
+      "durationMs": 5405
+    },
+    {
+      "type": "doc",
+      "narration": "April, twenty twenty-one. First flight. Project manager MiMi Aung has a speech ready... in case it fails.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/mars-closeup.mp4",
+            "focus": "40% 50%",
+            "big": [
+              {
+                "t": "APRIL",
+                "on": "April"
+              },
+              {
+                "t": "2021",
+                "on": "twenty"
+              }
+            ],
+            "bigPos": "bottom",
+            "hide": [
+              "April",
+              "twenty",
+              "twenty-one"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/aung-smile.mp4",
+            "start": 2.2,
+            "on": "Project",
+            "focus": "50% 50%",
+            "steady": true,
+            "who": "MiMi Aung",
+            "role": "Project manager"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/aung-reads.mp4",
+            "start": 2.8,
+            "on": "has",
+            "focus": "24% 50%",
+            "steady": true,
+            "big": [
+              {
+                "t": "IN CASE",
+                "on": "case"
+              },
+              {
+                "t": "IT FAILS",
+                "on": "fails",
+                "color": "red"
+              }
+            ],
+            "bigPos": "bottom",
+            "hide": [
+              "in",
+              "case",
+              "it",
+              "fails"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|April, twenty twenty-one. First flight. Project manager MiMi Aung has a speech ready... in case it fails.|None",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-05.mp3",
+      "words": [
+        {
+          "text": "April,",
+          "startMs": 40,
+          "endMs": 305
+        },
+        {
+          "text": "twenty",
+          "startMs": 418,
+          "endMs": 721
+        },
+        {
+          "text": "twenty-one.",
+          "startMs": 721,
+          "endMs": 1176
+        },
+        {
+          "text": "First",
+          "startMs": 1506,
+          "endMs": 1757
+        },
+        {
+          "text": "flight.",
+          "startMs": 1757,
+          "endMs": 2045
+        },
+        {
+          "text": "Project",
+          "startMs": 2361,
+          "endMs": 2764
+        },
+        {
+          "text": "manager",
+          "startMs": 2764,
+          "endMs": 3167
+        },
+        {
+          "text": "MiMi",
+          "startMs": 3167,
+          "endMs": 3435
+        },
+        {
+          "text": "Aung",
+          "startMs": 3435,
+          "endMs": 3704
+        },
+        {
+          "text": "has",
+          "startMs": 3704,
+          "endMs": 3928
+        },
+        {
+          "text": "a",
+          "startMs": 3928,
+          "endMs": 4062
+        },
+        {
+          "text": "speech",
+          "startMs": 4062,
+          "endMs": 4420
+        },
+        {
+          "text": "ready...",
+          "startMs": 4420,
+          "endMs": 4733
+        },
+        {
+          "text": "in",
+          "startMs": 4957,
+          "endMs": 5136
+        },
+        {
+          "text": "case",
+          "startMs": 5136,
+          "endMs": 5404
+        },
+        {
+          "text": "it",
+          "startMs": 5404,
+          "endMs": 5583
+        },
+        {
+          "text": "fails.",
+          "startMs": 5583,
+          "endMs": 5897
+        }
+      ],
+      "durationMs": 6157
+    },
+    {
+      "type": "doc",
+      "bite": "videos/nasa-skyfall-mars-helicopters/media/bite-grip.mp4",
+      "emphasis": [
+        "first"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/bite-grip.mp4",
+            "start": 3.3,
+            "focus": "24% 50%",
+            "who": "Håvard Grip",
+            "role": "Reading the data, live"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/mars-takeoff.mp4",
+            "on": "the",
+            "focus": "52% 50%",
+            "zoom": "50% 25%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/room-arms.mp4",
+            "on": "on",
+            "start": 1,
+            "focus": "30% 50%"
+          }
+        ]
+      },
+      "gain": 0.719,
+      "audio": "videos/nasa-skyfall-mars-helicopters/media/bite-grip.mp4",
+      "words": [
+        {
+          "text": "Ingenuity",
+          "startMs": 0,
+          "endMs": 720
+        },
+        {
+          "text": "has",
+          "startMs": 720,
+          "endMs": 1000
+        },
+        {
+          "text": "performed",
+          "startMs": 1000,
+          "endMs": 1460
+        },
+        {
+          "text": "its",
+          "startMs": 1460,
+          "endMs": 1680
+        },
+        {
+          "text": "first",
+          "startMs": 1680,
+          "endMs": 1980
+        },
+        {
+          "text": "flight,",
+          "startMs": 1980,
+          "endMs": 2460
+        },
+        {
+          "text": "the",
+          "startMs": 2900,
+          "endMs": 3100
+        },
+        {
+          "text": "first",
+          "startMs": 3100,
+          "endMs": 3500
+        },
+        {
+          "text": "flight",
+          "startMs": 3500,
+          "endMs": 4000
+        },
+        {
+          "text": "of",
+          "startMs": 4400,
+          "endMs": 4600
+        },
+        {
+          "text": "a",
+          "startMs": 4600,
+          "endMs": 4820
+        },
+        {
+          "text": "powered",
+          "startMs": 4820,
+          "endMs": 5180
+        },
+        {
+          "text": "aircraft",
+          "startMs": 5180,
+          "endMs": 5640
+        },
+        {
+          "text": "on",
+          "startMs": 5640,
+          "endMs": 5880
+        },
+        {
+          "text": "another",
+          "startMs": 5880,
+          "endMs": 6120
+        },
+        {
+          "text": "planet.",
+          "startMs": 6120,
+          "endMs": 6440
+        }
+      ],
+      "durationMs": 6800,
+      "narration": "Ingenuity has performed its first flight, the first flight of a powered aircraft on another planet."
+    },
+    {
+      "type": "doc",
+      "narration": "And the speech for failure?",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "mars",
+            "cam": [
+              {
+                "to": "ingenuity",
+                "zoom": 1.5
+              },
+              {
+                "to": "aung",
+                "zoom": 2.0,
+                "on": "speech"
+              }
+            ],
+            "ring": "aung"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And the speech for failure?|None",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-07.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 40,
+          "endMs": 196
+        },
+        {
+          "text": "the",
+          "startMs": 196,
+          "endMs": 352
+        },
+        {
+          "text": "speech",
+          "startMs": 352,
+          "endMs": 601
+        },
+        {
+          "text": "for",
+          "startMs": 601,
+          "endMs": 757
+        },
+        {
+          "text": "failure?",
+          "startMs": 757,
+          "endMs": 1038
+        }
+      ],
+      "durationMs": 1298
+    },
+    {
+      "type": "doc",
+      "bite": "videos/nasa-skyfall-mars-helicopters/media/bite-speech.mp4",
+      "emphasis": [
+        "tear"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "split",
+            "srcs": [
+              "videos/nasa-skyfall-mars-helicopters/media/tear-4.mp4",
+              "videos/nasa-skyfall-mars-helicopters/media/tear-2.mp4"
+            ],
+            "starts": [
+              0.1,
+              0.2
+            ],
+            "focuses": [
+              "27% 50%",
+              "36% 50%"
+            ],
+            "labels": [
+              "MiMi Aung"
+            ]
+          }
+        ]
+      },
+      "gain": 0.655,
+      "audio": "videos/nasa-skyfall-mars-helicopters/media/bite-speech.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 400
+        },
+        {
+          "text": "got",
+          "startMs": 400,
+          "endMs": 620
+        },
+        {
+          "text": "to",
+          "startMs": 620,
+          "endMs": 840
+        },
+        {
+          "text": "tear",
+          "startMs": 840,
+          "endMs": 1120
+        },
+        {
+          "text": "up",
+          "startMs": 1120,
+          "endMs": 1320
+        },
+        {
+          "text": "the",
+          "startMs": 1320,
+          "endMs": 1460
+        },
+        {
+          "text": "contingency",
+          "startMs": 1460,
+          "endMs": 1960
+        },
+        {
+          "text": "speech!",
+          "startMs": 1960,
+          "endMs": 2440
+        }
+      ],
+      "durationMs": 2669,
+      "narration": "I got to tear up the contingency speech!"
+    },
+    {
+      "type": "doc",
+      "narration": "So how long did it last? They planned five flights. They got... seventy-two. Then the blades broke.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/mars-shadow.mp4",
+            "focus": "57% 50%",
+            "zoom": "50% 66%"
+          },
+          {
+            "kind": "count",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/mars-closeup.mp4",
+            "start": 1,
+            "focus": "40% 50%",
+            "from": 5,
+            "to": 72,
+            "suffix": "FLIGHTS",
+            "on": "five",
+            "on2": "seventy-two",
+            "hide": [
+              "seventy-two",
+              "flights"
+            ]
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/ingenuity-spots-the-shadow-of-its-damage.jpg",
+            "focus": "88% 50%",
+            "on": "Then",
+            "big": [
+              {
+                "t": "BROKEN",
+                "on": "broke",
+                "color": "red"
+              }
+            ],
+            "bigPos": "bottom",
+            "hide": [
+              "broke"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So how long did it last? They planned five flights. They got... seventy-two. Then the blades broke.|None",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-09.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 187
+        },
+        {
+          "text": "how",
+          "startMs": 187,
+          "endMs": 371
+        },
+        {
+          "text": "long",
+          "startMs": 371,
+          "endMs": 592
+        },
+        {
+          "text": "did",
+          "startMs": 592,
+          "endMs": 777
+        },
+        {
+          "text": "it",
+          "startMs": 777,
+          "endMs": 924
+        },
+        {
+          "text": "last?",
+          "startMs": 924,
+          "endMs": 1145
+        },
+        {
+          "text": "They",
+          "startMs": 1475,
+          "endMs": 1681
+        },
+        {
+          "text": "planned",
+          "startMs": 1681,
+          "endMs": 1989
+        },
+        {
+          "text": "five",
+          "startMs": 1989,
+          "endMs": 2195
+        },
+        {
+          "text": "flights.",
+          "startMs": 2195,
+          "endMs": 2504
+        },
+        {
+          "text": "They",
+          "startMs": 2834,
+          "endMs": 3085
+        },
+        {
+          "text": "got...",
+          "startMs": 3085,
+          "endMs": 3295
+        },
+        {
+          "text": "seventy-two.",
+          "startMs": 3505,
+          "endMs": 4050
+        },
+        {
+          "text": "Then",
+          "startMs": 4380,
+          "endMs": 4578
+        },
+        {
+          "text": "the",
+          "startMs": 4578,
+          "endMs": 4742
+        },
+        {
+          "text": "blades",
+          "startMs": 4742,
+          "endMs": 5006
+        },
+        {
+          "text": "broke.",
+          "startMs": 5006,
+          "endMs": 5237
+        }
+      ],
+      "durationMs": 5497
+    },
+    {
+      "type": "doc",
+      "narration": "So how do you beat that? You send three. And you let go of them in midair.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "mars",
+            "cam": [
+              {
+                "to": "ingenuity",
+                "zoom": 1.5
+              },
+              {
+                "to": "skyfall",
+                "zoom": 1.7,
+                "on": "beat"
+              }
+            ],
+            "strings": [
+              {
+                "from": "ingenuity",
+                "to": "skyfall",
+                "on": "beat"
+              }
+            ]
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/skyfall-trio.jpg",
+            "focus": "60% 50%",
+            "on": "three",
+            "move": "left",
+            "text": "Three",
+            "sub": "NASA illustration",
+            "pos": "top"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/skyfall-real-131.jpg",
+            "focus": "54% 50%",
+            "on": "let",
+            "move": "in"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So how do you beat that? You send three. And you let go of them in midair.|None",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-10.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 168
+        },
+        {
+          "text": "how",
+          "startMs": 168,
+          "endMs": 328
+        },
+        {
+          "text": "do",
+          "startMs": 328,
+          "endMs": 456
+        },
+        {
+          "text": "you",
+          "startMs": 456,
+          "endMs": 616
+        },
+        {
+          "text": "beat",
+          "startMs": 616,
+          "endMs": 808
+        },
+        {
+          "text": "that?",
+          "startMs": 808,
+          "endMs": 999
+        },
+        {
+          "text": "You",
+          "startMs": 1329,
+          "endMs": 1504
+        },
+        {
+          "text": "send",
+          "startMs": 1504,
+          "endMs": 1714
+        },
+        {
+          "text": "three.",
+          "startMs": 1714,
+          "endMs": 1959
+        },
+        {
+          "text": "And",
+          "startMs": 2289,
+          "endMs": 2436
+        },
+        {
+          "text": "you",
+          "startMs": 2436,
+          "endMs": 2584
+        },
+        {
+          "text": "let",
+          "startMs": 2584,
+          "endMs": 2731
+        },
+        {
+          "text": "go",
+          "startMs": 2731,
+          "endMs": 2849
+        },
+        {
+          "text": "of",
+          "startMs": 2849,
+          "endMs": 2967
+        },
+        {
+          "text": "them",
+          "startMs": 2967,
+          "endMs": 3143
+        },
+        {
+          "text": "in",
+          "startMs": 3143,
+          "endMs": 3261
+        },
+        {
+          "text": "midair.",
+          "startMs": 3261,
+          "endMs": 3497
+        }
+      ],
+      "durationMs": 3757
+    },
+    {
+      "type": "doc",
+      "narration": "First, a parachute. The heat shield drops away. The rotors start spinning while still attached. Then all three... let go.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/chute.mp4",
+            "start": 2.2,
+            "focus": "53% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/shield.mp4",
+            "start": 2.4,
+            "on": "heat",
+            "focus": "38% 50%",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/new-rotor.mp4",
+            "start": 0.6,
+            "on": "rotors",
+            "focus": "52% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/cliffs.mp4",
+            "start": 1.5,
+            "focus": "68% 50%",
+            "on": "Then",
+            "big": [
+              {
+                "t": "LET",
+                "on": "let"
+              },
+              {
+                "t": "GO",
+                "on": "go",
+                "color": "red"
+              }
+            ],
+            "bigPos": "middle"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|First, a parachute. The heat shield drops away. The rotors start spinning while still attached. Then all three... let go.|None",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-11.mp3",
+      "words": [
+        {
+          "text": "First,",
+          "startMs": 40,
+          "endMs": 274
+        },
+        {
+          "text": "a",
+          "startMs": 374,
+          "endMs": 475
+        },
+        {
+          "text": "parachute.",
+          "startMs": 475,
+          "endMs": 843
+        },
+        {
+          "text": "The",
+          "startMs": 1173,
+          "endMs": 1348
+        },
+        {
+          "text": "heat",
+          "startMs": 1348,
+          "endMs": 1557
+        },
+        {
+          "text": "shield",
+          "startMs": 1557,
+          "endMs": 1837
+        },
+        {
+          "text": "drops",
+          "startMs": 1837,
+          "endMs": 2082
+        },
+        {
+          "text": "away.",
+          "startMs": 2082,
+          "endMs": 2292
+        },
+        {
+          "text": "The",
+          "startMs": 2622,
+          "endMs": 2786
+        },
+        {
+          "text": "rotors",
+          "startMs": 2786,
+          "endMs": 3047
+        },
+        {
+          "text": "start",
+          "startMs": 3047,
+          "endMs": 3276
+        },
+        {
+          "text": "spinning",
+          "startMs": 3276,
+          "endMs": 3602
+        },
+        {
+          "text": "while",
+          "startMs": 3602,
+          "endMs": 3831
+        },
+        {
+          "text": "still",
+          "startMs": 3831,
+          "endMs": 4059
+        },
+        {
+          "text": "attached.",
+          "startMs": 4059,
+          "endMs": 4386
+        },
+        {
+          "text": "Then",
+          "startMs": 4716,
+          "endMs": 4939
+        },
+        {
+          "text": "all",
+          "startMs": 4939,
+          "endMs": 5125
+        },
+        {
+          "text": "three...",
+          "startMs": 5125,
+          "endMs": 5385
+        },
+        {
+          "text": "let",
+          "startMs": 5570,
+          "endMs": 5756
+        },
+        {
+          "text": "go.",
+          "startMs": 5756,
+          "endMs": 5905
+        }
+      ],
+      "durationMs": 6165
+    },
+    {
+      "type": "doc",
+      "narration": "This month, the new rotors finished their first wind tunnel tests. Their tips can break the sound barrier.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "headline",
+            "source": "NASA",
+            "date": "16 Dec 2026",
+            "text": "NASA's SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
+            "highlight": "Wind Tunnel Rotor Testing"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/tunnel-s.png",
+            "focus": "42% 50%",
+            "on": "wind"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/rotor-s.png",
+            "focus": "56% 50%",
+            "on": "Their",
+            "big": [
+              {
+                "t": "SUPERSONIC",
+                "on": "sound"
+              }
+            ],
+            "bigPos": "bottom",
+            "hide": []
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|This month, the new rotors finished their first wind tunnel tests. Their tips can break the sound barrier.|None",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-12.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 31,
+          "endMs": 262
+        },
+        {
+          "text": "month,",
+          "startMs": 262,
+          "endMs": 532
+        },
+        {
+          "text": "the",
+          "startMs": 647,
+          "endMs": 840
+        },
+        {
+          "text": "new",
+          "startMs": 840,
+          "endMs": 1032
+        },
+        {
+          "text": "rotors",
+          "startMs": 1032,
+          "endMs": 1340
+        },
+        {
+          "text": "finished",
+          "startMs": 1340,
+          "endMs": 1725
+        },
+        {
+          "text": "their",
+          "startMs": 1725,
+          "endMs": 1994
+        },
+        {
+          "text": "first",
+          "startMs": 1994,
+          "endMs": 2264
+        },
+        {
+          "text": "wind",
+          "startMs": 2264,
+          "endMs": 2495
+        },
+        {
+          "text": "tunnel",
+          "startMs": 2495,
+          "endMs": 2803
+        },
+        {
+          "text": "tests.",
+          "startMs": 2803,
+          "endMs": 3072
+        },
+        {
+          "text": "Their",
+          "startMs": 3402,
+          "endMs": 3628
+        },
+        {
+          "text": "tips",
+          "startMs": 3628,
+          "endMs": 3821
+        },
+        {
+          "text": "can",
+          "startMs": 3821,
+          "endMs": 3982
+        },
+        {
+          "text": "break",
+          "startMs": 3982,
+          "endMs": 4208
+        },
+        {
+          "text": "the",
+          "startMs": 4208,
+          "endMs": 4369
+        },
+        {
+          "text": "sound",
+          "startMs": 4369,
+          "endMs": 4595
+        },
+        {
+          "text": "barrier.",
+          "startMs": 4595,
+          "endMs": 4885
+        }
+      ],
+      "durationMs": 5145
+    },
+    {
+      "type": "doc",
+      "narration": "They land in twenty thirty. If it works. Because being brave isn't skipping the speech for failure. It's writing it... and flying anyway.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "calendar",
+            "top": "Landing",
+            "from": 2026,
+            "to": 2030,
+            "on": "thirty"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/skyfall-grip-122.jpg",
+            "focus": "55% 50%",
+            "on": "If"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/aung-reads.mp4",
+            "start": 5,
+            "on": "Because",
+            "focus": "28% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/mars-takeoff.mp4",
+            "start": 1,
+            "on": "writing",
+            "transition": "zoom",
+            "focus": "52% 50%",
+            "zoom": "50% 25%",
+            "big": [
+              {
+                "t": "FLYING",
+                "on": "flying"
+              },
+              {
+                "t": "ANYWAY",
+                "on": "anyway"
+              }
+            ],
+            "bigPos": "middle",
+            "hide": [
+              "flying",
+              "anyway"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|They land in twenty thirty. If it works. Because being brave isn't skipping the speech for failure. It's writing it... and flying anyway.|None",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-13.mp3",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 40,
+          "endMs": 242
+        },
+        {
+          "text": "land",
+          "startMs": 242,
+          "endMs": 445
+        },
+        {
+          "text": "in",
+          "startMs": 445,
+          "endMs": 580
+        },
+        {
+          "text": "twenty",
+          "startMs": 580,
+          "endMs": 849
+        },
+        {
+          "text": "thirty.",
+          "startMs": 849,
+          "endMs": 1119
+        },
+        {
+          "text": "If",
+          "startMs": 1449,
+          "endMs": 1586
+        },
+        {
+          "text": "it",
+          "startMs": 1586,
+          "endMs": 1724
+        },
+        {
+          "text": "works.",
+          "startMs": 1724,
+          "endMs": 1964
+        },
+        {
+          "text": "Because",
+          "startMs": 2289,
+          "endMs": 2625
+        },
+        {
+          "text": "being",
+          "startMs": 2625,
+          "endMs": 2887
+        },
+        {
+          "text": "brave",
+          "startMs": 2887,
+          "endMs": 3148
+        },
+        {
+          "text": "isn't",
+          "startMs": 3148,
+          "endMs": 3409
+        },
+        {
+          "text": "skipping",
+          "startMs": 3409,
+          "endMs": 3783
+        },
+        {
+          "text": "the",
+          "startMs": 3783,
+          "endMs": 3969
+        },
+        {
+          "text": "speech",
+          "startMs": 3969,
+          "endMs": 4268
+        },
+        {
+          "text": "for",
+          "startMs": 4268,
+          "endMs": 4455
+        },
+        {
+          "text": "failure.",
+          "startMs": 4455,
+          "endMs": 4791
+        },
+        {
+          "text": "It's",
+          "startMs": 5116,
+          "endMs": 5349
+        },
+        {
+          "text": "writing",
+          "startMs": 5349,
+          "endMs": 5699
+        },
+        {
+          "text": "it...",
+          "startMs": 5699,
+          "endMs": 5854
+        },
+        {
+          "text": "and",
+          "startMs": 6049,
+          "endMs": 6243
+        },
+        {
+          "text": "flying",
+          "startMs": 6243,
+          "endMs": 6554
+        },
+        {
+          "text": "anyway.",
+          "startMs": 6554,
+          "endMs": 6865
+        }
+      ],
+      "durationMs": 7125
+    },
+    {
+      "type": "doc",
+      "narration": "Would you drop all three at once? Comment yes or no. Hit like if you'd let go, and subscribe to see if they fly.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/crater.mp4",
+            "start": 0.5,
+            "comment": [
+              "yes, drop them!",
+              "Comment"
+            ],
+            "like": "like",
+            "subscribe": "subscribe"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Would you drop all three at once? Comment yes or no. Hit like if you'd let go, and subscribe to see if they fly.|None",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-14.mp3",
+      "words": [
+        {
+          "text": "Would",
+          "startMs": 40,
+          "endMs": 279
+        },
+        {
+          "text": "you",
+          "startMs": 279,
+          "endMs": 450
+        },
+        {
+          "text": "drop",
+          "startMs": 450,
+          "endMs": 655
+        },
+        {
+          "text": "all",
+          "startMs": 655,
+          "endMs": 825
+        },
+        {
+          "text": "three",
+          "startMs": 825,
+          "endMs": 1064
+        },
+        {
+          "text": "at",
+          "startMs": 1064,
+          "endMs": 1201
+        },
+        {
+          "text": "once?",
+          "startMs": 1201,
+          "endMs": 1406
+        },
+        {
+          "text": "Comment",
+          "startMs": 1724,
+          "endMs": 2093
+        },
+        {
+          "text": "yes",
+          "startMs": 2093,
+          "endMs": 2298
+        },
+        {
+          "text": "or",
+          "startMs": 2298,
+          "endMs": 2462
+        },
+        {
+          "text": "no.",
+          "startMs": 2462,
+          "endMs": 2626
+        },
+        {
+          "text": "Hit",
+          "startMs": 2956,
+          "endMs": 3145
+        },
+        {
+          "text": "like",
+          "startMs": 3145,
+          "endMs": 3371
+        },
+        {
+          "text": "if",
+          "startMs": 3371,
+          "endMs": 3522
+        },
+        {
+          "text": "you'd",
+          "startMs": 3522,
+          "endMs": 3786
+        },
+        {
+          "text": "let",
+          "startMs": 3786,
+          "endMs": 3975
+        },
+        {
+          "text": "go,",
+          "startMs": 3975,
+          "endMs": 4126
+        },
+        {
+          "text": "and",
+          "startMs": 4239,
+          "endMs": 4428
+        },
+        {
+          "text": "subscribe",
+          "startMs": 4428,
+          "endMs": 4843
+        },
+        {
+          "text": "to",
+          "startMs": 4843,
+          "endMs": 4994
+        },
+        {
+          "text": "see",
+          "startMs": 4994,
+          "endMs": 5182
+        },
+        {
+          "text": "if",
+          "startMs": 5182,
+          "endMs": 5333
+        },
+        {
+          "text": "they",
+          "startMs": 5333,
+          "endMs": 5559
+        },
+        {
+          "text": "fly.",
+          "startMs": 5559,
+          "endMs": 5748
+        }
+      ],
+      "durationMs": 6008
+    },
+    {
+      "type": "doc",
+      "narration": "Somebody has to write that speech again, because...",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "mars",
+            "cam": [
+              {
+                "to": "aung",
+                "zoom": 1.7
+              },
+              {
+                "to": "skyfall",
+                "zoom": 1.7,
+                "on": "speech"
+              }
+            ],
+            "strings": [
+              {
+                "from": "ingenuity",
+                "to": "skyfall"
+              }
+            ]
+          },
+          {
+            "kind": "photo",
+            "src": "videos/nasa-skyfall-mars-helicopters/media/skyfall-real-09.jpg",
+            "focus": "24% 0%",
+            "on": "again",
+            "move": "out"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Somebody has to write that speech again, because...|40",
+      "audio": "videos/nasa-skyfall-mars-helicopters/scene-15.mp3",
+      "words": [
+        {
+          "text": "Somebody",
+          "startMs": 40,
+          "endMs": 414
+        },
+        {
+          "text": "has",
+          "startMs": 414,
+          "endMs": 601
+        },
+        {
+          "text": "to",
+          "startMs": 601,
+          "endMs": 750
+        },
+        {
+          "text": "write",
+          "startMs": 750,
+          "endMs": 1012
+        },
+        {
+          "text": "that",
+          "startMs": 1012,
+          "endMs": 1236
+        },
+        {
+          "text": "speech",
+          "startMs": 1236,
+          "endMs": 1535
+        },
+        {
+          "text": "again,",
+          "startMs": 1535,
+          "endMs": 1796
+        },
+        {
+          "text": "because...",
+          "startMs": 1908,
+          "endMs": 2245
+        }
+      ],
+      "durationMs": 2285
+    }
+  ]
+}
