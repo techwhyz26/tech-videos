@@ -1263,8 +1263,9 @@
     }
   ],
   "posts": {
-    "instagram": "queued",
+    "instagram": "https://www.instagram.com/reel/DhiCvRFN2fM/",
     "youtube": "FAILED: YouTube refused the upload (400): The user has exceeded the number of videos they may upload."
   },
-  "scheduled_for": "2026-12-28T20:00:00-05:00"
+  "scheduled_for": "2026-12-28T20:00:00-05:00",
+  "instagram_at": "2026-12-29T12:08:00.748757+00:00"
 }
