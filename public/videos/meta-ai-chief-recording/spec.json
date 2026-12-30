@@ -1,0 +1,1408 @@
+{
+  "slug": "meta-ai-chief-recording",
+  "title": "Meta's AI chief, on tape: \"Humans are so stupid\"",
+  "style": "doc",
+  "look": "case",
+  "kind": "news",
+  "status": "rendered",
+  "theme": "violet",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "Meta's AI chief Alexandr Wang was recorded in private: \"Humans are so stupid.\"\n\nThe New York Times got the 45-minute tape. On it, the 29-year-old boss of Meta's superintelligence lab says a few AI giants could hollow out the economy. Wang has apologized for his language, says the quotes are out of context and that AI's risks can be fixed. His host says he pushed him to be provocative.\n\nWas it a slip, or the truth?\n\n#alexandrwang #meta #zuckerberg #ai #technews #shorts\nFootage: Meta, US House hearing via C-SPAN2 / Internet Archive, US Department of Energy.\n\nPhotos & footage: Ermell (CC BY-SA 4.0); Meta Platforms, Inc. (CC BY-SA 4.0); Nokia621 (CC BY-SA 4.0); Pi.1415926535 (CC BY-SA 3.0); Revox Tape Recorder (CC BY 2.0); Village Global (CC BY 2.0), via Wikimedia Commons",
+  "source": {
+    "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
+    "link": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces"
+  },
+  "thumbnail": {
+    "text": "META AI CHIEF: HUMANS ARE STUPID",
+    "highlight": [
+      "STUPID"
+    ],
+    "src": "videos/meta-ai-chief-recording/media/cover.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Meta's AI chief, on tape: humans are so stupid.",
+      "emphasis": [
+        "AI",
+        "chief",
+        "tape"
+      ],
+      "red": [],
+      "props": {
+        "cap": "top",
+        "hide": [
+          "humans",
+          "are",
+          "so",
+          "stupid"
+        ],
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/meta-ai-chief-recording/media/wang-open.jpg",
+            "focus": "50% 0%",
+            "move": "in",
+            "instant": true,
+            "big": [
+              {
+                "t": "HUMANS ARE"
+              },
+              {
+                "t": "SO STUPID",
+                "color": "red"
+              }
+            ],
+            "sfx": "boom"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-ai-chief-recording/media/reels-a.mp4",
+            "start": 0.5,
+            "on": "on",
+            "steady": true
+          },
+          {
+            "kind": "photo",
+            "src": "videos/meta-ai-chief-recording/media/wang-close.jpg",
+            "focus": "50% 0%",
+            "move": "in",
+            "on": "humans",
+            "transition": "glitch",
+            "bigPad": 340,
+            "big": [
+              {
+                "t": "HUMANS ARE",
+                "on": "humans"
+              },
+              {
+                "t": "SO STUPID",
+                "on": "stupid",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Meta's AI chief, on tape: humans are so stupid.|None",
+      "audio": "videos/meta-ai-chief-recording/scene-01.mp3",
+      "words": [
+        {
+          "text": "Meta's",
+          "startMs": 36,
+          "endMs": 406
+        },
+        {
+          "text": "AI",
+          "startMs": 406,
+          "endMs": 590
+        },
+        {
+          "text": "chief,",
+          "startMs": 590,
+          "endMs": 913
+        },
+        {
+          "text": "on",
+          "startMs": 1052,
+          "endMs": 1236
+        },
+        {
+          "text": "tape:",
+          "startMs": 1236,
+          "endMs": 1513
+        },
+        {
+          "text": "humans",
+          "startMs": 1652,
+          "endMs": 2021
+        },
+        {
+          "text": "are",
+          "startMs": 2021,
+          "endMs": 2251
+        },
+        {
+          "text": "so",
+          "startMs": 2251,
+          "endMs": 2436
+        },
+        {
+          "text": "stupid.",
+          "startMs": 2436,
+          "endMs": 2805
+        }
+      ],
+      "durationMs": 3065
+    },
+    {
+      "type": "doc",
+      "narration": "Alexandr Wang is twenty-nine. Meta put fourteen billion dollars into his company... and hired him.",
+      "emphasis": [
+        "billion",
+        "hired",
+        "him"
+      ],
+      "red": [],
+      "props": {
+        "cap": "top",
+        "hide": [
+          "Alexandr",
+          "Wang",
+          "is",
+          "twenty-nine"
+        ],
+        "shots": [
+          {
+            "kind": "dossier",
+            "src": "videos/meta-ai-chief-recording/media/guillaume-pousaz-alexandr-wang-the-grove.jpg",
+            "focus": "38% 50%",
+            "box": {
+              "x": 50,
+              "y": 44,
+              "w": 78,
+              "h": 46
+            },
+            "cardTitle": "META AI CHIEF",
+            "cardTop": 1400,
+            "card": [
+              [
+                "Name",
+                "Alexandr Wang",
+                "Alexandr"
+              ],
+              [
+                "Age",
+                "29",
+                "twenty-nine"
+              ],
+              [
+                "Deal",
+                "$14.3 billion",
+                "fourteen"
+              ]
+            ]
+          },
+          {
+            "kind": "photo",
+            "src": "videos/meta-ai-chief-recording/media/meta-headquarters-sign-jpg.jpg",
+            "focus": "50% 50%",
+            "fit": "contain",
+            "on": "into",
+            "move": "in"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Alexandr Wang is twenty-nine. Meta put fourteen billion dollars into his company... and hired him.|None",
+      "audio": "videos/meta-ai-chief-recording/scene-02.mp3",
+      "words": [
+        {
+          "text": "Alexandr",
+          "startMs": 40,
+          "endMs": 469
+        },
+        {
+          "text": "Wang",
+          "startMs": 469,
+          "endMs": 727
+        },
+        {
+          "text": "is",
+          "startMs": 727,
+          "endMs": 899
+        },
+        {
+          "text": "twenty-nine.",
+          "startMs": 899,
+          "endMs": 1457
+        },
+        {
+          "text": "Meta",
+          "startMs": 1783,
+          "endMs": 2038
+        },
+        {
+          "text": "put",
+          "startMs": 2038,
+          "endMs": 2249
+        },
+        {
+          "text": "fourteen",
+          "startMs": 2249,
+          "endMs": 2673
+        },
+        {
+          "text": "billion",
+          "startMs": 2673,
+          "endMs": 3055
+        },
+        {
+          "text": "dollars",
+          "startMs": 3055,
+          "endMs": 3437
+        },
+        {
+          "text": "into",
+          "startMs": 3437,
+          "endMs": 3691
+        },
+        {
+          "text": "his",
+          "startMs": 3691,
+          "endMs": 3903
+        },
+        {
+          "text": "company...",
+          "startMs": 3903,
+          "endMs": 4284
+        },
+        {
+          "text": "and",
+          "startMs": 4496,
+          "endMs": 4708
+        },
+        {
+          "text": "hired",
+          "startMs": 4708,
+          "endMs": 5005
+        },
+        {
+          "text": "him.",
+          "startMs": 5005,
+          "endMs": 5217
+        }
+      ],
+      "durationMs": 5477
+    },
+    {
+      "type": "doc",
+      "narration": "This summer, he talked to startup founders. Privately. But someone was recording.",
+      "emphasis": [
+        "Privately"
+      ],
+      "red": [
+        "recording"
+      ],
+      "props": {
+        "cap": "top",
+        "shots": [
+          {
+            "kind": "file",
+            "head": "CASE NOTES",
+            "top": 560,
+            "rows": [
+              [
+                "When",
+                "summer 2026",
+                "summer"
+              ],
+              [
+                "Who",
+                "founders",
+                "founders"
+              ],
+              [
+                "Where",
+                "private event",
+                "Privately"
+              ]
+            ],
+            "stamp": "LEAKED",
+            "stampOn": "But"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-ai-chief-recording/media/reels-a.mp4",
+            "start": 4,
+            "on": "recording",
+            "steady": true,
+            "circle": {
+              "x": 75,
+              "y": 73,
+              "w": 20,
+              "h": 10
+            }
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|This summer, he talked to startup founders. Privately. But someone was recording.|None",
+      "audio": "videos/meta-ai-chief-recording/scene-03.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 40,
+          "endMs": 258
+        },
+        {
+          "text": "summer,",
+          "startMs": 258,
+          "endMs": 550
+        },
+        {
+          "text": "he",
+          "startMs": 659,
+          "endMs": 805
+        },
+        {
+          "text": "talked",
+          "startMs": 805,
+          "endMs": 1097
+        },
+        {
+          "text": "to",
+          "startMs": 1097,
+          "endMs": 1243
+        },
+        {
+          "text": "startup",
+          "startMs": 1243,
+          "endMs": 1571
+        },
+        {
+          "text": "founders.",
+          "startMs": 1571,
+          "endMs": 1935
+        },
+        {
+          "text": "Privately.",
+          "startMs": 2255,
+          "endMs": 2662
+        },
+        {
+          "text": "But",
+          "startMs": 2983,
+          "endMs": 3165
+        },
+        {
+          "text": "someone",
+          "startMs": 3165,
+          "endMs": 3492
+        },
+        {
+          "text": "was",
+          "startMs": 3492,
+          "endMs": 3674
+        },
+        {
+          "text": "recording.",
+          "startMs": 3674,
+          "endMs": 4073
+        }
+      ],
+      "durationMs": 4333
+    },
+    {
+      "type": "doc",
+      "narration": "The New York Times got the tape. He said a few AI giants could hollow out the economy... like slurping bone marrow.",
+      "emphasis": [
+        "got",
+        "tape",
+        "AI",
+        "giants"
+      ],
+      "red": [
+        "bone",
+        "marrow"
+      ],
+      "props": {
+        "cap": "low",
+        "hide": [
+          "The",
+          "New",
+          "York",
+          "Times",
+          "hollow",
+          "out",
+          "the",
+          "economy"
+        ],
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/meta-ai-chief-recording/media/newyork-times-building-1140917-jpg.jpg",
+            "focus": "62% 40%",
+            "move": "left"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-ai-chief-recording/media/dc-tent.mp4",
+            "on": "He",
+            "steady": true
+          },
+          {
+            "kind": "quote",
+            "text": "hollowed out the entirety of human society and economy",
+            "source": "Alexandr Wang, on the tape",
+            "highlight": "the entirety of human society",
+            "on": "could"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-ai-chief-recording/media/dc-racks.mp4",
+            "on": "like"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The New York Times got the tape. He said a few AI giants could hollow out the economy... like slurping bone marrow.|None",
+      "audio": "videos/meta-ai-chief-recording/scene-04.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40,
+          "endMs": 206
+        },
+        {
+          "text": "New",
+          "startMs": 206,
+          "endMs": 372
+        },
+        {
+          "text": "York",
+          "startMs": 372,
+          "endMs": 570
+        },
+        {
+          "text": "Times",
+          "startMs": 570,
+          "endMs": 802
+        },
+        {
+          "text": "got",
+          "startMs": 802,
+          "endMs": 968
+        },
+        {
+          "text": "the",
+          "startMs": 968,
+          "endMs": 1133
+        },
+        {
+          "text": "tape.",
+          "startMs": 1133,
+          "endMs": 1332
+        },
+        {
+          "text": "He",
+          "startMs": 1662,
+          "endMs": 1832
+        },
+        {
+          "text": "said",
+          "startMs": 1832,
+          "endMs": 2087
+        },
+        {
+          "text": "a",
+          "startMs": 2087,
+          "endMs": 2214
+        },
+        {
+          "text": "few",
+          "startMs": 2214,
+          "endMs": 2426
+        },
+        {
+          "text": "AI",
+          "startMs": 2426,
+          "endMs": 2596
+        },
+        {
+          "text": "giants",
+          "startMs": 2596,
+          "endMs": 2936
+        },
+        {
+          "text": "could",
+          "startMs": 2936,
+          "endMs": 3233
+        },
+        {
+          "text": "hollow",
+          "startMs": 3233,
+          "endMs": 3573
+        },
+        {
+          "text": "out",
+          "startMs": 3573,
+          "endMs": 3785
+        },
+        {
+          "text": "the",
+          "startMs": 3785,
+          "endMs": 3998
+        },
+        {
+          "text": "economy...",
+          "startMs": 3998,
+          "endMs": 4380
+        },
+        {
+          "text": "like",
+          "startMs": 4592,
+          "endMs": 4847
+        },
+        {
+          "text": "slurping",
+          "startMs": 4847,
+          "endMs": 5272
+        },
+        {
+          "text": "bone",
+          "startMs": 5272,
+          "endMs": 5527
+        },
+        {
+          "text": "marrow.",
+          "startMs": 5527,
+          "endMs": 5866
+        }
+      ],
+      "durationMs": 6126
+    },
+    {
+      "type": "doc",
+      "narration": "So why join one? The alternative, he said, was ending up a skeleton.",
+      "emphasis": [
+        "why",
+        "join",
+        "alternative"
+      ],
+      "red": [],
+      "props": {
+        "cap": "low",
+        "hide": [
+          "was",
+          "ending",
+          "up",
+          "a",
+          "skeleton"
+        ],
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/meta-ai-chief-recording/media/dc-yellow.mp4",
+            "steady": true
+          },
+          {
+            "kind": "choice",
+            "a": {
+              "src": "videos/meta-ai-chief-recording/media/dc-walk.mp4",
+              "t": "JOIN",
+              "on": "The"
+            },
+            "b": {
+              "src": "videos/meta-ai-chief-recording/media/dc-blue.mp4",
+              "t": "SKELETON",
+              "on": "ending"
+            },
+            "on": "The"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So why join one? The alternative, he said, was ending up a skeleton.|None",
+      "audio": "videos/meta-ai-chief-recording/scene-05.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 37,
+          "endMs": 191
+        },
+        {
+          "text": "why",
+          "startMs": 191,
+          "endMs": 383
+        },
+        {
+          "text": "join",
+          "startMs": 383,
+          "endMs": 613
+        },
+        {
+          "text": "one?",
+          "startMs": 613,
+          "endMs": 805
+        },
+        {
+          "text": "The",
+          "startMs": 1130,
+          "endMs": 1321
+        },
+        {
+          "text": "alternative,",
+          "startMs": 1321,
+          "endMs": 1818
+        },
+        {
+          "text": "he",
+          "startMs": 1932,
+          "endMs": 2085
+        },
+        {
+          "text": "said,",
+          "startMs": 2085,
+          "endMs": 2314
+        },
+        {
+          "text": "was",
+          "startMs": 2429,
+          "endMs": 2620
+        },
+        {
+          "text": "ending",
+          "startMs": 2620,
+          "endMs": 2926
+        },
+        {
+          "text": "up",
+          "startMs": 2926,
+          "endMs": 3079
+        },
+        {
+          "text": "a",
+          "startMs": 3079,
+          "endMs": 3193
+        },
+        {
+          "text": "skeleton.",
+          "startMs": 3193,
+          "endMs": 3576
+        }
+      ],
+      "durationMs": 3836
+    },
+    {
+      "type": "doc",
+      "narration": "But who is he, really? In twenty twenty-three, he told Congress this.",
+      "emphasis": [
+        "who",
+        "really",
+        "Congress"
+      ],
+      "red": [],
+      "props": {
+        "cap": "low",
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/meta-ai-chief-recording/media/alexandr-wang-the-grove-2022-jpg.jpg",
+            "focus": "54% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-ai-chief-recording/media/room.mp4",
+            "on": "In",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But who is he, really? In twenty twenty-three, he told Congress this.|None",
+      "audio": "videos/meta-ai-chief-recording/scene-06.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 40,
+          "endMs": 185
+        },
+        {
+          "text": "who",
+          "startMs": 185,
+          "endMs": 331
+        },
+        {
+          "text": "is",
+          "startMs": 331,
+          "endMs": 447
+        },
+        {
+          "text": "he,",
+          "startMs": 447,
+          "endMs": 563
+        },
+        {
+          "text": "really?",
+          "startMs": 650,
+          "endMs": 883
+        },
+        {
+          "text": "In",
+          "startMs": 1203,
+          "endMs": 1363
+        },
+        {
+          "text": "twenty",
+          "startMs": 1363,
+          "endMs": 1683
+        },
+        {
+          "text": "twenty-three,",
+          "startMs": 1683,
+          "endMs": 2244
+        },
+        {
+          "text": "he",
+          "startMs": 2364,
+          "endMs": 2525
+        },
+        {
+          "text": "told",
+          "startMs": 2525,
+          "endMs": 2765
+        },
+        {
+          "text": "Congress",
+          "startMs": 2765,
+          "endMs": 3166
+        },
+        {
+          "text": "this.",
+          "startMs": 3166,
+          "endMs": 3406
+        }
+      ],
+      "durationMs": 3666
+    },
+    {
+      "type": "doc",
+      "bite": "videos/meta-ai-chief-recording/media/bite-bomb.mp4",
+      "emphasis": [
+        "parents",
+        "physicists"
+      ],
+      "red": [
+        "atomic",
+        "bomb"
+      ],
+      "props": {
+        "cap": "low",
+        "shots": [
+          {
+            "kind": "split",
+            "srcs": [
+              "videos/meta-ai-chief-recording/media/wang-hearing.mp4",
+              "videos/meta-ai-chief-recording/media/bomb-easy.mp4"
+            ],
+            "focuses": [
+              "50% 50%",
+              "50% 50%"
+            ],
+            "labels": [
+              "2023"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-ai-chief-recording/media/bomb-dog.mp4",
+            "start": 1,
+            "on": "warfare",
+            "steady": true,
+            "transition": "flash",
+            "sfx": "boom"
+          }
+        ]
+      },
+      "gain": 0.607,
+      "audio": "videos/meta-ai-chief-recording/media/bite-bomb.mp4",
+      "words": [
+        {
+          "text": "My",
+          "startMs": 0,
+          "endMs": 600
+        },
+        {
+          "text": "parents",
+          "startMs": 600,
+          "endMs": 840
+        },
+        {
+          "text": "were",
+          "startMs": 840,
+          "endMs": 1020
+        },
+        {
+          "text": "physicists",
+          "startMs": 1020,
+          "endMs": 1320
+        },
+        {
+          "text": "and",
+          "startMs": 1320,
+          "endMs": 1920
+        },
+        {
+          "text": "worked",
+          "startMs": 1920,
+          "endMs": 2080
+        },
+        {
+          "text": "on",
+          "startMs": 2080,
+          "endMs": 2220
+        },
+        {
+          "text": "the",
+          "startMs": 2220,
+          "endMs": 2320
+        },
+        {
+          "text": "technology",
+          "startMs": 2320,
+          "endMs": 2760
+        },
+        {
+          "text": "that",
+          "startMs": 2760,
+          "endMs": 3160
+        },
+        {
+          "text": "defined",
+          "startMs": 3160,
+          "endMs": 3380
+        },
+        {
+          "text": "the",
+          "startMs": 3380,
+          "endMs": 3540
+        },
+        {
+          "text": "last",
+          "startMs": 3540,
+          "endMs": 3800
+        },
+        {
+          "text": "era",
+          "startMs": 3800,
+          "endMs": 4020
+        },
+        {
+          "text": "of",
+          "startMs": 4020,
+          "endMs": 4140
+        },
+        {
+          "text": "warfare,",
+          "startMs": 4140,
+          "endMs": 4420
+        },
+        {
+          "text": "the",
+          "startMs": 4900,
+          "endMs": 5040
+        },
+        {
+          "text": "atomic",
+          "startMs": 5040,
+          "endMs": 5280
+        },
+        {
+          "text": "bomb.",
+          "startMs": 5280,
+          "endMs": 5520
+        }
+      ],
+      "durationMs": 6200,
+      "narration": "My parents were physicists and worked on the technology that defined the last era of warfare, the atomic bomb."
+    },
+    {
+      "type": "doc",
+      "narration": "Now he says his words were dumb and wrong... and taken out of context. His host says: I pushed him to provoke.",
+      "emphasis": [
+        "context",
+        "pushed",
+        "him"
+      ],
+      "red": [],
+      "props": {
+        "cap": "low",
+        "hide": [
+          "his",
+          "words",
+          "were",
+          "dumb",
+          "wrong"
+        ],
+        "shots": [
+          {
+            "kind": "quote",
+            "text": "It was totally dumb and wrong and that's on me.",
+            "source": "Alexandr Wang on X, December 29",
+            "highlight": "totally dumb and wrong"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/meta-ai-chief-recording/media/guillaume-pousaz-alexandr-wang-the-grove.jpg",
+            "focus": "38% 50%",
+            "on": "taken",
+            "move": "out"
+          },
+          {
+            "kind": "article",
+            "source": "Neil Mehta, Greenoaks",
+            "date": "Statement, December 29, 2026",
+            "text": "“I deliberately challenged him to be provocative…”",
+            "mark": "deliberately challenged him",
+            "markOn": "pushed",
+            "on": "His"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Now he says his words were dumb and wrong... and taken out of context. His host says: I pushed him to provoke.|None",
+      "audio": "videos/meta-ai-chief-recording/scene-08.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 40,
+          "endMs": 246
+        },
+        {
+          "text": "he",
+          "startMs": 246,
+          "endMs": 410
+        },
+        {
+          "text": "says",
+          "startMs": 410,
+          "endMs": 656
+        },
+        {
+          "text": "his",
+          "startMs": 656,
+          "endMs": 861
+        },
+        {
+          "text": "words",
+          "startMs": 861,
+          "endMs": 1149
+        },
+        {
+          "text": "were",
+          "startMs": 1149,
+          "endMs": 1395
+        },
+        {
+          "text": "dumb",
+          "startMs": 1395,
+          "endMs": 1642
+        },
+        {
+          "text": "and",
+          "startMs": 1642,
+          "endMs": 1847
+        },
+        {
+          "text": "wrong...",
+          "startMs": 1847,
+          "endMs": 2134
+        },
+        {
+          "text": "and",
+          "startMs": 2340,
+          "endMs": 2545
+        },
+        {
+          "text": "taken",
+          "startMs": 2545,
+          "endMs": 2832
+        },
+        {
+          "text": "out",
+          "startMs": 2832,
+          "endMs": 3038
+        },
+        {
+          "text": "of",
+          "startMs": 3038,
+          "endMs": 3202
+        },
+        {
+          "text": "context.",
+          "startMs": 3202,
+          "endMs": 3571
+        },
+        {
+          "text": "His",
+          "startMs": 3901,
+          "endMs": 4097
+        },
+        {
+          "text": "host",
+          "startMs": 4097,
+          "endMs": 4332
+        },
+        {
+          "text": "says:",
+          "startMs": 4332,
+          "endMs": 4566
+        },
+        {
+          "text": "I",
+          "startMs": 4896,
+          "endMs": 4999
+        },
+        {
+          "text": "pushed",
+          "startMs": 4999,
+          "endMs": 5274
+        },
+        {
+          "text": "him",
+          "startMs": 5274,
+          "endMs": 5446
+        },
+        {
+          "text": "to",
+          "startMs": 5446,
+          "endMs": 5583
+        },
+        {
+          "text": "provoke.",
+          "startMs": 5583,
+          "endMs": 5892
+        }
+      ],
+      "durationMs": 6152
+    },
+    {
+      "type": "doc",
+      "narration": "So when a tech boss sells you AI, ask one thing. What does he say when the door is closed?",
+      "emphasis": [
+        "ask",
+        "one",
+        "thing"
+      ],
+      "red": [
+        "door",
+        "closed"
+      ],
+      "props": {
+        "cap": "low",
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/meta-ai-chief-recording/media/aerial-view-of-facebook-campus-in-menlo-.jpg",
+            "move": "right"
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-ai-chief-recording/media/dc-hall.mp4",
+            "on": "ask",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/meta-ai-chief-recording/media/dc-door.mp4",
+            "on": "when",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So when a tech boss sells you AI, ask one thing. What does he say when the door is closed?|None",
+      "audio": "videos/meta-ai-chief-recording/scene-09.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 197
+        },
+        {
+          "text": "when",
+          "startMs": 197,
+          "endMs": 434
+        },
+        {
+          "text": "a",
+          "startMs": 434,
+          "endMs": 552
+        },
+        {
+          "text": "tech",
+          "startMs": 552,
+          "endMs": 788
+        },
+        {
+          "text": "boss",
+          "startMs": 788,
+          "endMs": 1024
+        },
+        {
+          "text": "sells",
+          "startMs": 1024,
+          "endMs": 1300
+        },
+        {
+          "text": "you",
+          "startMs": 1300,
+          "endMs": 1496
+        },
+        {
+          "text": "AI,",
+          "startMs": 1496,
+          "endMs": 1654
+        },
+        {
+          "text": "ask",
+          "startMs": 1772,
+          "endMs": 1969
+        },
+        {
+          "text": "one",
+          "startMs": 1969,
+          "endMs": 2166
+        },
+        {
+          "text": "thing.",
+          "startMs": 2166,
+          "endMs": 2441
+        },
+        {
+          "text": "What",
+          "startMs": 2771,
+          "endMs": 2946
+        },
+        {
+          "text": "does",
+          "startMs": 2946,
+          "endMs": 3121
+        },
+        {
+          "text": "he",
+          "startMs": 3121,
+          "endMs": 3238
+        },
+        {
+          "text": "say",
+          "startMs": 3238,
+          "endMs": 3383
+        },
+        {
+          "text": "when",
+          "startMs": 3383,
+          "endMs": 3558
+        },
+        {
+          "text": "the",
+          "startMs": 3558,
+          "endMs": 3704
+        },
+        {
+          "text": "door",
+          "startMs": 3704,
+          "endMs": 3879
+        },
+        {
+          "text": "is",
+          "startMs": 3879,
+          "endMs": 3995
+        },
+        {
+          "text": "closed?",
+          "startMs": 3995,
+          "endMs": 4228
+        }
+      ],
+      "durationMs": 4488
+    },
+    {
+      "type": "doc",
+      "narration": "Was it a slip, or the truth? Comment one. Like this if you're proudly human. And subscribe... Zuckerberg faces Congress in February.",
+      "emphasis": [
+        "slip",
+        "truth"
+      ],
+      "red": [],
+      "props": {
+        "cap": "low",
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/meta-ai-chief-recording/media/reels.mp4",
+            "start": 0,
+            "comment": [
+              "A slip. Or was it?",
+              "Comment"
+            ],
+            "like": "Like",
+            "subscribe": "subscribe"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Was it a slip, or the truth? Comment one. Like this if you're proudly human. And subscribe... Zuckerberg faces Congress in February.|None",
+      "audio": "videos/meta-ai-chief-recording/scene-10.mp3",
+      "words": [
+        {
+          "text": "Was",
+          "startMs": 40,
+          "endMs": 187
+        },
+        {
+          "text": "it",
+          "startMs": 187,
+          "endMs": 305
+        },
+        {
+          "text": "a",
+          "startMs": 305,
+          "endMs": 394
+        },
+        {
+          "text": "slip,",
+          "startMs": 394,
+          "endMs": 571
+        },
+        {
+          "text": "or",
+          "startMs": 660,
+          "endMs": 778
+        },
+        {
+          "text": "the",
+          "startMs": 778,
+          "endMs": 926
+        },
+        {
+          "text": "truth?",
+          "startMs": 926,
+          "endMs": 1132
+        },
+        {
+          "text": "Comment",
+          "startMs": 1459,
+          "endMs": 1795
+        },
+        {
+          "text": "one.",
+          "startMs": 1795,
+          "endMs": 1981
+        },
+        {
+          "text": "Like",
+          "startMs": 2311,
+          "endMs": 2531
+        },
+        {
+          "text": "this",
+          "startMs": 2531,
+          "endMs": 2751
+        },
+        {
+          "text": "if",
+          "startMs": 2751,
+          "endMs": 2898
+        },
+        {
+          "text": "you're",
+          "startMs": 2898,
+          "endMs": 3192
+        },
+        {
+          "text": "proudly",
+          "startMs": 3192,
+          "endMs": 3522
+        },
+        {
+          "text": "human.",
+          "startMs": 3522,
+          "endMs": 3779
+        },
+        {
+          "text": "And",
+          "startMs": 4109,
+          "endMs": 4307
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 4307,
+          "endMs": 4744
+        },
+        {
+          "text": "Zuckerberg",
+          "startMs": 5072,
+          "endMs": 5616
+        },
+        {
+          "text": "faces",
+          "startMs": 5616,
+          "endMs": 5934
+        },
+        {
+          "text": "Congress",
+          "startMs": 5934,
+          "endMs": 6388
+        },
+        {
+          "text": "in",
+          "startMs": 6388,
+          "endMs": 6569
+        },
+        {
+          "text": "February.",
+          "startMs": 6569,
+          "endMs": 7023
+        }
+      ],
+      "durationMs": 7283
+    },
+    {
+      "type": "doc",
+      "narration": "Because it all started with",
+      "emphasis": [
+        "started"
+      ],
+      "red": [],
+      "tail_ms": 40,
+      "props": {
+        "cap": "top",
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/meta-ai-chief-recording/media/wang-open.jpg",
+            "focus": "50% 0%",
+            "move": "out",
+            "instant": true,
+            "big": [
+              {
+                "t": "HUMANS ARE"
+              },
+              {
+                "t": "SO STUPID",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Because it all started with|40",
+      "audio": "videos/meta-ai-chief-recording/scene-11.mp3",
+      "words": [
+        {
+          "text": "Because",
+          "startMs": 40,
+          "endMs": 327
+        },
+        {
+          "text": "it",
+          "startMs": 327,
+          "endMs": 455
+        },
+        {
+          "text": "all",
+          "startMs": 455,
+          "endMs": 614
+        },
+        {
+          "text": "started",
+          "startMs": 614,
+          "endMs": 901
+        },
+        {
+          "text": "with",
+          "startMs": 901,
+          "endMs": 1093
+        }
+      ],
+      "durationMs": 1133
+    }
+  ]
+}
