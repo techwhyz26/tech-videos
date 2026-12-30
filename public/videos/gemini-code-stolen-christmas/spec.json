@@ -1,0 +1,1982 @@
+{
+  "slug": "gemini-code-stolen-christmas",
+  "title": "Gemini code stolen on Christmas: she'd fought this before",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "story",
+  "theme": "ember",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "boards": {
+    "case": {
+      "items": [
+        {
+          "id": "heather",
+          "kind": "photo",
+          "name": "HEATHER ADKINS",
+          "x": 540,
+          "y": 760,
+          "w": 400,
+          "h": 480,
+          "rot": -2,
+          "src": "videos/gemini-code-stolen-christmas/media/p-heather.jpg"
+        },
+        {
+          "id": "y2009",
+          "kind": "logo",
+          "name": "DEC 2009",
+          "x": 285,
+          "y": 370,
+          "w": 350,
+          "h": 170,
+          "rot": -4,
+          "color": "#b3201f"
+        },
+        {
+          "id": "y2026",
+          "kind": "logo",
+          "name": "DEC 2026",
+          "x": 795,
+          "y": 370,
+          "w": 350,
+          "h": 170,
+          "rot": 3,
+          "color": "#b3201f"
+        },
+        {
+          "id": "google",
+          "kind": "logo",
+          "src": "logos/google.svg",
+          "x": 540,
+          "y": 1110,
+          "w": 320,
+          "h": 160,
+          "rot": 2
+        },
+        {
+          "id": "test1",
+          "kind": "logo",
+          "name": "TEST SERVER",
+          "x": 270,
+          "y": 1300,
+          "w": 340,
+          "h": 160,
+          "rot": 3
+        },
+        {
+          "id": "test2",
+          "kind": "logo",
+          "name": "TEST SYSTEM",
+          "x": 810,
+          "y": 1300,
+          "w": 340,
+          "h": 160,
+          "rot": -3
+        }
+      ],
+      "strings": [
+        {
+          "from": "heather",
+          "to": "y2009"
+        },
+        {
+          "from": "heather",
+          "to": "y2026"
+        },
+        {
+          "from": "heather",
+          "to": "google"
+        }
+      ]
+    }
+  },
+  "caption": "Google's Gemini code was stolen on Christmas, and one of the people who announced it, Heather Adkins, had fought a December hack at Google before.\n\nGoogle says an attacker used a flaw involving an employee credential to copy code for Gemini 4 Hydrogen and Gemini 4 Carbon on December 24 and 25. The FBI is reportedly investigating. Google says it saw no sign that user data was accessed, and has not said whether the model weights were taken. In December 2009, Operation Aurora hit Google too, and the code of its password system was reportedly stolen. There is no known link between the two attacks.\n\nWould you tell the world you got hacked: yes or no?\n\n#google #gemini #heatheradkins #cybersecurity #technews #shorts\nFootage: Google (Hacking Google, 2022), Prelinger Archives home movies via Archive.org.\n\nPhotos & footage: Coolcaesar (CC BY-SA 3.0); G. Edward Johnson (CC BY 4.0), via Wikimedia Commons",
+  "source": {
+    "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion (PBS NewsHour)",
+    "link": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
+  },
+  "thumbnail": {
+    "text": "GEMINI CODE STOLEN",
+    "highlight": [
+      "STOLEN"
+    ],
+    "src": "videos/gemini-code-stolen-christmas/media/xmas-office-still.jpg",
+    "focus": "8% 50%"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "A hacker stole Google's Gemini code... on Christmas.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/xmas-office.mp4",
+            "start": 0,
+            "focus": "8% 50%",
+            "hit": true,
+            "instant": true,
+            "steady": true,
+            "bigPos": "bottom",
+            "bigPad": 395,
+            "hide": [
+              "A",
+              "hacker",
+              "Google's"
+            ],
+            "big": [
+              {
+                "t": "GEMINI CODE",
+                "on": "Gemini"
+              },
+              {
+                "t": "STOLEN",
+                "on": "stole",
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/red-in.mp4",
+            "start": 2,
+            "on": "code"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/xmas-gift.mp4",
+            "start": 1,
+            "focus": "45% 50%",
+            "zoom": "50% 50%",
+            "on": "on"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|A hacker stole Google's Gemini code... on Christmas.|None",
+      "audio": "videos/gemini-code-stolen-christmas/scene-01.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 40,
+          "endMs": 171
+        },
+        {
+          "text": "hacker",
+          "startMs": 171,
+          "endMs": 521
+        },
+        {
+          "text": "stole",
+          "startMs": 521,
+          "endMs": 827
+        },
+        {
+          "text": "Google's",
+          "startMs": 827,
+          "endMs": 1264
+        },
+        {
+          "text": "Gemini",
+          "startMs": 1264,
+          "endMs": 1614
+        },
+        {
+          "text": "code...",
+          "startMs": 1614,
+          "endMs": 1876
+        },
+        {
+          "text": "on",
+          "startMs": 2094,
+          "endMs": 2269
+        },
+        {
+          "text": "Christmas.",
+          "startMs": 2269,
+          "endMs": 2750
+        }
+      ],
+      "durationMs": 3010
+    },
+    {
+      "type": "doc",
+      "narration": "Google says the thief copied code from two models, Hydrogen and Carbon. And the FBI is reportedly on it.",
+      "emphasis": [
+        "copied"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/bayview.mp4",
+            "start": 0.8
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/office-holiday.mp4",
+            "start": 2.5,
+            "on": "two",
+            "focus": "50% 50%",
+            "bigPos": "bottom",
+            "big": [
+              {
+                "t": "HYDROGEN",
+                "on": "Hydrogen"
+              },
+              {
+                "t": "CARBON",
+                "on": "Carbon"
+              }
+            ]
+          },
+          {
+            "kind": "photo",
+            "src": "videos/gemini-code-stolen-christmas/media/fbi-building-diagonal-washington-dc-2026.jpg",
+            "on": "And",
+            "focus": "20% 50%",
+            "move": "in",
+            "bigPos": "bottom",
+            "big": [
+              {
+                "t": "FBI",
+                "on": "FBI"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Google says the thief copied code from two models, Hydrogen and Carbon. And the FBI is reportedly on it.|None",
+      "audio": "videos/gemini-code-stolen-christmas/scene-02.mp3",
+      "words": [
+        {
+          "text": "Google",
+          "startMs": 40,
+          "endMs": 399
+        },
+        {
+          "text": "says",
+          "startMs": 399,
+          "endMs": 668
+        },
+        {
+          "text": "the",
+          "startMs": 668,
+          "endMs": 893
+        },
+        {
+          "text": "thief",
+          "startMs": 893,
+          "endMs": 1207
+        },
+        {
+          "text": "copied",
+          "startMs": 1207,
+          "endMs": 1566
+        },
+        {
+          "text": "code",
+          "startMs": 1566,
+          "endMs": 1835
+        },
+        {
+          "text": "from",
+          "startMs": 1835,
+          "endMs": 2105
+        },
+        {
+          "text": "two",
+          "startMs": 2105,
+          "endMs": 2329
+        },
+        {
+          "text": "models,",
+          "startMs": 2329,
+          "endMs": 2688
+        },
+        {
+          "text": "Hydrogen",
+          "startMs": 2823,
+          "endMs": 3272
+        },
+        {
+          "text": "and",
+          "startMs": 3272,
+          "endMs": 3496
+        },
+        {
+          "text": "Carbon.",
+          "startMs": 3496,
+          "endMs": 3855
+        },
+        {
+          "text": "And",
+          "startMs": 4185,
+          "endMs": 4409
+        },
+        {
+          "text": "the",
+          "startMs": 4409,
+          "endMs": 4633
+        },
+        {
+          "text": "FBI",
+          "startMs": 4633,
+          "endMs": 4857
+        },
+        {
+          "text": "is",
+          "startMs": 4857,
+          "endMs": 5037
+        },
+        {
+          "text": "reportedly",
+          "startMs": 5037,
+          "endMs": 5575
+        },
+        {
+          "text": "on",
+          "startMs": 5575,
+          "endMs": 5755
+        },
+        {
+          "text": "it.",
+          "startMs": 5755,
+          "endMs": 5934
+        }
+      ],
+      "durationMs": 6194
+    },
+    {
+      "type": "doc",
+      "narration": "One of the people who had to announce it?",
+      "emphasis": [
+        "announce"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/heather-walk.mp4",
+            "start": 1,
+            "focus": "36% 50%"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|One of the people who had to announce it?|None",
+      "audio": "videos/gemini-code-stolen-christmas/scene-03.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 40,
+          "endMs": 193
+        },
+        {
+          "text": "of",
+          "startMs": 193,
+          "endMs": 316
+        },
+        {
+          "text": "the",
+          "startMs": 316,
+          "endMs": 469
+        },
+        {
+          "text": "people",
+          "startMs": 469,
+          "endMs": 714
+        },
+        {
+          "text": "who",
+          "startMs": 714,
+          "endMs": 868
+        },
+        {
+          "text": "had",
+          "startMs": 868,
+          "endMs": 1021
+        },
+        {
+          "text": "to",
+          "startMs": 1021,
+          "endMs": 1144
+        },
+        {
+          "text": "announce",
+          "startMs": 1144,
+          "endMs": 1450
+        },
+        {
+          "text": "it?",
+          "startMs": 1450,
+          "endMs": 1573
+        }
+      ],
+      "durationMs": 1833
+    },
+    {
+      "type": "doc",
+      "narration": "Heather Adkins.",
+      "tail_ms": 900,
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "page",
+            "src": "videos/gemini-code-stolen-christmas/media/heather-dark-still.jpg",
+            "focus": "28% 20%",
+            "name": [
+              "HEATHER",
+              "ADKINS"
+            ],
+            "text": "Vice president of security engineering at Google.",
+            "mark": "security engineering",
+            "markOn": "Adkins"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Heather Adkins.|900",
+      "audio": "videos/gemini-code-stolen-christmas/scene-04.mp3",
+      "words": [
+        {
+          "text": "Heather",
+          "startMs": 40,
+          "endMs": 393
+        },
+        {
+          "text": "Adkins.",
+          "startMs": 393,
+          "endMs": 707
+        }
+      ],
+      "durationMs": 1607
+    },
+    {
+      "type": "doc",
+      "bite": "videos/gemini-code-stolen-christmas/media/bite-keep.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/bite-keep.mp4",
+            "focus": "48% 40%",
+            "who": "Heather Adkins",
+            "role": "Google security, in 2022"
+          }
+        ]
+      },
+      "gain": 0.739,
+      "audio": "videos/gemini-code-stolen-christmas/media/bite-keep.mp4",
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 0,
+          "endMs": 460
+        },
+        {
+          "text": "really",
+          "startMs": 460,
+          "endMs": 660
+        },
+        {
+          "text": "complicated,",
+          "startMs": 660,
+          "endMs": 1220
+        },
+        {
+          "text": "so",
+          "startMs": 1600,
+          "endMs": 1680
+        },
+        {
+          "text": "I",
+          "startMs": 1680,
+          "endMs": 1860
+        },
+        {
+          "text": "usually",
+          "startMs": 1860,
+          "endMs": 2080
+        },
+        {
+          "text": "just",
+          "startMs": 2080,
+          "endMs": 2420
+        },
+        {
+          "text": "tell",
+          "startMs": 2420,
+          "endMs": 2600
+        },
+        {
+          "text": "them",
+          "startMs": 2600,
+          "endMs": 2800
+        },
+        {
+          "text": "that",
+          "startMs": 2800,
+          "endMs": 2940
+        },
+        {
+          "text": "I",
+          "startMs": 2940,
+          "endMs": 3060
+        },
+        {
+          "text": "keep",
+          "startMs": 3060,
+          "endMs": 3220
+        },
+        {
+          "text": "the",
+          "startMs": 3220,
+          "endMs": 3380
+        },
+        {
+          "text": "hackers",
+          "startMs": 3380,
+          "endMs": 3640
+        },
+        {
+          "text": "out",
+          "startMs": 3640,
+          "endMs": 3880
+        },
+        {
+          "text": "of",
+          "startMs": 3880,
+          "endMs": 4000
+        },
+        {
+          "text": "Google.",
+          "startMs": 4000,
+          "endMs": 4120
+        }
+      ],
+      "durationMs": 4500,
+      "narration": "It's really complicated, so I usually just tell them that I keep the hackers out of Google."
+    },
+    {
+      "type": "doc",
+      "narration": "But this was not her first ruined Christmas. Go back... seventeen years.",
+      "emphasis": [
+        "first"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "case",
+            "cam": [
+              {
+                "to": "heather",
+                "zoom": 1.2
+              },
+              {
+                "to": "y2026",
+                "zoom": 1.7,
+                "on": "ruined"
+              }
+            ]
+          },
+          {
+            "kind": "count",
+            "src": "videos/gemini-code-stolen-christmas/media/flashlights.mp4",
+            "start": 1,
+            "focus": "50% 50%",
+            "from": 2026,
+            "to": 2009,
+            "on": "Go",
+            "on2": "years"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But this was not her first ruined Christmas. Go back... seventeen years.|None",
+      "audio": "videos/gemini-code-stolen-christmas/scene-06.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 38,
+          "endMs": 223
+        },
+        {
+          "text": "this",
+          "startMs": 223,
+          "endMs": 444
+        },
+        {
+          "text": "was",
+          "startMs": 444,
+          "endMs": 629
+        },
+        {
+          "text": "not",
+          "startMs": 629,
+          "endMs": 814
+        },
+        {
+          "text": "her",
+          "startMs": 814,
+          "endMs": 998
+        },
+        {
+          "text": "first",
+          "startMs": 998,
+          "endMs": 1257
+        },
+        {
+          "text": "ruined",
+          "startMs": 1257,
+          "endMs": 1552
+        },
+        {
+          "text": "Christmas.",
+          "startMs": 1552,
+          "endMs": 1958
+        },
+        {
+          "text": "Go",
+          "startMs": 2274,
+          "endMs": 2428
+        },
+        {
+          "text": "back...",
+          "startMs": 2428,
+          "endMs": 2659
+        },
+        {
+          "text": "seventeen",
+          "startMs": 2851,
+          "endMs": 3274
+        },
+        {
+          "text": "years.",
+          "startMs": 3274,
+          "endMs": 3543
+        }
+      ],
+      "durationMs": 3803
+    },
+    {
+      "type": "doc",
+      "narration": "December two thousand nine. One Google employee gets a message... and clicks the link.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/dec-cal.mp4",
+            "start": 1,
+            "focus": "3% 50%",
+            "steady": true,
+            "zoom": "50% 20%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/msg-link.mp4",
+            "start": 3.5,
+            "focus": "24% 50%",
+            "on": "gets",
+            "steady": true,
+            "bigPos": "bottom",
+            "big": [
+              {
+                "t": "ONE CLICK",
+                "on": "clicks",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|December two thousand nine. One Google employee gets a message... and clicks the link.|None",
+      "audio": "videos/gemini-code-stolen-christmas/scene-07.mp3",
+      "words": [
+        {
+          "text": "December",
+          "startMs": 28,
+          "endMs": 401
+        },
+        {
+          "text": "two",
+          "startMs": 401,
+          "endMs": 588
+        },
+        {
+          "text": "thousand",
+          "startMs": 588,
+          "endMs": 961
+        },
+        {
+          "text": "nine.",
+          "startMs": 961,
+          "endMs": 1185
+        },
+        {
+          "text": "One",
+          "startMs": 1513,
+          "endMs": 1710
+        },
+        {
+          "text": "Google",
+          "startMs": 1710,
+          "endMs": 2026
+        },
+        {
+          "text": "employee",
+          "startMs": 2026,
+          "endMs": 2420
+        },
+        {
+          "text": "gets",
+          "startMs": 2420,
+          "endMs": 2657
+        },
+        {
+          "text": "a",
+          "startMs": 2657,
+          "endMs": 2775
+        },
+        {
+          "text": "message...",
+          "startMs": 2775,
+          "endMs": 3130
+        },
+        {
+          "text": "and",
+          "startMs": 3327,
+          "endMs": 3525
+        },
+        {
+          "text": "clicks",
+          "startMs": 3525,
+          "endMs": 3840
+        },
+        {
+          "text": "the",
+          "startMs": 3840,
+          "endMs": 4037
+        },
+        {
+          "text": "link.",
+          "startMs": 4037,
+          "endMs": 4274
+        }
+      ],
+      "durationMs": 4534
+    },
+    {
+      "type": "doc",
+      "narration": "Hackers were in. They reportedly took the code of Google's password system. And one hiding place? A server meant for testing.",
+      "emphasis": [
+        "password"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/red-in.mp4",
+            "start": 2,
+            "focus": "50% 50%",
+            "bigPos": "bottom",
+            "big": [
+              {
+                "t": "THEY'RE IN",
+                "on": "Hackers",
+                "color": "red",
+                "hide": [
+                  "Hackers",
+                  "were",
+                  "in"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/aurora-hex.mp4",
+            "start": 0.8,
+            "focus": "88% 50%",
+            "on": "They"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/test-server.mp4",
+            "start": 5,
+            "focus": "50% 50%",
+            "on": "And"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Hackers were in. They reportedly took the code of Google's password system. And one hiding place? A server meant for testing.|None",
+      "audio": "videos/gemini-code-stolen-christmas/scene-08.mp3",
+      "words": [
+        {
+          "text": "Hackers",
+          "startMs": 40,
+          "endMs": 342
+        },
+        {
+          "text": "were",
+          "startMs": 342,
+          "endMs": 543
+        },
+        {
+          "text": "in.",
+          "startMs": 543,
+          "endMs": 677
+        },
+        {
+          "text": "They",
+          "startMs": 1007,
+          "endMs": 1241
+        },
+        {
+          "text": "reportedly",
+          "startMs": 1241,
+          "endMs": 1708
+        },
+        {
+          "text": "took",
+          "startMs": 1708,
+          "endMs": 1942
+        },
+        {
+          "text": "the",
+          "startMs": 1942,
+          "endMs": 2136
+        },
+        {
+          "text": "code",
+          "startMs": 2136,
+          "endMs": 2370
+        },
+        {
+          "text": "of",
+          "startMs": 2370,
+          "endMs": 2526
+        },
+        {
+          "text": "Google's",
+          "startMs": 2526,
+          "endMs": 2915
+        },
+        {
+          "text": "password",
+          "startMs": 2915,
+          "endMs": 3304
+        },
+        {
+          "text": "system.",
+          "startMs": 3304,
+          "endMs": 3616
+        },
+        {
+          "text": "And",
+          "startMs": 3946,
+          "endMs": 4133
+        },
+        {
+          "text": "one",
+          "startMs": 4133,
+          "endMs": 4320
+        },
+        {
+          "text": "hiding",
+          "startMs": 4320,
+          "endMs": 4620
+        },
+        {
+          "text": "place?",
+          "startMs": 4620,
+          "endMs": 4883
+        },
+        {
+          "text": "A",
+          "startMs": 5204,
+          "endMs": 5303
+        },
+        {
+          "text": "server",
+          "startMs": 5303,
+          "endMs": 5565
+        },
+        {
+          "text": "meant",
+          "startMs": 5565,
+          "endMs": 5795
+        },
+        {
+          "text": "for",
+          "startMs": 5795,
+          "endMs": 5959
+        },
+        {
+          "text": "testing.",
+          "startMs": 5959,
+          "endMs": 6254
+        }
+      ],
+      "durationMs": 6514
+    },
+    {
+      "type": "doc",
+      "narration": "Now guess where this year's thief got in. A testing system. In December. Again.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "case",
+            "cam": [
+              {
+                "to": "test1",
+                "zoom": 1.7
+              },
+              {
+                "to": "test2",
+                "zoom": 1.7,
+                "on": "testing"
+              },
+              {
+                "to": [
+                  540,
+                  900
+                ],
+                "zoom": 0.94,
+                "on": "December"
+              }
+            ],
+            "strings": [
+              {
+                "from": "y2009",
+                "to": "test1"
+              },
+              {
+                "from": "y2026",
+                "to": "test2",
+                "on": "testing"
+              }
+            ],
+            "bigPos": "bottom",
+            "bigPad": 250,
+            "big": [
+              {
+                "t": "AGAIN",
+                "on": "Again",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Now guess where this year's thief got in. A testing system. In December. Again.|None",
+      "audio": "videos/gemini-code-stolen-christmas/scene-09.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 40,
+          "endMs": 197
+        },
+        {
+          "text": "guess",
+          "startMs": 197,
+          "endMs": 417
+        },
+        {
+          "text": "where",
+          "startMs": 417,
+          "endMs": 637
+        },
+        {
+          "text": "this",
+          "startMs": 637,
+          "endMs": 826
+        },
+        {
+          "text": "year's",
+          "startMs": 826,
+          "endMs": 1077
+        },
+        {
+          "text": "thief",
+          "startMs": 1077,
+          "endMs": 1297
+        },
+        {
+          "text": "got",
+          "startMs": 1297,
+          "endMs": 1454
+        },
+        {
+          "text": "in.",
+          "startMs": 1454,
+          "endMs": 1580
+        },
+        {
+          "text": "A",
+          "startMs": 1903,
+          "endMs": 2018
+        },
+        {
+          "text": "testing",
+          "startMs": 2018,
+          "endMs": 2361
+        },
+        {
+          "text": "system.",
+          "startMs": 2361,
+          "endMs": 2667
+        },
+        {
+          "text": "In",
+          "startMs": 2997,
+          "endMs": 3145
+        },
+        {
+          "text": "December.",
+          "startMs": 3145,
+          "endMs": 3516
+        },
+        {
+          "text": "Again.",
+          "startMs": 3846,
+          "endMs": 4105
+        }
+      ],
+      "durationMs": 4365
+    },
+    {
+      "type": "doc",
+      "narration": "So is Christmas just bad luck? She has a theory.",
+      "emphasis": [
+        "theory"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/xmas-tree.mp4",
+            "start": 1,
+            "focus": "20% 50%",
+            "zoom": "50% 50%",
+            "bigPos": "bottom",
+            "big": [
+              {
+                "t": "BAD LUCK?",
+                "on": "bad"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/heather-walk.mp4",
+            "start": 2.2,
+            "focus": "38% 50%",
+            "on": "She"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So is Christmas just bad luck? She has a theory.|None",
+      "audio": "videos/gemini-code-stolen-christmas/scene-10.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 185
+        },
+        {
+          "text": "is",
+          "startMs": 185,
+          "endMs": 330
+        },
+        {
+          "text": "Christmas",
+          "startMs": 330,
+          "endMs": 730
+        },
+        {
+          "text": "just",
+          "startMs": 730,
+          "endMs": 948
+        },
+        {
+          "text": "bad",
+          "startMs": 948,
+          "endMs": 1129
+        },
+        {
+          "text": "luck?",
+          "startMs": 1129,
+          "endMs": 1347
+        },
+        {
+          "text": "She",
+          "startMs": 1667,
+          "endMs": 1829
+        },
+        {
+          "text": "has",
+          "startMs": 1829,
+          "endMs": 1990
+        },
+        {
+          "text": "a",
+          "startMs": 1990,
+          "endMs": 2087
+        },
+        {
+          "text": "theory.",
+          "startMs": 2087,
+          "endMs": 2346
+        }
+      ],
+      "durationMs": 2606
+    },
+    {
+      "type": "doc",
+      "bite": "videos/gemini-code-stolen-christmas/media/bite-holiday.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/bite-holiday.mp4",
+            "focus": "8% 50%",
+            "who": "Heather Adkins",
+            "role": "Google security, in 2022"
+          }
+        ]
+      },
+      "gain": 0.695,
+      "audio": "videos/gemini-code-stolen-christmas/media/bite-holiday.mp4",
+      "words": [
+        {
+          "text": "We",
+          "startMs": 0,
+          "endMs": 440
+        },
+        {
+          "text": "always",
+          "startMs": 440,
+          "endMs": 680
+        },
+        {
+          "text": "wonder",
+          "startMs": 680,
+          "endMs": 960
+        },
+        {
+          "text": "if",
+          "startMs": 960,
+          "endMs": 1380
+        },
+        {
+          "text": "the",
+          "startMs": 1380,
+          "endMs": 1540
+        },
+        {
+          "text": "attackers",
+          "startMs": 1540,
+          "endMs": 1880
+        },
+        {
+          "text": "pick",
+          "startMs": 1880,
+          "endMs": 2200
+        },
+        {
+          "text": "the",
+          "startMs": 2200,
+          "endMs": 2360
+        },
+        {
+          "text": "holidays",
+          "startMs": 2360,
+          "endMs": 2740
+        },
+        {
+          "text": "on",
+          "startMs": 2740,
+          "endMs": 3840
+        },
+        {
+          "text": "purpose.",
+          "startMs": 3840,
+          "endMs": 4080
+        }
+      ],
+      "durationMs": 4700,
+      "narration": "We always wonder if the attackers pick the holidays on purpose."
+    },
+    {
+      "type": "doc",
+      "narration": "Back then, they cut everyone off Google's network. Even her. It worked. And she left a message for the next one.",
+      "emphasis": [
+        "message"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/lockdown.mp4",
+            "start": 2.2,
+            "focus": "49% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/login.mp4",
+            "start": 1.6,
+            "focus": "3% 50%",
+            "on": "Even",
+            "steady": true,
+            "bigPos": "bottom",
+            "big": [
+              {
+                "t": "EVEN HER",
+                "on": "Even"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/purge.mp4",
+            "start": 5.4,
+            "focus": "45% 50%",
+            "on": "It"
+          },
+          {
+            "kind": "board",
+            "board": "case",
+            "cam": [
+              {
+                "to": [
+                  540,
+                  900
+                ],
+                "zoom": 0.94
+              }
+            ],
+            "ring": "heather",
+            "on": "she"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Back then, they cut everyone off Google's network. Even her. It worked. And she left a message for the next one.|None",
+      "audio": "videos/gemini-code-stolen-christmas/scene-12.mp3",
+      "words": [
+        {
+          "text": "Back",
+          "startMs": 38,
+          "endMs": 258
+        },
+        {
+          "text": "then,",
+          "startMs": 258,
+          "endMs": 477
+        },
+        {
+          "text": "they",
+          "startMs": 587,
+          "endMs": 807
+        },
+        {
+          "text": "cut",
+          "startMs": 807,
+          "endMs": 990
+        },
+        {
+          "text": "everyone",
+          "startMs": 990,
+          "endMs": 1356
+        },
+        {
+          "text": "off",
+          "startMs": 1356,
+          "endMs": 1539
+        },
+        {
+          "text": "Google's",
+          "startMs": 1539,
+          "endMs": 1905
+        },
+        {
+          "text": "network.",
+          "startMs": 1905,
+          "endMs": 2234
+        },
+        {
+          "text": "Even",
+          "startMs": 2564,
+          "endMs": 2770
+        },
+        {
+          "text": "her.",
+          "startMs": 2770,
+          "endMs": 2942
+        },
+        {
+          "text": "It",
+          "startMs": 3265,
+          "endMs": 3400
+        },
+        {
+          "text": "worked.",
+          "startMs": 3400,
+          "endMs": 3669
+        },
+        {
+          "text": "And",
+          "startMs": 3999,
+          "endMs": 4156
+        },
+        {
+          "text": "she",
+          "startMs": 4156,
+          "endMs": 4313
+        },
+        {
+          "text": "left",
+          "startMs": 4313,
+          "endMs": 4501
+        },
+        {
+          "text": "a",
+          "startMs": 4501,
+          "endMs": 4596
+        },
+        {
+          "text": "message",
+          "startMs": 4596,
+          "endMs": 4878
+        },
+        {
+          "text": "for",
+          "startMs": 4878,
+          "endMs": 5035
+        },
+        {
+          "text": "the",
+          "startMs": 5035,
+          "endMs": 5192
+        },
+        {
+          "text": "next",
+          "startMs": 5192,
+          "endMs": 5381
+        },
+        {
+          "text": "one.",
+          "startMs": 5381,
+          "endMs": 5538
+        }
+      ],
+      "durationMs": 5798
+    },
+    {
+      "type": "doc",
+      "bite": "videos/gemini-code-stolen-christmas/media/bite-badday.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/bite-badday.mp4",
+            "focus": "49% 40%",
+            "who": "Heather Adkins",
+            "role": "Google security, in 2022"
+          }
+        ]
+      },
+      "gain": 0.68,
+      "audio": "videos/gemini-code-stolen-christmas/media/bite-badday.mp4",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 0,
+          "endMs": 640
+        },
+        {
+          "text": "if",
+          "startMs": 640,
+          "endMs": 1140
+        },
+        {
+          "text": "they",
+          "startMs": 1140,
+          "endMs": 1260
+        },
+        {
+          "text": "do",
+          "startMs": 1260,
+          "endMs": 1400
+        },
+        {
+          "text": "try",
+          "startMs": 1400,
+          "endMs": 1680
+        },
+        {
+          "text": "again,",
+          "startMs": 1680,
+          "endMs": 2040
+        },
+        {
+          "text": "I",
+          "startMs": 2740,
+          "endMs": 3960
+        },
+        {
+          "text": "want",
+          "startMs": 3960,
+          "endMs": 4080
+        },
+        {
+          "text": "them",
+          "startMs": 4080,
+          "endMs": 4240
+        },
+        {
+          "text": "to",
+          "startMs": 4240,
+          "endMs": 4400
+        },
+        {
+          "text": "have",
+          "startMs": 4400,
+          "endMs": 4780
+        },
+        {
+          "text": "a",
+          "startMs": 4780,
+          "endMs": 5700
+        },
+        {
+          "text": "very",
+          "startMs": 5700,
+          "endMs": 5960
+        },
+        {
+          "text": "bad",
+          "startMs": 5960,
+          "endMs": 6240
+        },
+        {
+          "text": "day.",
+          "startMs": 6240,
+          "endMs": 6560
+        }
+      ],
+      "durationMs": 7100,
+      "narration": "But if they do try again, I want them to have a very bad day."
+    },
+    {
+      "type": "doc",
+      "narration": "This year, someone tried. Google says it locked them out, with no sign user data was touched. Did they take Gemini's trained brain? Google hasn't said.",
+      "emphasis": [
+        "brain"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/attack-text.mp4",
+            "start": 1,
+            "focus": "40% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/gemini-code-stolen-christmas/media/googleplexwelcomesign-jpg.jpg",
+            "focus": "46% 50%",
+            "on": "Google"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/aurora-hex.mp4",
+            "start": 1.5,
+            "focus": "10% 50%",
+            "on": "Did"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/pichai.mp4",
+            "start": 0.5,
+            "focus": "50% 40%",
+            "on": "Google",
+            "bigPos": "bottom",
+            "big": [
+              {
+                "t": "NO ANSWER",
+                "on": "said",
+                "color": "red",
+                "hide": []
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|This year, someone tried. Google says it locked them out, with no sign user data was touched. Did they take Gemini's trained brain? Google hasn't said.|None",
+      "audio": "videos/gemini-code-stolen-christmas/scene-14.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 40,
+          "endMs": 241
+        },
+        {
+          "text": "year,",
+          "startMs": 241,
+          "endMs": 442
+        },
+        {
+          "text": "someone",
+          "startMs": 543,
+          "endMs": 845
+        },
+        {
+          "text": "tried.",
+          "startMs": 845,
+          "endMs": 1079
+        },
+        {
+          "text": "Google",
+          "startMs": 1401,
+          "endMs": 1732
+        },
+        {
+          "text": "says",
+          "startMs": 1732,
+          "endMs": 1980
+        },
+        {
+          "text": "it",
+          "startMs": 1980,
+          "endMs": 2146
+        },
+        {
+          "text": "locked",
+          "startMs": 2146,
+          "endMs": 2478
+        },
+        {
+          "text": "them",
+          "startMs": 2478,
+          "endMs": 2726
+        },
+        {
+          "text": "out,",
+          "startMs": 2726,
+          "endMs": 2933
+        },
+        {
+          "text": "with",
+          "startMs": 3057,
+          "endMs": 3306
+        },
+        {
+          "text": "no",
+          "startMs": 3306,
+          "endMs": 3472
+        },
+        {
+          "text": "sign",
+          "startMs": 3472,
+          "endMs": 3720
+        },
+        {
+          "text": "user",
+          "startMs": 3720,
+          "endMs": 3969
+        },
+        {
+          "text": "data",
+          "startMs": 3969,
+          "endMs": 4217
+        },
+        {
+          "text": "was",
+          "startMs": 4217,
+          "endMs": 4424
+        },
+        {
+          "text": "touched.",
+          "startMs": 4424,
+          "endMs": 4797
+        },
+        {
+          "text": "Did",
+          "startMs": 5127,
+          "endMs": 5314
+        },
+        {
+          "text": "they",
+          "startMs": 5314,
+          "endMs": 5539
+        },
+        {
+          "text": "take",
+          "startMs": 5539,
+          "endMs": 5764
+        },
+        {
+          "text": "Gemini's",
+          "startMs": 5764,
+          "endMs": 6139
+        },
+        {
+          "text": "trained",
+          "startMs": 6139,
+          "endMs": 6476
+        },
+        {
+          "text": "brain?",
+          "startMs": 6476,
+          "endMs": 6738
+        },
+        {
+          "text": "Google",
+          "startMs": 7067,
+          "endMs": 7350
+        },
+        {
+          "text": "hasn't",
+          "startMs": 7350,
+          "endMs": 7632
+        },
+        {
+          "text": "said.",
+          "startMs": 7632,
+          "endMs": 7844
+        }
+      ],
+      "durationMs": 8104
+    },
+    {
+      "type": "doc",
+      "narration": "The day you switch off... is the day someone tries your door.",
+      "emphasis": [
+        "door"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/xmas-tree.mp4",
+            "start": 3,
+            "focus": "30% 50%",
+            "zoom": "50% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/heather-meet.mp4",
+            "start": 2.6,
+            "focus": "58% 50%",
+            "on": "is"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The day you switch off... is the day someone tries your door.|None",
+      "audio": "videos/gemini-code-stolen-christmas/scene-15.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40,
+          "endMs": 217
+        },
+        {
+          "text": "day",
+          "startMs": 217,
+          "endMs": 394
+        },
+        {
+          "text": "you",
+          "startMs": 394,
+          "endMs": 571
+        },
+        {
+          "text": "switch",
+          "startMs": 571,
+          "endMs": 854
+        },
+        {
+          "text": "off...",
+          "startMs": 854,
+          "endMs": 1031
+        },
+        {
+          "text": "is",
+          "startMs": 1207,
+          "endMs": 1349
+        },
+        {
+          "text": "the",
+          "startMs": 1349,
+          "endMs": 1526
+        },
+        {
+          "text": "day",
+          "startMs": 1526,
+          "endMs": 1702
+        },
+        {
+          "text": "someone",
+          "startMs": 1702,
+          "endMs": 2021
+        },
+        {
+          "text": "tries",
+          "startMs": 2021,
+          "endMs": 2268
+        },
+        {
+          "text": "your",
+          "startMs": 2268,
+          "endMs": 2480
+        },
+        {
+          "text": "door.",
+          "startMs": 2480,
+          "endMs": 2693
+        }
+      ],
+      "durationMs": 2953
+    },
+    {
+      "type": "doc",
+      "narration": "Would you admit you got hacked? Comment yes or no. Hit like if you worked this Christmas. And subscribe... this case is still open.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/gemini-code-stolen-christmas/media/cta-tree.mp4",
+            "start": 1,
+            "focus": "35% 50%",
+            "zoom": 1.35,
+            "comment": [
+              "Yes, I'd tell everyone",
+              "Comment"
+            ],
+            "like": "like",
+            "subscribe": "subscribe"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Would you admit you got hacked? Comment yes or no. Hit like if you worked this Christmas. And subscribe... this case is still open.|None",
+      "audio": "videos/gemini-code-stolen-christmas/scene-16.mp3",
+      "words": [
+        {
+          "text": "Would",
+          "startMs": 40,
+          "endMs": 249
+        },
+        {
+          "text": "you",
+          "startMs": 249,
+          "endMs": 399
+        },
+        {
+          "text": "admit",
+          "startMs": 399,
+          "endMs": 608
+        },
+        {
+          "text": "you",
+          "startMs": 608,
+          "endMs": 758
+        },
+        {
+          "text": "got",
+          "startMs": 758,
+          "endMs": 907
+        },
+        {
+          "text": "hacked?",
+          "startMs": 907,
+          "endMs": 1147
+        },
+        {
+          "text": "Comment",
+          "startMs": 1465,
+          "endMs": 1834
+        },
+        {
+          "text": "yes",
+          "startMs": 1834,
+          "endMs": 2039
+        },
+        {
+          "text": "or",
+          "startMs": 2039,
+          "endMs": 2203
+        },
+        {
+          "text": "no.",
+          "startMs": 2203,
+          "endMs": 2367
+        },
+        {
+          "text": "Hit",
+          "startMs": 2697,
+          "endMs": 2851
+        },
+        {
+          "text": "like",
+          "startMs": 2851,
+          "endMs": 3035
+        },
+        {
+          "text": "if",
+          "startMs": 3035,
+          "endMs": 3158
+        },
+        {
+          "text": "you",
+          "startMs": 3158,
+          "endMs": 3311
+        },
+        {
+          "text": "worked",
+          "startMs": 3311,
+          "endMs": 3557
+        },
+        {
+          "text": "this",
+          "startMs": 3557,
+          "endMs": 3742
+        },
+        {
+          "text": "Christmas.",
+          "startMs": 3742,
+          "endMs": 4079
+        },
+        {
+          "text": "And",
+          "startMs": 4404,
+          "endMs": 4617
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 4617,
+          "endMs": 5085
+        },
+        {
+          "text": "this",
+          "startMs": 5298,
+          "endMs": 5553
+        },
+        {
+          "text": "case",
+          "startMs": 5553,
+          "endMs": 5808
+        },
+        {
+          "text": "is",
+          "startMs": 5808,
+          "endMs": 5979
+        },
+        {
+          "text": "still",
+          "startMs": 5979,
+          "endMs": 6276
+        },
+        {
+          "text": "open.",
+          "startMs": 6276,
+          "endMs": 6532
+        }
+      ],
+      "durationMs": 6792
+    },
+    {
+      "type": "doc",
+      "narration": "And while everyone unwrapped their presents,",
+      "tail_ms": 40,
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/xmas-gift.mp4",
+            "start": 2.5,
+            "focus": "45% 50%",
+            "zoom": "50% 50%",
+            "hide": [
+              "unwrapped",
+              "their",
+              "presents"
+            ],
+            "bigPos": "bottom",
+            "bigPad": 395,
+            "big": [
+              {
+                "t": "UNWRAPPED",
+                "on": "unwrapped"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/gemini-code-stolen-christmas/media/xmas-office.mp4",
+            "start": 0,
+            "focus": "8% 50%",
+            "on": "presents",
+            "transition": "cut",
+            "instant": true,
+            "steady": true,
+            "bigPos": "bottom",
+            "bigPad": 395,
+            "big": [
+              {
+                "t": "GEMINI CODE"
+              },
+              {
+                "t": "STOLEN",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And while everyone unwrapped their presents,|40",
+      "audio": "videos/gemini-code-stolen-christmas/scene-17.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 40,
+          "endMs": 215
+        },
+        {
+          "text": "while",
+          "startMs": 215,
+          "endMs": 460
+        },
+        {
+          "text": "everyone",
+          "startMs": 460,
+          "endMs": 811
+        },
+        {
+          "text": "unwrapped",
+          "startMs": 811,
+          "endMs": 1197
+        },
+        {
+          "text": "their",
+          "startMs": 1197,
+          "endMs": 1442
+        },
+        {
+          "text": "presents,",
+          "startMs": 1442,
+          "endMs": 1793
+        }
+      ],
+      "durationMs": 1833
+    }
+  ]
+}
