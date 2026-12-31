@@ -1,0 +1,1493 @@
+{
+  "slug": "grok-claude-lessons",
+  "title": "Grok was secretly trained on Claude, report says",
+  "style": "doc",
+  "look": "case",
+  "kind": "news",
+  "status": "rendered",
+  "theme": "crimson",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "Elon Musk's Grok was secretly trained on Anthropic's Claude, the New York Times reports.\n\nSpaceX engineers reportedly fed Claude's answers into Grok for more than a year. Musk says the amount was \"microscopic\" and that he cut Anthropic off, not the other way round. In February he had accused Anthropic of \"stealing training data\", and Anthropic did settle with authors for $1.5 billion over pirated books.\n\nIs it copying, or just business?\n\n#grok #claude #elonmusk #anthropic #ai #technews #shorts\nThe engineers are shown as illustrations; the server rooms are not SpaceX's own.\nFootage: NASA, CNBC / DealBook Summit via Internet Archive, NVIDIA, Dell.\n\nPhotos & footage: Bruno Sanchez-Andrade Nuño from Washingt (CC BY 2.0); Department for Science, Innovation and T (CC BY 2.0); Duncan.Hull (CC BY-SA 4.0); Razvan Orendovici from United States (CC BY 2.0); Steve Jurvetson (CC BY 2.0); TechCrunch (CC BY 2.0), via Wikimedia Commons",
+  "source": {
+    "title": "SpaceX Engineers Caught Secretly Training Grok On Anthropic's Claude, Report Says (Forbes)",
+    "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+  },
+  "thumbnail": {
+    "text": "GROK COPIED ITS RIVAL?",
+    "highlight": [
+      "COPIED"
+    ],
+    "src": "videos/grok-claude-lessons/media/cover.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Musk's Grok was secretly trained on its rival, Claude.",
+      "emphasis": [],
+      "red": [],
+      "props": {
+        "hide": [
+          "Musk's",
+          "Grok",
+          "was",
+          "secretly",
+          "trained",
+          "on",
+          "its",
+          "rival",
+          "Claude"
+        ],
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/musk-talk.mp4",
+            "start": 1.6,
+            "steady": true,
+            "instant": true,
+            "sfx": "boom",
+            "bigPad": 230,
+            "big": [
+              {
+                "t": "GROK"
+              },
+              {
+                "t": "COPIED",
+                "color": "red"
+              },
+              {
+                "t": "ITS RIVAL?"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/techs.mp4",
+            "on": "trained",
+            "steady": true,
+            "transition": "glitch",
+            "big": [
+              {
+                "t": "TRAINED ON",
+                "on": "trained"
+              }
+            ]
+          },
+          {
+            "kind": "photo",
+            "src": "videos/grok-claude-lessons/media/dario-a.jpg",
+            "focus": "45% 0%",
+            "on": "rival",
+            "move": "in",
+            "transition": "whip",
+            "big": [
+              {
+                "t": "CLAUDE",
+                "on": "rival",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "audio": "videos/grok-claude-lessons/scene-01.mp3",
+      "words": [
+        {
+          "text": "Musk's",
+          "startMs": 38,
+          "endMs": 365
+        },
+        {
+          "text": "Grok",
+          "startMs": 365,
+          "endMs": 611
+        },
+        {
+          "text": "was",
+          "startMs": 611,
+          "endMs": 816
+        },
+        {
+          "text": "secretly",
+          "startMs": 816,
+          "endMs": 1226
+        },
+        {
+          "text": "trained",
+          "startMs": 1226,
+          "endMs": 1594
+        },
+        {
+          "text": "on",
+          "startMs": 1594,
+          "endMs": 1758
+        },
+        {
+          "text": "its",
+          "startMs": 1758,
+          "endMs": 1963
+        },
+        {
+          "text": "rival,",
+          "startMs": 1963,
+          "endMs": 2250
+        },
+        {
+          "text": "Claude.",
+          "startMs": 2373,
+          "endMs": 2701
+        }
+      ],
+      "durationMs": 2961,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Musk's Grok was secretly trained on its rival, Claude.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "The New York Times says SpaceX engineers fed Claude's answers into Grok... for over a year.",
+      "emphasis": [
+        "year"
+      ],
+      "red": [],
+      "props": {
+        "cap": "top",
+        "hide": [
+          "The",
+          "New",
+          "York",
+          "Times"
+        ],
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/grok-claude-lessons/media/nyt.jpg",
+            "focus": "50% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/grok-claude-lessons/media/spacex-door.jpg",
+            "focus": "50% 20%",
+            "on": "SpaceX",
+            "move": "in"
+          },
+          {
+            "kind": "article",
+            "source": "Forbes",
+            "date": "December 30, 2026",
+            "text": "SpaceX Engineers Caught Secretly Training Grok On Anthropic's Claude, Report Says",
+            "mark": "Secretly Training Grok",
+            "markOn": "answers",
+            "on": "fed"
+          },
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/cables.mp4",
+            "on": "for",
+            "steady": true
+          }
+        ]
+      },
+      "audio": "videos/grok-claude-lessons/scene-02.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 248
+        },
+        {
+          "text": "New",
+          "startMs": 248,
+          "endMs": 470
+        },
+        {
+          "text": "York",
+          "startMs": 470,
+          "endMs": 737
+        },
+        {
+          "text": "Times",
+          "startMs": 737,
+          "endMs": 1047
+        },
+        {
+          "text": "says",
+          "startMs": 1047,
+          "endMs": 1314
+        },
+        {
+          "text": "SpaceX",
+          "startMs": 1314,
+          "endMs": 1669
+        },
+        {
+          "text": "engineers",
+          "startMs": 1669,
+          "endMs": 2157
+        },
+        {
+          "text": "fed",
+          "startMs": 2157,
+          "endMs": 2379
+        },
+        {
+          "text": "Claude's",
+          "startMs": 2379,
+          "endMs": 2823
+        },
+        {
+          "text": "answers",
+          "startMs": 2823,
+          "endMs": 3223
+        },
+        {
+          "text": "into",
+          "startMs": 3223,
+          "endMs": 3489
+        },
+        {
+          "text": "Grok...",
+          "startMs": 3489,
+          "endMs": 3756
+        },
+        {
+          "text": "for",
+          "startMs": 3978,
+          "endMs": 4200
+        },
+        {
+          "text": "over",
+          "startMs": 4200,
+          "endMs": 4466
+        },
+        {
+          "text": "a",
+          "startMs": 4466,
+          "endMs": 4599
+        },
+        {
+          "text": "year.",
+          "startMs": 4599,
+          "endMs": 4866
+        }
+      ],
+      "durationMs": 5126,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The New York Times says SpaceX engineers fed Claude's answers into Grok... for over a year.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "Anthropic, Claude's maker, kept blocking them. They came back... on personal accounts.",
+      "emphasis": [
+        "blocking"
+      ],
+      "red": [
+        "accounts"
+      ],
+      "props": {
+        "cap": "low",
+        "shots": [
+          {
+            "kind": "dossier",
+            "src": "videos/grok-claude-lessons/media/dario-c.jpg",
+            "focus": "52% 50%",
+            "box": {
+              "x": 50,
+              "y": 36,
+              "w": 56,
+              "h": 34
+            },
+            "cardTitle": "MAKER OF CLAUDE",
+            "cardTop": 980,
+            "card": [
+              [
+                "Name",
+                "Dario Amodei",
+                "Anthropic"
+              ],
+              [
+                "Job",
+                "Anthropic CEO",
+                "maker"
+              ]
+            ]
+          },
+          {
+            "kind": "face",
+            "seed": 11,
+            "label": "ENGINEER",
+            "stolenOn": "back",
+            "hot": true,
+            "on": "They",
+            "transition": "glitch"
+          }
+        ]
+      },
+      "audio": "videos/grok-claude-lessons/scene-03.mp3",
+      "words": [
+        {
+          "text": "Anthropic,",
+          "startMs": 35,
+          "endMs": 459
+        },
+        {
+          "text": "Claude's",
+          "startMs": 575,
+          "endMs": 961
+        },
+        {
+          "text": "maker,",
+          "startMs": 961,
+          "endMs": 1231
+        },
+        {
+          "text": "kept",
+          "startMs": 1346,
+          "endMs": 1578
+        },
+        {
+          "text": "blocking",
+          "startMs": 1578,
+          "endMs": 1964
+        },
+        {
+          "text": "them.",
+          "startMs": 1964,
+          "endMs": 2195
+        },
+        {
+          "text": "They",
+          "startMs": 2525,
+          "endMs": 2755
+        },
+        {
+          "text": "came",
+          "startMs": 2755,
+          "endMs": 2986
+        },
+        {
+          "text": "back...",
+          "startMs": 2986,
+          "endMs": 3216
+        },
+        {
+          "text": "on",
+          "startMs": 3408,
+          "endMs": 3562
+        },
+        {
+          "text": "personal",
+          "startMs": 3562,
+          "endMs": 3946
+        },
+        {
+          "text": "accounts.",
+          "startMs": 3946,
+          "endMs": 4330
+        }
+      ],
+      "durationMs": 4590,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Anthropic, Claude's maker, kept blocking them. They came back... on personal accounts.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "The goal? One million coding examples. They stopped at one hundred thousand.",
+      "emphasis": [
+        "goal",
+        "million"
+      ],
+      "red": [],
+      "props": {
+        "cap": "top",
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/slots.mp4",
+            "steady": true
+          },
+          {
+            "kind": "file",
+            "head": "CASE NOTES",
+            "top": 690,
+            "rows": [
+              [
+                "Wanted",
+                "1,000,000",
+                "million"
+              ],
+              [
+                "Of what",
+                "coding examples",
+                "coding"
+              ],
+              [
+                "Collected",
+                "100,000",
+                "hundred"
+              ]
+            ],
+            "stamp": "STOPPED",
+            "stampOn": "stopped",
+            "on": "One"
+          }
+        ]
+      },
+      "audio": "videos/grok-claude-lessons/scene-04.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40,
+          "endMs": 196
+        },
+        {
+          "text": "goal?",
+          "startMs": 196,
+          "endMs": 383
+        },
+        {
+          "text": "One",
+          "startMs": 713,
+          "endMs": 926
+        },
+        {
+          "text": "million",
+          "startMs": 926,
+          "endMs": 1311
+        },
+        {
+          "text": "coding",
+          "startMs": 1311,
+          "endMs": 1654
+        },
+        {
+          "text": "examples.",
+          "startMs": 1654,
+          "endMs": 2081
+        },
+        {
+          "text": "They",
+          "startMs": 2411,
+          "endMs": 2628
+        },
+        {
+          "text": "stopped",
+          "startMs": 2628,
+          "endMs": 2953
+        },
+        {
+          "text": "at",
+          "startMs": 2953,
+          "endMs": 3097
+        },
+        {
+          "text": "one",
+          "startMs": 3097,
+          "endMs": 3278
+        },
+        {
+          "text": "hundred",
+          "startMs": 3278,
+          "endMs": 3603
+        },
+        {
+          "text": "thousand.",
+          "startMs": 3603,
+          "endMs": 3964
+        }
+      ],
+      "durationMs": 4224,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The goal? One million coding examples. They stopped at one hundred thousand.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "In November, access was cut. But by whom? Musk says: I cut them off.",
+      "emphasis": [
+        "cut",
+        "whom"
+      ],
+      "red": [],
+      "props": {
+        "cap": "low",
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/techs.mp4",
+            "start": 1.6,
+            "steady": true
+          },
+          {
+            "kind": "photo",
+            "src": "videos/grok-claude-lessons/media/spacex-factory.jpg",
+            "focus": "70% 50%",
+            "on": "But",
+            "move": "left"
+          },
+          {
+            "kind": "quote",
+            "text": "they did not cut us off, I cut them off",
+            "highlight": "I cut them off",
+            "source": "Elon Musk on X",
+            "on": "Musk"
+          }
+        ]
+      },
+      "audio": "videos/grok-claude-lessons/scene-05.mp3",
+      "words": [
+        {
+          "text": "In",
+          "startMs": 33,
+          "endMs": 200
+        },
+        {
+          "text": "November,",
+          "startMs": 200,
+          "endMs": 618
+        },
+        {
+          "text": "access",
+          "startMs": 744,
+          "endMs": 1079
+        },
+        {
+          "text": "was",
+          "startMs": 1079,
+          "endMs": 1288
+        },
+        {
+          "text": "cut.",
+          "startMs": 1288,
+          "endMs": 1497
+        },
+        {
+          "text": "But",
+          "startMs": 1824,
+          "endMs": 2009
+        },
+        {
+          "text": "by",
+          "startMs": 2009,
+          "endMs": 2157
+        },
+        {
+          "text": "whom?",
+          "startMs": 2157,
+          "endMs": 2380
+        },
+        {
+          "text": "Musk",
+          "startMs": 2710,
+          "endMs": 2998
+        },
+        {
+          "text": "says:",
+          "startMs": 2998,
+          "endMs": 3287
+        },
+        {
+          "text": "I",
+          "startMs": 3617,
+          "endMs": 3715
+        },
+        {
+          "text": "cut",
+          "startMs": 3715,
+          "endMs": 3879
+        },
+        {
+          "text": "them",
+          "startMs": 3879,
+          "endMs": 4076
+        },
+        {
+          "text": "off.",
+          "startMs": 4076,
+          "endMs": 4240
+        }
+      ],
+      "durationMs": 4500,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|In November, access was cut. But by whom? Musk says: I cut them off.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "And the Claude data in Grok? Microscopic, he says. Irrelevant.",
+      "emphasis": [
+        "Claude",
+        "data"
+      ],
+      "red": [],
+      "props": {
+        "cap": "low",
+        "hide": [
+          "Microscopic",
+          "he",
+          "says",
+          "Irrelevant"
+        ],
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/chip.mp4",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/musk-hat.mp4",
+            "on": "Microscopic",
+            "steady": true,
+            "bigPad": 330,
+            "big": [
+              {
+                "t": "MICROSCOPIC",
+                "on": "Microscopic"
+              },
+              {
+                "t": "IRRELEVANT",
+                "on": "Irrelevant",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "audio": "videos/grok-claude-lessons/scene-06.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 40,
+          "endMs": 212
+        },
+        {
+          "text": "the",
+          "startMs": 212,
+          "endMs": 384
+        },
+        {
+          "text": "Claude",
+          "startMs": 384,
+          "endMs": 659
+        },
+        {
+          "text": "data",
+          "startMs": 659,
+          "endMs": 865
+        },
+        {
+          "text": "in",
+          "startMs": 865,
+          "endMs": 1002
+        },
+        {
+          "text": "Grok?",
+          "startMs": 1002,
+          "endMs": 1208
+        },
+        {
+          "text": "Microscopic,",
+          "startMs": 1538,
+          "endMs": 2051
+        },
+        {
+          "text": "he",
+          "startMs": 2169,
+          "endMs": 2327
+        },
+        {
+          "text": "says.",
+          "startMs": 2327,
+          "endMs": 2563
+        },
+        {
+          "text": "Irrelevant.",
+          "startMs": 2891,
+          "endMs": 3326
+        }
+      ],
+      "durationMs": 3586,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And the Claude data in Grok? Microscopic, he says. Irrelevant.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "But in February, he called Anthropic a thief. And it did pay... one and a half billion, over pirated books.",
+      "emphasis": [
+        "pay"
+      ],
+      "red": [
+        "thief",
+        "pirated",
+        "books"
+      ],
+      "props": {
+        "cap": "low",
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/musk-selfie.mp4",
+            "steady": true
+          },
+          {
+            "kind": "quote",
+            "text": "Anthropic is guilty of stealing training data at a massive scale",
+            "highlight": "guilty of stealing",
+            "source": "Elon Musk on X, February 2026",
+            "on": "called"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/grok-claude-lessons/media/anth-b.jpg",
+            "focus": "42% 50%",
+            "move": "in",
+            "on": "And"
+          },
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/drives.mp4",
+            "on": "one",
+            "steady": true,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "$1.5",
+                "on": "one"
+              },
+              {
+                "t": "BILLION",
+                "on": "billion"
+              }
+            ]
+          }
+        ],
+        "hide": [
+          "one",
+          "and",
+          "half",
+          "billion"
+        ]
+      },
+      "audio": "videos/grok-claude-lessons/scene-07.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 40,
+          "endMs": 247
+        },
+        {
+          "text": "in",
+          "startMs": 247,
+          "endMs": 412
+        },
+        {
+          "text": "February,",
+          "startMs": 412,
+          "endMs": 825
+        },
+        {
+          "text": "he",
+          "startMs": 949,
+          "endMs": 1115
+        },
+        {
+          "text": "called",
+          "startMs": 1115,
+          "endMs": 1446
+        },
+        {
+          "text": "Anthropic",
+          "startMs": 1446,
+          "endMs": 1900
+        },
+        {
+          "text": "a",
+          "startMs": 1900,
+          "endMs": 2024
+        },
+        {
+          "text": "thief.",
+          "startMs": 2024,
+          "endMs": 2314
+        },
+        {
+          "text": "And",
+          "startMs": 2644,
+          "endMs": 2834
+        },
+        {
+          "text": "it",
+          "startMs": 2834,
+          "endMs": 2986
+        },
+        {
+          "text": "did",
+          "startMs": 2986,
+          "endMs": 3176
+        },
+        {
+          "text": "pay...",
+          "startMs": 3176,
+          "endMs": 3366
+        },
+        {
+          "text": "one",
+          "startMs": 3556,
+          "endMs": 3746
+        },
+        {
+          "text": "and",
+          "startMs": 3746,
+          "endMs": 3937
+        },
+        {
+          "text": "a",
+          "startMs": 3937,
+          "endMs": 4051
+        },
+        {
+          "text": "half",
+          "startMs": 4051,
+          "endMs": 4279
+        },
+        {
+          "text": "billion,",
+          "startMs": 4279,
+          "endMs": 4621
+        },
+        {
+          "text": "over",
+          "startMs": 4735,
+          "endMs": 4963
+        },
+        {
+          "text": "pirated",
+          "startMs": 4963,
+          "endMs": 5305
+        },
+        {
+          "text": "books.",
+          "startMs": 5305,
+          "endMs": 5572
+        }
+      ],
+      "durationMs": 5832,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But in February, he called Anthropic a thief. And it did pay... one and a half billion, over pirated books.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "Now hear Musk in twenty twenty-three, on AI firms that deny training on copyrighted work.",
+      "emphasis": [
+        "hear",
+        "deny"
+      ],
+      "red": [
+        "copyrighted"
+      ],
+      "props": {
+        "cap": "low",
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/musk-dark.mp4",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/leds.mp4",
+            "on": "AI",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/racks-gold.mp4",
+            "on": "training",
+            "steady": true
+          }
+        ]
+      },
+      "audio": "videos/grok-claude-lessons/scene-08.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 40,
+          "endMs": 291
+        },
+        {
+          "text": "hear",
+          "startMs": 291,
+          "endMs": 592
+        },
+        {
+          "text": "Musk",
+          "startMs": 592,
+          "endMs": 894
+        },
+        {
+          "text": "in",
+          "startMs": 894,
+          "endMs": 1095
+        },
+        {
+          "text": "twenty",
+          "startMs": 1095,
+          "endMs": 1496
+        },
+        {
+          "text": "twenty-three,",
+          "startMs": 1496,
+          "endMs": 2199
+        },
+        {
+          "text": "on",
+          "startMs": 2350,
+          "endMs": 2551
+        },
+        {
+          "text": "AI",
+          "startMs": 2551,
+          "endMs": 2752
+        },
+        {
+          "text": "firms",
+          "startMs": 2752,
+          "endMs": 3103
+        },
+        {
+          "text": "that",
+          "startMs": 3103,
+          "endMs": 3404
+        },
+        {
+          "text": "deny",
+          "startMs": 3404,
+          "endMs": 3706
+        },
+        {
+          "text": "training",
+          "startMs": 3706,
+          "endMs": 4208
+        },
+        {
+          "text": "on",
+          "startMs": 4208,
+          "endMs": 4409
+        },
+        {
+          "text": "copyrighted",
+          "startMs": 4409,
+          "endMs": 5062
+        },
+        {
+          "text": "work.",
+          "startMs": 5062,
+          "endMs": 5363
+        }
+      ],
+      "durationMs": 5623,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Now hear Musk in twenty twenty-three, on AI firms that deny training on copyrighted work.|None"
+    },
+    {
+      "type": "doc",
+      "bite": "videos/grok-claude-lessons/media/bite-lie.mp4",
+      "emphasis": [],
+      "red": [
+        "lie"
+      ],
+      "props": {
+        "cap": "low",
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/bite-lie.mp4",
+            "who": "Elon Musk",
+            "role": "DealBook Summit, 2023",
+            "whoY": 280,
+            "steady": true,
+            "look": "plain"
+          }
+        ]
+      },
+      "gain": 0.677,
+      "audio": "videos/grok-claude-lessons/media/bite-lie.mp4",
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 100,
+          "endMs": 460
+        },
+        {
+          "text": "a",
+          "startMs": 460,
+          "endMs": 520
+        },
+        {
+          "text": "lie.",
+          "startMs": 520,
+          "endMs": 680
+        },
+        {
+          "text": "It's",
+          "startMs": 1040,
+          "endMs": 1160
+        },
+        {
+          "text": "a",
+          "startMs": 1160,
+          "endMs": 1240
+        },
+        {
+          "text": "lie.",
+          "startMs": 1240,
+          "endMs": 1420
+        },
+        {
+          "text": "Straight",
+          "startMs": 1740,
+          "endMs": 1760
+        },
+        {
+          "text": "up.",
+          "startMs": 1760,
+          "endMs": 1880
+        },
+        {
+          "text": "It's",
+          "startMs": 1920,
+          "endMs": 1980
+        },
+        {
+          "text": "a",
+          "startMs": 1980,
+          "endMs": 2140
+        },
+        {
+          "text": "straight",
+          "startMs": 2140,
+          "endMs": 2280
+        },
+        {
+          "text": "up",
+          "startMs": 2280,
+          "endMs": 2440
+        },
+        {
+          "text": "lie.",
+          "startMs": 2440,
+          "endMs": 2680
+        }
+      ],
+      "durationMs": 2900,
+      "narration": "That's a lie. It's a lie. Straight up. It's a straight up lie."
+    },
+    {
+      "type": "doc",
+      "narration": "Yet Anthropic rents Musk's computers... for about three billion dollars a month.",
+      "emphasis": [
+        "rents"
+      ],
+      "red": [],
+      "props": {
+        "cap": "low",
+        "hide": [
+          "three",
+          "billion",
+          "dollars",
+          "a",
+          "month"
+        ],
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/grok-claude-lessons/media/dario-b.jpg",
+            "focus": "76% 50%",
+            "on": "Anthropic",
+            "move": "in"
+          },
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/musk-hands.mp4",
+            "steady": true,
+            "on": "Musk's"
+          },
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/hall.mp4",
+            "on": "computers",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/cables2.mp4",
+            "on": "three",
+            "steady": true,
+            "bigPos": "middle",
+            "big": [
+              {
+                "t": "$3 BILLION",
+                "on": "three"
+              },
+              {
+                "t": "A MONTH",
+                "on": "month",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "audio": "videos/grok-claude-lessons/scene-10.mp3",
+      "words": [
+        {
+          "text": "Yet",
+          "startMs": 40,
+          "endMs": 258
+        },
+        {
+          "text": "Anthropic",
+          "startMs": 258,
+          "endMs": 740
+        },
+        {
+          "text": "rents",
+          "startMs": 740,
+          "endMs": 1046
+        },
+        {
+          "text": "Musk's",
+          "startMs": 1046,
+          "endMs": 1396
+        },
+        {
+          "text": "computers...",
+          "startMs": 1396,
+          "endMs": 1877
+        },
+        {
+          "text": "for",
+          "startMs": 2096,
+          "endMs": 2314
+        },
+        {
+          "text": "about",
+          "startMs": 2314,
+          "endMs": 2621
+        },
+        {
+          "text": "three",
+          "startMs": 2621,
+          "endMs": 2927
+        },
+        {
+          "text": "billion",
+          "startMs": 2927,
+          "endMs": 3321
+        },
+        {
+          "text": "dollars",
+          "startMs": 3321,
+          "endMs": 3714
+        },
+        {
+          "text": "a",
+          "startMs": 3714,
+          "endMs": 3845
+        },
+        {
+          "text": "month.",
+          "startMs": 3845,
+          "endMs": 4152
+        }
+      ],
+      "durationMs": 4412,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Yet Anthropic rents Musk's computers... for about three billion dollars a month.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "So when an AI sounds clever, ask who taught it. It may have been you.",
+      "emphasis": [
+        "ask",
+        "who"
+      ],
+      "red": [
+        "you"
+      ],
+      "props": {
+        "cap": "top",
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/console.mp4",
+            "steady": true
+          },
+          {
+            "kind": "wall",
+            "on": "It"
+          }
+        ]
+      },
+      "audio": "videos/grok-claude-lessons/scene-11.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 195
+        },
+        {
+          "text": "when",
+          "startMs": 195,
+          "endMs": 426
+        },
+        {
+          "text": "an",
+          "startMs": 426,
+          "endMs": 581
+        },
+        {
+          "text": "AI",
+          "startMs": 581,
+          "endMs": 735
+        },
+        {
+          "text": "sounds",
+          "startMs": 735,
+          "endMs": 1044
+        },
+        {
+          "text": "clever,",
+          "startMs": 1044,
+          "endMs": 1353
+        },
+        {
+          "text": "ask",
+          "startMs": 1469,
+          "endMs": 1662
+        },
+        {
+          "text": "who",
+          "startMs": 1662,
+          "endMs": 1855
+        },
+        {
+          "text": "taught",
+          "startMs": 1855,
+          "endMs": 2164
+        },
+        {
+          "text": "it.",
+          "startMs": 2164,
+          "endMs": 2318
+        },
+        {
+          "text": "It",
+          "startMs": 2648,
+          "endMs": 2759
+        },
+        {
+          "text": "may",
+          "startMs": 2759,
+          "endMs": 2897
+        },
+        {
+          "text": "have",
+          "startMs": 2897,
+          "endMs": 3063
+        },
+        {
+          "text": "been",
+          "startMs": 3063,
+          "endMs": 3229
+        },
+        {
+          "text": "you.",
+          "startMs": 3229,
+          "endMs": 3367
+        }
+      ],
+      "durationMs": 3627,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So when an AI sounds clever, ask who taught it. It may have been you.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "Copying, or just business? Comment. Like this if AI should ask first. And subscribe... this isn't over.",
+      "emphasis": [
+        "Copying",
+        "business"
+      ],
+      "red": [],
+      "props": {
+        "cap": "low",
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/grok-claude-lessons/media/musk-back.mp4",
+            "comment": [
+              "Copying. Or business?",
+              "Comment"
+            ],
+            "like": "Like",
+            "subscribe": "subscribe"
+          }
+        ]
+      },
+      "audio": "videos/grok-claude-lessons/scene-12.mp3",
+      "words": [
+        {
+          "text": "Copying,",
+          "startMs": 28,
+          "endMs": 369
+        },
+        {
+          "text": "or",
+          "startMs": 483,
+          "endMs": 634
+        },
+        {
+          "text": "just",
+          "startMs": 634,
+          "endMs": 862
+        },
+        {
+          "text": "business?",
+          "startMs": 862,
+          "endMs": 1241
+        },
+        {
+          "text": "Comment.",
+          "startMs": 1568,
+          "endMs": 1891
+        },
+        {
+          "text": "Like",
+          "startMs": 2221,
+          "endMs": 2458
+        },
+        {
+          "text": "this",
+          "startMs": 2458,
+          "endMs": 2694
+        },
+        {
+          "text": "if",
+          "startMs": 2694,
+          "endMs": 2852
+        },
+        {
+          "text": "AI",
+          "startMs": 2852,
+          "endMs": 3010
+        },
+        {
+          "text": "should",
+          "startMs": 3010,
+          "endMs": 3325
+        },
+        {
+          "text": "ask",
+          "startMs": 3325,
+          "endMs": 3522
+        },
+        {
+          "text": "first.",
+          "startMs": 3522,
+          "endMs": 3799
+        },
+        {
+          "text": "And",
+          "startMs": 4121,
+          "endMs": 4327
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 4327,
+          "endMs": 4780
+        },
+        {
+          "text": "this",
+          "startMs": 4986,
+          "endMs": 5233
+        },
+        {
+          "text": "isn't",
+          "startMs": 5233,
+          "endMs": 5522
+        },
+        {
+          "text": "over.",
+          "startMs": 5522,
+          "endMs": 5769
+        }
+      ],
+      "durationMs": 6029,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Copying, or just business? Comment. Like this if AI should ask first. And subscribe... this isn't over.|None"
+    },
+    {
+      "type": "doc",
+      "narration": "Because if the report is right...",
+      "emphasis": [],
+      "red": [],
+      "tail_ms": 40,
+      "props": {
+        "hide": [
+          "Because",
+          "if",
+          "the",
+          "report",
+          "is",
+          "right"
+        ],
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/grok-claude-lessons/media/musk-talk.mp4",
+            "start": 0,
+            "steady": true,
+            "instant": true,
+            "bigPad": 230,
+            "big": [
+              {
+                "t": "GROK"
+              },
+              {
+                "t": "COPIED",
+                "color": "red"
+              },
+              {
+                "t": "ITS RIVAL?"
+              }
+            ]
+          }
+        ]
+      },
+      "audio": "videos/grok-claude-lessons/scene-13.mp3",
+      "words": [
+        {
+          "text": "Because",
+          "startMs": 34,
+          "endMs": 355
+        },
+        {
+          "text": "if",
+          "startMs": 355,
+          "endMs": 497
+        },
+        {
+          "text": "the",
+          "startMs": 497,
+          "endMs": 675
+        },
+        {
+          "text": "report",
+          "startMs": 675,
+          "endMs": 959
+        },
+        {
+          "text": "is",
+          "startMs": 959,
+          "endMs": 1101
+        },
+        {
+          "text": "right...",
+          "startMs": 1101,
+          "endMs": 1350
+        }
+      ],
+      "durationMs": 1390,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Because if the report is right...|40"
+    }
+  ]
+}

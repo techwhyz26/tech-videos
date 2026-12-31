@@ -1,0 +1,308 @@
+[
+ {
+  "title": "dario-a",
+  "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02.jpg",
+  "author": "TechCrunch",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/grok-claude-lessons/media/dario-a.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "dario-b",
+  "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_05.jpg",
+  "author": "TechCrunch",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/grok-claude-lessons/media/dario-b.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "dario-c",
+  "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_07.jpg",
+  "author": "TechCrunch",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/grok-claude-lessons/media/dario-c.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "anth-a",
+  "source": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+  "author": "Department for Science, Innovation and Technology",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/grok-claude-lessons/media/anth-a.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "anth-b",
+  "source": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54099081629).jpg",
+  "author": "Department for Science, Innovation and Technology",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/grok-claude-lessons/media/anth-b.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "spacex-door",
+  "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_SpaceX_headquarters.jpg",
+  "author": "Bruno Sanchez-Andrade Nuño from Washington, DC, USA",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/grok-claude-lessons/media/spacex-door.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "spacex-factory",
+  "source": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg",
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/grok-claude-lessons/media/spacex-factory.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "nyt",
+  "source": "https://commons.wikimedia.org/wiki/File:New_York_Times_Building_(4488915494).jpg",
+  "author": "Razvan Orendovici from United States",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/grok-claude-lessons/media/nyt.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "nyt-logo",
+  "source": "https://commons.wikimedia.org/wiki/File:New_York_Times_Building_-_New_York_Times_Logo_(48193455772).jpg",
+  "author": "Ajay Suresh from New York, NY, USA",
+  "license": "CC BY 2.0",
+  "credit_needed": true,
+  "file": "videos/grok-claude-lessons/media/nyt-logo.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "musk-rs",
+  "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society.jpg",
+  "author": "Duncan.Hull",
+  "license": "CC BY-SA 4.0",
+  "credit_needed": true,
+  "file": "videos/grok-claude-lessons/media/musk-rs.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "grok-logo",
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_version_Grok_AI_(xAI)_2025.png",
+  "author": "Grok AI",
+  "license": "Public domain",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/grok-logo.png",
+  "kind": "photo"
+ },
+ {
+  "title": "raw-lie",
+  "source": "https://archive.org/download/youtube-CSoXyDcUxEk/CSoXyDcUxEk.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/raw-lie.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "raw-huge",
+  "source": "https://archive.org/download/youtube-CSoXyDcUxEk/CSoXyDcUxEk.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/raw-huge.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "frame of raw-lie",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/raw-lie-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "frame of bite-lie",
+  "source": "frame of a clip",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/bite-lie-still.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "musk-talk",
+  "source": "https://images-assets.nasa.gov/video/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A~orig.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/musk-talk.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "musk-hat",
+  "source": "https://images-assets.nasa.gov/video/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A~orig.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/musk-hat.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "musk-hands",
+  "source": "https://images-assets.nasa.gov/video/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A~orig.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/musk-hands.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "musk-selfie",
+  "source": "https://images-assets.nasa.gov/video/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A~orig.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/musk-selfie.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "musk-back",
+  "source": "https://images-assets.nasa.gov/video/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A~orig.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/musk-back.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "musk-dark",
+  "source": "https://images-assets.nasa.gov/video/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A/NHQ_2019_0302_SpaceX%20CEO%20Elon%20Musk%20and%20NASA%20Administrator%20Jim%20Bridenstine%20Tour%20Launch%20Pad%2039A~orig.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/musk-dark.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "hall",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/hall.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "racks-gold",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/racks-gold.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "techs",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/techs.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "cables",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/cables.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "cables2",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/cables2.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "drives",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/drives.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "chip",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/chip.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "console",
+  "source": "https://iprsoftwaremedia.com/219/files/202605/271f1f90c048bea43e0a9bc2f775d6bf/nvidia-corporate-b-roll-2026.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/console.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "leds",
+  "source": "https://archive.org/download/youtube-t2n-rwZSUV0/t2n-rwZSUV0.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/leds.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "blades",
+  "source": "https://archive.org/download/youtube-t2n-rwZSUV0/t2n-rwZSUV0.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/blades.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "slots",
+  "source": "https://archive.org/download/youtube-t2n-rwZSUV0/t2n-rwZSUV0.mp4",
+  "author": "",
+  "license": "see source",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/slots.mp4",
+  "kind": "video"
+ },
+ {
+  "title": "cover",
+  "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society.jpg",
+  "author": "Duncan.Hull",
+  "license": "CC BY-SA 4.0",
+  "credit_needed": true,
+  "file": "videos/grok-claude-lessons/media/cover.jpg",
+  "kind": "photo"
+ },
+ {
+  "title": "bite-lie",
+  "source": "https://archive.org/download/youtube-CSoXyDcUxEk/CSoXyDcUxEk.mp4",
+  "author": "",
+  "license": "news clip (short excerpt)",
+  "credit_needed": false,
+  "file": "videos/grok-claude-lessons/media/bite-lie.mp4",
+  "kind": "video"
+ }
+]
