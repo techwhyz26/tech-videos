@@ -1,0 +1,1424 @@
+{
+  "slug": "neo-home-robot-operator",
+  "title": "NEO home robot had a human puppeteer. Who drives it now?",
+  "style": "doc",
+  "kind": "story",
+  "status": "rendered",
+  "theme": "gold",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "1X's NEO home robot needed a human puppeteer in a VR headset. Now the first ones have shipped, and 1X says nobody is driving.\n\nIn a 2025 demo for a reporter, every chore was remote controlled by a person, and folding one shirt took two minutes. More than 10,000 people still reserved the $20,000 humanoid robot in five days. In December 2026, founder Bernt Børnich's company removed remote teleoperation from the core product. For now only friends and family of the team have one, and 1X says task success still varies.\n\nWould you let NEO into your home, yes or no?\n\n#neorobot #1x #humanoidrobot #ai #technews #shorts\nThe remote operator is shown as an illustration.\nFootage: Courtesy of 1X.",
+  "source": {
+    "title": "1X 2026 Update",
+    "link": "https://www.1x.tech/discover/1x-2026-update"
+  },
+  "thumbnail": {
+    "text": "WHO IS DRIVING IT?",
+    "highlight": [
+      "DRIVING"
+    ],
+    "src": "videos/neo-home-robot-operator/media/press-hero.jpg",
+    "focus": "24% 50%"
+  },
+  "boards": {
+    "neo": {
+      "items": [
+        {
+          "id": "neo",
+          "kind": "photo",
+          "name": "NEO ROBOT",
+          "x": 540,
+          "y": 470,
+          "rot": -2,
+          "w": 340,
+          "h": 400,
+          "src": "videos/neo-home-robot-operator/media/press-factory.jpg"
+        },
+        {
+          "id": "pilot",
+          "kind": "photo",
+          "name": "REMOTE PILOT",
+          "x": 215,
+          "y": 930,
+          "rot": 3,
+          "initials": "?"
+        },
+        {
+          "id": "home",
+          "kind": "photo",
+          "name": "YOUR HOME",
+          "x": 865,
+          "y": 930,
+          "rot": -3,
+          "src": "videos/neo-home-robot-operator/media/room-check.jpg"
+        },
+        {
+          "id": "boss",
+          "kind": "photo",
+          "name": "BERNT BØRNICH, CEO",
+          "x": 540,
+          "y": 1270,
+          "rot": 2,
+          "w": 320,
+          "initials": "1X"
+        }
+      ],
+      "strings": [
+        {
+          "from": "pilot",
+          "to": "neo"
+        },
+        {
+          "from": "neo",
+          "to": "home"
+        }
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "The Neo home robot needed a human puppeteer.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/library.mp4",
+            "start": 3.2,
+            "focus": "49% 50%",
+            "steady": true,
+            "instant": true,
+            "hit": true,
+            "bigPad": 580,
+            "big": [
+              {
+                "t": "NEO ROBOT",
+                "on": "x",
+                "hide": []
+              },
+              {
+                "t": "WHO CONTROLS IT?",
+                "on": "x",
+                "color": "red",
+                "hide": []
+              }
+            ]
+          },
+          {
+            "kind": "face",
+            "seed": 7,
+            "stolenOn": "human",
+            "label": "OPERATOR",
+            "on": "human"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The Neo home robot needed a human puppeteer.|None",
+      "audio": "videos/neo-home-robot-operator/scene-01.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26,
+          "endMs": 258
+        },
+        {
+          "text": "Neo",
+          "startMs": 258,
+          "endMs": 490
+        },
+        {
+          "text": "home",
+          "startMs": 490,
+          "endMs": 769
+        },
+        {
+          "text": "robot",
+          "startMs": 769,
+          "endMs": 1093
+        },
+        {
+          "text": "needed",
+          "startMs": 1093,
+          "endMs": 1465
+        },
+        {
+          "text": "a",
+          "startMs": 1465,
+          "endMs": 1604
+        },
+        {
+          "text": "human",
+          "startMs": 1604,
+          "endMs": 1928
+        },
+        {
+          "text": "puppeteer.",
+          "startMs": 1928,
+          "endMs": 2439
+        }
+      ],
+      "durationMs": 2699
+    },
+    {
+      "type": "doc",
+      "narration": "Every chore it showed one reporter was done by a person in a VR headset... looking through its eyes.",
+      "emphasis": [
+        "eyes"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/livingroom.mp4",
+            "start": 1,
+            "focus": "38% 50%"
+          },
+          {
+            "kind": "dossier",
+            "nobody": true,
+            "seed": 7,
+            "on": "done",
+            "cardTitle": "WHO DID THE CHORES",
+            "card": [
+              [
+                "JOB",
+                "Drives NEO",
+                "person"
+              ],
+              [
+                "TOOL",
+                "VR headset",
+                "VR"
+              ],
+              [
+                "SEES",
+                "The room",
+                "headset"
+              ]
+            ]
+          },
+          {
+            "kind": "photo",
+            "src": "videos/neo-home-robot-operator/media/press-hero.jpg",
+            "on": "looking",
+            "focus": "20% 40%"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Every chore it showed one reporter was done by a person in a VR headset... looking through its eyes.|None",
+      "audio": "videos/neo-home-robot-operator/scene-02.mp3",
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 26,
+          "endMs": 331
+        },
+        {
+          "text": "chore",
+          "startMs": 331,
+          "endMs": 635
+        },
+        {
+          "text": "it",
+          "startMs": 635,
+          "endMs": 809
+        },
+        {
+          "text": "showed",
+          "startMs": 809,
+          "endMs": 1157
+        },
+        {
+          "text": "one",
+          "startMs": 1157,
+          "endMs": 1374
+        },
+        {
+          "text": "reporter",
+          "startMs": 1374,
+          "endMs": 1809
+        },
+        {
+          "text": "was",
+          "startMs": 1809,
+          "endMs": 2026
+        },
+        {
+          "text": "done",
+          "startMs": 2026,
+          "endMs": 2287
+        },
+        {
+          "text": "by",
+          "startMs": 2287,
+          "endMs": 2461
+        },
+        {
+          "text": "a",
+          "startMs": 2461,
+          "endMs": 2591
+        },
+        {
+          "text": "person",
+          "startMs": 2591,
+          "endMs": 2939
+        },
+        {
+          "text": "in",
+          "startMs": 2939,
+          "endMs": 3113
+        },
+        {
+          "text": "a",
+          "startMs": 3113,
+          "endMs": 3243
+        },
+        {
+          "text": "VR",
+          "startMs": 3243,
+          "endMs": 3417
+        },
+        {
+          "text": "headset...",
+          "startMs": 3417,
+          "endMs": 3808
+        },
+        {
+          "text": "looking",
+          "startMs": 4026,
+          "endMs": 4417
+        },
+        {
+          "text": "through",
+          "startMs": 4417,
+          "endMs": 4808
+        },
+        {
+          "text": "its",
+          "startMs": 4808,
+          "endMs": 5026
+        },
+        {
+          "text": "eyes.",
+          "startMs": 5026,
+          "endMs": 5287
+        }
+      ],
+      "durationMs": 5547
+    },
+    {
+      "type": "doc",
+      "narration": "And it was slow. One shirt? Two minutes. A few dishes? More than five.",
+      "emphasis": [
+        "slow"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/bulb-face.mp4",
+            "start": 0.6,
+            "focus": "92% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/neo-home-robot-operator/media/press-clothes.jpg",
+            "on": "One",
+            "focus": "74% 50%",
+            "bigPad": 420,
+            "big": [
+              {
+                "t": "2 MINUTES",
+                "on": "Two",
+                "hide": [
+                  "two",
+                  "minutes"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "count",
+            "src": "videos/neo-home-robot-operator/media/glass.mp4",
+            "start": 2,
+            "focus": "60% 50%",
+            "on": "A",
+            "from": 0,
+            "to": 5,
+            "prefix": ">",
+            "suffix": "MINUTES",
+            "on2": "five",
+            "hide": [
+              "more",
+              "than",
+              "five"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And it was slow. One shirt? Two minutes. A few dishes? More than five.|None",
+      "audio": "videos/neo-home-robot-operator/scene-03.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 40,
+          "endMs": 188
+        },
+        {
+          "text": "it",
+          "startMs": 188,
+          "endMs": 306
+        },
+        {
+          "text": "was",
+          "startMs": 306,
+          "endMs": 454
+        },
+        {
+          "text": "slow.",
+          "startMs": 454,
+          "endMs": 632
+        },
+        {
+          "text": "One",
+          "startMs": 957,
+          "endMs": 1143
+        },
+        {
+          "text": "shirt?",
+          "startMs": 1143,
+          "endMs": 1404
+        },
+        {
+          "text": "Two",
+          "startMs": 1727,
+          "endMs": 1882
+        },
+        {
+          "text": "minutes.",
+          "startMs": 1882,
+          "endMs": 2160
+        },
+        {
+          "text": "A",
+          "startMs": 2486,
+          "endMs": 2600
+        },
+        {
+          "text": "few",
+          "startMs": 2600,
+          "endMs": 2790
+        },
+        {
+          "text": "dishes?",
+          "startMs": 2790,
+          "endMs": 3094
+        },
+        {
+          "text": "More",
+          "startMs": 3424,
+          "endMs": 3637
+        },
+        {
+          "text": "than",
+          "startMs": 3637,
+          "endMs": 3850
+        },
+        {
+          "text": "five.",
+          "startMs": 3850,
+          "endMs": 4062
+        }
+      ],
+      "durationMs": 4322
+    },
+    {
+      "type": "doc",
+      "narration": "Still, ten thousand people reserved one. In five days.",
+      "emphasis": [
+        "reserved"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "count",
+            "src": "videos/neo-home-robot-operator/media/crate.mp4",
+            "start": 0.5,
+            "from": 0,
+            "to": 10,
+            "suffix": "THOUSAND",
+            "on2": "thousand",
+            "hide": [
+              "ten",
+              "thousand"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/heads.mp4",
+            "on": "reserved",
+            "start": 5.8,
+            "focus": "45% 50%",
+            "steady": true,
+            "bigPad": 580,
+            "big": [
+              {
+                "t": "5 DAYS",
+                "on": "five",
+                "hide": [
+                  "in",
+                  "five",
+                  "days"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Still, ten thousand people reserved one. In five days.|None",
+      "audio": "videos/neo-home-robot-operator/scene-04.mp3",
+      "words": [
+        {
+          "text": "Still,",
+          "startMs": 40,
+          "endMs": 329
+        },
+        {
+          "text": "ten",
+          "startMs": 453,
+          "endMs": 659
+        },
+        {
+          "text": "thousand",
+          "startMs": 659,
+          "endMs": 1072
+        },
+        {
+          "text": "people",
+          "startMs": 1072,
+          "endMs": 1402
+        },
+        {
+          "text": "reserved",
+          "startMs": 1402,
+          "endMs": 1815
+        },
+        {
+          "text": "one.",
+          "startMs": 1815,
+          "endMs": 2022
+        },
+        {
+          "text": "In",
+          "startMs": 2349,
+          "endMs": 2515
+        },
+        {
+          "text": "five",
+          "startMs": 2515,
+          "endMs": 2763
+        },
+        {
+          "text": "days.",
+          "startMs": 2763,
+          "endMs": 3011
+        }
+      ],
+      "durationMs": 3271
+    },
+    {
+      "type": "doc",
+      "narration": "And the founder told buyers: you have to be okay with this.",
+      "emphasis": [
+        "okay"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "neo",
+            "cam": [
+              {
+                "to": "neo",
+                "zoom": 1.5
+              },
+              {
+                "on": "founder",
+                "to": "boss",
+                "zoom": 1.9
+              }
+            ],
+            "strings": [
+              {
+                "from": "boss",
+                "to": "neo",
+                "on": "told"
+              }
+            ]
+          },
+          {
+            "kind": "quote",
+            "on": "you",
+            "text": "You have to be okay with this for the product to be useful",
+            "source": "Bernt Børnich, 1X CEO, 2025",
+            "highlight": "okay with this"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And the founder told buyers: you have to be okay with this.|None",
+      "audio": "videos/neo-home-robot-operator/scene-05.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 37,
+          "endMs": 224
+        },
+        {
+          "text": "the",
+          "startMs": 224,
+          "endMs": 412
+        },
+        {
+          "text": "founder",
+          "startMs": 412,
+          "endMs": 749
+        },
+        {
+          "text": "told",
+          "startMs": 749,
+          "endMs": 974
+        },
+        {
+          "text": "buyers:",
+          "startMs": 974,
+          "endMs": 1273
+        },
+        {
+          "text": "you",
+          "startMs": 1386,
+          "endMs": 1573
+        },
+        {
+          "text": "have",
+          "startMs": 1573,
+          "endMs": 1798
+        },
+        {
+          "text": "to",
+          "startMs": 1798,
+          "endMs": 1948
+        },
+        {
+          "text": "be",
+          "startMs": 1948,
+          "endMs": 2098
+        },
+        {
+          "text": "okay",
+          "startMs": 2098,
+          "endMs": 2322
+        },
+        {
+          "text": "with",
+          "startMs": 2322,
+          "endMs": 2547
+        },
+        {
+          "text": "this.",
+          "startMs": 2547,
+          "endMs": 2772
+        }
+      ],
+      "durationMs": 3032
+    },
+    {
+      "type": "doc",
+      "narration": "But this week, the first robots shipped. So who's driving now?",
+      "emphasis": [
+        "shipped"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/crate.mp4",
+            "start": 0.8,
+            "focus": "45% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/hallway.mp4",
+            "on": "first",
+            "start": 3.0
+          },
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/laptop-eyes.mp4",
+            "on": "So",
+            "start": 1,
+            "focus": "25% 50%",
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "WHO'S",
+                "on": "who's"
+              },
+              {
+                "t": "DRIVING?",
+                "on": "driving",
+                "color": "red",
+                "hide": [
+                  "driving",
+                  "now"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But this week, the first robots shipped. So who's driving now?|None",
+      "audio": "videos/neo-home-robot-operator/scene-06.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 35,
+          "endMs": 214
+        },
+        {
+          "text": "this",
+          "startMs": 214,
+          "endMs": 429
+        },
+        {
+          "text": "week,",
+          "startMs": 429,
+          "endMs": 644
+        },
+        {
+          "text": "the",
+          "startMs": 751,
+          "endMs": 930
+        },
+        {
+          "text": "first",
+          "startMs": 930,
+          "endMs": 1181
+        },
+        {
+          "text": "robots",
+          "startMs": 1181,
+          "endMs": 1468
+        },
+        {
+          "text": "shipped.",
+          "startMs": 1468,
+          "endMs": 1790
+        },
+        {
+          "text": "So",
+          "startMs": 2117,
+          "endMs": 2260
+        },
+        {
+          "text": "who's",
+          "startMs": 2260,
+          "endMs": 2509
+        },
+        {
+          "text": "driving",
+          "startMs": 2509,
+          "endMs": 2830
+        },
+        {
+          "text": "now?",
+          "startMs": 2830,
+          "endMs": 3008
+        }
+      ],
+      "durationMs": 3268
+    },
+    {
+      "type": "doc",
+      "narration": "Nobody, says the company.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "letters",
+            "src": "videos/neo-home-robot-operator/media/handshake.mp4",
+            "start": 1.5,
+            "lines": [
+              "NO",
+              "BODY"
+            ],
+            "hide": [
+              "nobody"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Nobody, says the company.|None",
+      "audio": "videos/neo-home-robot-operator/scene-07.mp3",
+      "words": [
+        {
+          "text": "Nobody,",
+          "startMs": 40,
+          "endMs": 360
+        },
+        {
+          "text": "says",
+          "startMs": 480,
+          "endMs": 719
+        },
+        {
+          "text": "the",
+          "startMs": 719,
+          "endMs": 919
+        },
+        {
+          "text": "company.",
+          "startMs": 919,
+          "endMs": 1279
+        }
+      ],
+      "durationMs": 1539
+    },
+    {
+      "type": "doc",
+      "bite": "videos/neo-home-robot-operator/media/bite-e.mp4",
+      "emphasis": [
+        "insane"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/bite-e.mp4",
+            "start": 0,
+            "steady": true,
+            "who": "Early NEO user",
+            "role": "1X delivery film, Dec 2026"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/finale.mp4",
+            "on": "That",
+            "start": 10.2,
+            "focus": "62% 50%",
+            "steady": true
+          }
+        ]
+      },
+      "gain": 0.654,
+      "audio": "videos/neo-home-robot-operator/media/bite-e.mp4",
+      "words": [
+        {
+          "text": "Take",
+          "startMs": 0,
+          "endMs": 180
+        },
+        {
+          "text": "the",
+          "startMs": 180,
+          "endMs": 320
+        },
+        {
+          "text": "bottle",
+          "startMs": 320,
+          "endMs": 520
+        },
+        {
+          "text": "out",
+          "startMs": 520,
+          "endMs": 700
+        },
+        {
+          "text": "of",
+          "startMs": 700,
+          "endMs": 780
+        },
+        {
+          "text": "my",
+          "startMs": 780,
+          "endMs": 900
+        },
+        {
+          "text": "hand.",
+          "startMs": 900,
+          "endMs": 1180
+        },
+        {
+          "text": "That",
+          "startMs": 1960,
+          "endMs": 2340
+        },
+        {
+          "text": "is",
+          "startMs": 2340,
+          "endMs": 2520
+        },
+        {
+          "text": "insane!",
+          "startMs": 2520,
+          "endMs": 2920
+        }
+      ],
+      "durationMs": 3500,
+      "narration": "Take the bottle out of my hand. That is insane!"
+    },
+    {
+      "type": "doc",
+      "narration": "They burned the ships on remote control. The whole brain now sits inside its head.",
+      "emphasis": [
+        "brain"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "neo",
+            "cam": [
+              {
+                "to": "pilot",
+                "zoom": 1.9
+              }
+            ],
+            "cross": [
+              "pilot"
+            ]
+          },
+          {
+            "kind": "quote",
+            "on": "ships",
+            "text": "burn the ships on “Expert Mode” (remote teleoperation) and remove it from the core product",
+            "source": "1X letter, December 2026",
+            "highlight": "burn the ships"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/head-chip.mp4",
+            "on": "The",
+            "start": 3
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|They burned the ships on remote control. The whole brain now sits inside its head.|None",
+      "audio": "videos/neo-home-robot-operator/scene-09.mp3",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 40,
+          "endMs": 239
+        },
+        {
+          "text": "burned",
+          "startMs": 239,
+          "endMs": 505
+        },
+        {
+          "text": "the",
+          "startMs": 505,
+          "endMs": 671
+        },
+        {
+          "text": "ships",
+          "startMs": 671,
+          "endMs": 903
+        },
+        {
+          "text": "on",
+          "startMs": 903,
+          "endMs": 1036
+        },
+        {
+          "text": "remote",
+          "startMs": 1036,
+          "endMs": 1302
+        },
+        {
+          "text": "control.",
+          "startMs": 1302,
+          "endMs": 1601
+        },
+        {
+          "text": "The",
+          "startMs": 1931,
+          "endMs": 2112
+        },
+        {
+          "text": "whole",
+          "startMs": 2112,
+          "endMs": 2366
+        },
+        {
+          "text": "brain",
+          "startMs": 2366,
+          "endMs": 2620
+        },
+        {
+          "text": "now",
+          "startMs": 2620,
+          "endMs": 2802
+        },
+        {
+          "text": "sits",
+          "startMs": 2802,
+          "endMs": 3019
+        },
+        {
+          "text": "inside",
+          "startMs": 3019,
+          "endMs": 3310
+        },
+        {
+          "text": "its",
+          "startMs": 3310,
+          "endMs": 3491
+        },
+        {
+          "text": "head.",
+          "startMs": 3491,
+          "endMs": 3709
+        }
+      ],
+      "durationMs": 3969
+    },
+    {
+      "type": "doc",
+      "narration": "But only friends and family have one so far. And the company admits: success still varies.",
+      "emphasis": [
+        "varies"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/highfive.mp4",
+            "start": 5.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/door.mp4",
+            "on": "family",
+            "start": 0.8,
+            "focus": "35% 50%"
+          },
+          {
+            "kind": "headline",
+            "on": "And",
+            "source": "1X Delivery Update",
+            "date": "Dec 29, 2026",
+            "text": "Task success still varies with complexity and environment.",
+            "highlight": "still varies"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But only friends and family have one so far. And the company admits: success still varies.|None",
+      "audio": "videos/neo-home-robot-operator/scene-10.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 40,
+          "endMs": 247
+        },
+        {
+          "text": "only",
+          "startMs": 247,
+          "endMs": 494
+        },
+        {
+          "text": "friends",
+          "startMs": 494,
+          "endMs": 866
+        },
+        {
+          "text": "and",
+          "startMs": 866,
+          "endMs": 1072
+        },
+        {
+          "text": "family",
+          "startMs": 1072,
+          "endMs": 1402
+        },
+        {
+          "text": "have",
+          "startMs": 1402,
+          "endMs": 1650
+        },
+        {
+          "text": "one",
+          "startMs": 1650,
+          "endMs": 1856
+        },
+        {
+          "text": "so",
+          "startMs": 1856,
+          "endMs": 2021
+        },
+        {
+          "text": "far.",
+          "startMs": 2021,
+          "endMs": 2228
+        },
+        {
+          "text": "And",
+          "startMs": 2553,
+          "endMs": 2762
+        },
+        {
+          "text": "the",
+          "startMs": 2762,
+          "endMs": 2970
+        },
+        {
+          "text": "company",
+          "startMs": 2970,
+          "endMs": 3346
+        },
+        {
+          "text": "admits:",
+          "startMs": 3346,
+          "endMs": 3680
+        },
+        {
+          "text": "success",
+          "startMs": 3805,
+          "endMs": 4180
+        },
+        {
+          "text": "still",
+          "startMs": 4180,
+          "endMs": 4472
+        },
+        {
+          "text": "varies.",
+          "startMs": 4472,
+          "endMs": 4806
+        }
+      ],
+      "durationMs": 5066
+    },
+    {
+      "type": "doc",
+      "narration": "So before any robot moves in, ask one thing. Who else can see through its eyes?",
+      "emphasis": [
+        "else"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/night.mp4",
+            "start": 1.6,
+            "focus": "40% 50%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/glasses.mp4",
+            "on": "ask",
+            "start": 0,
+            "focus": "40% 50%"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/neo-home-robot-operator/media/press-factory.jpg",
+            "on": "Who",
+            "focus": "46% 30%"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So before any robot moves in, ask one thing. Who else can see through its eyes?|None",
+      "audio": "videos/neo-home-robot-operator/scene-11.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 203
+        },
+        {
+          "text": "before",
+          "startMs": 203,
+          "endMs": 531
+        },
+        {
+          "text": "any",
+          "startMs": 531,
+          "endMs": 735
+        },
+        {
+          "text": "robot",
+          "startMs": 735,
+          "endMs": 1021
+        },
+        {
+          "text": "moves",
+          "startMs": 1021,
+          "endMs": 1308
+        },
+        {
+          "text": "in,",
+          "startMs": 1308,
+          "endMs": 1471
+        },
+        {
+          "text": "ask",
+          "startMs": 1594,
+          "endMs": 1799
+        },
+        {
+          "text": "one",
+          "startMs": 1799,
+          "endMs": 2003
+        },
+        {
+          "text": "thing.",
+          "startMs": 2003,
+          "endMs": 2290
+        },
+        {
+          "text": "Who",
+          "startMs": 2620,
+          "endMs": 2769
+        },
+        {
+          "text": "else",
+          "startMs": 2769,
+          "endMs": 2948
+        },
+        {
+          "text": "can",
+          "startMs": 2948,
+          "endMs": 3097
+        },
+        {
+          "text": "see",
+          "startMs": 3097,
+          "endMs": 3246
+        },
+        {
+          "text": "through",
+          "startMs": 3246,
+          "endMs": 3514
+        },
+        {
+          "text": "its",
+          "startMs": 3514,
+          "endMs": 3663
+        },
+        {
+          "text": "eyes?",
+          "startMs": 3663,
+          "endMs": 3842
+        }
+      ],
+      "durationMs": 4102
+    },
+    {
+      "type": "doc",
+      "narration": "Would you let Neo in? Comment yes or no. Like this if you'd ask first. And subscribe... developers get it next.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/neo-home-robot-operator/media/press-tall.webp",
+            "focus": "60% 20%"
+          },
+          {
+            "kind": "cta",
+            "on": "Comment",
+            "src": "videos/neo-home-robot-operator/media/finale.mp4",
+            "start": 2.2,
+            "lift": 1.3,
+            "comment": [
+              "Yes, but I'd ask first",
+              "Comment"
+            ],
+            "like": "Like",
+            "subscribe": "subscribe"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Would you let Neo in? Comment yes or no. Like this if you'd ask first. And subscribe... developers get it next.|None",
+      "audio": "videos/neo-home-robot-operator/scene-12.mp3",
+      "words": [
+        {
+          "text": "Would",
+          "startMs": 40,
+          "endMs": 255
+        },
+        {
+          "text": "you",
+          "startMs": 255,
+          "endMs": 409
+        },
+        {
+          "text": "let",
+          "startMs": 409,
+          "endMs": 562
+        },
+        {
+          "text": "Neo",
+          "startMs": 562,
+          "endMs": 715
+        },
+        {
+          "text": "in?",
+          "startMs": 715,
+          "endMs": 838
+        },
+        {
+          "text": "Comment",
+          "startMs": 1156,
+          "endMs": 1525
+        },
+        {
+          "text": "yes",
+          "startMs": 1525,
+          "endMs": 1730
+        },
+        {
+          "text": "or",
+          "startMs": 1730,
+          "endMs": 1894
+        },
+        {
+          "text": "no.",
+          "startMs": 1894,
+          "endMs": 2058
+        },
+        {
+          "text": "Like",
+          "startMs": 2388,
+          "endMs": 2598
+        },
+        {
+          "text": "this",
+          "startMs": 2598,
+          "endMs": 2809
+        },
+        {
+          "text": "if",
+          "startMs": 2809,
+          "endMs": 2950
+        },
+        {
+          "text": "you'd",
+          "startMs": 2950,
+          "endMs": 3196
+        },
+        {
+          "text": "ask",
+          "startMs": 3196,
+          "endMs": 3371
+        },
+        {
+          "text": "first.",
+          "startMs": 3371,
+          "endMs": 3617
+        },
+        {
+          "text": "And",
+          "startMs": 3940,
+          "endMs": 4157
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 4157,
+          "endMs": 4634
+        },
+        {
+          "text": "developers",
+          "startMs": 4851,
+          "endMs": 5371
+        },
+        {
+          "text": "get",
+          "startMs": 5371,
+          "endMs": 5588
+        },
+        {
+          "text": "it",
+          "startMs": 5588,
+          "endMs": 5761
+        },
+        {
+          "text": "next.",
+          "startMs": 5761,
+          "endMs": 6022
+        }
+      ],
+      "durationMs": 6282
+    },
+    {
+      "type": "doc",
+      "narration": "Because in its first big demo,",
+      "emphasis": [],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/neo-home-robot-operator/media/library.mp4",
+            "start": 1.6,
+            "focus": "49% 50%",
+            "steady": true,
+            "instant": true,
+            "bigPad": 580,
+            "big": [
+              {
+                "t": "NEO ROBOT",
+                "on": "x",
+                "hide": []
+              },
+              {
+                "t": "WHO CONTROLS IT?",
+                "on": "x",
+                "color": "red",
+                "hide": []
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Because in its first big demo,|40",
+      "audio": "videos/neo-home-robot-operator/scene-13.mp3",
+      "words": [
+        {
+          "text": "Because",
+          "startMs": 40,
+          "endMs": 364
+        },
+        {
+          "text": "in",
+          "startMs": 364,
+          "endMs": 508
+        },
+        {
+          "text": "its",
+          "startMs": 508,
+          "endMs": 688
+        },
+        {
+          "text": "first",
+          "startMs": 688,
+          "endMs": 940
+        },
+        {
+          "text": "big",
+          "startMs": 940,
+          "endMs": 1119
+        },
+        {
+          "text": "demo,",
+          "startMs": 1119,
+          "endMs": 1335
+        }
+      ],
+      "durationMs": 1375
+    }
+  ]
+}
