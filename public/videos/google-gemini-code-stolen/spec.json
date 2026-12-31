@@ -1,0 +1,1025 @@
+{
+  "slug": "google-gemini-code-stolen",
+  "title": "Google says a hacker stole code from two Gemini AI models",
+  "style": "doc",
+  "look": "case",
+  "status": "rendered",
+  "kind": "news",
+  "theme": "ember",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "Google says a hacker stole code from two Gemini AI models over Christmas.\n\nIn an SEC filing, Google says the attacker exploited a flaw involving an employee credential to get into a cloud testing environment on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google says there are no signs of access to customer, user or training data, and it has not said how much code was taken or who did it. Experts call it the first publicly known theft of code from a top AI lab.\n\nWho do you think did it?\n\n#gemini #google #cybersecurity #ai #technews #shorts\n\nThe attacker and viewer figures are illustrations. Footage: Google Cloud Tech, Google Cloud, Google, Google DeepMind, [un]prompted.",
+  "source": {
+    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+  },
+  "thumbnail": {
+    "text": "GEMINI CODE STOLEN",
+    "highlight": [
+      "STOLEN"
+    ],
+    "src": "videos/google-gemini-code-stolen/media/aisle-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "A hacker stole Google's Gemini code over Christmas.",
+      "emphasis": [
+        "Gemini"
+      ],
+      "red": [
+        "stole"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "file",
+            "head": "CASE: GOOGLE GEMINI",
+            "rows": [
+              [
+                "Model",
+                "Gemini 4 Hydrogen"
+              ],
+              [
+                "Model",
+                "Gemini 4 Carbon"
+              ],
+              [
+                "Dates",
+                "Dec 24-25"
+              ]
+            ],
+            "stamp": "CODE STOLEN",
+            "stampOn": "A",
+            "hit": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/aisle.mp4",
+            "on": "code",
+            "steady": true
+          }
+        ],
+        "hide": []
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|A hacker stole Google's Gemini code over Christmas.|None",
+      "audio": "videos/google-gemini-code-stolen/scene-01.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 40,
+          "endMs": 170
+        },
+        {
+          "text": "hacker",
+          "startMs": 170,
+          "endMs": 517
+        },
+        {
+          "text": "stole",
+          "startMs": 517,
+          "endMs": 820
+        },
+        {
+          "text": "Google's",
+          "startMs": 820,
+          "endMs": 1253
+        },
+        {
+          "text": "Gemini",
+          "startMs": 1253,
+          "endMs": 1599
+        },
+        {
+          "text": "code",
+          "startMs": 1599,
+          "endMs": 1859
+        },
+        {
+          "text": "over",
+          "startMs": 1859,
+          "endMs": 2119
+        },
+        {
+          "text": "Christmas.",
+          "startMs": 2119,
+          "endMs": 2595
+        }
+      ],
+      "durationMs": 2855
+    },
+    {
+      "type": "doc",
+      "narration": "Two models: Gemini Four Hydrogen... and Gemini Four Carbon.",
+      "emphasis": [
+        "Hydrogen",
+        "Carbon"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/sundar.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/cables.mp4",
+            "on": "Carbon",
+            "transition": "glitch"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Two models: Gemini Four Hydrogen... and Gemini Four Carbon.|None",
+      "audio": "videos/google-gemini-code-stolen/scene-02.mp3",
+      "words": [
+        {
+          "text": "Two",
+          "startMs": 35,
+          "endMs": 246
+        },
+        {
+          "text": "models:",
+          "startMs": 246,
+          "endMs": 585
+        },
+        {
+          "text": "Gemini",
+          "startMs": 910,
+          "endMs": 1319
+        },
+        {
+          "text": "Four",
+          "startMs": 1319,
+          "endMs": 1626
+        },
+        {
+          "text": "Hydrogen...",
+          "startMs": 1626,
+          "endMs": 2138
+        },
+        {
+          "text": "and",
+          "startMs": 2394,
+          "endMs": 2650
+        },
+        {
+          "text": "Gemini",
+          "startMs": 2650,
+          "endMs": 3060
+        },
+        {
+          "text": "Four",
+          "startMs": 3060,
+          "endMs": 3367
+        },
+        {
+          "text": "Carbon.",
+          "startMs": 3367,
+          "endMs": 3776
+        }
+      ],
+      "durationMs": 4036
+    },
+    {
+      "type": "doc",
+      "narration": "The way in? A flaw involving one employee's login.",
+      "emphasis": [
+        "employee's"
+      ],
+      "red": [
+        "flaw"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/barrier.mp4"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/guards.mp4",
+            "on": "flaw"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/turnstile.mp4",
+            "on": "employee's"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The way in? A flaw involving one employee's login.|None",
+      "audio": "videos/google-gemini-code-stolen/scene-03.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40,
+          "endMs": 189
+        },
+        {
+          "text": "way",
+          "startMs": 189,
+          "endMs": 338
+        },
+        {
+          "text": "in?",
+          "startMs": 338,
+          "endMs": 457
+        },
+        {
+          "text": "A",
+          "startMs": 787,
+          "endMs": 916
+        },
+        {
+          "text": "flaw",
+          "startMs": 916,
+          "endMs": 1173
+        },
+        {
+          "text": "involving",
+          "startMs": 1173,
+          "endMs": 1646
+        },
+        {
+          "text": "one",
+          "startMs": 1646,
+          "endMs": 1860
+        },
+        {
+          "text": "employee's",
+          "startMs": 1860,
+          "endMs": 2375
+        },
+        {
+          "text": "login.",
+          "startMs": 2375,
+          "endMs": 2675
+        }
+      ],
+      "durationMs": 2935
+    },
+    {
+      "type": "doc",
+      "narration": "Experts call it a first: code stolen from a top AI lab.",
+      "emphasis": [
+        "first"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "article",
+            "source": "CNBC",
+            "date": "December 29, 2026",
+            "text": "Google says attacker stole code of Gemini AI models in cyber breach",
+            "mark": "stole code",
+            "markOn": "code"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/dcaerial.mp4",
+            "on": "top"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Experts call it a first: code stolen from a top AI lab.|None",
+      "audio": "videos/google-gemini-code-stolen/scene-04.mp3",
+      "words": [
+        {
+          "text": "Experts",
+          "startMs": 40,
+          "endMs": 463
+        },
+        {
+          "text": "call",
+          "startMs": 463,
+          "endMs": 745
+        },
+        {
+          "text": "it",
+          "startMs": 745,
+          "endMs": 933
+        },
+        {
+          "text": "a",
+          "startMs": 933,
+          "endMs": 1074
+        },
+        {
+          "text": "first:",
+          "startMs": 1074,
+          "endMs": 1403
+        },
+        {
+          "text": "code",
+          "startMs": 1544,
+          "endMs": 1826
+        },
+        {
+          "text": "stolen",
+          "startMs": 1826,
+          "endMs": 2203
+        },
+        {
+          "text": "from",
+          "startMs": 2203,
+          "endMs": 2485
+        },
+        {
+          "text": "a",
+          "startMs": 2485,
+          "endMs": 2626
+        },
+        {
+          "text": "top",
+          "startMs": 2626,
+          "endMs": 2861
+        },
+        {
+          "text": "AI",
+          "startMs": 2861,
+          "endMs": 3049
+        },
+        {
+          "text": "lab.",
+          "startMs": 3049,
+          "endMs": 3284
+        }
+      ],
+      "durationMs": 3544
+    },
+    {
+      "type": "doc",
+      "narration": "So did they get your chats, your photos, your Gmail?",
+      "emphasis": [
+        "Gmail"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "face",
+            "seed": 3,
+            "label": "YOUR DATA?",
+            "stolenOn": "your"
+          }
+        ],
+        "cap": "low"
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So did they get your chats, your photos, your Gmail?|None",
+      "audio": "videos/google-gemini-code-stolen/scene-05.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 185
+        },
+        {
+          "text": "did",
+          "startMs": 185,
+          "endMs": 366
+        },
+        {
+          "text": "they",
+          "startMs": 366,
+          "endMs": 583
+        },
+        {
+          "text": "get",
+          "startMs": 583,
+          "endMs": 764
+        },
+        {
+          "text": "your",
+          "startMs": 764,
+          "endMs": 982
+        },
+        {
+          "text": "chats,",
+          "startMs": 982,
+          "endMs": 1236
+        },
+        {
+          "text": "your",
+          "startMs": 1344,
+          "endMs": 1562
+        },
+        {
+          "text": "photos,",
+          "startMs": 1562,
+          "endMs": 1852
+        },
+        {
+          "text": "your",
+          "startMs": 1960,
+          "endMs": 2178
+        },
+        {
+          "text": "Gmail?",
+          "startMs": 2178,
+          "endMs": 2432
+        }
+      ],
+      "durationMs": 2692
+    },
+    {
+      "type": "doc",
+      "narration": "Google says no. No customer data. No training data. No unreleased models.",
+      "emphasis": [
+        "no"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/fence.mp4"
+          },
+          {
+            "kind": "file",
+            "on": "No",
+            "head": "GOOGLE'S FILING",
+            "rows": [
+              [
+                "Customer data",
+                "Not accessed",
+                "customer"
+              ],
+              [
+                "Training data",
+                "Not accessed",
+                "training"
+              ],
+              [
+                "New models",
+                "No sign",
+                "unreleased"
+              ]
+            ],
+            "stamp": "BLOCKED",
+            "stampOn": "models"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Google says no. No customer data. No training data. No unreleased models.|None",
+      "audio": "videos/google-gemini-code-stolen/scene-06.mp3",
+      "words": [
+        {
+          "text": "Google",
+          "startMs": 40,
+          "endMs": 345
+        },
+        {
+          "text": "says",
+          "startMs": 345,
+          "endMs": 574
+        },
+        {
+          "text": "no.",
+          "startMs": 574,
+          "endMs": 727
+        },
+        {
+          "text": "No",
+          "startMs": 1057,
+          "endMs": 1229
+        },
+        {
+          "text": "customer",
+          "startMs": 1229,
+          "endMs": 1660
+        },
+        {
+          "text": "data.",
+          "startMs": 1660,
+          "endMs": 1919
+        },
+        {
+          "text": "No",
+          "startMs": 2249,
+          "endMs": 2399
+        },
+        {
+          "text": "training",
+          "startMs": 2399,
+          "endMs": 2773
+        },
+        {
+          "text": "data.",
+          "startMs": 2773,
+          "endMs": 2998
+        },
+        {
+          "text": "No",
+          "startMs": 3328,
+          "endMs": 3499
+        },
+        {
+          "text": "unreleased",
+          "startMs": 3499,
+          "endMs": 4014
+        },
+        {
+          "text": "models.",
+          "startMs": 4014,
+          "endMs": 4357
+        }
+      ],
+      "durationMs": 4617
+    },
+    {
+      "type": "doc",
+      "narration": "But its security chief, Heather Adkins, warned this year:",
+      "emphasis": [
+        "Heather",
+        "Adkins"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "dossier",
+            "src": "videos/google-gemini-code-stolen/media/adkins.mp4",
+            "focus": "8% 50%",
+            "box": {
+              "x": 47,
+              "y": 34,
+              "w": 50,
+              "h": 26
+            },
+            "cardTitle": "WITNESS",
+            "card": [
+              [
+                "Name",
+                "Heather Adkins",
+                "Heather"
+              ],
+              [
+                "Job",
+                "VP Security, Google",
+                "security"
+              ],
+              [
+                "Talk",
+                "2026",
+                "warned"
+              ]
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But its security chief, Heather Adkins, warned this year:|None",
+      "audio": "videos/google-gemini-code-stolen/scene-07.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 40,
+          "endMs": 232
+        },
+        {
+          "text": "its",
+          "startMs": 232,
+          "endMs": 424
+        },
+        {
+          "text": "security",
+          "startMs": 424,
+          "endMs": 807
+        },
+        {
+          "text": "chief,",
+          "startMs": 807,
+          "endMs": 1076
+        },
+        {
+          "text": "Heather",
+          "startMs": 1191,
+          "endMs": 1536
+        },
+        {
+          "text": "Adkins,",
+          "startMs": 1536,
+          "endMs": 1843
+        },
+        {
+          "text": "warned",
+          "startMs": 1958,
+          "endMs": 2265
+        },
+        {
+          "text": "this",
+          "startMs": 2265,
+          "endMs": 2495
+        },
+        {
+          "text": "year:",
+          "startMs": 2495,
+          "endMs": 2725
+        }
+      ],
+      "durationMs": 2985
+    },
+    {
+      "type": "doc",
+      "bite": "videos/google-gemini-code-stolen/media/bite-adkins.mp4",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/bite-adkins.mp4",
+            "who": "Heather Adkins",
+            "role": "VP Security Engineering, Google",
+            "focus": "22% 45%",
+            "look": "plain"
+          }
+        ]
+      },
+      "gain": 0.728,
+      "audio": "videos/google-gemini-code-stolen/media/bite-adkins.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 660,
+          "endMs": 1100
+        },
+        {
+          "text": "think",
+          "startMs": 1100,
+          "endMs": 1320
+        },
+        {
+          "text": "it's",
+          "startMs": 1320,
+          "endMs": 1520
+        },
+        {
+          "text": "going",
+          "startMs": 1520,
+          "endMs": 1700
+        },
+        {
+          "text": "to",
+          "startMs": 1700,
+          "endMs": 1820
+        },
+        {
+          "text": "get",
+          "startMs": 1820,
+          "endMs": 1940
+        },
+        {
+          "text": "a",
+          "startMs": 1940,
+          "endMs": 2080
+        },
+        {
+          "text": "little",
+          "startMs": 2080,
+          "endMs": 2240
+        },
+        {
+          "text": "bit",
+          "startMs": 2240,
+          "endMs": 2460
+        },
+        {
+          "text": "harder",
+          "startMs": 2460,
+          "endMs": 2700
+        },
+        {
+          "text": "and",
+          "startMs": 2700,
+          "endMs": 2940
+        },
+        {
+          "text": "a",
+          "startMs": 2940,
+          "endMs": 3020
+        },
+        {
+          "text": "little",
+          "startMs": 3020,
+          "endMs": 3200
+        },
+        {
+          "text": "bit",
+          "startMs": 3200,
+          "endMs": 3560
+        },
+        {
+          "text": "more",
+          "startMs": 3560,
+          "endMs": 4180
+        },
+        {
+          "text": "complex.",
+          "startMs": 4180,
+          "endMs": 4640
+        }
+      ],
+      "durationMs": 5000,
+      "narration": "I think it's going to get a little bit harder and a little bit more complex."
+    },
+    {
+      "type": "doc",
+      "narration": "Still unknown: who did it, and how much code they took.",
+      "emphasis": [
+        "unknown"
+      ],
+      "red": [
+        "who"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "face",
+            "seed": 11,
+            "hot": true,
+            "label": "ATTACKER: ?",
+            "stolenOn": "who"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/aisle.mp4",
+            "start": 2,
+            "on": "how",
+            "transition": "glitch"
+          }
+        ],
+        "cap": "low"
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Still unknown: who did it, and how much code they took.|None",
+      "audio": "videos/google-gemini-code-stolen/scene-09.mp3",
+      "words": [
+        {
+          "text": "Still",
+          "startMs": 29,
+          "endMs": 285
+        },
+        {
+          "text": "unknown:",
+          "startMs": 285,
+          "endMs": 615
+        },
+        {
+          "text": "who",
+          "startMs": 724,
+          "endMs": 907
+        },
+        {
+          "text": "did",
+          "startMs": 907,
+          "endMs": 1090
+        },
+        {
+          "text": "it,",
+          "startMs": 1090,
+          "endMs": 1236
+        },
+        {
+          "text": "and",
+          "startMs": 1346,
+          "endMs": 1529
+        },
+        {
+          "text": "how",
+          "startMs": 1529,
+          "endMs": 1712
+        },
+        {
+          "text": "much",
+          "startMs": 1712,
+          "endMs": 1931
+        },
+        {
+          "text": "code",
+          "startMs": 1931,
+          "endMs": 2151
+        },
+        {
+          "text": "they",
+          "startMs": 2151,
+          "endMs": 2370
+        },
+        {
+          "text": "took.",
+          "startMs": 2370,
+          "endMs": 2590
+        }
+      ],
+      "durationMs": 2850
+    },
+    {
+      "type": "doc",
+      "narration": "If one login got someone into Google... guard yours like a house key.",
+      "emphasis": [
+        "house",
+        "key"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/badge.mp4",
+            "focus": "60% 40%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/campus.mp4",
+            "on": "guard"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|If one login got someone into Google... guard yours like a house key.|None",
+      "audio": "videos/google-gemini-code-stolen/scene-10.mp3",
+      "words": [
+        {
+          "text": "If",
+          "startMs": 29,
+          "endMs": 194
+        },
+        {
+          "text": "one",
+          "startMs": 194,
+          "endMs": 401
+        },
+        {
+          "text": "login",
+          "startMs": 401,
+          "endMs": 690
+        },
+        {
+          "text": "got",
+          "startMs": 690,
+          "endMs": 896
+        },
+        {
+          "text": "someone",
+          "startMs": 896,
+          "endMs": 1268
+        },
+        {
+          "text": "into",
+          "startMs": 1268,
+          "endMs": 1515
+        },
+        {
+          "text": "Google...",
+          "startMs": 1515,
+          "endMs": 1845
+        },
+        {
+          "text": "guard",
+          "startMs": 2052,
+          "endMs": 2341
+        },
+        {
+          "text": "yours",
+          "startMs": 2341,
+          "endMs": 2630
+        },
+        {
+          "text": "like",
+          "startMs": 2630,
+          "endMs": 2877
+        },
+        {
+          "text": "a",
+          "startMs": 2877,
+          "endMs": 3001
+        },
+        {
+          "text": "house",
+          "startMs": 3001,
+          "endMs": 3290
+        },
+        {
+          "text": "key.",
+          "startMs": 3290,
+          "endMs": 3497
+        }
+      ],
+      "durationMs": 3757
+    },
+    {
+      "type": "doc",
+      "narration": "Comment who did it, hit like, and subscribe... because while you opened presents,",
+      "emphasis": [
+        "who"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/cables.mp4",
+            "start": 1.5
+          },
+          {
+            "kind": "video",
+            "src": "videos/google-gemini-code-stolen/media/car.mp4",
+            "on": "subscribe"
+          },
+          {
+            "kind": "file",
+            "head": "CASE: GOOGLE GEMINI",
+            "rows": [
+              [
+                "Model",
+                "Gemini 4 Hydrogen"
+              ],
+              [
+                "Model",
+                "Gemini 4 Carbon"
+              ],
+              [
+                "Dates",
+                "Dec 24-25"
+              ]
+            ],
+            "stamp": "CODE STOLEN",
+            "stampOn": "while",
+            "on": "because"
+          }
+        ]
+      },
+      "tail_ms": 40,
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Comment who did it, hit like, and subscribe... because while you opened presents,|40",
+      "audio": "videos/google-gemini-code-stolen/scene-11.mp3",
+      "words": [
+        {
+          "text": "Comment",
+          "startMs": 26,
+          "endMs": 390
+        },
+        {
+          "text": "who",
+          "startMs": 390,
+          "endMs": 592
+        },
+        {
+          "text": "did",
+          "startMs": 592,
+          "endMs": 794
+        },
+        {
+          "text": "it,",
+          "startMs": 794,
+          "endMs": 956
+        },
+        {
+          "text": "hit",
+          "startMs": 1077,
+          "endMs": 1279
+        },
+        {
+          "text": "like,",
+          "startMs": 1279,
+          "endMs": 1522
+        },
+        {
+          "text": "and",
+          "startMs": 1643,
+          "endMs": 1845
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 1845,
+          "endMs": 2290
+        },
+        {
+          "text": "because",
+          "startMs": 2492,
+          "endMs": 2856
+        },
+        {
+          "text": "while",
+          "startMs": 2856,
+          "endMs": 3139
+        },
+        {
+          "text": "you",
+          "startMs": 3139,
+          "endMs": 3342
+        },
+        {
+          "text": "opened",
+          "startMs": 3342,
+          "endMs": 3665
+        },
+        {
+          "text": "presents,",
+          "startMs": 3665,
+          "endMs": 4070
+        }
+      ],
+      "durationMs": 4110
+    }
+  ],
+  "breaking": true
+}
