@@ -48,7 +48,7 @@
       "your_timezone": "Asia/Colombo",
       "times_by_day": {
         "Mon": [
-          "11:00",
+          "12:00",
           "16:00",
           "20:00"
         ],
@@ -58,7 +58,7 @@
           "20:00"
         ],
         "Wed": [
-          "12:00",
+          "11:00",
           "16:00",
           "20:00"
         ],
@@ -68,7 +68,7 @@
           "20:00"
         ],
         "Fri": [
-          "13:00",
+          "12:00",
           "16:00",
           "20:00"
         ],
@@ -79,11 +79,11 @@
         ],
         "Sun": [
           "13:00",
-          "16:00",
+          "17:00",
           "20:00"
         ]
       },
-      "times_updated": "2026-12-30"
+      "times_updated": "2026-12-31"
     }
   },
   "niche": "how everyday technology works, new technology updates, and technology news, explained simply for a general audience",

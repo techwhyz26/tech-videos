@@ -1,7 +1,35 @@
 {
- "at": "2026-12-30T19:53+00:00",
+ "at": "2026-12-31T20:11+00:00",
  "instagram": {
   "videos": [
+   {
+    "when": "2026-12-31T18:22:18+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "Anthropic, the company behind Claude, faced 861 staged rogue AI attacks. Its sta",
+    "link": "https://www.instagram.com/reel/Dhn29YmIs3K/"
+   },
+   {
+    "when": "2026-12-31T10:41:20+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "Jeff Bezos' New Glenn rocket exploded in May. In December, investors put more th",
+    "link": "https://www.instagram.com/reel/DhnCOilhR6q/"
+   },
+   {
+    "when": "2026-12-31T02:35:10+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "Most smoke alarms hide a tiny speck of radioactive americium. It never looks for",
+    "link": "https://www.instagram.com/reel/DhmKmYlpV-V/"
+   },
+   {
+    "when": "2026-12-30T21:26:52+0000",
+    "likes": 0,
+    "comments": 0,
+    "caption": "Tesla's Full Self-Driving version fifteen shows the road like a video game. Musk",
+    "link": "https://www.instagram.com/reel/DhlnRAySGxo/"
+   },
    {
     "when": "2026-12-30T18:22:12+0000",
     "likes": 0,
@@ -323,47 +351,19 @@
     "comments": 0,
     "caption": "Five AI model files on Hugging Face hid malware: a poisoned chat template that g",
     "link": "https://www.instagram.com/reel/DgV9tLnpZcS/"
-   },
-   {
-    "when": "2026-11-29T09:06:28+0000",
-    "likes": 3,
-    "comments": 0,
-    "caption": "A 209 GB 'GTA 6 for PC' file appeared a week after launch. It isn't a port: it's",
-    "link": "https://www.instagram.com/reel/DgUd6e6zFTc/"
-   },
-   {
-    "when": "2026-11-28T23:00:50+0000",
-    "likes": 1,
-    "comments": 0,
-    "caption": "The FCC just voted to let prisons jam smuggled phones. A jammer doesn't break a ",
-    "link": "https://www.instagram.com/reel/DgTYojqzPw_/"
-   },
-   {
-    "when": "2026-11-27T05:14:23+0000",
-    "likes": 1,
-    "comments": 0,
-    "caption": "Signal now blocks screenshots on Android and iPhone. Not to stop your friends, b",
-    "link": "https://www.instagram.com/reel/DgO5wD2NEVn/"
-   },
-   {
-    "when": "2026-11-25T23:01:04+0000",
-    "likes": 2,
-    "comments": 0,
-    "caption": "Your microwave and your Wi-Fi run on almost the same radio waves. One heats dinn",
-    "link": "https://www.instagram.com/reel/DgLqRISpk_w/"
    }
   ],
   "account": {
    "id": "17841454266463531",
    "followers_count": 2,
-   "media_count": 53,
+   "media_count": 57,
    "username": "tech.whyz"
   },
-  "insights_missing": "Instagram 18096893603280707/insights: (#10) Application does not have permission for this action"
+  "insights_missing": "Instagram 18132099934876477/insights: (#10) Application does not have permission for this action"
  },
  "youtube": {
   "channel": {
-   "viewCount": "13249",
+   "viewCount": "13456",
    "subscriberCount": "14",
    "hiddenSubscriberCount": false,
    "videoCount": "44"
@@ -374,7 +374,7 @@
     "status": "public",
     "when": "2026-12-30T14:23:36Z",
     "title": "Gemini code stolen at Christmas. Google's been here before",
-    "views": 33,
+    "views": 42,
     "likes": 0,
     "comments": 0
    },
@@ -383,7 +383,7 @@
     "status": "public",
     "when": "2026-12-30T14:22:30Z",
     "title": "Meta's AI chief, on tape: \"Humans are so stupid\"",
-    "views": 17,
+    "views": 34,
     "likes": 0,
     "comments": 0
    },
@@ -401,8 +401,8 @@
     "status": "public",
     "when": "2026-12-29T01:00:06Z",
     "title": "SpaceX caught both halves of Starship, a day apart",
-    "views": 793,
-    "likes": 36,
+    "views": 844,
+    "likes": 39,
     "comments": 1
    },
    {
@@ -410,7 +410,7 @@
     "status": "public",
     "when": "2026-12-28T10:36:47Z",
     "title": "US strikes Cuba: did the F-35s ever enter its airspace?",
-    "views": 1319,
+    "views": 1320,
     "likes": 29,
     "comments": 6
    },
@@ -419,7 +419,7 @@
     "status": "public",
     "when": "2026-12-28T06:34:50Z",
     "title": "Elon Musk: AI beats you at everything in 2027. Or not?",
-    "views": 1360,
+    "views": 1367,
     "likes": 9,
     "comments": 4
    },
@@ -437,7 +437,7 @@
     "status": "public",
     "when": "2026-12-27T23:00:39Z",
     "title": "Anthropic faced 861 staged AI attacks. Staff flagged zero",
-    "views": 105,
+    "views": 104,
     "likes": 0,
     "comments": 0
    },
@@ -446,7 +446,7 @@
     "status": "public",
     "when": "2026-12-27T14:00:37Z",
     "title": "Sam Altman wants a limit on how smart AI can get",
-    "views": 1204,
+    "views": 1208,
     "likes": 1,
     "comments": 5
    },
@@ -455,7 +455,7 @@
     "status": "public",
     "when": "2026-12-27T10:48:30Z",
     "title": "Netflix bought the World Cup. Its Tyson stream froze",
-    "views": 620,
+    "views": 622,
     "likes": 9,
     "comments": 0
    },
@@ -491,7 +491,7 @@
     "status": "public",
     "when": "2026-12-26T17:00:25Z",
     "title": "Amazon's new drones never land. A robot rides a rope down",
-    "views": 49,
+    "views": 50,
     "likes": 1,
     "comments": 0
    },
@@ -518,7 +518,7 @@
     "status": "public",
     "when": "2026-12-26T01:00:03Z",
     "title": "Jensen Huang quit Nvidia. 11 days later, he was back",
-    "views": 1047,
+    "views": 1048,
     "likes": 5,
     "comments": 0
    },
@@ -545,7 +545,7 @@
     "status": "public",
     "when": "2026-12-25T14:00:20Z",
     "title": "This AI panda toy told testers where to find knives",
-    "views": 17,
+    "views": 20,
     "likes": 0,
     "comments": 0
    },
@@ -581,7 +581,7 @@
     "status": "public",
     "when": "2026-12-19T17:00:09Z",
     "title": "Jack Clark says the AI singularity started this summer",
-    "views": 1127,
+    "views": 1130,
     "likes": 14,
     "comments": 2
    },
@@ -795,34 +795,59 @@
   ],
   "retention": {
    "G5wI8yQ4O6E": {
-    "views": 1359,
-    "avg_view_pct": 85.05,
+    "views": 1380,
+    "avg_view_pct": 84.74,
     "avg_view_sec": 27
    },
+   "8FY7fMyK1n4": {
+    "views": 1362,
+    "avg_view_pct": 86.18,
+    "avg_view_sec": 56
+   },
+   "TFuFsL3diQk": {
+    "views": 1322,
+    "avg_view_pct": 86.08,
+    "avg_view_sec": 64
+   },
+   "crhtko7V8gI": {
+    "views": 1209,
+    "avg_view_pct": 119.43,
+    "avg_view_sec": 39
+   },
    "rX15Ywr4M4o": {
-    "views": 1143,
-    "avg_view_pct": 61.22,
+    "views": 1144,
+    "avg_view_pct": 61.17,
     "avg_view_sec": 25
    },
    "WN6ZxuovwRA": {
-    "views": 1122,
-    "avg_view_pct": 58.60999999999999,
+    "views": 1128,
+    "avg_view_pct": 58.53,
     "avg_view_sec": 32
    },
-   "crhtko7V8gI": {
-    "views": 1115,
-    "avg_view_pct": 125.12,
-    "avg_view_sec": 41
-   },
    "MFJHjx-E4IA": {
-    "views": 1047,
-    "avg_view_pct": 75.01,
-    "avg_view_sec": 30
+    "views": 1049,
+    "avg_view_pct": 74.98,
+    "avg_view_sec": 29
    },
    "iR-KB3ev07M": {
-    "views": 671,
-    "avg_view_pct": 63.9,
-    "avg_view_sec": 24
+    "views": 898,
+    "avg_view_pct": 61.31999999999999,
+    "avg_view_sec": 23
+   },
+   "RtlEeuz2XtA": {
+    "views": 748,
+    "avg_view_pct": 63,
+    "avg_view_sec": 44
+   },
+   "i2eUJ8MT4L8": {
+    "views": 620,
+    "avg_view_pct": 56.56,
+    "avg_view_sec": 29
+   },
+   "21athvD9Gjo": {
+    "views": 415,
+    "avg_view_pct": 66.79,
+    "avg_view_sec": 26
    },
    "qnRPwrMqlac": {
     "views": 314,
@@ -830,18 +855,18 @@
     "avg_view_sec": 61
    },
    "ulL-f34XhLM": {
-    "views": 266,
-    "avg_view_pct": 65.57,
+    "views": 284,
+    "avg_view_pct": 64.44,
     "avg_view_sec": 21
    },
    "80jEmNvceg8": {
-    "views": 152,
-    "avg_view_pct": 71.75,
+    "views": 154,
+    "avg_view_pct": 72.14,
     "avg_view_sec": 23
    },
    "xnRBQMxLq24": {
-    "views": 143,
-    "avg_view_pct": 154.09,
+    "views": 144,
+    "avg_view_pct": 151.72,
     "avg_view_sec": 50
    },
    "yntzgD3KdRs": {
@@ -849,40 +874,35 @@
     "avg_view_pct": 179.1,
     "avg_view_sec": 123
    },
-   "ir_rslIckOg": {
-    "views": 94,
-    "avg_view_pct": 39.51,
-    "avg_view_sec": 26
+   "ltSP9xFlq3k": {
+    "views": 105,
+    "avg_view_pct": 52.73,
+    "avg_view_sec": 19
    },
-   "21athvD9Gjo": {
-    "views": 79,
-    "avg_view_pct": 58.13,
-    "avg_view_sec": 23
+   "ir_rslIckOg": {
+    "views": 96,
+    "avg_view_pct": 41.16,
+    "avg_view_sec": 27
+   },
+   "GSH9tka5PzQ": {
+    "views": 89,
+    "avg_view_pct": 50.32,
+    "avg_view_sec": 28
    },
    "bhGRxrCHrpc": {
-    "views": 78,
-    "avg_view_pct": 47.41,
-    "avg_view_sec": 30
+    "views": 79,
+    "avg_view_pct": 48.75,
+    "avg_view_sec": 31
    },
    "Nh50c3XtfA0": {
     "views": 76,
     "avg_view_pct": 40.46,
     "avg_view_sec": 24
    },
-   "GSH9tka5PzQ": {
-    "views": 74,
-    "avg_view_pct": 48.75,
-    "avg_view_sec": 27
-   },
-   "8FY7fMyK1n4": {
-    "views": 73,
-    "avg_view_pct": 170.6,
-    "avg_view_sec": 110
-   },
    "LzFSFBf0qv8": {
-    "views": 66,
-    "avg_view_pct": 62.970000000000006,
-    "avg_view_sec": 40
+    "views": 72,
+    "avg_view_pct": 64.33,
+    "avg_view_sec": 41
    },
    "rF03_ldl7kU": {
     "views": 59,
@@ -890,7 +910,7 @@
     "avg_view_sec": 20
    },
    "ZWZOFjOQgXU": {
-    "views": 51,
+    "views": 53,
     "avg_view_pct": 59.599999999999994,
     "avg_view_sec": 41
    },
@@ -898,6 +918,11 @@
     "views": 51,
     "avg_view_pct": 33.61,
     "avg_view_sec": 19
+   },
+   "1tANEAjqi7Q": {
+    "views": 49,
+    "avg_view_pct": 79.26,
+    "avg_view_sec": 26
    },
    "KMFJGPy_K50": {
     "views": 48,
@@ -908,16 +933,6 @@
     "views": 48,
     "avg_view_pct": 52.14,
     "avg_view_sec": 38
-   },
-   "1tANEAjqi7Q": {
-    "views": 43,
-    "avg_view_pct": 91.77,
-    "avg_view_sec": 31
-   },
-   "ltSP9xFlq3k": {
-    "views": 39,
-    "avg_view_pct": 47.14,
-    "avg_view_sec": 17
    },
    "sHG3AqJSQEg": {
     "views": 29,
@@ -930,44 +945,39 @@
     "avg_view_sec": 35
    },
    "tfU7NU5PvnA": {
-    "views": 24,
-    "avg_view_pct": 22.76,
-    "avg_view_sec": 15
+    "views": 26,
+    "avg_view_pct": 21.3,
+    "avg_view_sec": 14
    },
    "uyoBVO8us78": {
-    "views": 14,
-    "avg_view_pct": 48.97,
-    "avg_view_sec": 16
+    "views": 17,
+    "avg_view_pct": 40.65,
+    "avg_view_sec": 13
    },
    "-rN0IvgPs_g": {
-    "views": 11,
-    "avg_view_pct": 9.64,
-    "avg_view_sec": 5
+    "views": 12,
+    "avg_view_pct": 12.94,
+    "avg_view_sec": 8
    },
    "Yx-kcwYbMtI": {
     "views": 10,
     "avg_view_pct": 14.05,
     "avg_view_sec": 9
    },
-   "i2eUJ8MT4L8": {
-    "views": 9,
-    "avg_view_pct": 67.73,
-    "avg_view_sec": 35
-   },
    "vh-DxXcHgOM": {
     "views": 8,
     "avg_view_pct": 17.66,
     "avg_view_sec": 11
    },
+   "k7hfBbrRMxQ": {
+    "views": 6,
+    "avg_view_pct": 38.14,
+    "avg_view_sec": 19
+   },
    "-gmYoEyY64A": {
     "views": 5,
     "avg_view_pct": 16.55,
     "avg_view_sec": 11
-   },
-   "k7hfBbrRMxQ": {
-    "views": 5,
-    "avg_view_pct": 19.63,
-    "avg_view_sec": 10
    },
    "rhay1reE6yU": {
     "views": 4,
@@ -998,43 +1008,43 @@
   "countries": [
    [
     "US",
-    3107
-   ],
-   [
-    "GB",
-    449
+    5483
    ],
    [
     "IN",
-    378
+    671
+   ],
+   [
+    "GB",
+    629
    ],
    [
     "CA",
-    299
-   ],
-   [
-    "DE",
-    280
+    442
    ],
    [
     "AU",
-    230
+    390
+   ],
+   [
+    "DE",
+    324
    ],
    [
     "ZA",
-    181
+    305
    ],
    [
     "NL",
-    123
+    180
+   ],
+   [
+    "PH",
+    168
    ],
    [
     "SE",
-    99
-   ],
-   [
-    "PL",
-    87
+    131
    ]
   ]
  }
