@@ -1,0 +1,772 @@
+    30.0 between turns race.
+    32.0 One, three, four, zero, zero, zero, zero.
+    35.0 Now, let's go.
+    37.0 The marriage is free.
+    38.0 First, it's a discovery clear as the tower.
+    41.0 There's no one driving.
+    43.0 The cover is all good.
+    44.0 Come on.
+    45.0 Get here and everybody in the phone program.
+    47.0 I'm going to go watch.
+    49.0 I'll be able to see it on.
+    51.0 Please, I'm ready to request to get a full of steps.
+    54.0 Good afternoon and welcome to NASA's Johnson Space Center for our crew nine news conference today.
+    73.0 We are joined today here in person with our crew nine astronauts, Nick Hague,
+    79.0 Sunny Williams, and Butch Wilmore.
+    82.0 We'll be taking questions from here in the room and on our phone bridge, but before we do that,
+    87.0 we'll kick it off with some opening remarks from our crew.
+    90.0 Nick, go ahead.
+    91.0 Thanks, Courtney.
+    93.0 So, wanted to kick off with words that would describe what the crew nine mission meant.
+   100.0 And I think ultimately it's unique.
+   103.0 Like every space flight mission tends to be.
+   106.0 And you don't know exactly how they're going to play out.
+   109.0 The crew nine mission when it comes to it, it highlights to me safety and the importance of the mission and the balance of those two.
+   119.0 As you all know, back in the early fall, NASA was balancing the safe return of Sunny and Butch with the need to continue the mission that's been going on board the space station for two and a half decades,
+   133.0 and we're going to be able to bring the crew in the room and bring the crew in the room.
+   139.0 And so, there was a decision made to send Alex and I up with a couple empty seats and integrate
+   149.0 butch and Sunny into the crew of crew nine and then bring them back at the end of a long duration space flight mission.
+   155.0 And so, we sit here today.
+   157.0 And we're going to be recuperating in Russia right now with friends and family.
+   161.0 Thank you, thankfully.
+   162.0 And we sit here as a testament to the success of that mission.
+   167.0 So I look forward to answering your questions.
+   170.0 Yeah, sure.
+   171.0 I just wanted to say thanks to Nick and Alex for coming up and getting us and bringing us home and thanks to so many who prepared us for our mission.
+   180.0 So the commercial crew program with NASA and Boeing as well as SpaceX really got us ready to go.
+   188.0 All of the trainers here at Johnson Space Center, the mission control teams all over the country in Florida to California.
+   196.0 So throughout the whole country as well as what we're doing now.
+   200.0 You know, our teams here are getting us ready to get, you know, rehab and get ready to take on new challenges.
+   206.0 So, you know, feeling good since we've been back almost two weeks now actually went out and ran three miles yesterday.
+   212.0 So I will give myself a little pat on the back.
+   215.0 Our trainers are rocking it and getting us ready to get back to help out without the new astronauts as they're getting ready for their mission.
+   223.0 So the biggest thing I want to say was thank you.
+   226.0 Yeah, thank you, Sunny.
+   227.0 Let me start off with an analogy of sports analogy.
+   231.0 This very difficult job that we take part in, it's a team sport.
+   236.0 It encompasses organizations throughout NASA throughout the country coming together, the commercial crew program, headquarters, the International Space Station program, working together,
+   248.0 day in and day out behind the scenes diligently to make all of this work together.
+   253.0 And then you couple that with a nation that comes together and cares about the human spaceflight program and praise for us and what's taking place.
+   260.0 It goes beyond understanding, honestly.
+   263.0 And then this organization also is incorporated into an international organization that reaches beyond our own borders and brings in the world like no other organization on or off the planet.
+   275.0 And I can tell you, it's simply a privilege to take part in all of that.
+   280.0 All right, thank you all for your opening remarks.
+   283.0 We will go ahead and start taking questions now.
+   285.0 If you're in the room, please raise your hand and we'll be sure to get a microphone over to you.
+   290.0 If you're joining from our phone bridge, please press star one when you're ready to enter the queue.
+   294.0 And due to the high volume of questions today that we are receiving, we ask that media start with one question.
+   301.0 And if we have time for a second round, we'll come back around to you.
+   304.0 We'll start here in the first row with any questions.
+   307.0 Mark, go ahead.
+   308.0 Mark Strosman, CBS News.
+   311.0 Welcome back, everyone.
+   312.0 Good to talk to all of you again.
+   314.0 We're meeting in this auditorium for a reason.
+   316.0 There are roughly 60 news outlets represented here, another 120 or so on the phone.
+   322.0 Which in sunny have you been surprised by the continuing and intense interest in your space saga?
+   328.0 I would have to say yes, absolutely.
+   330.0 It's interesting we go and launch.
+   332.0 We knew it was a little bit unique, obviously, first time flying on a new spacecraft.
+   336.0 So yeah, that was interesting.
+   338.0 But then life goes on up there.
+   341.0 And I mentioned yesterday, we pivoted and we are international space station crew members.
+   345.0 And we're doing what all of our other friends in the astronaut office do is go and work and train and do science,
+   353.0 amazing science experiments up on the international space station.
+   356.0 So I think you sort of get maybe a little bit tunnel visioned and what's your job is.
+   360.0 So do your job type of thing, right?
+   363.0 And so you're not really aware of what else is going on down here.
+   367.0 I hate to say that.
+   369.0 Maybe the world doesn't revolve around us, but we revolve around the world.
+   373.0 It's something like that.
+   375.0 But I think we're just really focused on what we're doing and trying to be part of the team and making sure we pulled our way for the team.
+   383.0 Of course, we heard some things and I'll let, obviously, hand this off to Bush.
+   387.0 I heard some stuff from our friends and family that people were interested in wondering what was going on and concerned about our health and all that kind of stuff while we're up there.
+   395.0 I mean, we were just part of the team doing the job, filling in wherever we could.
+   399.0 And then knowing that there's rotational flights and we'll be coming home eventually on a rotational flight.
+   404.0 So no, I don't think we were aware to the degree.
+   408.0 Pretty honored and humbled by the fact of when we came home like, wow, there's a lot of people who are interested.
+   415.0 Very thankful, very amazed that we could hopefully be one positive element to bring people together.
+   421.0 Yeah, I don't know that there's much I could add to that.
+   424.0 Just thankful for a nation that cares, a nation that prays and the nation that is involved in the processes that are important to all of us.
+   432.0 Okay, we'll take our next question here in the room.
+   435.0 Tom, go ahead.
+   436.0 Hi, Tom Costello with NBC News.
+   438.0 Again, welcome back.
+   439.0 Nice to see you all.
+   440.0 Everybody's been thinking about you and worried about you.
+   443.0 And I'm wondering, once you got your feet back on Terra Fermav, what's the first thing both of you wanted to do and
+   450.0 were there any foods you're craving after nine plus months?
+   455.0 Oh, yeah, I wanted to hug my husband and hug my dogs.
+   458.0 And I'll say that in that order.
+   461.0 But maybe not.
+   462.0 No, I'm just joking.
+   463.0 But of course, food, something that's just for home for me, something that is very, you know, reminds you of home.
+   470.0 And I had, my father was vegetarian.
+   472.0 So I had a good grilled cheese sandwich when I got home.
+   475.0 So that reminded me of him.
+   477.0 And I was really embracing the family again.
+   480.0 But also the opportunity, and I've already said it a couple of times is just to say thank you to a nation that got involved in all of this.
+   486.0 It makes it special, not just for us, but for all, I think our information as a whole.
+   490.0 So thank you.
+   492.0 All right, we'll take our next question right here in the front row.
+   496.0 Thank you.
+   497.0 My question's for Sunny.
+   498.0 When you first got off the plane in Houston, we saw you hugged Zena Cardman.
+   503.0 And there was a nice exchange if you could describe what happened.
+   507.0 And you're gratitude towards the crew members who step to side so that you'd have seats coming in.
+   513.0 Yeah, it's a great observation.
+   514.0 So thank you very much.
+   515.0 Zena's awesome, Stephanie Wilson, awesome.
+   518.0 You know, this one this whole thing was unraveling.
+   520.0 Like my heart went out because it's sort of like, wow, you're waiting for your space flight, specifically Zena, as her first flight.
+   526.0 Like wow, you know, it's a little bit rough to know that you're going to be moved to a different flight.
+   532.0 But at the same time, you know, she's an awesome person, an awesome astronaut.
+   538.0 She's going to get the opportunity.
+   540.0 And you know, this just wasn't the right flight for her to be on at that moment in time.
+   545.0 And so I just gave her a big huge hug.
+   547.0 I told her that I used her crew nine shirt when we were up there for a photo of.
+   551.0 But I packed it back up real nicely and put it in her stuff.
+   554.0 And a little joking aside, I just wanted to really tell her.
+   558.0 Thank you for taking one for the team.
+   561.0 And that's what our office is about.
+   564.0 But she needed to have that acknowledgement.
+   567.0 Okay, we'll take one more question here in the room and then we'll head to our phone bridge.
+   571.0 Hi, this question is for Sunita.
+   573.0 I'm Jeff Saberson, by the way, from NBC in Boston.
+   576.0 A lot of people in your hometown in Needham, they've been watching this.
+   580.0 Go suck.
+   581.0 I hope you can buy it every moment.
+   582.0 Yeah.
+   583.0 Everybody at the elementary school, there was a big watch party for you when you came home.
+   586.0 What's your message to them?
+   588.0 They've been so anxiously awaiting for you to return.
+   591.0 Oh, well, I'm back.
+   594.0 First and foremost, we were always coming back.
+   597.0 And I think people need to know that.
+   599.0 And we're back to actually share our story with so many people.
+   603.0 Because it's, like you all mentioned, it's likely unique.
+   607.0 And there's some lessons learned to it.
+   609.0 And part of that is just resilience.
+   611.0 And being able to take a turn that was unexpected and make the best of it.
+   616.0 And I think that is the biggest thing that I want to pass down,
+   620.0 particularly to kids who think that their life should be the straight arrow to where you,
+   625.0 what you want to do and you're just going to get there.
+   627.0 Well, sometimes it takes some turns, some rights and some laughs.
+   630.0 And you just keep focused on your goal.
+   632.0 And other doors might be open for you.
+   634.0 So I think that's the biggest message.
+   637.0 All right.
+   638.0 We'll head to our phone bridge.
+   639.0 Our first question there is from Marsha Dunn with the Associated Press.
+   643.0 Well, with that, everybody,
+   647.0 but this question is for you.
+   649.0 Where do you lay the blame for your starliner?
+   652.0 Test flight clearly starliner was not ready to fly when it did.
+   656.0 Who do you hold responsible for everything that happened?
+   659.0 Thanks.
+   660.0 That is a question that I cannot answer in a couple of comments.
+   664.0 But I'll start with me.
+   666.0 There were some issues of course that happened with starliner.
+   670.0 There were some issues of course that happened that prevented us from returning on starliner.
+   674.0 And I'll start with me.
+   676.0 There were questions that I as the commander of the spacecraft that I should have asked.
+   680.0 And I did not.
+   681.0 At the time I didn't know I needed to.
+   683.0 And maybe you could call that hindsight.
+   685.0 But I'll start and point the finger and I'll blame me.
+   688.0 I could ask some questions.
+   690.0 And the answers to those questions could have turned the tide.
+   694.0 So blame, that's a term.
+   696.0 I don't like that term.
+   697.0 But certainly there's responsibility throughout all the programs.
+   701.0 And certainly you can start with me.
+   704.0 Responsibility with Boeing?
+   706.0 Yes.
+   707.0 Responsibility with NASA.
+   709.0 Yes.
+   710.0 All the way up and down the chain.
+   712.0 We all are responsible.
+   713.0 We all own this.
+   715.0 And in this business trust, you cannot do this business without trust.
+   720.0 You have to have ultimate trust.
+   722.0 And for someone to step forward in these different organizations,
+   725.0 that can say, hey, I'm culpable for a part of that issue.
+   728.0 That goes a long way to maintaining trust.
+   731.0 So we're not going to look back and say this happened or that happened.
+   735.0 And that person or that issue or that entity is to blame.
+   738.0 We're going to look forward and say what are we going to use our lessons learned from this whole process.
+   743.0 And make sure that we are successful in the future.
+   747.0 This is a tough business.
+   749.0 The analogy about it is that it's always a curvy road.
+   752.0 It's never straight in this business.
+   754.0 And minimizing those curves and affective being systems and processes and effect to prevent some of these curves
+   763.0 is what we have to do as we leave low earth orbit and go beyond to the moon and beyond that.
+   768.0 So we're going to look forward.
+   770.0 And that's the focus.
+   772.0 All right.
+   773.0 Our next question on the phone bridge is from Anthony with Spectrum News.
+   779.0 So welcome back, everyone.
+   782.0 It's nice seeing everyone return healthy and safe.
+   786.0 I have a question for both you, Sene and Bush.
+   790.0 Give an opportunity.
+   792.0 Would you guys go up on Cermoy and then again?
+   796.0 Yes.
+   798.0 Because we're going to rectify all the issues that we encounter.
+   801.0 Yeah.
+   802.0 We're going to fix.
+   803.0 We're going to make it work.
+   805.0 Boeing's completely committed.
+   808.0 NASA is completely committed.
+   810.0 And with that, I get on in harping.
+   812.0 Yeah.
+   813.0 I would agree.
+   814.0 The spacecraft is really capable.
+   816.0 There were a couple things that need to be fixed, like Bush mentioned.
+   820.0 And folks are actively working on that.
+   823.0 But it is a great spacecraft.
+   825.0 And it has a lot of capability that other spacecraft don't have.
+   829.0 And to see that thing successful and to be part of that program is an honor.
+   834.0 Our next question is from Jackie with the Times of London.
+   839.0 Yes.
+   840.0 Hello.
+   841.0 And welcome back to Ash.
+   843.0 I wondered about the stuck-stranded-meroon narrative.
+   846.0 And to what extent were you aware of that narrative playing out around that down here?
+   851.0 And how's that e-flat-shading for you to pass to address?
+   854.0 Thank you.
+   855.0 Sorry.
+   856.0 That was a little garbled.
+   857.0 Oh, the stuck-meroon narrative.
+   860.0 Oh, the stuck-meroon narrative.
+   861.0 We heard about that.
+   862.0 Yeah.
+   863.0 Somebody mentioned that.
+   865.0 We've said this before.
+   867.0 We had a plan.
+   869.0 Right?
+   870.0 The plan went way off of what we had planned.
+   873.0 But because we're in human spaceflight, we prepare for any number of contingencies.
+   879.0 Because this is a curvy road.
+   881.0 You never know where it's going to go.
+   883.0 We prepare for this.
+   884.0 So we, as Sonny used the term, and it's a great term, we pivoted to all that training we did that.
+   890.0 We didn't think we needed to do.
+   891.0 And a lot of people didn't think we needed to do, but we did it anyway.
+   894.0 As we pivoted to this other preparation, and that is what makes human spaceflight, your human
+   901.0 spaceflight program special.
+   902.0 It is hard, like I said.
+   904.0 And preparing for any number of contingencies is what we do.
+   908.0 It happened to be me and Sonny involved in this.
+   910.0 But it could have been any one of the astronauts.
+   912.0 There's 40 or so of us eligible for assignment.
+   914.0 It would have been any one of us that would have been in the same situation.
+   917.0 I could have been in the same situation, and wouldn't have done the exact same thing that we did.
+   921.0 Because they would have gone prepared just like we did.
+   924.0 Yeah.
+   925.0 And one addition to that, you know, this is a lot bigger than, you know, which, and myself,
+   930.0 like we've talked about already, this is the International Space Station program.
+   934.0 And there's a lot of, you know, wheels that are turning and wickets that we have to go through to get people up to the
+   940.0 International Space Station to do all of the amazing science that we're doing up there.
+   944.0 We recognize that we know that, just like anybody else in the astronaut office.
+   948.0 And we came, as Bush has mentioned before, prepared.
+   951.0 And we are ready to do that pivot and be part of that bigger thing that's not just about us.
+   957.0 Knowing that everybody on the ground, there's a huge team of people, like I quickly mentioned in my quick thank you.
+   963.0 But there's a huge group of people who are looking at the whole program and understanding how and what was the best time and way to get us back home.
+   971.0 We knew that and we were ready to wait until that decision was made and that was fine.
+   976.0 And I'll also add that we're grateful for people that I don't think they were looking just at us when they make recommendations.
+   983.0 We can do this, we can do that.
+   985.0 They're looking what's best for the human spaceflight program for our nation's goals.
+   989.0 They're not looking just about sunny and butch.
+   991.0 And we appreciate those entities that do that and reach out and say, hey, we can do this, we can do that.
+   998.0 And NASA says, hey, we got a plan, we can't prepare, here's what our plan is.
+  1003.0 And we think this is the best plan because it doesn't disrupt the flow of how these missions lay out.
+  1008.0 So, and that's the one we went with.
+  1010.0 All right, we'll take our next question here in the room.
+  1014.0 Andrea, go ahead.
+  1016.0 Thank you guys for being available today.
+  1018.0 So your mission became unusually political.
+  1021.0 Given your experience, do you think other astronauts are going to get nervous that they could be caught in a bit of a political fight?
+  1026.0 And is there a point where, you know, this starts to jeopardize safety of a mission when you start looking at all these politics that come into play?
+  1032.0 Thank you.
+  1033.0 You know, I think Nick's got some good insight on that.
+  1036.0 Good job.
+  1042.0 So, so the way I'd like to answer that is that when we're up there operating in space, you don't feel the politics.
+  1052.0 You don't feel any of that.
+  1053.0 It's focused strictly on mission.
+  1055.0 And, and, and, you know, if I step back a little bit to the question before, but since suddenly you talk up here, they make it sound like, you know, well, you know, everybody figured out what they could do with us.
+  1065.0 The reality is they are highly skilled, very technically competent.
+  1070.0 And it took everything I had on every day to keep up with them as they're moving along.
+  1075.0 So, they were more than just gap fillers on the station.
+  1078.0 They were productive pushing the station mission forward.
+  1082.0 And Sunny was the station commander.
+  1084.0 So, she was calling the shots.
+  1086.0 So, you get in that environment, that operational environment.
+  1090.0 The politics, they don't, they don't make it up there.
+  1094.0 We are working as a part of an international team that spans the globe and works with, you know, half a dozen mission control centers spread around the globe that are talking in multiple languages.
+  1105.0 And we just figure out how to make it happen.
+  1107.0 And that's the magic of human spaceflight is that we can focus on something so positive that pulls people together.
+  1114.0 And we've been doing that for a long time.
+  1116.0 Yeah.
+  1117.0 All right.
+  1118.0 We'll take our next question here in the room.
+  1121.0 Hi.
+  1122.0 I'm Jay Wann with KPRC, the NBC affiliate in Houston.
+  1126.0 This question is for Butch.
+  1127.0 I actually stopped by your church right before I came here.
+  1131.0 And I heard that you were still attending your church services from space.
+  1134.0 Can you tell me a bit about why that was important for you to do?
+  1138.0 Well, goodness.
+  1139.0 The word of God can continually infilling me.
+  1142.0 I need it.
+  1143.0 My pastors are the finest pastors on or off in this case the planet.
+  1147.0 And to tie in and to worship with my church family was vital.
+  1152.0 I mean, it's part of what makes me go.
+  1155.0 And not only that, I also tied into Grace Baptist Church and Mount Juleat, Tennessee.
+  1159.0 A buddy of mine is an elder there and a pastor there.
+  1162.0 And I would watch their services well every single week.
+  1165.0 And it was in it was in it was in big a rating.
+  1168.0 It was it was part of what I need as a believer in Jesus Christ to continue that focus.
+  1175.0 It assisted me day in and day out because I need I need that fellowship even though it's fellowship from afar.
+  1180.0 And it's not like being fellowship close, but still I needed.
+  1184.0 So yeah, thank you for that.
+  1187.0 Okay, we'll head back to our phone bridge.
+  1189.0 Next up is Ryan with nasa spaceflight.com.
+  1195.0 Hi, thank you for the whole crew.
+  1197.0 Of course, this narrative has been pushed out as major mission, probably the most popular NASA mission to the general public for the
+  1205.0 guy as long as I can remember probably since the retirement of the shuttle.
+  1208.0 But for the whole crew, do you think this extra attention has been a net positive or a net negative for the agencies?
+  1216.0 Sort of popularity and the space for industry as a whole.
+  1221.0 Thank you.
+  1222.0 I'll start with this one.
+  1225.0 Yeah, you know, it's again an honor that actually people were paying attention and I'm very thankful that people are paying attention.
+  1233.0 You know, sometimes good news bad news.
+  1235.0 It's just news and it's good for space exploration is and that's what we're all about.
+  1241.0 Our mission, of course, building and working on the International Space Station was just awesome and we all had the opportunity to do that.
+  1247.0 But we also have bigger goals of exploring our solar system going back to the moon going on tomorrow.
+  1253.0 And to get people understanding that it is hard, it is difficult.
+  1257.0 And what we do up there is really awesome.
+  1260.0 And I think at least that we had a little bit of that that came with the interest in this mission.
+  1266.0 And if we can perpetuate that and tell people a little bit more and have the opportunity to do that, I'm very thankful for that.
+  1275.0 All right.
+  1276.0 Our next question is from Nicole with the Canadian Broadcasting Corporation.
+  1281.0 Hi there.
+  1283.0 Did you perhaps talk about how difficult it was being away from your friends and family, particularly since you hadn't prepared for that?
+  1291.0 Difficult.
+  1296.0 Yes, I would say it was difficult.
+  1300.0 It wasn't in the preparation.
+  1302.0 But in my family, we talk about these possibilities.
+  1306.0 We discussed all of this.
+  1308.0 We never said we were going to be gone for nine months.
+  1310.0 But it turned out that way.
+  1311.0 But the discussions we had and it's not just discussions prior to the mission launch.
+  1314.0 It's just the way we've changed our daughters from the time they were born because I am, you know, their dad isn't a unique.
+  1320.0 Occupation, right?
+  1323.0 This is not the norm leaving the planet.
+  1326.0 And they understand that.
+  1328.0 And they, again, use that term, pivoted and got on board understanding that this is part of what families that, and these type of businesses do.
+  1339.0 And it's not just in human spaceflight.
+  1341.0 This is military armed forces, police forces, all across all different types of occupations that are involved in the possibility of extended stays away.
+  1354.0 And we're not unique in that.
+  1356.0 And so they understand that.
+  1358.0 They have friends that have parents in other areas where they've been involved in similar type situations.
+  1365.0 And all of that came together.
+  1367.0 You know, the Lords have, we persevered, and they persevered.
+  1370.0 And I can tell you, I am very proud of them.
+  1373.0 We'll take another question on our phone bridge and then head back into the room.
+  1377.0 Our next question is from Tom with Sky News London.
+  1383.0 Hello. Thanks for taking my question. Congratulations on your extended mission and your secret code.
+  1391.0 So, there's political situation around this.
+  1395.0 Bring a lot of attention to space and international space station.
+  1400.0 Some of the statements that are made during your stay-up course environment to not force them to make corrections and statements.
+  1410.0 Now that you're back, it's the politics around your stay make a difficult situation worth.
+  1420.0 I'm not sure I understood.
+  1424.0 I didn't understand what you said.
+  1425.0 Just a really great answer for that last part.
+  1426.0 Yeah. You came in just, you were broken up just a little bit.
+  1429.0 Could you please try to repeat your question one more time?
+  1432.0 Yeah. I will.
+  1434.0 Yeah. Could you hit me?
+  1436.0 I was asking whether the political rangling around your extended stay in space.
+  1445.0 I thought a lot of attention to human space like.
+  1449.0 Some of the political statements raised caused embarrassment to not force to make an eye on various things that were offered and not offered.
+  1460.0 And sometimes your astronaut colleagues.
+  1463.0 Leave the politics around your mission make a difficult situation worth.
+  1470.0 Yeah. Thank you for the question.
+  1473.0 I talked about how the politics kind of, they don't make it up there when we're trying to make operational decisions.
+  1482.0 So as the, you know, the commander of crew nine responsible for the safety of this crew and getting them back safely.
+  1487.0 I can tell you that the entire time up there, you know, I launched with that singular objective of showing up to the station and having to integrate butch and sunny into a crew with Alex and myself.
+  1500.0 And, and then we were planning, you know, from day one to return toward the end of, end of February.
+  1506.0 That all predicated on the fact that we would have a replacement crew show up and we'd have adequate handover with that crew before we left.
+  1514.0 That's important to maintain the mission of the international space station to continue pushing research and exploration.
+  1523.0 And that was never in question the entire time.
+  1528.0 There were, there were, there were a lot of options that were discussed and the ground team and the team on the ground.
+  1536.0 You know, we've alluded to it a couple times already is gigantic and everybody was working with singular focus on how do we, how do we, in the crew nine mission at the right time and maintain the safety and the success of the space station mission.
+  1552.0 And, you know, launching in September given all the unique dynamics surrounding this mission and coming back originally targeting the end of February and hitting the middle of March.
+  1562.0 That's pretty much on target if you look at the track record of humans based light.
+  1566.0 It's dynamic, it's challenging, the weather doesn't always cooperate, but we somehow we figure out how to make it work.
+  1573.0 All right, we will take our next question here in the room.
+  1577.0 August 26th year in Houston, welcome back to H town.
+  1583.0 Sunny and Bush, both of you all have a long history of being active and athletes, but with that being said, obviously you all spent nearly nine months in space.
+  1591.0 What does that, our recuperation and recovery process look like getting acclimated back here to earth?
+  1598.0 I'll start, I can tell you, we have a group of individuals.
+  1602.0 Astronaut strength, conditioning and rehabilitation specialists and we are directly integrated with them day in and day out.
+  1611.0 They send us protocols to work out and I can tell you I'm not as young as I used to be, but I was stronger on space station doing more weight and more reps on exercises than I have in my entire life.
+  1626.0 Because this group of professionals work to get us stronger and stronger, we're trying to minimize muscle atrophy, minimize our bone loss.
+  1634.0 So if we go to other planets, the moon and other planets in the foreseeable future that we will be able to function when we get there.
+  1641.0 It's a whole science built around this team of individuals that working to help us better understand human physiology and what zero gravity does to it and how we can mitigate the effects of the bone loss and the
+  1654.0 muscle atrophy. So day in and day out, I worked out every single day, we went into quarantine on the 22nd of April.
+  1662.0 And starting on the 22nd of April, I never missed a single day of workout because your body can recuperate in zero gravity.
+  1669.0 It doesn't have the normal stresses of gravity on it all the time, so you work out real hard, you hurt for an hour and finally fades away and you're ready to go the next day.
+  1675.0 So I applaud those individuals, they are making huge gains in the preparation to go beyond low-Earth orbit and it's science that is taking place day in and day out and has for years and we're still learning and we're still progressing.
+  1688.0 Yeah, day 200 and like 65 on the A-Red because it counts all your days that you go into a workout, I was thinking I wish the hay was in the barn.
+  1699.0 But every single day just like what you're saying, you got to get on the machine and work out and it actually is a really great stress relief to be able to have that time up there and run or bike or lift weights.
+  1711.0 It's really great and the folks that put just talking about it along with the nutritionists really are looking out for us and making sure that when we get back here to planet Earth with gravity, we'll be able to function.
+  1722.0 So yeah, it's an adjustment when we get back and they're here right with us from day one when we landed, ready to see one evaluate us and see how we're doing and then work on a protocol to get us back.
+  1734.0 Like I said, I sneakily went for a run yesterday but that's always the result of their hard work.
+  1739.0 Yeah, I mean, who would even imagine that you come back from 10 months in space roughly 10 months and within a week you're running two miles and an eight minute pace.
+  1749.0 I mean, that's not even conceivable that the body could handle that but these folks get us ready to where those type of things happen.
+  1757.0 Okay, we'll take our next question here in the room.
+  1761.0 Yes, hello. I'm just wondering, you know, there are a lot of people that depend on jobs here in the aerospace industry in the Houston area 23,000 total.
+  1768.0 The past when there have been issues with NASA spacecrafts, there have been delays and now we have another issue with the Boeing starliner.
+  1776.0 Is there any concern that your issues with Boeing made delay future projects future missions and what would you say to one of your fellow astronauts before they go up on another test flight?
+  1789.0 That's a great question.
+  1790.0 Yeah, it's a great question and you know, I think we all have alluded to it. There's lessons learned and that that's like a piece of hope, right?
+  1797.0 We're not just sitting here doing the same thing over and over again and we're learning from every mistake potentially or maybe maybe a decision that we've made and how we could make that better and do better the next time.
+  1809.0 When we go to the moon, we won't have an international space station to maybe take a stop at.
+  1813.0 We really have to get it right and because of our mission, I think that highlighted some areas where maybe we need to work on and get it right for our fellow astronauts.
+  1823.0 I think they're encouraged by that, right? You learn and you move on and you get better and I think that's part of the learning process is part of the exploration process.
+  1832.0 I mean, we are scheduled on Wednesday to meet with Boeing leadership, the program managers, senior chief engineers to discuss some of these issues.
+  1844.0 They want to come together with us. I need myself because we live through this with them and get on board with what the future looks like and having flight crew with background and test and acquisition involved in the process is going forward to make sure that we're dotting every eye and crossing every tee.
+  1861.0 But still, that doesn't mean that you're guaranteed success in anything. Like we've said many times. This is a tough business and we're learning all the time to go further and further and further.
+  1873.0 We'll take another question here in the room.
+  1876.0 I'm sharing from your time. This is for you guys. I was wondering because they're talking about your personal future.
+  1884.0 Sorry. Just been a lot of talk about the uncertainty about the future of the human space flight program suggests that I assess your PPE over the few years.
+  1893.0 This should be a pivot from the moon to Mars. How do you, how do you actually feel about these potential changes and three years a lot longer than eight months?
+  1905.0 So we've each been able to do multiple missions to the space station and I'll let Burch and Sunny add on to this.
+  1916.0 But one of the things that I noticed was a dramatic increase in the complexity and the just the weightiness of the experiments that we were conducting this time around on the station since six years ago when I was last there.
+  1930.0 And it just gives you this sense that we are in the golden age of the space station right now in terms of the return on investment and what we're able to do there.
+  1940.0 And it's not just focused on return to benefit the earth. It's also focused on enabling all those things that we're going to need as we go to the moon and on Mars.
+  1950.0 And so I am really optimistic when I think about the future of human space flight.
+  1957.0 Yeah, I would add on to, you know, it was over a decade since I've been up there last and I was pretty excited about what was going on.
+  1964.0 There was a lot going on when we first got there. It was an honor to be working with crew eight and seeing all that they were doing and just trying to help them with their stuff and then, you know, being, you know, prime moving up to the prime spots for crew nine and expedition 72 as we we took on a lot of experiments ourselves as well as space walks.
+  1982.0 And so what the space station is doing to help us in exploration is really encouraging and it's exciting.
+  1990.0 And I, you know, I'm a little envious of the future astronauts, you know, the guys who are coming behind us, they're going to have so many wonderful opportunities to do the same as us add to that exploration, add to trying to find the answers to the next questions.
+  2005.0 It's going to be an exciting future. So I'm not, I'm not worried about aerospace industry. I think there's a lot going on and it's a great time to be in it.
+  2014.0 We'll take our next question right here.
+  2016.0 Hi, I'm at Lavendaro with CNN. Thanks for taking the time today.
+  2021.0 When you re-entered the Earth's atmosphere and came back to gravity, can you stuck talks specifically about any kind of weird either sensations or experiences that you've had dealing with that over the last couple of weeks.
+  2033.0 And more importantly, did you know that you guys have been greeted by dolphins when you splashed out?
+  2038.0 I can tell you that returning from space to our through the atmosphere inside of a 3,000 degree fireball of plasma is weird.
+  2047.0 Regardless of how you look at it. Doesn't matter what type.
+  2050.0 Doesn't matter what type. It's thrilling. It's amazing. I remember thinking about the structure of the capsule and the stresses that it was taking that was ongoing as the droves came out.
+  2062.0 The whole capsule starts shaking and twisting and thinking about the stresses taking place and going, wow, those cables hold.
+  2070.0 And then the parachutes open up and you know, I've said it many times. There's not a better feeling returned from space that the parachutes open and work.
+  2078.0 And I didn't have the view in front of me and thankfully Nick did. He had a view of a camera going out right off the top and he said, three parachutes. Good pair for good parachutes.
+  2086.0 I can't tell you what. It's a great feeling. It's a great feeling. And it's exhilarating because this again, I can't help because it's within me.
+  2094.0 This is our national focus, national goals. We don't do this because NASA decides to do this or this or this or this. This is Congress and everything coming together to affect a human space flight program with a purpose.
+  2107.0 And part of that purpose includes bringing those astronauts back to earth and it's a thrilling ride like no other that you could imagine.
+  2116.0 And satisfied.
+  2117.0 Yeah. And I had requested dolphins this kind of a joke. Somehow someday pulled it off.
+  2124.0 Yeah, I'll just have to off like which is a nick for he's just commentating the whole way down.
+  2129.0 So there was obviously we had trained this and gone over it while we're up on the space station and reviewed. But just to hear everything as it was taking along.
+  2138.0 It's just really awesome to like you can envision it. You had a display that I think there's a camera that goes up right to see it. And butch and I both had a window on either side where we were.
+  2148.0 And I was watching through the window as much as I could but then all of a sudden you know with the heating it glazes over and then you can't see outside.
+  2156.0 And I was like, oh, I'm a funny thing that happened though after you can't see you can still sort of see through it. I knew it was daylight and we knew the folks were coming out to rig the spacecraft and I see a little tennis shoe sort of going in front of the window.
+  2167.0 So I'm like, okay, our friends are here getting us ready to get back on the boat and that was that was pretty special too. I didn't see a fin though. I wish I had saw a bit.
+  2176.0 Okay, well head to our phone bridge. Our next question from Margaret Smith.
+  2182.0 Hi everyone, this is Margaret Smith from with your Massachusetts. I have a mobile with God. It started it all thanks for taking the time today. And my question to both of you is.
+  2196.0 For those who may be not especially familiar or make sort of question that the need for the space station to you all makes a case for why that work is important.
+  2208.0 Why the space station is important. Oh, the space station is amazing right so just sort of like we've talked about a little bit earlier in this conversation so we are doing a bunch of stuff like butchered to physiology understanding what happens to humans as they're in space for a longer period of time.
+  2225.0 So that brings in a lot of science experiments in chemistry and biology. Some of that stuff all comes back to earth because we're doing some amazing stuff in the microgravity environment.
+  2237.0 Some of it can is mirrored for example in our in our own human bodies and so there's a lot of stuff that's happening for us for exploration for the humans as well as for earth and then let's
+  2249.0 us to do there's all sorts of systems and other things that we were we're testing up there to help us take those next steps to go back to them to the moon and on to Mars figuring out all these exploration systems including docking vehicles like different types of spacecraft that we have up there other types of commercial spacecraft that are coming up for resupply.
+  2268.0 So all a huge program to get us to understand how we're going to take the next steps in exploration. I can't help also but talk about STEM.
+  2276.0 I mean all of this is STEM right science technology engineering and math and I'm hoping the work that we've done up there also encourages the next generation of kids to understand that how important that is and how they can become involved.
+  2290.0 We did lots of experiments up there with kids and universities and companies trying out new guidance navigation control algorithms and robots that were flying inside the space station competitions for example for them.
+  2302.0 And that's pretty awesome that you can really touch and talk to kids on the ground as you're doing experiments up there and they have their finger on the pulse of science experiments and they can understand that and think to themselves I could be part of this Monday.
+  2317.0 Our next question on the phone bridge is from Neil with ITV news.
+  2323.0 Congratulations on a great job everyone.
+  2327.0 Funny, can I ask how your body is recovering to life with gravity after night but and butch what's your message to others from your experience that delays that you guys faced and any lessons in patience for the rest of us down here?
+  2344.0 Oh I think I'm doing okay.
+  2347.0 I was just joking around and showing off a little bit but no seriously we talked a little bit about our group the astronauts strengthening folks that are getting us back in shape and every day feeling better and better.
+  2359.0 It's pretty much a miracle to see how your human body can adapt.
+  2364.0 I mean the first day we got back when I would put all of us came down the ladder and greeted everybody.
+  2370.0 It was a little bit we're all a little bit wobbly at that time and it's amazing within 24 hours how the nervous, nebulous system kicks in your brain understands what's going on.
+  2379.0 And then the agility and the weightlifting that occurs in the next week that makes you feel good enough to actually like I mentioned go out run actually lift weights get in there do squats and deadlifts and stuff already.
+  2392.0 That's pretty incredible.
+  2394.0 I knew it was going to happen we all knew it we've all flown before we all knew that there's just a little bit of a hump to get over and then you can get back on it and do a couple of races in the springtime.
+  2404.0 I think the clear message is that like I said when I started it takes the it takes a team it takes a team of motivated and passionate individuals.
+  2413.0 We don't have a human spaceflight program you don't have folks sitting up here in a blue suit without the massive team that's making it all happen.
+  2420.0 We get to ride the point in the rocket it is wonderful we get to go to the space station where the arms and the eyes for PIs here here on earth.
+  2428.0 They're the ones that are doing the hard work we're just setting up and doing and switching and changing.
+  2432.0 So it takes a team and I would say any part of this team is a great and wonderful place to be and because we're proud of all of them because we don't have it without them.
+  2442.0 Our next question is from Marsha Smith with Space Policy Online.
+  2448.0 Thanks so much for taking my question but you mentioned that you're going to be meeting with the Boeing leadership to talk about starlighter and I'm wondering are you surprised that after all these months I mean it's been almost what seven months and starlighter landed that they still haven't resolved all these problems and will you and Sunny be assigned to work with them over these next many months getting starlighter ready?
+  2472.0 Okay so a couple of questions there.
+  2474.0 Am I surprised I'm not surprised I mean this like we said it several times again human space flight is hard.
+  2479.0 It's not that no work has been done to this point there's a great deal of work been done but we have insight that not many other people have we work this program for six years before we launched.
+  2489.0 We talked to everyone up and down to the chain of command and we have insight that other people don't have and we want to share that as much as possible we tried to share it for more but that's hard right we're not face to face is
+  2500.0 is how you communicate it's very difficult to communicate when you can't even see the other person that you're talking to.
+  2506.0 So we've had some conversations but now it's time to get serious and get together and talk about some of these issues and some of these things and get us and not get us there we're already tracking on the right path but maybe a little tweaking here and there because of some insight that we'll be able to give them.
+  2520.0 That's the purpose of that and they're eager to do it as our way.
+  2524.0 We'll take our next question here in the room.
+  2528.0 Jacob Raskone, K-H-U-11.
+  2531.0 I wonder what you would say about the life lesson I think we can all relate to.
+  2537.0 We've all made plans.
+  2539.0 We've all been excited about those plans and we've all watched those plans kind of fall apart.
+  2546.0 What would you say about what allows you to meet the moment with courage, with serenity or maybe you didn't internally?
+  2559.0 But what would you say about that life lesson I think we can all relate to?
+  2565.0 I'll start.
+  2566.0 I'm sure you want to add both of you because I think every flight is a little bit different than what you go in planning it to be.
+  2575.0 It doesn't matter if it was this one or many other flights or many things in life just like you alluded to.
+  2581.0 I think the go-to thought there is what is the opportunity in front of me?
+  2586.0 It's not a missed opportunity.
+  2588.0 It's actually another opportunity that I didn't really think about and wow that opens a lot of like I mentioned earlier, a lot of doors.
+  2594.0 Or a lot of things to learn.
+  2597.0 So I think it was a great, I think that's the point I think of the whole thing is like when something doesn't go your way you just have to take the blinders off and look around you and see what other really great things are waiting for you.
+  2614.0 And then just take advantage of that.
+  2616.0 Learn as much as you can while you're wherever you are, whatever your situation is and move on from there and then share that lesson.
+  2623.0 Well I sort of had a similar question on orbit and I think my answer would be similar.
+  2633.0 Life is our life, all of our lives are bound up in many things.
+  2638.0 For me and it's faith in my Lord and Savior Jesus Christ.
+  2643.0 He is the end all be all.
+  2646.0 He forgives us.
+  2648.0 He teaches us when his words is about being content in all situations because he's working out his plane and his purposes for his glory and our good.
+  2657.0 And I believe that because the Bible says that.
+  2659.0 And that's the message that I lived.
+  2662.0 We lived it.
+  2663.0 My family lived it.
+  2664.0 We taught them these things throughout their lives.
+  2666.0 And that's contentment.
+  2668.0 It doesn't mean always happy.
+  2669.0 It doesn't mean there's no pain.
+  2671.0 But content and knowing that God's in control, sovereign God's in control working out his plane and his purpose.
+  2675.0 And you might say, well goodness, I wasn't a very good thing.
+  2678.0 God did that.
+  2679.0 Well, he's working out his plane and his purpose.
+  2682.0 I mean who's lived a life without pain?
+  2684.0 I mean no one.
+  2686.0 That's the nature of existence.
+  2688.0 Who's lived a life without sorrow?
+  2690.0 Who's lived a life without challenges?
+  2693.0 It grows us.
+  2694.0 We learn from it and that's the focus that I try to take from it.
+  2697.0 What's the Lord trying to show me?
+  2698.0 And what's He teaching me?
+  2700.0 Because there's so much to learn in life and there's so much to learn from this evolution.
+  2704.0 And I think we're all.
+  2705.0 I know my daughters are better off for it and I'm grateful for that.
+  2708.0 And I think we are as well.
+  2711.0 If there's any additional questions here in the room, please be sure to raise your hand and we'll get a microphone over to you.
+  2717.0 In the meantime, we'll head over to the phone bridge to Josh with space.com.
+  2726.0 Hi, John.
+  2727.0 Thank you all so much for doing this.
+  2729.0 This question's for all three of you.
+  2732.0 What were the most out of this world and your favorite experiment or check demos you got to be a part of on this mission?
+  2738.0 And for Williams and one more specifically, did your is the extension of your mission,
+  2743.0 create any new opportunities for experimental research that was not a resume plan for the expedition?
+  2750.0 You stopped.
+  2751.0 Sure.
+  2754.0 So while I was up there, we performed about 150 different experiments of those,
+  2759.0 the ones that you know the most about are the ones where you end up being one of the guinea pigs in the experiment.
+  2765.0 So there's about a dozen different experiments where we were doing things to me and seeing how my body adapted.
+  2772.0 Whether that was a vascular aging experiment where we're measuring how stiff my arteries get because life and space tends to manifest itself as accelerated aging.
+  2786.0 So we can better understand how the human body responds to that and hopefully provide some treatments on the ground to help with problems that as you get older, you encounter.
+  2796.0 How our immune system works did a whole study on the immune system and how my body was responding life on orbit tends to suppress the immune system and why does that happen?
+  2806.0 We're trying to understand that so that we can help design better treatments on the ground, but also understand how we can support crews that go deeper into space on longer missions.
+  2815.0 Probably one of the most shocking experiments, but since suddenly got me to watch me wire myself up to muscle stimulation pads and shock myself and trying to figure out how do we keep our muscles strong when we don't have access to all the equipment we have on the international space station.
+  2838.0 As we go to the moon and on to Mars, that's a lot of extra mass and if we can do it with smaller equipment, maybe that works.
+  2846.0 The side benefit of that is anybody that's been bedridden on the ground.
+  2850.0 That's also a treatment for how you can support somebody that's been tied to a bed for a long period of time and helped keep them healthy.
+  2857.0 So there's a benefit directly to the ground.
+  2859.0 That's three of them.
+  2860.0 They're all interesting and on one of many subjects and it takes years to get enough subjects to go through the space station to be able to generate enough data to draw some conclusions.
+  2872.0 And so that's why research up there takes a long time, but the value is clear.
+  2880.0 So there's some medications on earth that work well with a certain age group, but the same medication doesn't work so well with another.
+  2889.0 So it's a capillary flow experiment trying to understand how that medication is flowing through our bodies and maybe there's something we can figure out as to why those things are.
+  2899.0 And we're trying to figure that out.
+  2900.0 That's very beneficial, obviously, to mankind and may benefit some of our families one day.
+  2905.0 And I just want to highlight some other science that's going on up there because we have an amazing person, Don Pettit, who's up on the space station, getting ready to come home.
+  2915.0 And every day he's up to something and just trying to highlight what microgravity does and how it is as well as amazing photography, which I'm sure a lot of you have probably seen out there.
+  2928.0 And the fact that he can take a picture of a red sprite or a blue jet and have a picture from the space station looking down on a lightning cloud is just incredible.
+  2938.0 And it enlightens all of us into what is actually going on in the universe.
+  2943.0 And that's just simply because he's curious.
+  2945.0 And that is something that's actually, like I said, we're sharing and we're showing off to everybody, like, wow, you know, we think we know what's going on, but we really don't.
+  2955.0 And if you just open your eyes and make some observations like Don does every morning at 4 a.m.
+  2961.0 We learn a whole lot.
+  2963.0 It's a great place.
+  2964.0 Don's taking potatoes he's growing and the nitrogen produced in the roots of the potatoes to nourish the peanuts that he's growing.
+  2972.0 I mean, it's pretty special. He's a special guy.
+  2975.0 He's awesome.
+  2977.0 Our next question on our phone bridge is from Robert Perlman.
+  2983.0 Hi, for putson funny, you're now the first astronaut to fly on both starliner and dragon, admittedly one on the way up and one on the way down.
+  2992.0 Was there anything about either spacecraft that you found you like more about the other?
+  2997.0 It stood out of the feature, especially in terms of crew amenities.
+  3004.0 More Velcro on SpaceX.
+  3006.0 On drag.
+  3009.0 That's a crew amenity.
+  3010.0 We talk about that.
+  3011.0 That's why that.
+  3013.0 Yeah.
+  3014.0 You know, they're both unique and they both have their purpose and made to do the same thing, but I think what's really cool is, you know, give a problem to do for two different people and see how they solve it.
+  3026.0 Starliner is a really awesome spacecraft, like which had mentioned with the integration of manual control as well as automation as well as its vision systems.
+  3036.0 And so, the dragon is a very comfortable spacecraft that tells you what it's doing, which is very nice versus having to interpret displays as we have done throughout the space programs with, you know, former programs, including shuttle.
+  3052.0 So, it's, they're both different.
+  3054.0 They're both unique.
+  3055.0 They both have their place in history.
+  3058.0 They're very honored to be, have had that opportunity to see both of them up close in personal and ride them both.
+  3066.0 I don't know if I have a preference.
+  3068.0 Honestly, they're both great for different reasons.
+  3073.0 Our next question on the phone bridge is from David Curley.
+  3078.0 Thank you very much.
+  3079.0 But you mentioned lessons learned.
+  3081.0 Sunny, you mentioned earlier about the ability of the starliner.
+  3086.0 When you meet with Boeing, what is the overarching message you'll deliver to the company?
+  3092.0 We don't have enough time going all that.
+  3098.0 If you understand the spacecraft that we have now, we've got dragon, we have a lion, and we have starliner.
+  3105.0 In my opinion, starliner has the most capability when you think about its ability to maneuver automatically.
+  3113.0 You think about its ability to move manually in all phases of flight.
+  3117.0 And then we have a mode.
+  3119.0 If those modes have failure modes, we have a backup mode where we can go directly from controllers to the reaction control system jets and maneuver the spacecraft.
+  3129.0 There's no spacecraft that has all of this capability.
+  3131.0 I mean, I jokingly said a couple of times before we launched that I could literally do a barrel row over the top of the space station.
+  3136.0 I would never do that.
+  3137.0 But you can in the spacecraft.
+  3139.0 It is very, very capable.
+  3141.0 If we can figure out a couple of very important primary issues with the thrusters and the helium system,
+  3149.0 starliner is ready to go.
+  3151.0 We have to do some integrated tests.
+  3154.0 We have to bring it all together in a process of qualification that is not going to be happening.
+  3160.0 It is not going to happen overnight, but it has to take place.
+  3163.0 And starliner will be right in line with the number of missions that drag in and affect what it is designed to do.
+  3172.0 That's very crucial to it from the International Space Station and cargo.
+  3176.0 And I think that very quickly we can get on that track.
+  3179.0 And that's part of the discussions that we'll have.
+  3182.0 Our next question is from Carolyn with Fortune Magazine.
+  3189.0 Thank you. And welcome home.
+  3192.0 Can you hear maybe any special signs or conversations you've had just with St.
+  3198.0 Leer friends since you've been home?
+  3201.0 I think the conversation helps you how to family and friends since you've been home.
+  3207.0 Since we've been home.
+  3209.0 Well, for me, it's making plans.
+  3212.0 My family did making plans for, while I was gone because we thought we were only going to be gone for about, you know,
+  3218.0 we could have two weeks or something.
+  3220.0 And so there was definitely plans throughout the summer.
+  3222.0 There's plans throughout the fall.
+  3224.0 We, you know, personally we have a house up in New England.
+  3228.0 And my husband's been talking about when we're going to get out there and do a lot of fun stuff up there.
+  3234.0 And I think that's probably appropriate when it gets hot and humid here in the summer.
+  3237.0 I take a little reprieve out there.
+  3239.0 So those are mostly the conversations about just like, what's next?
+  3243.0 What's next on the list?
+  3244.0 What else do you want to do?
+  3245.0 You know, where else in the world would you like to go see?
+  3248.0 Because, you know, when you come back from space, it's really hard to sit where you just are because there were so many amazing places that you saw.
+  3255.0 You know, like, Panagonia, for example, for me.
+  3258.0 There's a bigger bucket list that I had when I left, which is unfortunate for my family, but we're all going to be, or fortunate for my family.
+  3265.0 We're all going to be taking some trips.
+  3266.0 So I think that's, that's mostly the conversations about just being home and enjoying each other's company and going seeing new things.
+  3274.0 I think when you've had this period of recuperation and getting back in the swing of life on Earth, it's pretty close as far as the people that you interact with, your family folks at church.
+  3285.0 So I think my message, at least in the short term here, has been thank you for the support of us.
+  3290.0 Thank you for the support of my family.
+  3292.0 But then it goes beyond that to my home state of Tennessee.
+  3295.0 There's a immense amount of support by my family there and friends there and the whole state is a matter of fact.
+  3300.0 Tennessee is a wonderful state.
+  3302.0 This is my picture for Tennessee, but getting up there eventually and relaying the same.
+  3306.0 Thank you to them.
+  3307.0 And like I said, to a nation that cares and nation that prayed and this opportunity right now to say, thank you to our nation.
+  3314.0 Our wonderful nation.
+  3315.0 Our next question on the phone bridge comes from UTAH.
+  3319.0 Go ahead.
+  3323.0 Welcome, everyone.
+  3324.6 My question too, Sonee is that Indian Space Research
+  3329.5 Organization is Rho.
+  3331.0 Chief has said that India wishes to utilize your expertise
+  3334.6 in space exploration.
+  3336.8 So is there any scope of hope that we can see you working
+  3340.3 or collaborating with a role that is Indian Space Research
+  3343.9 Organization in future?
+  3345.4 And second part of this question is, while being in ISS
+  3349.0 and seeing India from space, is there any moment
+  3352.0 you would like to share?
+  3352.8 How does India look from a space journey?
+  3363.3 Yeah.
+  3364.3 I'll let me address the second question real quickly.
+  3367.4 India is amazing.
+  3368.4 Every time we went over the Himalayas,
+  3370.2 and I'll tell you, which got some incredible pictures
+  3373.6 of the Himalayas.
+  3374.7 It's just amazing.
+  3376.3 And you can see, like I've described it before,
+  3379.2 just like this ripple that happened, obviously,
+  3381.8 when the plates collided.
+  3383.4 And then as it flows down into India,
+  3385.8 it's many, many colors.
+  3388.9 I think when you come from the east going
+  3391.4 into Gujarat and Mumbai, the fishing fleet
+  3394.7 that's off the coast there gives you a little bit of a beacon.
+  3397.8 And that here we come.
+  3398.9 And then all throughout India, I think the impression I had
+  3402.5 was it was just this network of lights
+  3405.4 from the bigger cities going down
+  3406.8 through the smaller cities.
+  3407.9 It's just incredible to look at at night, as well as during the day
+  3411.6 highlighted, of course, by the Himalayas,
+  3413.4 which is just incredible as a forefront going down into India.
+  3417.9 I hope, and I think for sure,
+  3420.1 I'm going to be going back to my father's home country
+  3423.2 and visiting with people and getting excited about the first,
+  3427.6 or not the first, but the Indian astronauts
+  3429.1 who's going up on the Axiom mission coming up.
+  3432.6 Pretty awesome.
+  3433.4 They'll have a hometown hero there, their own.
+  3436.7 We'll be able to talk about how wonderful the International Space
+  3439.4 Station is from his perspective.
+  3441.4 But I hope I can meet up at some point in time,
+  3443.8 and we can share our experiences with as many people
+  3446.7 in India as possible.
+  3448.2 Because it's a great country, another wonderful democracy
+  3451.4 that's trying to put its foot in the space countries.
+  3456.0 And we'd love to be part of that and help them along.
+  3459.5 Do you plan to take your crew members on that trip with you?
+  3462.3 Absolutely.
+  3464.9 You might stick out a little bit, but that's OK.
+  3468.7 We'll get you all primed for some spicy food.
+  3471.4 We'll be good.
+  3472.5 OK, we have time for one final question
+  3474.5 on the phone bridge from Jim Segal.
+  3480.3 Good morning, Jim Segal.
+  3481.5 Here from Florida Media now.
+  3484.0 Thank you for taking my question.
+  3486.9 But, Shinsuri, you missed a couple of holidays
+  3492.8 while you were backed up at the International Space Station
+  3495.8 at Christmas and Thanksgiving.
+  3497.7 I'm wondering whether you have done
+  3499.8 or plenty to do anything special with your family
+  3502.8 and friends for those holidays.
+  3504.6 Thank you.
+  3505.3 I don't think we missed them.
+  3507.0 I think we celebrated every single one.
+  3508.7 We actually had a rain deer that we built
+  3511.6 and rode like a bull.
+  3513.1 I don't know if you saw those pictures.
+  3514.6 But we celebrated in style.
+  3516.6 Trust me.
+  3517.2 Oh, yeah.
+  3517.8 And Nick was great, because he came up anticipating
+  3521.2 that we were all going to obviously be there
+  3522.8 for those holidays.
+  3523.6 So he was like Santa Claus had his little bag of goodies
+  3527.0 for all of us.
+  3527.8 And it was pretty awesome to have the holidays up there.
+  3531.0 It's pretty unique.
+  3532.0 And not many of us get to do that.
+  3534.1 So it was a lot of fun.
+  3535.4 But this holiday special season will be special.
+  3537.6 Yeah, absolutely.
+  3539.1 Yeah.
+  3540.1 All right, that's all the time we have for today.
+  3542.1 Thank you for joining in on our news conference today.
+  3544.6 And thank you for your continued interest
+  3546.6 in NASA's SpaceX Crew 9 mission.
+  3549.2 We'll see you next time.

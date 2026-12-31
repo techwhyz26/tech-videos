@@ -1,0 +1,1092 @@
+     0.0 You
+    30.0 Good afternoon and welcome to NASA's Kennedy Space Center in Florida.
+    53.1 I'm George Alderman, NASA Deputy Press Secretary.
+    56.1 Today, NASA and Boeing will provide an update on the continued development of Boeing's
+    59.8 Starliner spacecraft and discuss the path ahead as we work toward regular crewed missions
+    64.4 to and from the International Space Station.
+    67.2 Joining us today are NASA Administrator Jared Isaacman, Dana Waggle, Manager of NASA's
+    72.0 Low Earth Orbit Program, NASA astronaut Woody Hoberg and John Mulholland, Vice President
+    77.6 and Program Manager for Boeing's Commercial Crew Program.
+    80.6 We'll begin with opening remarks from each of our participants and then we'll take questions
+    84.5 from the media here in the room and joining us by phone.
+    87.9 For media joining us on the phone, please press Star1 to enter the question queue.
+    92.0 And with that, I'll turn it over to NASA Administrator Jared Isaacman.
+    95.3 Thanks, George.
+    96.3 So good afternoon, everyone.
+    98.5 We are certainly living in some of the most exciting times, I believe, in space exploration
+   103.1 since the Apollo era.
+   105.3 And as this domain continues to open up, there is going to be tremendous demand for launch
+   109.8 vehicles for transfer stages for landers and, of course, spacecraft that can take crew
+   115.3 to and from low Earth orbit.
+   118.5 Now around 15 years ago, after the space shuttle retired, the United States certainly went through
+   124.2 somewhat dark period where we depended on Russia for astronaut access to space.
+   128.7 Now the commercial crew program restored that capability to American soil and was designed
+   133.2 from the beginning to give NASA multiple options for human spaceflight.
+   138.3 SpaceX Dragon capsule has been a great success.
+   141.4 Perhaps the clearest proof of what the commercial crew program was designed to achieve,
+   146.5 providing a reliable American transportation system that has supported government and commercial
+   153.3 missions to low Earth orbit.
+   155.6 Now Starliner has always been meant to be part of that story.
+   159.6 So of course the program didn't counter notable delays and significant technical issues,
+   165.0 including the uncrewed demonstrations and the high profile mishap during the crew flight
+   170.3 test mission.
+   171.3 And as I said earlier this year, we have taken responsibility for NASA's contributions
+   177.7 to the program challenges, including our handling of the post-miss app investigative process.
+   183.3 At NASA, we took ownership of the matter and delivered extreme transparency and corrective
+   188.0 actions as outlined in the Pitt Report and Boeing responded as we would have expected
+   193.2 from a long-standing agency partner.
+   196.4 Mistakes and missteps in the business of sending astronauts to and from one of the most demanding
+   200.8 and dangerous environments are always possibilities, despite how hard we work to minimize them.
+   206.8 Alongside our partners, we endeavor to engineer, save vehicles, test and qualify hardware,
+   212.5 train our operators and astronauts, mitigate the risk to the greatest extent possible, and
+   217.4 then we fly.
+   218.4 When we get something wrong, we have to investigate how it occurred and be open and transparent
+   222.6 about the findings so we can learn from them, so we can fix the problems and again move
+   227.0 forward.
+   228.0 With respect to the Starliner program, the teams have made substantial progress in that regard.
+   232.6 Corrective actions have been assigned across the Pitt recommendations with the work divided
+   236.6 between what is required for an uncrewed, Starliner 1 mission, and one must be completed
+   242.0 before it carries our astronauts once again on Starliner 2.
+   246.2 Now teams have identified the cause behind the service module Helium Week experience during
+   250.4 Starliner's test flight and replace the affected seals with the new material and
+   254.8 tighter tolerances in that area.
+   257.8 They trace the crew module thruster anomaly to internal valve corrosion and put new controls
+   262.4 in place to flush and purge those thrusters between mission operations.
+   267.8 Boeing also made significant thermal modifications to the service module to reduce thruster
+   272.6 temperatures, one of the major contributors to the performance issues we saw in flight.
+   278.2 Those are meaningful and necessary improvements, but before crewed operations resume the
+   282.4 service module thrusters' puppet requires a design modification.
+   286.5 New crew module thrusters will be installed along with a few other spacecraft upgrades to
+   291.0 batteries and the parachute system.
+   294.0 NASA is targeting no earlier than December 2026 for an uncrewed Starliner 1 mission to
+   298.7 the International Space Station to validate the recent remediation efforts.
+   303.4 From there we will gather data, continue implementing the remaining changes recommended
+   307.2 in the Pit Report and plan for a crewed Starliner 2 mission in 2028.
+   312.8 Today is my privilege to announce that NASA astronaut Woody Hoburg will command Starliner
+   316.9 2.
+   317.9 Woody served as a pilot of NASA's SpaceX Crew 6 mission, spent over 185 days aboard the
+   323.5 International Space Station, completed two spacewalks, an absolutely brilliant guy who's
+   328.4 helping on a lot of our ignition priorities, and I am confident his experience will serve
+   332.7 this mission incredibly well.
+   335.5 Starliner 2 would begin a series of as many as five crewed Starliner missions under the
+   339.5 current plan.
+   341.2 Now we also recognize the component service life limitations of the current Atlas 5 launch
+   345.5 vehicles that have already been produced, and of course the rocket is no longer in production.
+   350.7 Therefore, NASA will begin working with Boeing United Launch Alliance toward certifying
+   355.9 the Vulcan Centaur rocket for Starliner, providing sustained transportation solution to the
+   361.3 International Space Station and then subsequent commercial destinations that may follow.
+   366.9 Now of course I'm sure many are interested in the future of dragging alongside this announcement.
+   373.0 I do not think it's a secret that SpaceX intends to sunset older platforms like Falcon
+   377.6 and Dragon as they concentrate on their next generation capability Starship, which just
+   383.2 had a significant milestone today as it reached orbit, and his paramount to America's
+   387.7 ability to return to the Moon, our ambitions on the lunar surface itself, including a moon
+   392.0 base, and can also serve other potential missions from carrying new telescopes for science
+   398.5 and discovery to national security applications to the orbital economy.
+   403.2 I think it's safe to say that both Falcon and Dragon exceeded all their initial design
+   406.7 expectations, and this transition provides industry with really fantastic opportunity.
+   413.2 So given our extensive history with Starliner and the taxpayer investment already made,
+   417.2 we believe it represents the fastest path through preserving reliable crew access to low-Earth orbit.
+   423.9 But from the beginning, commercial crew was built around competition and NASA continues to
+   428.2 see real value in having two crew transportation providers.
+   432.5 Our forecasted demand is approximately one crewed mission to lower-Earth orbit every six months,
+   438.9 and competition can help drive down costs, strengthen resilience, and support the broader
+   443.0 commercial ecosystem.
+   445.4 So while we acknowledge that cost volatility that may come from major suppliers entering
+   450.1 and then exiting the market, NASA would like nothing more than to see additional crewed
+   454.0 and cargo providers, a thriving commercial, Leo destination, and overall orbital economy.
+   460.5 At the same time, we remain extremely focused on implementing President Trump's national
+   464.3 space policy, returning NASA astronauts to the Moon, building the Moon base, getting America
+   469.4 underway on nuclear power in space, launching more missions of science and discovery,
+   474.0 building our ex-plane portfolio and developing the technologies required to take humanity
+   478.6 farther than ever before.
+   480.6 And Starliner has an important role to play in that future, supporting access for NASA
+   484.4 alongside our international and commercial partners, the International Space Station,
+   488.4 and again, the commercial ecosystem that may come next.
+   491.8 I have every confidence that teams working the Starliner effort would adhere to the
+   495.4 agency's high standards.
+   497.8 NASA engineers are working hand-in-hand with our partners, supporting testing at White Sands,
+   502.4 working the hardware and interrogating the data and taking ownership of the outcomes
+   506.1 we expect them to deliver.
+   508.7 That is why I want the Starliner story to become and frankly the story of every program
+   513.4 underway at NASA.
+   515.0 Talented teams embedded with our commercial partners across Artemis, across Moon base,
+   519.4 and all of our world-changing missions, solving the hardest problems and putting winds on
+   523.2 the board and delivering the inspiring headlines the world has been patiently waiting for.
+   528.1 And now with that, I will hand things over to our lower-thorbid program manager, Dana
+   531.8 Wai Gold.
+   532.8 Dana, over to you.
+   533.8 Thank you all for being here with us this afternoon, and I do want to thank the Administrator
+   538.8 for his leadership as we chart Starliner's path forward.
+   542.6 We've partnered very closely with Boeing to outline Starliner's return to flight plan,
+   547.7 and we're happy to share those details with you today.
+   552.2 As the Administrator mentioned, it's always been the Commercial Crew Program's goal to
+   556.7 have two crew transportation providers to ensure commercial access to lower-thorbid.
+   564.3 As you're all aware, and as SpaceX has publicly stated, the Dragon and the Falcon won't
+   568.4 be around forever.
+   570.9 Surifying Boeing Starliner is important for both supporting ISS and also for follow-on future
+   576.2 commercial destinations.
+   578.7 We've taken deliberate action since the CFT mission to correct issues, to better understand
+   585.0 system performance and to implement upgrades.
+   589.3 The Boeing and NASA teams have partnered together to both test and analyze all of the propulsion
+   594.7 system anomalies, and we now understand the causes.
+   598.9 Going into a little bit more detail on the Helium system leakage, we now understand that
+   603.8 the material that was selected had performance degradation in issues after long-term exposure
+   609.9 to the NTO, the oxidizer.
+   614.0 That is why the material the seal was changed.
+   616.6 We also realized we needed to select seals that were on the larger side of the tolerant spectrum.
+   622.8 Boeing has implemented all of those changes on the Starliner one spacecraft already, and
+   628.1 we've got additional seals in long duration exposure testing looking forward towards the
+   634.2 crewed missions.
+   636.5 We determined that the crew module, thruster anomaly, is the result of corrosion.
+   641.6 This is created by a residual hydrozine propellant combined with atmospheric exposure, specifically
+   647.8 the carbon dioxide in the atmosphere.
+   650.6 Boeing has put in place procedures to flush out the hydrozine and also to flow a continuous
+   656.6 purge to isolate those thrusters from the environment.
+   660.6 Now we'll have to replace all of the thrusters on the crewed vehicle, so we start with
+   664.4 new thrusters, and then we'll have all of these additional mitigations in place to keep
+   669.4 them from corroding.
+   672.4 Through extensive service module thruster testing, we now understand that the thrusters
+   677.5 valve pop it extrudes under certain thermal and mechanical conditions.
+   683.6 On the thermal side, Boeing has implemented thermal shunts in barriers to the spacecraft.
+   689.7 We expect that to substantially reduce the temperature that the thruster will see.
+   693.8 It'll be really important to us during Starliner one to see how those performance enhancements
+   700.8 yield into thermal environment.
+   704.2 On the mechanical side, we're not able to address that with the current design.
+   708.4 That's what's driving the need to do a modification to the pop it.
+   712.0 That will take some time, but those design modifications will be implemented on the crewed
+   717.4 vehicle before we fly crew.
+   720.6 We are also partnering with Boeing to make additional spacecraft improvements to increase
+   724.1 reliability and our overall safety margin on the vehicle.
+   728.6 Boeing will integrate new batteries that we're going to build.
+   731.7 They'll make targeted improvements to the parachutes by strengthening some of the seams,
+   737.1 and they will add a data recorder to the vehicle.
+   741.2 Our goal is to fly Starliner one as soon as the vehicle and the team is ready.
+   746.1 We really need to see how those thermal modifications perform on the spacecraft, and we intend
+   750.8 to put the propulsion system through its paces.
+   753.9 We'll do a series of on-orbit demonstrations and tests, stress the thrusters, and we'll take
+   758.7 that set of data coming out of the mission combined with redesign, and that's what will
+   764.0 inform the final crewed vehicle certification.
+   768.4 We will fly the Starliner one mission with stricter performance parameters in place, one
+   774.1 revlying closer to space station.
+   778.0 Long term, we are committed to Starliner's certification in ensuring commercial crew access
+   782.1 to lower-author bit.
+   783.8 With the six Atlas rockets remaining, we do intend to use all of those, but the Atlas
+   789.2 is due have limited life components in them, so there's still some risk there as they
+   794.4 get older and older.
+   796.3 Part of the contract scope, as you had heard, the administrator mentioned a certification
+   800.3 and human rating of the Vulcan rocket to address that risk, but also to put us in a good
+   806.1 position for the future transportation capabilities we need in lower-author bit.
+   812.4 We are restoring our ability to order flights five and six.
+   817.1 I'm not authorizing them at this time.
+   819.2 That's something we would do when we get closer to the flight need date and when we're
+   822.7 further along in certification of the crewed Starliner.
+   827.4 I do want to thank the commercial crew, space station, engineering, safety operations,
+   832.7 and Boeing teams for their dedication and incredible commitment over the past two years
+   838.1 getting us to this point.
+   840.7 I'm deeply grateful for their technical expertise and their resiliency.
+   845.8 And with that, I will turn it over to our new Starliner II commander Woody.
+   851.0 Thanks Dana.
+   853.2 And thank you all for being here today.
+   854.2 It's an honor to be with you.
+   855.6 I want to start by recognizing Bush Wilmore and Sunny Williams.
+   861.2 CFT, as you know, was a remarkably challenging mission, and Bush and Sunny conducted themselves
+   867.1 with the utmost of professionalism, competence, and humility throughout the mission.
+   872.3 They are American heroes, and I am deeply humbled to follow in their footsteps.
+   878.3 I also want to thank the administrator and our leadership team for earlier this year declaring
+   883.4 CFT a type A mishap.
+   886.0 That declaration went a long way toward restoring trust and building the culture of accountability
+   892.2 that humans face flight requires.
+   895.2 I have enormous confidence in the decisions we're announcing today.
+   900.0 We're putting...
+   900.2 program on a path to correct the key technical deficiencies and return to crude flight
+   905.8 as soon as we're ready.
+   907.4 I want to talk briefly about the vehicle, Starliner.
+   910.6 I'm in training on Starliner and there's a lot that's right with this vehicle.
+   916.0 I've flown a lot of types of aircraft and let me tell you, Starliner is a pilot spacecraft.
+   922.9 Starliner gives the crew real capabilities to respond to off-nominal events.
+   926.7 These were exercised during CFT and along with our expert flight control team, the manual
+   932.8 control capabilities on Starliner were critical to achieving a safe docking despite numerous
+   937.6 thruster failures.
+   939.8 In fact, the deepest layer of Starliner's capability in this area, backup control, was not
+   945.7 exercised on CFT.
+   947.0 We originally planned to test that on the way downhill and I'm looking forward to completing
+   951.8 that objective on the next crude flight.
+   955.3 We have a lot of work ahead.
+   957.4 I've personally been tied in with the technical teams for quite some time and I specifically
+   961.6 want to commend the Boeing and NASA team that executed the thruster tests out at White
+   966.9 Sands in 2025.
+   969.6 These tests were well executed and gave us a far better understanding of the physics governing
+   976.0 pop-it extrusion and RCS injector performance.
+   980.8 Specifically as Dana mentioned, we had an understanding from the beginning that there's a significant
+   984.4 temperature component to this phenomenon, but we now sitting here today understand that
+   988.8 it's more than just temperature and with this new understanding, leadership is acting swiftly
+   994.0 to recommend the SMRCS pop-it redesign that we're announcing here today.
+  1000.5 As Dana mentioned, we already have a number of thermal modifications in place on Starliner
+  1004.9 1 and I am expecting a thorough test campaign to qualify the pop-it specific redesign
+  1012.3 after Starliner 1.
+  1014.1 In the timeline, we're on the right path to fixing the SMRCS issues for crude flight.
+  1019.2 I want to zoom out briefly and recognize the independent program investigation team.
+  1025.2 I've read their report, of course, and take their findings very seriously.
+  1029.4 We all take their findings very seriously.
+  1032.6 On each of the three big CFT anomalies, so the SMRCS thruster fails, the hulium leaks,
+  1040.8 and the failed CM crew module thruster.
+  1044.1 I am confident in our evolving understanding of the proximate cause and in the redesigned
+  1049.1 development and testing pathway that we are on today.
+  1051.9 I expect that all three of these technical issues will be resolved for crude flight.
+  1057.2 So what keeps me up at night?
+  1059.2 It's not the hardware, it's the underlying pattern.
+  1062.6 The pit, the program investigation team, they zoomed out and looked at root causes, so
+  1068.0 the organizational causes, and they identified three.
+  1071.2 And I want to highlight one of those today.
+  1074.0 It was inadequate systems engineering and integration creating gaps in hardware qualification.
+  1081.0 In the case of the hulium leaks and the crew module RCS failures, the unqualified environment
+  1086.8 was actually on the ground, not in space.
+  1090.1 And we now know that the hardware damage occurred before liftoff.
+  1094.8 It is, I believe, critical that we deeply understand not just the hardware issues themselves,
+  1100.2 but the conditions that allowed major call gaps in critical systems to go unnoticed so that
+  1104.2 they cannot surprise us again.
+  1106.6 So this reaches beyond propulsion, and as recommended by the program investigation team,
+  1110.5 we must provide evidence to demonstrate that all starliner subsystems have been reevaluated
+  1116.6 for qualification due to the misses in operational environments.
+  1121.2 That work is underway today, and it will continue beyond starliner one and leading up to
+  1127.8 crude flight.
+  1128.8 It's ultimately about validation.
+  1130.1 Does the integrated system actually work in its real environment?
+  1133.5 Unfortunately, every flight today has had major unexpected anomalies in critical systems,
+  1138.4 as we know.
+  1140.0 Omit said it perfectly back in February, the test and call approach has to match how
+  1143.9 you build the vehicle.
+  1145.1 And unfortunately, we've been relatively hardware poor and test poor, and we needed to
+  1149.8 be test rich.
+  1151.4 So achieving operational reliability at the integrated system level is the hard work that
+  1156.5 we have ahead.
+  1157.6 So that brings me to starliner one.
+  1159.9 Starliner one is going to be a key step forward in that development effort to get back
+  1163.5 to crude flight.
+  1165.1 Flight is, of course, the ultimate validation test.
+  1169.0 Starliner one is going to accomplish some key objectives.
+  1171.4 It'll be the first flight with those thermal shunts.
+  1174.9 We hope to see good performance out of those and more broadly validate the thermal environment
+  1179.1 and inform the ongoing valve redesign effort.
+  1182.4 We're also going to validate GNC changes.
+  1185.0 Starliner one will be the first flight of what we call OMAC off-pulsing, which is a somewhat
+  1190.0 significant change.
+  1191.8 And I'll be looking forward.
+  1192.8 I'll personally be watching that closely, because we do expect to fly that on the future
+  1198.1 missions as well.
+  1200.6 We will see anomalies.
+  1202.2 Every single human space flight mission and even cargo mission experiences anomalies.
+  1207.0 What I'm looking for is flattening in the learning curve, hopefully moving from major anomalies
+  1212.2 to more minor ones.
+  1214.1 And I'm expecting that every flight in space will make us better and starliner one will be
+  1218.0 no exception.
+  1219.6 I'm deeply honored to be part of this team.
+  1222.4 We do have a lot of work ahead, but I believe we're moving in the right direction.
+  1225.9 And I am deeply committed to returning starliner to crude flight.
+  1230.3 With that over to John Mulholland, our Boeing program manager.
+  1232.9 Thank you.
+  1233.9 Mr. Hader, Dana.
+  1234.9 What do you think you guys for your support?
+  1237.4 NASA and Boeing believe the starliner is on track for a safe and successful mission in
+  1241.6 the December-January timeframe.
+  1244.0 As we support NASA and the final reviews of the two remaining IFA's and the corrective actions
+  1249.9 for the applicable starliner one pit recommendations.
+  1253.1 I'm pleased to be here with NASA to talk about our work together over the past two
+  1256.7 years to get us to this point.
+  1258.9 I'm also excited to share how we'll work with NASA to learn from that flight and incorporate
+  1263.5 enhancements to the spacecraft to achieve a partnered configuration for crude missions
+  1268.6 for starliner two and beyond.
+  1271.4 Over the last two years we've completed a tremendous amount of work with the safety first
+  1275.0 mindset to identify and correct the issues encountered during the crude flight test.
+  1280.5 We've done this in partnership with NASA and together we've implemented corrective actions
+  1285.0 for the technical and cultural issues identified in NASA's pit report.
+  1290.1 That report when it was published in February validated much of the technical work in progress.
+  1295.8 I appreciate NASA's leadership partnership and our strong working relationship.
+  1301.2 To accomplish all the progress in these last two years particularly addressing the propulsion
+  1305.5 issues we brought the best of Boeing and NASA together.
+  1309.2 The team thoroughly analyzed the anomalies developed design and operational solutions
+  1314.7 and demonstrated those through an expanded test campaign.
+  1318.2 We also identified remaining sensitivities and design mitigations that will increase our robustness
+  1324.2 and ensure long-term supportability for NASA's commercial crew efforts.
+  1328.8 Our strong partnership and Dana's leadership on NASA's Leo program has enabled Boeing
+  1334.2 and NASA to align on a configuration for crude missions that will take starliner into the
+  1339.2 next decade to serve ISS and other Leo missions.
+  1343.4 The crude configuration includes enhancements to the spacecraft codified in the modifications
+  1348.1 we're discussing today and we're excited to begin that work.
+  1352.1 Thank you Dana for your leadership and vision and of course for your administration.
+  1357.8 In fact NASA has already approved approximately 90% of all starliner human spaceflight certification
+  1364.0 requirements.
+  1365.1 So we're in great shape for starliner one and the certification ahead of a starliner
+  1369.6 two mission in 2028.
+  1372.1 Boeing N NASA are committed to starliner as a long-term provider of U.S. human spaceflight
+  1376.6 to low Earth orbit.
+  1379.0 Before we speak to the contract modifications and the enhancements will make to achieve the
+  1382.7 crude configuration, let me speak first to the starliner mission.
+  1387.0 NASA and Boeing, as I mentioned, are confident in the starliner for the uncrewed mission.
+  1391.8 The safety findings from CFT have been addressed.
+  1395.0 We've worked corrective action plans for the eight starliner one pit recommendations.
+  1400.7 Out of the 21 CFT in flight anomalies 19 are closed.
+  1405.1 The remaining actions are expected to close in October.
+  1408.3 Some of the mitigations require in flight demonstration which will achieve during starliner
+  1412.4 one.
+  1413.8 As an example of the technical achievements since our crude flight in preparation for starliner
+  1418.0 one, we fixed the helium manifold leakage by replacing the seal material.
+  1422.8 We've implemented design and operational mitigations to the predominantly thermally driven
+  1427.6 issue on the service module RCS thrusters and implemented the mitigations as mentioned
+  1433.0 to prevent the ground environmentally driven corrosion on the CMRCS thrusters.
+  1438.1 Starliner one will launch in the December January timeframe in alignment with the ISS
+  1442.4 manifest.
+  1444.0 Now to the starliner one contract modifications, Dana mentioned those in detail, but we
+  1449.7 will replace the valves on all 12 CM thrusters on each of the two spacecraft.
+  1455.8 In fact, that is already underway as we speak.
+  1458.8 It's going to allow us to start with pristine valves accompanied with the mitigations
+  1462.6 that will prevent the corrosion that we've experienced in the past.
+  1468.1 We'll redesign the RCS thruster puppets as mentioned to mitigate that sensitivity.
+  1473.9 We'll put a higher frequency data recorder on the spacecraft to get higher frequency
+  1480.0 recording of the CM thrusters so we can better monitor the performance of those
+  1485.6 thrusters.
+  1487.3 Our team developed a parachute joint redesign as a design improvement and that we've recently
+  1494.2 developed and tested and will implement that prior to starliner two and then integrating
+  1500.4 the upgraded battery systems.
+  1504.0 We've mentioned the the human the Vulcan human rating and the fifth and the sixth starliner
+  1510.1 missions.
+  1511.7 Integration of the starliner with a Vulcan rocket and the certification will be an anticipation
+  1517.1 of missions beyond the sixth that we have on contract.
+  1520.0 With these enhancements, starliner is on track for human spaceflight certification.
+  1524.9 After starliner one and the contract at enhancement, starliner will be ready to meet certification
+  1529.7 requirements.
+  1532.0 The enhancements being made to starliner demonstrate NASA and Boeing's commitment to starliner
+  1536.2 being a long term provider of human spaceflight capability to Leo.
+  1540.6 Let me recap starliner is on track for the include starliner one mission.
+  1545.2 NASA and Boeing are focused on the hardware enhancements for starliner crewed missions which
+  1549.7 were planning to start with starliner two.
+  1552.3 The enhancements demonstrate NASA and Boeing's commitment to safety and the starliner being
+  1557.5 a long term provider of human spaceflight capability in Leo.
+  1562.2 We'll also integrate Vulcan for missions beyond the sixth on contract and NASA and Boeing
+  1569.2 are committed to starliner being a long term provider of human spaceflight capability to
+  1573.5 Leo.
+  1574.5 Thank you.
+  1575.5 Thank you all.
+  1576.5 We'll now move into questions from the media.
+  1578.7 For those joining us by phone, please press star one to enter the question queue.
+  1582.6 For those here in the room, please raise your hand and wait for a microphone to come to
+  1585.5 you.
+  1586.5 To help us get to as many questions as possible, please limit yourself to one question at
+  1589.8 a time and let us know which of our participants you'd like to answer.
+  1593.2 We'll begin here in the room.
+  1595.2 Front row.
+  1596.2 Hi, well Robinson Smith with spaceflight now.
+  1601.2 Thank you all for the time and for a very informative update.
+  1605.4 Question to Commander Hoberg and Dana.
+  1609.8 In the trainings for the previously crewed now, now uncrewed starliner one, there were
+  1615.7 Canadian in the loop and Josh Koutrick was about to fly to station later this week, whether
+  1620.5 permitting, as well as I believe a couple of Japanese astronauts that have rotated and
+  1625.6 changed throughout the years is the intention still to fly this as an international
+  1631.1 cadre of astronauts and do I guess how far down this process do you imagine the seat
+  1638.5 swap agreement with Roscosmos might factor into the starliner program.
+  1643.1 Thanks.
+  1645.1 I guess I'll say that my understanding of the forward plan is that starliner will be a crew
+  1651.0 rotation vehicle.
+  1652.5 So we would expect international partners to be flying on it and all that Dana addressed
+  1656.3 the details.
+  1657.3 Yeah, as you know, we don't make crew assignments this early out other than very special
+  1663.2 crew assignment that we're making today.
+  1665.0 So a lot of that work is still in front of us.
+  1667.7 We do have agreements with our partners.
+  1669.8 So I understand for example how many European seats there are in the future.
+  1673.3 How many Japanese seats, but there's any number of different factors that kind of shuffle
+  1677.4 where people are.
+  1678.8 The key thing for us is it does take a little bit more time for the pilot training.
+  1683.2 So we'll have our eye on assigning a pilot in the right amount of time to train with
+  1686.4 Woody.
+  1687.4 We have a lot more flexibility though with the other two seats.
+  1690.1 And so you'll see us making those assignments as we get much closer.
+  1695.3 Third row.
+  1696.3 Thanks.
+  1697.3 I'm in Clots with Aviation Week.
+  1699.9 And first, it's just a quick follow on Will's question.
+  1702.6 Can you just specifically say whether Starliner 2 is a crew rotation mission or flight
+  1708.2 test?
+  1709.2 And for John, the valve issues is this different than what was experienced ahead of the
+  1716.0 EFT2 mission.
+  1718.5 And if it's the same issue, why didn't it the mitigations that took effect back in 2021?
+  1726.1 Why did it?
+  1728.1 Why weren't those fixed for the crew flight test?
+  1736.5 My goal would be that Starliner 2 is a crew rotation mission.
+  1741.6 We will be adaptable.
+  1742.8 We will look at data.
+  1744.2 We'll make sure we thoroughly scrub what we learned from Starliner 1.
+  1749.0 That's my overall goal.
+  1751.1 I will say that however we look at the flight when you put humans on a flight, when you put
+  1755.8 crew on a flight, you have to have the rate.
+  1758.1 That's the third of the certification period.
+  1759.8 And so whether that crew is staying up there for two weeks or six months, that's not really
+  1763.2 the big swinger and the overall risk.
+  1765.6 As you saw during CFT, it's the free flight periods.
+  1769.1 It's the exercising of the thrusters in those dynamic environments.
+  1772.0 So I take that certification very seriously.
+  1775.0 And that's what I'm really focused on right now.
+  1777.5 Yeah.
+  1778.5 The thruster issues that we experienced on CFT were very similar to those experienced
+  1783.8 on previous flights.
+  1786.7 That led us really to focus very heavily and make sure that we fully address the issues
+  1792.0 this time.
+  1794.5 And we have.
+  1795.5 So we gave the engineers time and space.
+  1798.1 We not only came up with detailed route.
+  1800.5 because implemented the design solutions, right?
+  1803.9 There's three design solutions that we implemented
+  1807.1 from a hardware standpoint,
+  1809.3 because this is predominantly a thermally driven issue.
+  1812.2 And so the thermal mitigations and the operational mitigations
+  1817.7 and Woody talked about the awful Mac pulsing
+  1820.5 to reduce the burden on the RCS thrusters.
+  1824.5 And then I think most importantly, right,
+  1826.7 the team's entire focus was to make sure we went
+  1830.1 and did an expanded test program
+  1832.3 to prove that the mitigations work.
+  1834.3 And so we took one of the dog houses or the pods
+  1839.3 that have the O-Mac and the RCS thrusters
+  1842.3 in the service module.
+  1843.8 And we actually tested them in the CFT configuration
+  1848.3 and then stood down, implemented all of the modifications
+  1851.7 and then repeated those tests, right?
+  1853.7 And significantly more with the modifications incorporated
+  1859.7 to prove that we solved this problem, right?
+  1863.3 And so with the modifications that we've incorporated,
+  1867.0 the thrusters are about 100 degrees cooler
+  1870.2 than they were.
+  1870.9 And this being a thermally driven problem
+  1873.6 gives us a lot of margin on that capability.
+  1876.7 As mentioned though with the pop-it
+  1878.7 and the remaining sensitivity,
+  1881.5 the other contributor, as Dana mentioned,
+  1883.4 was mechanical wear, a life.
+  1885.3 And what we saw at the end of that test series
+  1889.4 was some small degradation in performance
+  1893.0 on the one to two percent range.
+  1894.9 But because we couldn't analytically
+  1897.0 or test bound that, we decided that for the crewed missions,
+  1901.4 that we're gonna go implement a pop-it redesign
+  1904.1 to fully solve that issue in form.
+  1908.9 Valve corrosion.
+  1910.8 So that was on the S and RCS.
+  1912.9 On the CM thrusters, again, we went in,
+  1917.6 pulled hardware, did extensive testing.
+  1920.5 And what we see, anytime you fire one of the CM thrusters,
+  1924.6 it's a monoprop hydrazine thruster,
+  1926.7 you get a tiny amount of what we call dribble volume,
+  1929.5 remaining hydrazine propellant that is just downstream
+  1932.7 of the valve.
+  1933.8 When in combination with carbon dioxide,
+  1936.5 you form car basic acid,
+  1938.4 which allowed long-term corrosion on those thrusters
+  1943.0 giving us the issues that we saw.
+  1946.5 We were pulling all of the thrusters, right?
+  1949.8 We're gonna replace them in new valves, as I mentioned.
+  1952.7 But then we're gonna incorporate mitigations, right?
+  1955.2 So the mitigations are pretty extensive.
+  1957.2 Every time we fire the thruster,
+  1959.5 or when it returns from landing,
+  1961.2 we're gonna immediately pull vacuum on all 12
+  1963.6 of those thrusters to get rid of the hydrazine.
+  1966.2 And then immediately after we'll implement
+  1968.4 a nitrogen-tickle trickle purge on all of the chambers
+  1972.8 to eliminate this carbon dioxide that would be in there.
+  1975.8 So getting rid of both of those contributors.
+  1979.1 The other thing that we implemented
+  1980.6 just to give us confidence longer term
+  1983.9 is we're actually gonna do a hot fire
+  1986.7 of the CMRCS thrusters in the C3PF
+  1990.5 before we roll out and integrate on the launch view.
+  1993.8 So we're gonna go giving us confidence
+  1995.0 that all those mitigations have worked over time.
+  1998.2 And then we'll do a CM hot fire
+  2000.1 when we're docked at the International Space Station, right?
+  2002.8 To provide some additional confidence
+  2004.6 right before we undock and come home,
+  2007.8 all the thrusters are healthy.
+  2011.5 Thank you.
+  2012.3 Our next question will come from the phone
+  2013.8 from Eric Berger with RS Technica.
+  2018.5 Hi, thank you very much.
+  2021.4 Question, I guess for John Mahaland.
+  2024.0 I understand Boeing did not provide pricing to CLD vendors
+  2027.9 this summer as part of the RFP process.
+  2030.0 Do you anticipate keeping seat prices similar
+  2031.8 to what NASA is paying for commercial crew
+  2034.5 or do you think prices are gonna go higher in the 2030s?
+  2037.3 And then either for Dana or Jared,
+  2040.3 how much is NASA paying above the previous commercial crew
+  2043.5 commitments to Boeing to help solve the propulsion issues
+  2047.0 and help certify Vulcan?
+  2048.8 Thanks.
+  2049.7 You know, for the first part on the Vulcan,
+  2054.7 obviously we couldn't provide detailed pricing
+  2057.9 to the CLD suppliers as the Vulcan rocket
+  2062.7 has not been certified.
+  2064.5 The spacecraft has not been certified
+  2066.8 and we don't have detailed pricing on the Vulcan net.
+  2069.8 That will come in the future.
+  2071.4 And obviously we wanna be as competitive as possible.
+  2076.3 Thanks, your question about the value for the upgrades.
+  2081.3 So both the spacecraft upgrades, including the thrusters
+  2084.1 and everything you've heard summarized today,
+  2085.4 plus the Vulcan certification.
+  2087.5 That is 359 million.
+  2091.2 So that's, for that part, separately,
+  2095.8 there's missions five and six.
+  2097.2 Those actually stayed at the exact same pricing,
+  2099.3 so there was no change to those.
+  2105.7 So the next question comes from the phone as well.
+  2108.8 Or should done with the associated press?
+  2113.1 Yes, hi.
+  2114.3 I'm Marcia.
+  2116.2 Dana, associate at press.
+  2117.5 I'm wondering, a starliner has
+  2121.6 suffered greatly in public perception
+  2123.9 and it's one thing to get NASA astronauts to strap in,
+  2127.8 but it's gonna be another to convince private people
+  2130.3 to climb aboard the flight to private stations.
+  2133.1 So why not just simply look elsewhere at this point
+  2136.9 like Blue Origin or someone else?
+  2138.8 How are you going to overcome this public perception?
+  2142.5 Thanks.
+  2146.5 Sorry, that's kind of an interesting,
+  2149.7 you're asking why would we look elsewhere?
+  2152.0 I mean, both Dragon and Starliner
+  2154.0 are currently under contract and have been for some time.
+  2156.7 So if NASA was going to walk away from our commitments
+  2161.5 to Boeing in this program,
+  2162.8 we would have done it in February early this year.
+  2164.8 In fact, most of that press conference,
+  2166.3 as we said at the time, even reiterated today,
+  2168.5 was about the cultural issues inside NASA
+  2170.7 that we wanted to correct.
+  2172.7 But we always were committed to seeing this through
+  2175.4 with Boeing and now we're on a very good path
+  2178.0 to getting an uncrewed demonstration
+  2179.4 before the end of the year.
+  2180.4 You've got a commander name for Starliner 2
+  2183.7 and several more missions that we expect to fly
+  2186.6 through the remaining life of space station.
+  2189.0 And hopefully, those additional missions
+  2191.2 go as we expect them to do.
+  2192.9 That's why we've, you know,
+  2194.0 whether in bed or work closely alongside our partner
+  2197.1 to get to the right outcome,
+  2198.2 inspire as confidence in other potential paying customers
+  2203.0 to take advantage of a vehicle that will be freshly certified.
+  2206.3 At some point on new launch vehicle
+  2208.2 in order to be able to serve needs
+  2209.5 and lower-thorbid well beyond the international space station.
+  2214.2 Thank you.
+  2215.0 Next question will come from Joey Roulette with Reuters.
+  2217.9 Hi, thanks, Joey Roulette, Reuters.
+  2222.5 Sorry, there's an echo one second.
+  2225.3 I, here is, if anyone can just kind of give a better breakdown
+  2232.3 on the transition between Dragon and Starliner.
+  2235.9 If you're when Starliner comes online launch and crewed missions,
+  2239.1 when does the Dragon capsule leave the program essentially?
+  2243.3 And has NASA asked the SpaceX to continue flying Dragon,
+  2247.9 depending on the readiness of Starliner?
+  2250.3 Thanks.
+  2256.1 We know the same as you.
+  2257.3 It is the long-term goal for SpaceX to discontinue Dragon
+  2261.7 and F9, but they have been a constant and steady partner
+  2266.3 with us in supporting ISS.
+  2270.3 I don't expect that to change in the short-term
+  2272.4 in terms of their future plans
+  2273.8 and how long they intend to fly.
+  2274.9 I think that's their future decision space.
+  2277.6 My goal, as it always has been for the commercial crew program,
+  2281.6 is to get two providers up and flying.
+  2284.1 And so it is important to me
+  2285.1 that we get Boeing Starliner certified.
+  2287.4 I would love to see a world towards the end of station
+  2290.1 where I can fly Starliner at a higher rate.
+  2293.1 I'd like to get it up to the same operational cadence
+  2296.5 as what we've had with Dragon.
+  2298.5 So my longer-term goal, I'd love to do back-to-back missions
+  2301.7 towards the end since Starliner is what we're intending
+  2304.4 to continue flying into the future.
+  2306.5 So that's my longer-term goal.
+  2309.4 Next question will come from in the room, in the back.
+  2312.9 In the gray.
+  2316.3 Hi, Bill R. R. with CBS for Dana.
+  2319.6 Along those same lines, can you clarify how many flights
+  2322.4 of Dragon and Starliner is NASA currently committed to?
+  2326.2 And how many would be the outer range of that going
+  2329.2 through into station?
+  2330.6 In other words, what's the baseline right now?
+  2332.3 And what could it be depending on how long you fly station
+  2335.3 if that makes any sense?
+  2337.2 Yeah, I think I understand the question.
+  2339.3 We just announced the purchase of three additional Dragon
+  2344.0 missions.
+  2345.5 We do have a lot of flexibility in our contract
+  2347.4 in terms of when and how we execute those missions.
+  2349.5 You've watched us doing that as we've had to shuffle
+  2352.3 around with Starliner's readiness.
+  2355.0 My goal and my ideal state is to always
+  2357.5 have a vehicle behind the vehicle that's ready.
+  2361.5 So in an ideal state, I'd have enough capability.
+  2363.7 So if I had an issue, whether it be a rocket that's
+  2365.6 grounded or an issue with a crude vehicle,
+  2368.0 I can make an adjustment and bring in another vehicle.
+  2371.8 I tend to purchase in increments.
+  2374.8 So for example, when you're building a crude vehicle,
+  2378.3 you need a certain amount of refurbishment
+  2379.7 and purchase time for long lead parts.
+  2381.7 And so I do those buys incrementally.
+  2383.4 That's what you just saw with my last set of SpaceX
+  2386.3 purchases.
+  2388.6 Boeing, I'm getting that in place also
+  2390.5 in terms of the amount of time they
+  2391.8 need to order long lead parts so that I do have that
+  2393.8 extensibility as we move into mission and flight planning.
+  2398.3 But that one is really committed to as today.
+  2401.5 It's crucial.
+  2402.5 And Starliner, how many can it do as of today?
+  2404.9 So I have in total up to crew 17.
+  2408.4 Now with those three additional vehicles
+  2410.3 that I bought from SpaceX.
+  2413.1 And then we have the five crude missions,
+  2415.5 Starliner one and then five crude mission capability
+  2418.3 for Boeing.
+  2419.2 I have not authorized those missions five and six, though.
+  2422.1 So those are kind of options available to me.
+  2425.7 Next question will come from in the room.
+  2428.3 Front row, and the blue.
+  2433.7 I asked your bring in with launch.
+  2435.0 I have a media.
+  2435.5 I wanted to ask about what work must
+  2437.7 be completed in order to certify Starliner to fly and Vulcan.
+  2441.9 I know slip 41 has a crew access tower.
+  2444.7 So it's wondering what kind of work
+  2446.4 remains to have that work with Vulcan and Starliner.
+  2450.5 And then what variant will Starliner fly on a Vulcan,
+  2455.0 whether it be the 0, 2, 4, or 6 SRB variants,
+  2458.5 and then just any other kind of work ahead, thanks.
+  2462.9 On the Vulcan, it'll be the Vulcan with two solids,
+  2466.5 with the 85K upper stage.
+  2469.1 And so the work is in two parts.
+  2471.3 The physical work of integrating the Starliner
+  2475.1 onto the Vulcan will need a new launch vehicle adapter.
+  2478.8 We'll maintain the same interface on the spacecraft.
+  2482.4 That'll definitely simplify the technically the design
+  2487.6 effort.
+  2488.7 We'll do wind tunnel tests, right?
+  2490.1 Because we really need to understand the loads.
+  2492.1 The loads that vehicle imparts on Starliner
+  2495.1 and the loads that Starliner would impart
+  2498.5 on the Vulcan and make sure all of that maintains the margin
+  2504.2 that's required.
+  2505.5 And the other part of it is the human rating certification.
+  2508.9 So you've got to go into the NASA standard
+  2511.4 for launch vehicle certification and show
+  2515.7 compliance to all of those requirements.
+  2519.2 And that's the bulk of the work.
+  2522.7 Next question will come from over the phone.
+  2524.2 It'll be from Jackie Waddles with CNN.
+  2529.5 Hi, folks.
+  2530.3 Thanks for doing this.
+  2532.2 So I'm curious if everything goes well in December
+  2535.2 with Starliner 1, what is the earliest that you think
+  2538.4 you can fly Starliner 2?
+  2541.0 And then I fixed follow-up on that recent crew dragon purchase.
+  2544.7 I understand that you have three additional flights on crew
+  2547.7 dragons.
+  2548.6 But I think I remember it was originally
+  2550.8 going to be in the grocery store for up to 10 additional flights
+  2553.7 to make of insight into why you landed at three
+  2556.8 as the number of nuclear dragon missions
+  2558.6 for this.
+  2559.6 Thanks so much.
+  2561.3 Why don't I take that last part?
+  2563.1 And then I'll hand it to John for the first part of your question.
+  2566.4 I've heard this, 10.
+  2567.4 But I've got to be honest, I heard it from all of you guys.
+  2569.5 I don't know who invented it out there or where
+  2571.6 that came from.
+  2575.4 I'm not sure where 10 came from.
+  2576.9 We don't purchase that many missions that far in advance.
+  2580.2 So I can't speak to who originated that.
+  2583.6 I'd love to do that.
+  2584.7 But yeah, we don't purchase that many in advance.
+  2589.8 Yeah.
+  2590.0 And as far as Starliner 2 readiness, when
+  2593.7 we've laid out the schedule with margin,
+  2595.7 we see that being a middle mid-2028 capability.
+  2600.7 We're obviously going to be focused in trying
+  2603.5 to get ready as soon as we can.
+  2606.9 Thank you.
+  2607.2 Next question will come from over the phones.
+  2608.7 This will be from Jeff Faust.
+  2611.6 Hi, Jeff Faust.
+  2614.4 A question for Dan O'Wigos, Administrator Isaacman,
+  2618.5 talked about the importance of competition.
+  2621.7 So what is NASA considering doing to ensure
+  2624.3 that there is competition in the commercial group program
+  2627.9 once through Dragon's South Time News sunset at some point
+  2631.3 and only Starliner sort of flies.
+  2633.2 Thanks.
+  2635.3 Yeah, Jeff, I can start with that.
+  2637.7 I mean, for now, we're trying to see
+  2639.9 through the existing contract, which
+  2641.3 has both Starliner and Dragon on it.
+  2644.4 That said, as I communicated in my remarks,
+  2647.5 I mean, here's your demand signal.
+  2650.2 The best case scenario for NASA is we
+  2652.5 wouldn't tend to send crew pretty much 50% sold crew,
+  2656.3 if you think of the international component,
+  2658.0 to lower the orbit approximately every six months.
+  2662.5 And as Dana mentioned, we didn't do any 10 mission bulk
+  2665.1 buys here.
+  2665.7 I mean, between crew 17 on Dragon
+  2667.6 and what's available under Starliner,
+  2669.4 you basically have a signal to industry
+  2671.9 for those that are looking for NASA
+  2673.4 to potentially be an anchor customer
+  2675.0 that if you started development sometime around 2030
+  2678.4 is more or less the math on that,
+  2680.5 which is what we expect under the current national space
+  2684.6 policy for the international space station,
+  2686.3 you could have NASA as a customer for two seats
+  2690.5 approximately every six months.
+  2691.8 So if private capital is interested in funding
+  2695.2 development and other crewed spacecraft,
+  2696.7 of course, we'd welcome it.
+  2697.8 We'd love a world where there's lots of options available.
+  2700.5 Run it.
+  2700.7 an absolute terrible state right now.
+  2702.2 We understand that it's always fragile in this business,
+  2704.3 but I think somewhat of the envy of the world
+  2706.6 when you have dragon, starliner, or Ryan,
+  2710.1 not to mention two crude landers
+  2711.7 that are under development right now.
+  2712.9 So we're not in a terrible spot,
+  2714.0 but we'd always welcome additional.
+  2715.8 And like I said, NASA is going to be a customer,
+  2718.3 I think, for a very long time for no less than two seats,
+  2721.9 approximately every six months for those
+  2723.6 that want to undertake a development.
+  2725.3 And that's where in which case NASA would always
+  2726.8 be very supportive of assisting in that process.
+  2731.3 Next question will come from Mike Wall
+  2733.2 with space.com.
+  2738.5 Thank you all.
+  2739.7 So this is probably for a day.
+  2742.3 I could, could you just talk to us about if,
+  2744.7 if like S1 goes well,
+  2746.6 there's probably going to be at least a year
+  2748.4 between S1 and S2 or maybe even a year and a half.
+  2751.1 If the mid 2028 date holds that we just heard,
+  2754.5 can you just talk about what kind of work
+  2756.1 you would need to do to get S2 kind of going
+  2758.8 and why it might take a year or 15 months
+  2761.0 or whatever it ends up being?
+  2762.6 Thank you.
+  2763.8 Yeah, most of that work, you know,
+  2766.0 when you undertake new design development,
+  2768.3 number one, there's some uncertainty in the schedule.
+  2771.4 We do a lot of upfront work Boeing has already started
+  2774.6 thinking about this in early dev testing
+  2778.2 to see what looks feasible before you lock in design,
+  2780.9 but really making sure that we've done a sufficient amount
+  2783.7 of development before we lock it in.
+  2785.7 And then we've got to redo all of our testing
+  2788.0 and certification.
+  2788.8 So it's basically a Delta certification
+  2790.9 for the thruster system.
+  2792.5 Once you finish that,
+  2793.4 then you got to retrofit the entire vehicle.
+  2795.4 All right, you got to pull out all of those service
+  2797.8 module thrusters.
+  2799.3 We've got to access all the pop-its,
+  2800.8 go do refurbishment, reinstall it,
+  2802.7 make sure they integrated assemblies work together.
+  2804.9 So there's a pretty good body at work there
+  2806.4 and that Delta cert when you go kind of tear in to systems.
+  2809.9 We'll let these schedules in the work pace us, right?
+  2812.9 Certainly I've got a lot of programmatic desires and goals
+  2815.0 about when I'd like to see the vehicle fly.
+  2817.2 But first and foremost, we're going to make sure
+  2818.9 that we do it the right way.
+  2819.8 We've got a robust design and an appropriate certification
+  2824.2 before we put people on the vehicle.
+  2827.5 Next question will come from in the room.
+  2830.1 Center in the back and the black there.
+  2832.4 Thank you.
+  2833.4 My name is Andy Parasone,
+  2834.6 I have a question for John.
+  2836.2 I see, I don't know if you believe the same,
+  2837.9 but I see an incredible opportunity
+  2839.5 for Boeing here in the future,
+  2841.4 not only for serving the crew missions for NASA,
+  2845.1 the remaining of the life of the ISS,
+  2847.3 but probably in the future,
+  2848.8 serving commercial yield destinations.
+  2851.7 I wonder if Boeing is willing to take it.
+  2853.5 And if it's already in talks,
+  2854.8 are you already in talks with the CLD companies?
+  2858.4 I know you're going step by step, no pricing yet,
+  2861.0 but are you in talks with them already?
+  2863.6 Thank you.
+  2864.5 Yeah, we're incredibly excited, right?
+  2866.2 We're incredibly excited about the partnership
+  2868.2 in NASA, the work to go,
+  2872.1 implement prior to Starliner II,
+  2875.0 to meet NASA's objectives,
+  2876.3 to fly, continue to fly through their national space station.
+  2880.2 And then obviously, you know,
+  2881.4 with the Vulcan certification, you know,
+  2883.3 missions beyond the current six that we have.
+  2887.5 Certainly we have talked to all of the CLD providers
+  2892.8 about becoming their preferred transportation supplier
+  2895.8 in the future potentially.
+  2897.6 We're excited about the future.
+  2901.1 Next question will come from over the phones
+  2902.6 from Richard Trebo with the Orlando Sentinel.
+  2907.5 Hi, thanks, questions for the hoodies.
+  2910.7 What had mentioned previously
+  2913.1 that about regaining truck funded in that old,
+  2916.4 what session has been before amongst the fellow astronauts?
+  2923.8 What was the, what were they saying,
+  2926.5 what was the information about the truck to be on the command
+  2927.9 and how confident are you now being rebuilt?
+  2933.2 Thank you.
+  2934.4 That was a bit broken.
+  2935.6 I think all I got to the end was how confident am I?
+  2938.9 So I'll answer that and please repeat the first part
+  2941.2 if I miss it.
+  2942.9 So as I mentioned, in terms of the, you know,
+  2946.7 every time we fly, we learn, we learn a lot.
+  2950.2 And that's been true of every flight to date.
+  2952.1 And in particular with the big three anomalies,
+  2954.6 we saw on CFT the SMRCS thruster issues,
+  2958.5 the helium leaks and the crew module thruster failures.
+  2962.1 I am quite confident that we are getting
+  2965.5 to a thorough understanding of the proximate cause
+  2968.2 of those failures technically.
+  2970.3 And that we're on a good path to remediate them.
+  2972.4 So.
+  2975.5 Next question will also come from over the phone.
+  2977.1 This will be from Will Gwizmon with Bloomberg.
+  2985.1 If you could clarify a little bit about some of the
+  2989.0 wording around emissions.
+  2991.5 So I know you would say that you and, you know,
+  2994.3 were storing your ability to do authorized
+  2996.7 assessments, the release says that you intend to
+  3000.3 authorize them.
+  3001.2 You're trying to walk through how you're thinking about that.
+  3003.8 Thanks.
+  3006.7 When I talk about making them available to me,
+  3009.1 it means that I have the right to go and authorize those.
+  3013.0 And that means Boeing will go start work.
+  3015.9 They can't spend money and I don't make payments
+  3017.7 until I authorize them.
+  3019.4 So like with this the SpaceX contract I talked about,
+  3023.2 I just awarded three.
+  3025.0 It doesn't mean I authorize all of them to start in work
+  3028.3 and executing.
+  3029.2 So we stage that out.
+  3031.7 Assuming the certification goes per the plan.
+  3034.0 And again, as I said before in my ideal in state
+  3038.1 for station, I would get some of these flights flown back
+  3041.0 to get Boeing up to a recurring operational cadence
+  3044.2 like what we've had the dragon.
+  3046.1 And so as I get closer to that timeframe,
+  3047.9 I will make the right decisions to decide if I'm authorizing
+  3051.0 one of those or both of those depending upon how the flight
+  3053.5 plan lays out what's on the contract means they're
+  3057.0 pre-priced, they're available to me.
+  3059.9 And we have an agreement about how early I authorize them
+  3062.8 to make sure that Boeing can buy parts in time.
+  3066.0 Thank you.
+  3067.2 Next question will come from in the room.
+  3070.9 You front row?
+  3071.7 No.
+  3072.3 Hi, Ken Kramer, Space Up Close.
+  3075.9 Thanks for doing all this.
+  3079.4 The service modular C-S system.
+  3081.5 So it sounds like you have more redesign work to do.
+  3085.8 I wonder in kind of like, why is that not done now?
+  3089.1 And why do you need to do the Starliner One Flight first
+  3093.5 before you can complete the redesign if I understood that?
+  3098.8 Yeah, absolutely.
+  3099.6 So the future redesign effort is solely around the puppet
+  3104.5 and the remaining sensitivities that remain.
+  3107.4 As far per anomaly, as we mentioned, it's thermally driven.
+  3113.3 And we incorporated a host of modifications.
+  3116.5 And those modifications are the thermal shuns
+  3119.0 that the Dana mentioned.
+  3121.3 We were saying some plumory ingestion
+  3123.8 when we fired the OMAX that was heating up those pods,
+  3127.7 or the dog houses.
+  3129.4 We put in blankets to close those out
+  3131.9 and blankets up higher on the RCS thruster
+  3135.7 to eliminate the radiative heat when the OMAX thrusters fire.
+  3139.6 And then the third modification that we made
+  3142.4 is pretty simple as we put low emissivity tape
+  3144.7 on the propellant lines going into the thrusters.
+  3147.1 So that the propellant wouldn't be heating up
+  3149.6 and exasperate the problem.
+  3151.8 Those are the design modifications.
+  3154.3 We had two operational modifications.
+  3156.3 And Woody mentioned one of them, the OMAX off pulsing.
+  3159.9 Though in the past, when we'd fire the OMAX
+  3162.5 for those big translation burns, we'd use the RCS thrusters
+  3167.2 to trim out the vehicle where we needed to.
+  3169.8 That was putting a lot of extra usage on the RCS thrusters
+  3173.1 when the OMAX were firing and you had that radiative energy.
+  3177.0 And so to reduce the duty cycle on those RCS thrusters,
+  3180.9 we're just gonna fire, we're gonna pulse another OMAX
+  3184.0 to trim out the vehicle.
+  3186.1 The other, in the mission design that we had originally,
+  3190.5 we were very conservative in the TPI burn,
+  3193.0 or the burn that the spacecraft would do to get up
+  3196.5 but not pass the approach ellipsoid to the ISS.
+  3199.3 Right?
+  3200.3 It was very conservative, it was a big under burn.
+  3202.7 And so you're having excessive usage of the RCS thruster
+  3206.5 into walk your way up to the approach ellipsoid.
+  3209.9 And so we just reduced the conservatism that we had in there.
+  3213.6 Right?
+  3214.5 We thought collectively that it was very important
+  3218.0 to go get some flight test of those modifications.
+  3221.8 Right?
+  3222.7 We did extensive tests on the ground.
+  3224.8 Right?
+  3225.6 And so we had the apples to apples ground test.
+  3227.5 We really wanna get a flight test to show that, yeah,
+  3230.6 the ground testing, we duplicated that with the flight testing,
+  3234.9 get real life testing of the operational modifications
+  3238.7 that we had.
+  3239.9 And Dana mentioned the test objectives,
+  3242.1 we really are gonna push the thrusters on this uncrewed flight
+  3246.1 to make sure that we have solved this once and for all.
+  3248.6 Right?
+  3249.5 Not including the follow-on work that we'll go do
+  3252.9 on the pop it redesign.
+  3254.2 I would just ask,
+  3255.5 the puppet redesign is actually going to happen in parallel.
+  3259.3 So we are moving out with that.
+  3261.9 Boeing has already moved out with some early concepts.
+  3264.9 So we are gonna move forward with that.
+  3267.3 It will be critical though that we take the rest
+  3269.5 of the story and the rest of the environments
+  3272.2 that John just summarized.
+  3273.6 In fact, we're that into final design
+  3276.3 and the certification.
+  3277.6 But we're gonna start right away on concepts.
+  3282.8 One more,
+  3283.7 the test.
+  3284.5 Okay.
+  3285.3 We're gonna do, is that all before the doc to the ISS?
+  3289.3 We'll do a host of those tests before we doctor the ISS.
+  3295.1 And then after we end up,
+  3296.8 before we come home, we're gonna do additional tests.
+  3299.0 Right?
+  3299.9 Just stress them before we come home.
+  3302.2 What?
+  3303.0 We're doing both.
+  3305.5 We're doing as much as we possibly can.
+  3308.9 Right?
+  3309.7 We're gonna do six degree to freedom test, right?
+  3311.9 So we'll really test a lot of those thrusters.
+  3314.5 We're gonna stop and do dedicated hot fire tests, right?
+  3317.1 So we can have detailed measurements of thruster performance
+  3320.7 as we work our way up to ISS.
+  3323.0 So we're doing a bunch of tests on the way to the ISS.
+  3326.3 Right?
+  3327.1 And we're gonna follow after we end up from the ISS.
+  3330.4 We'll just do additional,
+  3331.8 we're gonna use a polypropylene that we have
+  3334.0 just to put stress on those thrusters
+  3336.1 and prove that we've solved those issues.
+  3339.3 Our next question will come from over the phone
+  3341.1 from Ryan Katon with NASA Space Flight.
+  3343.5 Hey, thanks for your time.
+  3347.8 Jared, you've started a few times now
+  3351.1 that NASA would be supportive of another provider
+  3354.3 who's the guidance their own group here called.
+  3357.5 I just wonder if NASA is going to do another commercial
+  3360.3 pre-program of course,
+  3361.9 because the PRSP program of course,
+  3363.9 on board of another round of commercial resprites
+  3366.6 and other services at something that NASA could also be
+  3368.8 for a free provider for just whatever they're done to see.
+  3372.6 We go less or a bit destinations,
+  3374.4 whatever they may need.
+  3375.7 And for data, you have to provide a data
+  3378.0 specific timeframe for when Atlas Boosters
+  3380.7 will expire, be comfortable, thanks.
+  3386.8 So we regularly work with providers.
+  3390.5 I mean, you have some CLD providers for example
+  3393.1 under contract, then we have others
+  3394.3 that are maturing space station designs
+  3396.0 that we were also providing various support to.
+  3399.2 I think the same would be applicable
+  3400.6 if someone were to undertake another crew design vehicle.
+  3403.0 I don't, we currently do not have planned
+  3405.2 to stand up a new commercial crew program right now.
+  3408.9 We have two under contract,
+  3410.1 one of them is serving our needs very well.
+  3411.7 The other one, we've been committed to getting operational.
+  3415.1 Pit report in the discussions that we had
+  3418.3 in the transparency earlier in February this year
+  3420.3 was one step along the way.
+  3421.5 This is a material update to know
+  3423.4 that we're gonna start flying again.
+  3425.3 As early as the end of the year
+  3426.4 and then have our crew admission ideally by 2028.
+  3430.1 If along the way as we, you know,
+  3432.1 there's a thriving commercial industry right now,
+  3436.2 lots of outside capital.
+  3437.6 It seems to be eager to get involved
+  3439.1 where we're giving you the demand signal.
+  3441.3 Expect after if you take the current dragging missions
+  3445.9 that are under contract, along with the time,
+  3449.1 along with the expected timeline,
+  3450.4 you would expect these starliner missions to play out.
+  3452.5 No, that NASA will send astronauts,
+  3454.3 at least probably two crew seats, two lower orbit,
+  3458.2 every six months, maybe nine months.
+  3460.6 And we would obviously expect international partners
+  3462.8 to do the same.
+  3463.6 So if that is enough to substantiate a case
+  3465.3 for private capital to invest in other crew vehicle,
+  3467.8 you should expect NASA's subject matter expertise
+  3469.9 to want to be available to support it.
+  3473.1 We have time for one more question.
+  3476.5 Front rail.
+  3479.6 I suppose this is for either,
+  3482.0 what do you're for the administrator?
+  3483.6 You know, we recently saw the announcement
+  3485.6 of Victor Glover and Reed Weisman transition to a NASA
+  3490.3 astronaut emeritus status that they would be able to come
+  3492.9 back and offer their expertise and guidance
+  3495.0 to the future Artemis crews.
+  3496.8 As there have been any discussions with Bunch Sunny
+  3499.7 or Mike Fink of serving the similar emeritus role
+  3502.9 to be able to guide this new class of astronauts
+  3506.3 that are gonna be focused on flying starliner explicitly.
+  3509.4 Thanks.
+  3511.3 I don't know on the with respect to the emeritus program
+  3516.1 details on whether Bunch and Sunny have engaged there,
+  3518.6 but I did talk with them shortly after they returned
+  3521.3 and tried to just absorb as much of their experience
+  3524.0 in wisdom as possible and would certainly be thrilled
+  3527.0 to have as many of these accomplished veterans
+  3529.5 involved in the emeritus program as we can get.
+  3534.7 Thank you.
+  3535.5 That's all the time we have for today.
+  3536.6 Thank you to our participants.
+  3538.1 And thank you to everyone here in the room
+  3539.6 and everyone joining us by phone.
+  3541.6 For the latest updates on NASA's commercial crew office
+  3544.2 and starliner, please continue to follow at nasa.gov
+  3547.0 slash ISS get nasa.gov slash ISS.
+  3550.7 Thank you for coming.
+  3569.6 you

@@ -1,0 +1,403 @@
+     0.0 We're coming up on our handover and we're going to have a procedure for you to
+     4.1 think we know what's going on.
+    30.0 you
+    60.0 We've heard you right before we lost LOS.
+    83.7 We heard Matt talking on it.
+    85.6 Once we regain call looks like we have KU now.
+    88.2 So if we can get a 10 count please.
+    92.1 One two three four five six seven eight nine ten.
+   111.1 Okay we heard you volume and quality was good but we're out of sync so we need the encoder
+   116.6 power cycle please.
+   146.6 you
+   206.6 did you check the same by the way did you hear us.
+   212.0 We did not hear you it usually takes a minute or two to get the streaming back up so it
+   217.7 gives us just a.
+   222.2 Okay we see video ready for a five count.
+   227.3 One two three four five.
+   244.3 Okay copy that is good for today so station this is Houston are you ready for the event.
+   252.6 We are ready for the event.
+   256.0 We are ready for the event.
+   257.0 is a.
+   258.0 It is our.
+   259.0 This is the.
+   260.0 It is the.
+   263.0 It is the.
+   266.0 It is the.
+   269.0 It is.
+   270.0 It is.
+   271.0 This is the.
+   272.0 It is the.
+   273.0 It is the.
+   274.0 This is the.
+   275.0 This is.
+   276.0 This is.
+   277.0 This is mission control Houston.
+   278.0 Please call station for voice check.
+   279.0 Station.
+   280.0 Station this is Chelsea by RTA with NASA Communications.
+   281.0 How do you hear me.
+   282.0 Chelsea we have you loud and clear how about us.
+   285.0 our phone bridge eager to hear all about your mission.
+   288.0 Reporters calling in, please go ahead and press star one
+   290.8 at this time to enter our question queue.
+   293.2 In the meantime, Bitch and Sunny, I'll toss it over to you
+   295.7 for some opening remarks.
+   301.0 OK, well, great Chelsea, thank you so much.
+   303.8 It's welcome aboard the International Space Station first.
+   306.5 It's a great place to be, a great place to live,
+   308.2 a great place to work.
+   309.5 As you can see, the American flag behind us
+   311.7 showing the pride in our nation and what we have been able to do
+   314.9 this point on this mission.
+   316.9 I thought I would take a few minutes and talk about the first
+   319.3 couple of days of the mission when we were in Starliner.
+   322.3 So let's start there.
+   324.0 Launch was spectacular.
+   326.1 I mean, truly amazing.
+   327.5 And then we got into our operational capabilities checks
+   331.0 and the spacecraft performed unbelievably well.
+   335.5 We have these things called a Hooper Carpers Rating Scale,
+   338.4 one to 10, one being the best, 10 being the worst.
+   341.7 I've never given a 10 in all my flight test year.
+   344.1 I excuse me, a one in all my flight test years
+   346.7 on a Hooper Carpers Rating Scale for handling qualities.
+   349.4 But I was tempted.
+   350.8 That's how precise this spacecraft controlled in all aspects
+   354.7 of the various tests we did.
+   355.8 I wanted those details and what the tests were.
+   358.0 But it was truly amazing the precision
+   361.7 that this spacecraft held.
+   363.2 And then we got into day two, the start of day two.
+   365.4 It was the same starting off.
+   367.2 And then we did have some fares as we're all aware.
+   369.7 We had some lost an RCS jet.
+   372.7 And then we lost another one.
+   374.2 And then you could tell the thrust, the control,
+   377.4 the capability was degraded.
+   378.9 The handling qualities were not the same.
+   380.8 But thankfully, we had practiced and we had gotten certified
+   385.0 for manual control.
+   386.2 And so we took over manual control for over an hour
+   389.0 on the V-bar, the axis where we actually
+   391.7 rendezvous with the space station.
+   393.4 And for over an hour while the teams on the ground
+   395.5 did their troubleshooting.
+   397.2 And we got a couple of jets back.
+   399.0 And then from that point on, you could tell
+   401.3 that the thrust was degraded.
+   402.8 At the time, we didn't know why.
+   404.7 Obviously, that's the fare said just happened.
+   407.8 You could tell it was degraded.
+   409.1 But it was still impressive.
+   412.0 Let me give you an example.
+   413.0 Coming into docking, those final 10 meters,
+   416.0 we have a tolerance when we actually
+   417.5 connect with the space station of five degrees in attitude
+   421.1 and about four inches in position.
+   423.6 And so Starliner came right down in automatic mode at this point
+   427.4 and right down the middle, even with the degraded thrusters,
+   431.2 what was truly impressive, knowing what we know now
+   434.7 and not knowing what we know now, truly impressive.
+   438.9 They even with degraded thrusters, the capability
+   442.0 was there to actually dock that precise.
+   445.9 And then of course, we became Expeditions 71 crew members.
+   449.2 We're fully certified for all aspects of life aboard the space
+   452.6 station here, whether it's space walks or operating
+   455.2 over over armor maintenance, which we've done a lot of.
+   458.1 That's part of living here.
+   459.2 You have to keep the space station going.
+   461.1 And over to Sony for some of those details.
+   466.5 Thanks, Burch.
+   467.5 I'll just add a couple other things
+   469.6 once that we did once we got onto the space station.
+   472.5 We still had a lot of checks for Starliner.
+   474.9 And those all went really well.
+   476.6 One of them was practicing for safe haven
+   479.8 to make sure that we had all the emergency equipment
+   483.1 that's laid out that we need to get into our spacecraft
+   486.7 and use it as a safe haven in case something
+   489.5 happens to the International Space Station.
+   491.9 There was also another couple other tests
+   493.6 with habitability to make sure that the spacecraft is ready
+   496.6 to support for people.
+   498.0 We grabbed a couple ISS crew members
+   500.4 to come in there with us and go through all of the actions.
+   504.1 And as well as checked out the ECLIS,
+   506.7 the environmental control system pretty thoroughly
+   509.2 throughout all these tests.
+   510.9 And it really worked very well.
+   512.8 So we are really satisfied with putting more people
+   515.5 in the spacecraft once we get back.
+   517.6 And we worked through all the issues
+   518.7 that we've found already.
+   521.0 I'll just reiterate again, this is a test flight.
+   522.8 We were expecting to find some things.
+   524.6 And so we are finding stuff.
+   525.8 And we're correcting it and making changes,
+   528.0 making updates with our control team.
+   530.1 Every day we had conferences to go over things
+   533.8 that we found or we thought about or we
+   536.2 might add for the next flight.
+   538.3 Once we got onto the space station,
+   540.6 besides for all the Starliner tests,
+   542.8 we'd been integrated right into Expedition 71, 71 plus,
+   546.4 as we call it.
+   547.4 And we've been doing science for them.
+   550.7 Maintenance, some major maintenance that
+   553.4 has been waiting for a little while.
+   554.8 Like stuff that's been on the books for a little bit.
+   557.4 There's the urine processor pump that we took one good pump
+   561.8 out and put into a good body.
+   563.8 And it's called Frankin Pump.
+   566.2 That's ready to go.
+   567.4 In case we have any problems with the urine processing system.
+   570.9 Butch and I just did a moderate temperature loop,
+   575.4 a low temperature loop cooling refill
+   578.0 for all the USOS modules.
+   580.7 I got to do some gene sequencing.
+   582.9 I think you got to do some other science experiments,
+   585.2 as well, with a moon microscope.
+   587.8 That was 3D printed.
+   589.0 So we've been thoroughly busy up here,
+   591.3 integrated right into the crew.
+   593.2 And every about once a week, we get
+   595.8 to jump into Starliner and talk to our control team there
+   598.6 and work through all the nuances that they're working,
+   602.7 that they're working very hard on the ground
+   604.2 to make sure that we will be able to come home before too long.
+   609.2 How are you, Chelsea?
+   610.8 That sounds great.
+   611.5 Thanks, Bitch and Sunny.
+   612.4 Let's jump into some questions.
+   613.9 We're going to start with Bill Harwood with CBS News.
+   621.4 Butch, given what you just told us in your remarks,
+   624.4 based on what you note today, how confident are you
+   628.1 that the Starliner will get you home safely,
+   630.5 given the known helium leaks and the earlier thruster
+   632.8 issues and S test pilots?
+   635.2 Are you satisfied you have a workable backup procedures
+   638.3 in place if the normal deorbit plan cannot be executed
+   642.6 for some reason?
+   643.8 Thanks.
+   647.5 Yeah, thank you.
+   648.3 That's a good question, Bill.
+   649.3 Obviously.
+   650.4 Yes, I'll say yes to all of those questions.
+   653.0 We're absolutely confident.
+   654.6 We've already, Sunny mentioned, for safe haven.
+   656.5 We had that test, not just the test, but also to do it for real.
+   662.1 We had that possible conjunction a few weeks ago.
+   664.6 And we got in Starliner.
+   665.6 We were ready to go.
+   666.6 Everything's in place as far as what we know now.
+   669.0 That is a good point.
+   670.7 We are actually doing thruster testing as we speak.
+   673.1 White sends New Mexico going through that process,
+   676.2 trying to replicate what we saw on that flight day
+   679.2 too when we were rendezvousing.
+   680.6 And we're going to learn from that.
+   682.5 And we're going to incorporate new processes,
+   684.6 new procedures, that we will employ if necessary.
+   688.0 So obviously, right now we are ready.
+   691.6 We will be ready then unless the data shows otherwise.
+   694.5 But right now, based on what we know, we're absolutely ready.
+   699.2 Our next question is from Marcia Dunn with the Associated Press.
+   712.0 Marcia, go ahead with your question.
+   718.6 Take, I'm sorry.
+   720.1 Do you have any qualms whatsoever about returning
+   722.8 in the Starliner yourself?
+   724.9 Why or why not?
+   730.4 You know, Marcia, we've been through a lot of simulations
+   734.0 for this spacecraft to go through all sorts of iterations
+   737.8 of failures.
+   738.6 And I think where we are right now,
+   740.8 and what we know right now and how the spacecraft flew
+   743.8 as it was coming in to do the docking as much described,
+   747.4 I feel confident that if we had to,
+   750.3 if there was a problem with the International Space Station,
+   753.0 we can get in our spacecraft and we can undock,
+   756.0 talk to our team, and figure out the best way to come home.
+   759.8 Yeah, like I said, we've practiced a lot.
+   761.9 So I have a feeling, I have a real good feeling
+   764.4 in my heart that this spacecraft will bring us home, no problem.
+   768.1 But like Bush said, we're learning now to optimize
+   771.6 our specific situation and make sure that we know everything
+   775.4 about it.
+   776.8 If we just came home, we'd lose the SM,
+   779.5 and then we wouldn't be able to go through all this testing
+   782.4 and understand about our spacecraft.
+   784.1 I envision that we'll still do testing when we undock
+   786.9 and make before we undock actually first to open the helium
+   789.6 valves, and then secondly, once we undock
+   791.7 to make sure everything is working correctly,
+   794.2 as it's planned from what they found out
+   796.6 during the press testing.
+   798.0 So I have confidence, Bush Haps' confidence,
+   800.9 we're here on the space station with our safe haven
+   803.7 of Starliner.
+   806.3 And I will add this, that we were able to rendezvous and dock
+   810.8 because of the team effort.
+   813.2 Guys like Dean Lenort and our propulsion officer
+   817.1 and Ed Van Seis, our flight director and the team on the ground
+   821.1 is working together what we did taking over manual control
+   824.4 while they assessed the situation and coming
+   826.6 to the conclusion that we could re-enable those RCS jets
+   830.1 that had failed, and then get us here safely,
+   832.0 as I said, with the precision still there
+   834.0 with some degraded thrusters.
+   835.7 And we feel confident that this team will do the same
+   838.5 on the way home.
+   844.0 Our next question will be from Ken Cheng with the New York Times.
+   847.6 Ken, I wanted to give you a little bit of a heads-up
+   849.4 that we might get a momentary loss of signal pretty soon.
+   852.6 But if you want to go ahead with your question,
+   854.1 and then we'll just repeat it if we have to.
+   865.0 I assess.
+   866.4 Also, you can give us examples of what
+   869.9 you might hear from this, as the White Sands
+   873.4 that would give you concerns about the safety of Starliner
+   877.6 for coming back to Earth.
+   879.4 Thank you.
+   881.0 Hey, Ken, it does look like we lost in there.
+   882.8 So I'll have you repeat their question.
+   884.4 Your question once they get back online.
+   887.0 Should just be a couple more seconds.
+   890.1 I will take this time to remind everybody
+   891.8 that we will have another news conference, a longer one this time,
+   895.4 with NASA and Boeing leadership later today.
+   899.2 So we'll be sure to tune in for that as well.
+   903.9 In the meantime, we'll wait for Bucch and Sunny
+   905.6 to come back to us from the space station.
+   909.2 All right, Ken, do you want to repeat your question?
+   912.5 Sure.
+   913.4 First, I was saying, I'm imagining
+   915.4 you're not complaining that you got to spend
+   917.1 a few extra weeks at IR staff.
+   919.2 And second, I was wondering, is there anything that
+   921.5 would come out of, can you give examples of something
+   924.5 that would come out of test of White Sands that would
+   926.4 give you pause about the status of Starliner
+   928.9 and that for it being able to take you home safely?
+   932.0 Thank you.
+   935.9 Yeah, we are having a great time here on ISS.
+   938.4 You know, Bucch and I have been up here before,
+   940.4 and it feels like coming back home.
+   942.7 It feels good to float around.
+   944.0 It feels good to be in space and work up here
+   946.0 with the International Space Station team.
+   947.6 So, yeah, it's great to be up here.
+   949.2 So I'm not complaining, butch isn't complaining
+   951.1 that we're here for a couple of weeks, extra weeks.
+   954.9 I mean, your question is full of speculation.
+   956.8 I really don't know personally exactly what
+   959.8 could come out of there that would give us a huge amount
+   963.5 of pause.
+   963.9 What we want to know is that the thrusters can perform.
+   968.1 If whatever their percentage of thrust is,
+   970.7 we can put it into a package that will get us a Diorbit burn.
+   974.4 That's the main purpose that we need the service module.
+   977.4 To get us a good Diorbit burn so that we can come back.
+   980.5 You know, our OMAC thrusters, our bigger ones,
+   983.2 we haven't really had a problem with them.
+   984.8 So we are very confident in the Diorbit burn capability
+   989.2 with the number of OMACs that we have.
+   991.6 It's just that attitude from the RCS thrusters.
+   993.8 So, you know, with a little bit, if they are degraded,
+   996.9 we'll find out if they really are degraded.
+   999.6 What that combination is to get us the right attitude.
+  1002.2 And I think with the number of jets we have,
+  1004.9 we're probably going to find something really positive.
+  1007.3 So beyond guessing, I think that's as good as I'm going to give you
+  1011.2 as an answer.
+  1013.7 Yeah, one other thing that during the burn itself,
+  1017.0 once we get to the burn, we're pretty much home-free.
+  1019.5 As long as the OMACs continue to operate,
+  1021.7 and there's no reason they wouldn't.
+  1022.8 Because the OMACs can maintain the attitude themselves
+  1025.1 during the burn.
+  1026.0 So that's another added feature that is in our favor.
+  1030.5 We'll now go to Gina Censari with ABC News.
+  1037.3 What does Hurricane look like from the space station?
+  1042.3 And how are your homes doing down here?
+  1045.0 Is everyone okay?
+  1046.4 Moth power?
+  1048.0 Tell me about that.
+  1053.0 Yes, the hurricane is quite impressive.
+  1056.0 And I don't think many people know this,
+  1057.3 but I actually took a picture of a storm that was off the west coast
+  1062.2 of Africa about a week and a half before the hurricane impacted.
+  1066.0 And I'm about 98% sure that that was the one that became barrel.
+  1070.2 Four days later, it was Hurricane strength.
+  1071.9 I took some video of it, set it down.
+  1073.6 I don't know if the weather channel showed it or not.
+  1075.2 But it was, like I said, very impressive.
+  1077.7 We got some pictures a couple of days later.
+  1079.5 And as it was very fortunate, the hurricane
+  1082.8 did slow down in its intensity, as you know.
+  1085.6 And I think all of our families doing well.
+  1087.0 We've got down trees, like most people.
+  1088.9 But thankfully, we've got good church folks and good neighbors
+  1091.1 that are coming by and helping us out clean up.
+  1095.6 Yeah, I'll add just an interesting aspect of it.
+  1097.9 When it was really strong, we were able to take pictures of the eye
+  1101.3 and actually see the definition of the eye.
+  1103.9 And which and I were up in the Coopal of the other day,
+  1106.0 as right as was getting ready to hit the Texas coast.
+  1109.6 And you could see it had dispersed.
+  1111.0 The clouds had dispersed.
+  1112.5 But it was very still very circular and still very huge.
+  1115.7 So we know we were praying for our friends down there.
+  1118.7 Mission control.
+  1119.4 And all of our family and friends in the Houston area,
+  1122.4 hoping everybody would be OK.
+  1123.8 And yep, powers, last trees are down.
+  1125.6 But we're a big team.
+  1126.8 Everybody pulls together in Texas.
+  1129.8 That's right, Sunny.
+  1130.7 We're going to go now to Tom Costello.
+  1132.5 We don't have a lot of time left.
+  1134.0 But Tom, if you want to go ahead with your question,
+  1135.9 we'll make it a quick one.
+  1138.5 Hey, so understanding and appreciating
+  1140.4 everything you've said about the performance of star
+  1142.4 liner, it is still billions of dollars over budget,
+  1146.4 years behind schedule.
+  1147.8 It seems it's been snakebit at every turn.
+  1150.6 Are you confident in the performance
+  1152.5 of the shift for future admissions as well?
+  1160.3 Yeah, that's a fair question.
+  1161.9 I can tell you that this is the world of test.
+  1168.2 This is a tough business that we're in.
+  1171.0 Human space flight is not easy in any regime.
+  1174.4 And there have been multiple issues
+  1176.8 with every spacecraft that's ever been designed.
+  1179.2 And that's the nature of what we do.
+  1181.4 That mantra you've heard failure is not an option.
+  1183.7 That's why we are staying here now.
+  1186.0 We did have some degradation.
+  1188.0 And our thrusters, and we know that.
+  1189.8 And that's why we're staying because we're going to test it.
+  1192.1 That's what we do.
+  1193.2 That's what we do in this system.
+  1194.4 We're going to get the data that we need
+  1196.3 to help inform our decisions so we make the right decisions.
+  1200.3 And that's why we feel confident.
+  1201.8 We've got a history of doing that going back decades
+  1204.3 in human space flight.
+  1205.6 And that gives us confidence now that it will continue.
+  1208.7 We are very close and friends with those that are making
+  1212.0 these decisions.
+  1213.0 And we trust them.
+  1213.9 We trust their integrity.
+  1215.0 We trust their technical acumen.
+  1217.4 And we trust that the tests that we're doing
+  1219.8 are the ones that we need to do to get the right answers,
+  1222.2 to give us the data that we need to come back.
+  1224.8 But, Jenny, thank you so much for taking the time.
+  1226.8 We're excited to talk to you again shortly before you come home.
+  1229.9 Have a great rest of your mission.
+  1232.5 Station, this is Houston, ACR.
+  1234.9 Thank you.
+  1235.6 That concludes our event.
+  1239.2 Thank you to our participants.
+  1240.9 Station, we are now resuming operational audio communications.

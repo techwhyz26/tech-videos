@@ -1,0 +1,2042 @@
+{
+  "slug": "starliner-thrusters",
+  "title": "Starliner lost 5 thrusters. The same design flies again",
+  "style": "doc",
+  "look": "reel",
+  "kind": "explainer",
+  "status": "rendered",
+  "theme": "ember",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "Boeing's Starliner lost five thrusters near the space station with NASA astronauts Butch Wilmore and Suni Williams on board.\n\nTests on the ground pointed to a small Teflon seal in the thruster valves: heat makes it swell, and it partly blocks the flow. Boeing began fueling Starliner-1 this week for a cargo flight with no crew, planned for January 19 at the earliest. The seal gets its redesign only after this flight, before astronauts ride again.\n\nWould you get in? Yes or no?\n\n#starliner #boeing #nasa #space #technews #shorts\nFootage: NASA, Boeing. The simulator shots are from training, the engine test is from 2019.\n\nPhotos & footage: Nesnad (CC BY 4.0), via Wikimedia Commons",
+  "source": {
+    "title": "Starliner-1 Spacecraft Fueling Begins",
+    "link": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/"
+  },
+  "thumbnail": {
+    "text": "5 THRUSTERS OUT",
+    "highlight": [
+      "OUT"
+    ],
+    "src": "videos/starliner-thrusters/media/butch-peek-still.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Starliner lost five thrusters with two astronauts on board.",
+      "emphasis": [
+        "astronauts"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/open.mp4",
+            "start": 0.5,
+            "zoom": 1.02,
+            "push": 0.06,
+            "instant": true,
+            "bigPos": "bottom",
+            "bigPad": 330,
+            "big": [
+              {
+                "t": "STARLINER"
+              },
+              {
+                "t": "5 THRUSTERS"
+              },
+              {
+                "t": "OUT.",
+                "color": "red"
+              }
+            ],
+            "hide": [
+              "starliner",
+              "lost",
+              "five",
+              "thrusters",
+              "with"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/walk.mp4",
+            "on": "two",
+            "start": 1.7
+          }
+        ],
+        "cap": {
+          "y": 1400,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Starliner lost five thrusters with two astronauts on board.|None",
+      "audio": "videos/starliner-thrusters/scene-01.mp3",
+      "words": [
+        {
+          "text": "Starliner",
+          "startMs": 39,
+          "endMs": 553
+        },
+        {
+          "text": "lost",
+          "startMs": 553,
+          "endMs": 833
+        },
+        {
+          "text": "five",
+          "startMs": 833,
+          "endMs": 1113
+        },
+        {
+          "text": "thrusters",
+          "startMs": 1113,
+          "endMs": 1627
+        },
+        {
+          "text": "with",
+          "startMs": 1627,
+          "endMs": 1908
+        },
+        {
+          "text": "two",
+          "startMs": 1908,
+          "endMs": 2141
+        },
+        {
+          "text": "astronauts",
+          "startMs": 2141,
+          "endMs": 2702
+        },
+        {
+          "text": "on",
+          "startMs": 2702,
+          "endMs": 2889
+        },
+        {
+          "text": "board.",
+          "startMs": 2889,
+          "endMs": 3216
+        }
+      ],
+      "durationMs": 3476
+    },
+    {
+      "type": "doc",
+      "narration": "Commander Butch Wilmore was almost at the space station. Then the controls went sluggish.",
+      "emphasis": [
+        "almost"
+      ],
+      "red": [
+        "sluggish"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/butch-peek.mp4",
+            "start": 0.6,
+            "zoom": 1.02,
+            "push": 0.05,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "WILMORE",
+                "on": "Wilmore"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/near.mp4",
+            "on": "almost",
+            "start": 0.5
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/stick.mp4",
+            "on": "Then",
+            "start": 1.3,
+            "shake": true
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Commander Butch Wilmore was almost at the space station. Then the controls went sluggish.|None",
+      "audio": "videos/starliner-thrusters/scene-02.mp3",
+      "words": [
+        {
+          "text": "Commander",
+          "startMs": 35,
+          "endMs": 477
+        },
+        {
+          "text": "Butch",
+          "startMs": 477,
+          "endMs": 758
+        },
+        {
+          "text": "Wilmore",
+          "startMs": 758,
+          "endMs": 1119
+        },
+        {
+          "text": "was",
+          "startMs": 1119,
+          "endMs": 1320
+        },
+        {
+          "text": "almost",
+          "startMs": 1320,
+          "endMs": 1641
+        },
+        {
+          "text": "at",
+          "startMs": 1641,
+          "endMs": 1802
+        },
+        {
+          "text": "the",
+          "startMs": 1802,
+          "endMs": 2003
+        },
+        {
+          "text": "space",
+          "startMs": 2003,
+          "endMs": 2284
+        },
+        {
+          "text": "station.",
+          "startMs": 2284,
+          "endMs": 2645
+        },
+        {
+          "text": "Then",
+          "startMs": 2975,
+          "endMs": 3176
+        },
+        {
+          "text": "the",
+          "startMs": 3176,
+          "endMs": 3344
+        },
+        {
+          "text": "controls",
+          "startMs": 3344,
+          "endMs": 3678
+        },
+        {
+          "text": "went",
+          "startMs": 3678,
+          "endMs": 3879
+        },
+        {
+          "text": "sluggish.",
+          "startMs": 3879,
+          "endMs": 4214
+        }
+      ],
+      "durationMs": 4474
+    },
+    {
+      "type": "doc",
+      "bite": "videos/starliner-thrusters/media/bite-jets.mp4",
+      "emphasis": [
+        "another"
+      ],
+      "red": [
+        "lost"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/butch-a.mp4",
+            "start": 0.15,
+            "zoom": 1.02,
+            "push": 0.08,
+            "who": "Butch Wilmore",
+            "role": "Starliner commander, in orbit",
+            "whoY": 1080
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/shadow.mp4",
+            "on": "another",
+            "start": 0.5,
+            "tint": "red",
+            "shake": true
+          }
+        ],
+        "cap": {
+          "y": 1400,
+          "align": "center"
+        }
+      },
+      "gain": 0.573,
+      "audio": "videos/starliner-thrusters/media/bite-jets.mp4",
+      "words": [
+        {
+          "text": "We",
+          "startMs": 0,
+          "endMs": 140
+        },
+        {
+          "text": "had",
+          "startMs": 140,
+          "endMs": 280
+        },
+        {
+          "text": "lost",
+          "startMs": 280,
+          "endMs": 740
+        },
+        {
+          "text": "an",
+          "startMs": 740,
+          "endMs": 1480
+        },
+        {
+          "text": "RCS",
+          "startMs": 1480,
+          "endMs": 2320
+        },
+        {
+          "text": "jet",
+          "startMs": 2320,
+          "endMs": 2640
+        },
+        {
+          "text": "and",
+          "startMs": 2640,
+          "endMs": 3080
+        },
+        {
+          "text": "then",
+          "startMs": 3080,
+          "endMs": 3160
+        },
+        {
+          "text": "we",
+          "startMs": 3160,
+          "endMs": 3240
+        },
+        {
+          "text": "lost",
+          "startMs": 3240,
+          "endMs": 3440
+        },
+        {
+          "text": "another",
+          "startMs": 3440,
+          "endMs": 3920
+        },
+        {
+          "text": "one.",
+          "startMs": 3920,
+          "endMs": 4160
+        }
+      ],
+      "durationMs": 4400,
+      "narration": "We had lost an RCS jet and then we lost another one."
+    },
+    {
+      "type": "doc",
+      "narration": "The flight rules said: turn back. But turning back needs thrusters too. So... dock, or leave? What would you do?",
+      "emphasis": [
+        "turn",
+        "back",
+        "you"
+      ],
+      "red": [
+        "needs",
+        "thrusters"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/earth.mp4",
+            "start": 0.3,
+            "lift": 2.4,
+            "bigPos": "top",
+            "bigPad": 560,
+            "big": [
+              {
+                "t": "TURN",
+                "on": "turn"
+              },
+              {
+                "t": "BACK",
+                "on": "back",
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/sim-worry.mp4",
+            "on": "But",
+            "start": 1.6,
+            "lift": 1.2,
+            "hud": {
+              "x": 38,
+              "y": 48,
+              "w": 56,
+              "h": 36,
+              "label": "BUTCH, IN TRAINING"
+            }
+          },
+          {
+            "kind": "choice",
+            "on": "So",
+            "a": {
+              "src": "videos/starliner-thrusters/media/ring.mp4",
+              "start": 0.3,
+              "t": "DOCK?",
+              "on": "dock"
+            },
+            "b": {
+              "src": "videos/starliner-thrusters/media/leave.mp4",
+              "start": 0.3,
+              "t": "LEAVE?",
+              "on": "leave"
+            },
+            "hide": [
+              "so",
+              "dock",
+              "or",
+              "leave"
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|The flight rules said: turn back. But turning back needs thrusters too. So... dock, or leave? What would you do?|None",
+      "audio": "videos/starliner-thrusters/scene-04.mp3",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40,
+          "endMs": 235
+        },
+        {
+          "text": "flight",
+          "startMs": 235,
+          "endMs": 546
+        },
+        {
+          "text": "rules",
+          "startMs": 546,
+          "endMs": 819
+        },
+        {
+          "text": "said:",
+          "startMs": 819,
+          "endMs": 1052
+        },
+        {
+          "text": "turn",
+          "startMs": 1169,
+          "endMs": 1403
+        },
+        {
+          "text": "back.",
+          "startMs": 1403,
+          "endMs": 1636
+        },
+        {
+          "text": "But",
+          "startMs": 1963,
+          "endMs": 2145
+        },
+        {
+          "text": "turning",
+          "startMs": 2145,
+          "endMs": 2472
+        },
+        {
+          "text": "back",
+          "startMs": 2472,
+          "endMs": 2691
+        },
+        {
+          "text": "needs",
+          "startMs": 2691,
+          "endMs": 2946
+        },
+        {
+          "text": "thrusters",
+          "startMs": 2946,
+          "endMs": 3346
+        },
+        {
+          "text": "too.",
+          "startMs": 3346,
+          "endMs": 3528
+        },
+        {
+          "text": "So...",
+          "startMs": 3855,
+          "endMs": 4002
+        },
+        {
+          "text": "dock,",
+          "startMs": 4187,
+          "endMs": 4408
+        },
+        {
+          "text": "or",
+          "startMs": 4518,
+          "endMs": 4666
+        },
+        {
+          "text": "leave?",
+          "startMs": 4666,
+          "endMs": 4923
+        },
+        {
+          "text": "What",
+          "startMs": 5253,
+          "endMs": 5400
+        },
+        {
+          "text": "would",
+          "startMs": 5400,
+          "endMs": 5572
+        },
+        {
+          "text": "you",
+          "startMs": 5572,
+          "endMs": 5695
+        },
+        {
+          "text": "do?",
+          "startMs": 5695,
+          "endMs": 5793
+        }
+      ],
+      "durationMs": 6053
+    },
+    {
+      "type": "doc",
+      "bite": "videos/starliner-thrusters/media/bite-manual.mp4",
+      "emphasis": [
+        "manual",
+        "hour"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/butch-b.mp4",
+            "start": 0.2,
+            "zoom": 1.1,
+            "push": 0.1
+          },
+          {
+            "kind": "clock",
+            "src": "videos/starliner-thrusters/media/stick.mp4",
+            "on": "manual",
+            "start": 1.6,
+            "from": 0,
+            "to": 3660,
+            "label": "FLYING BY HAND"
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "gain": 0.651,
+      "audio": "videos/starliner-thrusters/media/bite-manual.mp4",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 0,
+          "endMs": 120
+        },
+        {
+          "text": "so",
+          "startMs": 120,
+          "endMs": 300
+        },
+        {
+          "text": "we",
+          "startMs": 300,
+          "endMs": 440
+        },
+        {
+          "text": "took",
+          "startMs": 440,
+          "endMs": 620
+        },
+        {
+          "text": "over",
+          "startMs": 620,
+          "endMs": 840
+        },
+        {
+          "text": "manual",
+          "startMs": 840,
+          "endMs": 1120
+        },
+        {
+          "text": "control",
+          "startMs": 1120,
+          "endMs": 1460
+        },
+        {
+          "text": "for",
+          "startMs": 1460,
+          "endMs": 1680
+        },
+        {
+          "text": "over",
+          "startMs": 1680,
+          "endMs": 1940
+        },
+        {
+          "text": "an",
+          "startMs": 1940,
+          "endMs": 2140
+        },
+        {
+          "text": "hour.",
+          "startMs": 2140,
+          "endMs": 2460
+        }
+      ],
+      "durationMs": 2859,
+      "narration": "And so we took over manual control for over an hour."
+    },
+    {
+      "type": "doc",
+      "narration": "Meanwhile, mission control switched the dead thrusters back on. One by one. Four of five woke up.",
+      "emphasis": [
+        "back",
+        "on"
+      ],
+      "red": [
+        "dead"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/mcc.mp4",
+            "start": 0.3,
+            "lift": 1.2,
+            "push": 0.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/shadow.mp4",
+            "on": "dead",
+            "start": 2.5,
+            "zoom": 1.15
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/near.mp4",
+            "on": "One",
+            "start": 2.2,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "4 OF 5",
+                "on": "Four"
+              },
+              {
+                "t": "BACK",
+                "on": "woke"
+              }
+            ],
+            "hide": [
+              "four",
+              "of",
+              "five",
+              "woke",
+              "up"
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Meanwhile, mission control switched the dead thrusters back on. One by one. Four of five woke up.|None",
+      "audio": "videos/starliner-thrusters/scene-06.mp3",
+      "words": [
+        {
+          "text": "Meanwhile,",
+          "startMs": 40,
+          "endMs": 492
+        },
+        {
+          "text": "mission",
+          "startMs": 615,
+          "endMs": 985
+        },
+        {
+          "text": "control",
+          "startMs": 985,
+          "endMs": 1355
+        },
+        {
+          "text": "switched",
+          "startMs": 1355,
+          "endMs": 1765
+        },
+        {
+          "text": "the",
+          "startMs": 1765,
+          "endMs": 1971
+        },
+        {
+          "text": "dead",
+          "startMs": 1971,
+          "endMs": 2217
+        },
+        {
+          "text": "thrusters",
+          "startMs": 2217,
+          "endMs": 2669
+        },
+        {
+          "text": "back",
+          "startMs": 2669,
+          "endMs": 2916
+        },
+        {
+          "text": "on.",
+          "startMs": 2916,
+          "endMs": 3080
+        },
+        {
+          "text": "One",
+          "startMs": 3404,
+          "endMs": 3596
+        },
+        {
+          "text": "by",
+          "startMs": 3596,
+          "endMs": 3750
+        },
+        {
+          "text": "one.",
+          "startMs": 3750,
+          "endMs": 3942
+        },
+        {
+          "text": "Four",
+          "startMs": 4272,
+          "endMs": 4485
+        },
+        {
+          "text": "of",
+          "startMs": 4485,
+          "endMs": 4627
+        },
+        {
+          "text": "five",
+          "startMs": 4627,
+          "endMs": 4840
+        },
+        {
+          "text": "woke",
+          "startMs": 4840,
+          "endMs": 5053
+        },
+        {
+          "text": "up.",
+          "startMs": 5053,
+          "endMs": 5195
+        }
+      ],
+      "durationMs": 5455
+    },
+    {
+      "type": "doc",
+      "narration": "They docked. The trip was meant to last about eight days. It lasted two hundred eighty-six.",
+      "emphasis": [
+        "docked",
+        "eight",
+        "days"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/hug.mp4",
+            "start": 0.3,
+            "lift": 1.1
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/smile.mp4",
+            "on": "last",
+            "start": 1.6
+          },
+          {
+            "kind": "count",
+            "src": "videos/starliner-thrusters/media/butch-cabin.mp4",
+            "on": "It",
+            "start": 1.0,
+            "from": 8,
+            "to": 286,
+            "suffix": " DAYS",
+            "hide": [
+              "it",
+              "lasted",
+              "two",
+              "hundred",
+              "eighty-six"
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|They docked. The trip was meant to last about eight days. It lasted two hundred eighty-six.|None",
+      "audio": "videos/starliner-thrusters/scene-07.mp3",
+      "words": [
+        {
+          "text": "They",
+          "startMs": 40,
+          "endMs": 232
+        },
+        {
+          "text": "docked.",
+          "startMs": 232,
+          "endMs": 489
+        },
+        {
+          "text": "The",
+          "startMs": 819,
+          "endMs": 992
+        },
+        {
+          "text": "trip",
+          "startMs": 992,
+          "endMs": 1199
+        },
+        {
+          "text": "was",
+          "startMs": 1199,
+          "endMs": 1373
+        },
+        {
+          "text": "meant",
+          "startMs": 1373,
+          "endMs": 1615
+        },
+        {
+          "text": "to",
+          "startMs": 1615,
+          "endMs": 1754
+        },
+        {
+          "text": "last",
+          "startMs": 1754,
+          "endMs": 1961
+        },
+        {
+          "text": "about",
+          "startMs": 1961,
+          "endMs": 2204
+        },
+        {
+          "text": "eight",
+          "startMs": 2204,
+          "endMs": 2446
+        },
+        {
+          "text": "days.",
+          "startMs": 2446,
+          "endMs": 2654
+        },
+        {
+          "text": "It",
+          "startMs": 2984,
+          "endMs": 3130
+        },
+        {
+          "text": "lasted",
+          "startMs": 3130,
+          "endMs": 3422
+        },
+        {
+          "text": "two",
+          "startMs": 3422,
+          "endMs": 3604
+        },
+        {
+          "text": "hundred",
+          "startMs": 3604,
+          "endMs": 3932
+        },
+        {
+          "text": "eighty-six.",
+          "startMs": 3932,
+          "endMs": 4370
+        }
+      ],
+      "durationMs": 4630
+    },
+    {
+      "type": "doc",
+      "narration": "Starliner flew home empty, and landed just fine. Its crew came back months later... with SpaceX.",
+      "emphasis": [
+        "empty",
+        "fine"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/chutes.mp4",
+            "start": 0.3
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/touch.mp4",
+            "on": "landed",
+            "start": 1.6
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/dragon.mp4",
+            "on": "Its",
+            "start": 0.4,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "SPACEX",
+                "on": "SpaceX"
+              }
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Starliner flew home empty, and landed just fine. Its crew came back months later... with SpaceX.|None",
+      "audio": "videos/starliner-thrusters/scene-08.mp3",
+      "words": [
+        {
+          "text": "Starliner",
+          "startMs": 30,
+          "endMs": 517
+        },
+        {
+          "text": "flew",
+          "startMs": 517,
+          "endMs": 782
+        },
+        {
+          "text": "home",
+          "startMs": 782,
+          "endMs": 1047
+        },
+        {
+          "text": "empty,",
+          "startMs": 1047,
+          "endMs": 1356
+        },
+        {
+          "text": "and",
+          "startMs": 1489,
+          "endMs": 1710
+        },
+        {
+          "text": "landed",
+          "startMs": 1710,
+          "endMs": 2063
+        },
+        {
+          "text": "just",
+          "startMs": 2063,
+          "endMs": 2328
+        },
+        {
+          "text": "fine.",
+          "startMs": 2328,
+          "endMs": 2593
+        },
+        {
+          "text": "Its",
+          "startMs": 2918,
+          "endMs": 3131
+        },
+        {
+          "text": "crew",
+          "startMs": 3131,
+          "endMs": 3386
+        },
+        {
+          "text": "came",
+          "startMs": 3386,
+          "endMs": 3642
+        },
+        {
+          "text": "back",
+          "startMs": 3642,
+          "endMs": 3898
+        },
+        {
+          "text": "months",
+          "startMs": 3898,
+          "endMs": 4239
+        },
+        {
+          "text": "later...",
+          "startMs": 4239,
+          "endMs": 4537
+        },
+        {
+          "text": "with",
+          "startMs": 4750,
+          "endMs": 5005
+        },
+        {
+          "text": "SpaceX.",
+          "startMs": 5005,
+          "endMs": 5346
+        }
+      ],
+      "durationMs": 5606
+    },
+    {
+      "type": "doc",
+      "narration": "So what choked the thrusters? NASA fired one on the ground, again and again... and looked inside.",
+      "emphasis": [
+        "what",
+        "inside"
+      ],
+      "red": [
+        "choked"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/engineers.mp4",
+            "start": 0.3
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/fire.mp4",
+            "on": "fired",
+            "start": 0.5,
+            "shake": true,
+            "sat": 1.3,
+            "hud": {
+              "x": 50,
+              "y": 45,
+              "w": 78,
+              "h": 48,
+              "label": "STARLINER ENGINE TEST, 2019"
+            }
+          }
+        ],
+        "cap": {
+          "y": 1480,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So what choked the thrusters? NASA fired one on the ground, again and again... and looked inside.|None",
+      "audio": "videos/starliner-thrusters/scene-09.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 179
+        },
+        {
+          "text": "what",
+          "startMs": 179,
+          "endMs": 388
+        },
+        {
+          "text": "choked",
+          "startMs": 388,
+          "endMs": 666
+        },
+        {
+          "text": "the",
+          "startMs": 666,
+          "endMs": 840
+        },
+        {
+          "text": "thrusters?",
+          "startMs": 840,
+          "endMs": 1223
+        },
+        {
+          "text": "NASA",
+          "startMs": 1553,
+          "endMs": 1800
+        },
+        {
+          "text": "fired",
+          "startMs": 1800,
+          "endMs": 2087
+        },
+        {
+          "text": "one",
+          "startMs": 2087,
+          "endMs": 2293
+        },
+        {
+          "text": "on",
+          "startMs": 2293,
+          "endMs": 2457
+        },
+        {
+          "text": "the",
+          "startMs": 2457,
+          "endMs": 2662
+        },
+        {
+          "text": "ground,",
+          "startMs": 2662,
+          "endMs": 2991
+        },
+        {
+          "text": "again",
+          "startMs": 3114,
+          "endMs": 3402
+        },
+        {
+          "text": "and",
+          "startMs": 3402,
+          "endMs": 3607
+        },
+        {
+          "text": "again...",
+          "startMs": 3607,
+          "endMs": 3895
+        },
+        {
+          "text": "and",
+          "startMs": 4100,
+          "endMs": 4306
+        },
+        {
+          "text": "looked",
+          "startMs": 4306,
+          "endMs": 4634
+        },
+        {
+          "text": "inside.",
+          "startMs": 4634,
+          "endMs": 4963
+        }
+      ],
+      "durationMs": 5223
+    },
+    {
+      "type": "doc",
+      "narration": "A small Teflon seal. The stuff on your frying pan. Get it too hot, and it swells... and blocks the flow.",
+      "emphasis": [
+        "teflon",
+        "seal",
+        "frying",
+        "pan"
+      ],
+      "red": [
+        "blocks"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/pod-fire.mp4",
+            "start": 0.3,
+            "push": 0.3,
+            "at": "50% 75%"
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/fried-egg-time-lapse-2022-10-15-webm.mp4",
+            "on": "stuff",
+            "start": 2.5
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/pod-fire.mp4",
+            "on": "Get",
+            "start": 2.6,
+            "zoom": 1.5,
+            "at": "50% 78%",
+            "tint": "red",
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "SWELLS",
+                "on": "swells",
+                "color": "red"
+              }
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|A small Teflon seal. The stuff on your frying pan. Get it too hot, and it swells... and blocks the flow.|None",
+      "audio": "videos/starliner-thrusters/scene-10.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 39,
+          "endMs": 155
+        },
+        {
+          "text": "small",
+          "startMs": 155,
+          "endMs": 426
+        },
+        {
+          "text": "Teflon",
+          "startMs": 426,
+          "endMs": 736
+        },
+        {
+          "text": "seal.",
+          "startMs": 736,
+          "endMs": 968
+        },
+        {
+          "text": "The",
+          "startMs": 1298,
+          "endMs": 1475
+        },
+        {
+          "text": "stuff",
+          "startMs": 1475,
+          "endMs": 1722
+        },
+        {
+          "text": "on",
+          "startMs": 1722,
+          "endMs": 1863
+        },
+        {
+          "text": "your",
+          "startMs": 1863,
+          "endMs": 2075
+        },
+        {
+          "text": "frying",
+          "startMs": 2075,
+          "endMs": 2358
+        },
+        {
+          "text": "pan.",
+          "startMs": 2358,
+          "endMs": 2534
+        },
+        {
+          "text": "Get",
+          "startMs": 2864,
+          "endMs": 3037
+        },
+        {
+          "text": "it",
+          "startMs": 3037,
+          "endMs": 3175
+        },
+        {
+          "text": "too",
+          "startMs": 3175,
+          "endMs": 3347
+        },
+        {
+          "text": "hot,",
+          "startMs": 3347,
+          "endMs": 3519
+        },
+        {
+          "text": "and",
+          "startMs": 3623,
+          "endMs": 3795
+        },
+        {
+          "text": "it",
+          "startMs": 3795,
+          "endMs": 3933
+        },
+        {
+          "text": "swells...",
+          "startMs": 3933,
+          "endMs": 4209
+        },
+        {
+          "text": "and",
+          "startMs": 4382,
+          "endMs": 4554
+        },
+        {
+          "text": "blocks",
+          "startMs": 4554,
+          "endMs": 4830
+        },
+        {
+          "text": "the",
+          "startMs": 4830,
+          "endMs": 5002
+        },
+        {
+          "text": "flow.",
+          "startMs": 5002,
+          "endMs": 5209
+        }
+      ],
+      "durationMs": 5469
+    },
+    {
+      "type": "doc",
+      "narration": "So that seal must be gone by now... right? Listen to NASA's Dana Weigel.",
+      "emphasis": [
+        "gone",
+        "right"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/night.mp4",
+            "start": 2.6,
+            "lift": 1.1
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/factory.mp4",
+            "on": "right",
+            "start": 0.3
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So that seal must be gone by now... right? Listen to NASA's Dana Weigel.|None",
+      "audio": "videos/starliner-thrusters/scene-11.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 32,
+          "endMs": 199
+        },
+        {
+          "text": "that",
+          "startMs": 199,
+          "endMs": 449
+        },
+        {
+          "text": "seal",
+          "startMs": 449,
+          "endMs": 699
+        },
+        {
+          "text": "must",
+          "startMs": 699,
+          "endMs": 949
+        },
+        {
+          "text": "be",
+          "startMs": 949,
+          "endMs": 1116
+        },
+        {
+          "text": "gone",
+          "startMs": 1116,
+          "endMs": 1366
+        },
+        {
+          "text": "by",
+          "startMs": 1366,
+          "endMs": 1533
+        },
+        {
+          "text": "now...",
+          "startMs": 1533,
+          "endMs": 1741
+        },
+        {
+          "text": "right?",
+          "startMs": 1950,
+          "endMs": 2241
+        },
+        {
+          "text": "Listen",
+          "startMs": 2571,
+          "endMs": 2893
+        },
+        {
+          "text": "to",
+          "startMs": 2893,
+          "endMs": 3054
+        },
+        {
+          "text": "NASA's",
+          "startMs": 3054,
+          "endMs": 3376
+        },
+        {
+          "text": "Dana",
+          "startMs": 3376,
+          "endMs": 3618
+        },
+        {
+          "text": "Weigel.",
+          "startMs": 3618,
+          "endMs": 3940
+        }
+      ],
+      "durationMs": 4200
+    },
+    {
+      "type": "doc",
+      "bite": "videos/starliner-thrusters/media/bite-dana.mp4",
+      "emphasis": [
+        "current",
+        "design"
+      ],
+      "red": [
+        "not"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/wall.mp4",
+            "start": 0.3
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/dana.mp4",
+            "on": "we're",
+            "start": 0.88,
+            "zoom": 1.02,
+            "push": 0.06,
+            "who": "Dana Weigel",
+            "role": "NASA program manager",
+            "whoY": 1080
+          }
+        ],
+        "cap": {
+          "y": 1400,
+          "align": "center"
+        }
+      },
+      "gain": 0.603,
+      "audio": "videos/starliner-thrusters/media/bite-dana.mp4",
+      "words": [
+        {
+          "text": "On",
+          "startMs": 0,
+          "endMs": 200
+        },
+        {
+          "text": "the",
+          "startMs": 200,
+          "endMs": 400
+        },
+        {
+          "text": "mechanical",
+          "startMs": 400,
+          "endMs": 620
+        },
+        {
+          "text": "side,",
+          "startMs": 620,
+          "endMs": 1200
+        },
+        {
+          "text": "we're",
+          "startMs": 1880,
+          "endMs": 2280
+        },
+        {
+          "text": "not",
+          "startMs": 2280,
+          "endMs": 2440
+        },
+        {
+          "text": "able",
+          "startMs": 2440,
+          "endMs": 2640
+        },
+        {
+          "text": "to",
+          "startMs": 2640,
+          "endMs": 2860
+        },
+        {
+          "text": "address",
+          "startMs": 2860,
+          "endMs": 3140
+        },
+        {
+          "text": "that",
+          "startMs": 3140,
+          "endMs": 3320
+        },
+        {
+          "text": "with",
+          "startMs": 3320,
+          "endMs": 3440
+        },
+        {
+          "text": "the",
+          "startMs": 3440,
+          "endMs": 3540
+        },
+        {
+          "text": "current",
+          "startMs": 3540,
+          "endMs": 3720
+        },
+        {
+          "text": "design.",
+          "startMs": 3720,
+          "endMs": 4080
+        }
+      ],
+      "durationMs": 4300,
+      "narration": "On the mechanical side, we're not able to address that with the current design."
+    },
+    {
+      "type": "doc",
+      "narration": "So in January, the old design flies again. Boeing says its heat fixes keep the thrusters about a hundred degrees cooler.",
+      "emphasis": [
+        "old",
+        "design",
+        "cooler"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/launch.mp4",
+            "start": 0,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "JAN 19",
+                "on": "January"
+              }
+            ],
+            "hide": [
+              "so",
+              "in",
+              "january"
+            ]
+          },
+          {
+            "kind": "headline",
+            "on": "old",
+            "source": "NASA",
+            "date": "Dec 29, 2026",
+            "text": "Starliner-1 Spacecraft Fueling Begins",
+            "highlight": "Fueling Begins",
+            "hide": [
+              "the",
+              "old",
+              "design",
+              "flies",
+              "again"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/factory.mp4",
+            "on": "Boeing",
+            "start": 1.6
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/leave.mp4",
+            "on": "keep",
+            "start": 1.8,
+            "read": {
+              "label": "BOEING: COOLER BY ABOUT",
+              "from": 0,
+              "to": 100,
+              "unit": "DEGREES",
+              "decimals": 0
+            }
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So in January, the old design flies again. Boeing says its heat fixes keep the thrusters about a hundred degrees cooler.|None",
+      "audio": "videos/starliner-thrusters/scene-13.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 33,
+          "endMs": 209
+        },
+        {
+          "text": "in",
+          "startMs": 209,
+          "endMs": 386
+        },
+        {
+          "text": "January,",
+          "startMs": 386,
+          "endMs": 783
+        },
+        {
+          "text": "the",
+          "startMs": 915,
+          "endMs": 1135
+        },
+        {
+          "text": "old",
+          "startMs": 1135,
+          "endMs": 1356
+        },
+        {
+          "text": "design",
+          "startMs": 1356,
+          "endMs": 1709
+        },
+        {
+          "text": "flies",
+          "startMs": 1709,
+          "endMs": 2017
+        },
+        {
+          "text": "again.",
+          "startMs": 2017,
+          "endMs": 2326
+        },
+        {
+          "text": "Boeing",
+          "startMs": 2656,
+          "endMs": 3003
+        },
+        {
+          "text": "says",
+          "startMs": 3003,
+          "endMs": 3263
+        },
+        {
+          "text": "its",
+          "startMs": 3263,
+          "endMs": 3480
+        },
+        {
+          "text": "heat",
+          "startMs": 3480,
+          "endMs": 3741
+        },
+        {
+          "text": "fixes",
+          "startMs": 3741,
+          "endMs": 4044
+        },
+        {
+          "text": "keep",
+          "startMs": 4044,
+          "endMs": 4305
+        },
+        {
+          "text": "the",
+          "startMs": 4305,
+          "endMs": 4522
+        },
+        {
+          "text": "thrusters",
+          "startMs": 4522,
+          "endMs": 4999
+        },
+        {
+          "text": "about",
+          "startMs": 4999,
+          "endMs": 5303
+        },
+        {
+          "text": "a",
+          "startMs": 5303,
+          "endMs": 5433
+        },
+        {
+          "text": "hundred",
+          "startMs": 5433,
+          "endMs": 5823
+        },
+        {
+          "text": "degrees",
+          "startMs": 5823,
+          "endMs": 6214
+        },
+        {
+          "text": "cooler.",
+          "startMs": 6214,
+          "endMs": 6561
+        }
+      ],
+      "durationMs": 6821
+    },
+    {
+      "type": "doc",
+      "narration": "So next time you leave a pan on the heat... think of Butch.",
+      "emphasis": [
+        "pan",
+        "butch"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/fried-egg-time-lapse-2022-10-15-webm.mp4",
+            "start": 9,
+            "push": 0.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/butch-peek.mp4",
+            "on": "think",
+            "start": 1.6
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So next time you leave a pan on the heat... think of Butch.|None",
+      "audio": "videos/starliner-thrusters/scene-14.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 179
+        },
+        {
+          "text": "next",
+          "startMs": 179,
+          "endMs": 388
+        },
+        {
+          "text": "time",
+          "startMs": 388,
+          "endMs": 597
+        },
+        {
+          "text": "you",
+          "startMs": 597,
+          "endMs": 772
+        },
+        {
+          "text": "leave",
+          "startMs": 772,
+          "endMs": 1015
+        },
+        {
+          "text": "a",
+          "startMs": 1015,
+          "endMs": 1120
+        },
+        {
+          "text": "pan",
+          "startMs": 1120,
+          "endMs": 1294
+        },
+        {
+          "text": "on",
+          "startMs": 1294,
+          "endMs": 1433
+        },
+        {
+          "text": "the",
+          "startMs": 1433,
+          "endMs": 1608
+        },
+        {
+          "text": "heat...",
+          "startMs": 1608,
+          "endMs": 1817
+        },
+        {
+          "text": "think",
+          "startMs": 1991,
+          "endMs": 2234
+        },
+        {
+          "text": "of",
+          "startMs": 2234,
+          "endMs": 2374
+        },
+        {
+          "text": "Butch.",
+          "startMs": 2374,
+          "endMs": 2618
+        }
+      ],
+      "durationMs": 2878
+    },
+    {
+      "type": "doc",
+      "narration": "Would you get in? Comment yes or no. Hit like for Butch. And subscribe... because in January, we find out.",
+      "emphasis": [
+        "would",
+        "you",
+        "subscribe"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/starliner-thrusters/media/sim-headset.mp4",
+            "start": 0,
+            "comment": [
+              "No. Fix the seal!",
+              "Comment"
+            ],
+            "like": "like",
+            "subscribe": "subscribe",
+            "push": 0.12
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Would you get in? Comment yes or no. Hit like for Butch. And subscribe... because in January, we find out.|None",
+      "audio": "videos/starliner-thrusters/scene-15.mp3",
+      "words": [
+        {
+          "text": "Would",
+          "startMs": 40,
+          "endMs": 232
+        },
+        {
+          "text": "you",
+          "startMs": 232,
+          "endMs": 369
+        },
+        {
+          "text": "get",
+          "startMs": 369,
+          "endMs": 506
+        },
+        {
+          "text": "in?",
+          "startMs": 506,
+          "endMs": 615
+        },
+        {
+          "text": "Comment",
+          "startMs": 933,
+          "endMs": 1302
+        },
+        {
+          "text": "yes",
+          "startMs": 1302,
+          "endMs": 1507
+        },
+        {
+          "text": "or",
+          "startMs": 1507,
+          "endMs": 1671
+        },
+        {
+          "text": "no.",
+          "startMs": 1671,
+          "endMs": 1835
+        },
+        {
+          "text": "Hit",
+          "startMs": 2165,
+          "endMs": 2322
+        },
+        {
+          "text": "like",
+          "startMs": 2322,
+          "endMs": 2511
+        },
+        {
+          "text": "for",
+          "startMs": 2511,
+          "endMs": 2668
+        },
+        {
+          "text": "Butch.",
+          "startMs": 2668,
+          "endMs": 2888
+        },
+        {
+          "text": "And",
+          "startMs": 3213,
+          "endMs": 3414
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 3414,
+          "endMs": 3856
+        },
+        {
+          "text": "because",
+          "startMs": 4057,
+          "endMs": 4419
+        },
+        {
+          "text": "in",
+          "startMs": 4419,
+          "endMs": 4579
+        },
+        {
+          "text": "January,",
+          "startMs": 4579,
+          "endMs": 4941
+        },
+        {
+          "text": "we",
+          "startMs": 5062,
+          "endMs": 5222
+        },
+        {
+          "text": "find",
+          "startMs": 5222,
+          "endMs": 5464
+        },
+        {
+          "text": "out.",
+          "startMs": 5464,
+          "endMs": 5664
+        }
+      ],
+      "durationMs": 5924
+    },
+    {
+      "type": "doc",
+      "narration": "This time, nobody's on board. Because last time...",
+      "emphasis": [
+        "nobody's"
+      ],
+      "red": [],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/ring.mp4",
+            "start": 1.5,
+            "push": 0.25
+          },
+          {
+            "kind": "video",
+            "src": "videos/starliner-thrusters/media/open.mp4",
+            "on": "Because",
+            "start": 0,
+            "zoom": 1.06,
+            "push": -0.04,
+            "instant": true,
+            "bigPos": "bottom",
+            "bigPad": 330,
+            "big": [
+              {
+                "t": "STARLINER"
+              },
+              {
+                "t": "5 THRUSTERS"
+              },
+              {
+                "t": "OUT.",
+                "color": "red"
+              }
+            ],
+            "hide": [
+              "because",
+              "last",
+              "time"
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1330,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|This time, nobody's on board. Because last time...|40",
+      "audio": "videos/starliner-thrusters/scene-16.mp3",
+      "words": [
+        {
+          "text": "This",
+          "startMs": 29,
+          "endMs": 266
+        },
+        {
+          "text": "time,",
+          "startMs": 266,
+          "endMs": 503
+        },
+        {
+          "text": "nobody's",
+          "startMs": 621,
+          "endMs": 1016
+        },
+        {
+          "text": "on",
+          "startMs": 1016,
+          "endMs": 1174
+        },
+        {
+          "text": "board.",
+          "startMs": 1174,
+          "endMs": 1450
+        },
+        {
+          "text": "Because",
+          "startMs": 1775,
+          "endMs": 2119
+        },
+        {
+          "text": "last",
+          "startMs": 2119,
+          "endMs": 2349
+        },
+        {
+          "text": "time...",
+          "startMs": 2349,
+          "endMs": 2579
+        }
+      ],
+      "durationMs": 2619
+    }
+  ]
+}
