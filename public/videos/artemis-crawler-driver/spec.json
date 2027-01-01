@@ -1,0 +1,1865 @@
+{
+  "slug": "artemis-crawler-driver",
+  "title": "Artemis III: NASA's rocket crawler once lost to a tortoise",
+  "style": "doc",
+  "kind": "explainer",
+  "status": "rendered",
+  "theme": "matrix",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "NASA's Artemis III rocket rode to its launch pad on the crawler, a machine that once lost a race to a tortoise.\n\nThe crawler-transporter weighs over six million pounds, dates from the Apollo years and moves at about one mile an hour. It gets 32 feet per gallon, and hydraulic cylinders keep the Moon rocket level on the climb to pad 39B. Breanne Rohloff was 22 when she was training to drive it.\n\nWould you take the wheel, or is one mile an hour too slow for you?\n\n#artemis3 #nasa #crawlertransporter #space #technews #shorts\nFootage: NASA, National Park Service. Voices: NASA's Curious Universe podcast and Explore Kennedy Space Center.",
+  "source": {
+    "title": "The Crawlers (NASA's Curious Universe)",
+    "link": "https://www.nasa.gov/podcasts/curious-universe/the-crawlers/"
+  },
+  "thumbnail": {
+    "text": "NASA LOST TO A TORTOISE",
+    "highlight": [
+      "TORTOISE"
+    ],
+    "src": "videos/artemis-crawler-driver/media/ksc-2014-2917.jpg"
+  },
+  "boards": {
+    "race": {
+      "items": [
+        {
+          "id": "pad",
+          "kind": "logo",
+          "name": "LAUNCH PAD",
+          "x": 540,
+          "y": 430,
+          "w": 460,
+          "h": 170,
+          "rot": -2,
+          "color": "#c8101f"
+        },
+        {
+          "id": "tortoise",
+          "kind": "photo",
+          "name": "TORTOISE",
+          "x": 300,
+          "y": 900,
+          "w": 420,
+          "h": 470,
+          "rot": -4,
+          "src": "videos/artemis-crawler-driver/media/ksc-2014-2917.jpg"
+        },
+        {
+          "id": "crawler",
+          "kind": "photo",
+          "name": "NASA CRAWLER",
+          "x": 800,
+          "y": 940,
+          "w": 420,
+          "h": 470,
+          "rot": 3,
+          "src": "videos/artemis-crawler-driver/media/card-track.jpg"
+        }
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "A tortoise beat NASA's rocket carrier to the launch pad.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/duel.mp4",
+            "steady": true,
+            "hit": true,
+            "instant": true,
+            "bigPos": "middle",
+            "big": [
+              {
+                "t": "TORTOISE 1",
+                "hide": []
+              },
+              {
+                "t": "NASA 0",
+                "color": "red",
+                "hide": []
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/a3-leave.mp4",
+            "on": "launch",
+            "start": 1.6
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|A tortoise beat NASA's rocket carrier to the launch pad.|None",
+      "audio": "videos/artemis-crawler-driver/scene-01.mp3",
+      "words": [
+        {
+          "text": "A",
+          "startMs": 38,
+          "endMs": 152
+        },
+        {
+          "text": "tortoise",
+          "startMs": 152,
+          "endMs": 531
+        },
+        {
+          "text": "beat",
+          "startMs": 531,
+          "endMs": 759
+        },
+        {
+          "text": "NASA's",
+          "startMs": 759,
+          "endMs": 1062
+        },
+        {
+          "text": "rocket",
+          "startMs": 1062,
+          "endMs": 1365
+        },
+        {
+          "text": "carrier",
+          "startMs": 1365,
+          "endMs": 1706
+        },
+        {
+          "text": "to",
+          "startMs": 1706,
+          "endMs": 1858
+        },
+        {
+          "text": "the",
+          "startMs": 1858,
+          "endMs": 2048
+        },
+        {
+          "text": "launch",
+          "startMs": 2048,
+          "endMs": 2351
+        },
+        {
+          "text": "pad.",
+          "startMs": 2351,
+          "endMs": 2541
+        }
+      ],
+      "durationMs": 2801
+    },
+    {
+      "type": "doc",
+      "narration": "It's called the crawler. Days ago, it hauled Artemis Three to the pad... at about one mile an hour.",
+      "emphasis": [
+        "crawler"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/a3-track.mp4",
+            "start": 0.3
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/a3-front.mp4",
+            "on": "Days",
+            "start": 0.2,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "ARTEMIS III",
+                "on": "Artemis",
+                "hide": [
+                  "artemis",
+                  "three"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "count",
+            "src": "videos/artemis-crawler-driver/media/shoes.mp4",
+            "on": "about",
+            "from": 0,
+            "to": 1,
+            "on2": "one",
+            "suffix": "MPH",
+            "hide": [
+              "one",
+              "mile",
+              "an",
+              "hour"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|It's called the crawler. Days ago, it hauled Artemis Three to the pad... at about one mile an hour.|None",
+      "audio": "videos/artemis-crawler-driver/scene-02.mp3",
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 40,
+          "endMs": 208
+        },
+        {
+          "text": "called",
+          "startMs": 208,
+          "endMs": 431
+        },
+        {
+          "text": "the",
+          "startMs": 431,
+          "endMs": 571
+        },
+        {
+          "text": "crawler.",
+          "startMs": 571,
+          "endMs": 823
+        },
+        {
+          "text": "Days",
+          "startMs": 1138,
+          "endMs": 1383
+        },
+        {
+          "text": "ago,",
+          "startMs": 1383,
+          "endMs": 1587
+        },
+        {
+          "text": "it",
+          "startMs": 1709,
+          "endMs": 1872
+        },
+        {
+          "text": "hauled",
+          "startMs": 1872,
+          "endMs": 2199
+        },
+        {
+          "text": "Artemis",
+          "startMs": 2199,
+          "endMs": 2566
+        },
+        {
+          "text": "Three",
+          "startMs": 2566,
+          "endMs": 2851
+        },
+        {
+          "text": "to",
+          "startMs": 2851,
+          "endMs": 3015
+        },
+        {
+          "text": "the",
+          "startMs": 3015,
+          "endMs": 3219
+        },
+        {
+          "text": "pad...",
+          "startMs": 3219,
+          "endMs": 3422
+        },
+        {
+          "text": "at",
+          "startMs": 3626,
+          "endMs": 3790
+        },
+        {
+          "text": "about",
+          "startMs": 3790,
+          "endMs": 4075
+        },
+        {
+          "text": "one",
+          "startMs": 4075,
+          "endMs": 4279
+        },
+        {
+          "text": "mile",
+          "startMs": 4279,
+          "endMs": 4524
+        },
+        {
+          "text": "an",
+          "startMs": 4524,
+          "endMs": 4687
+        },
+        {
+          "text": "hour.",
+          "startMs": 4687,
+          "endMs": 4932
+        }
+      ],
+      "durationMs": 5192
+    },
+    {
+      "type": "doc",
+      "narration": "And somebody has to drive it. Breanne Rohloff was training at twenty-two, straight out of college.",
+      "emphasis": [
+        "drive"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/a3-cab.mp4",
+            "start": 0.8,
+            "steady": true
+          },
+          {
+            "kind": "page",
+            "src": "videos/artemis-crawler-driver/media/bree-page.jpg",
+            "on": "Breanne",
+            "focus": "40% 12%",
+            "name": [
+              "Breanne",
+              "Rohloff"
+            ],
+            "text": "Training at 22.",
+            "mark": "22.",
+            "markOn": "twenty-two",
+            "hide": [
+              "was",
+              "training",
+              "at",
+              "twenty-two",
+              "straight",
+              "out",
+              "of",
+              "college"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And somebody has to drive it. Breanne Rohloff was training at twenty-two, straight out of college.|None",
+      "audio": "videos/artemis-crawler-driver/scene-03.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 40,
+          "endMs": 212
+        },
+        {
+          "text": "somebody",
+          "startMs": 212,
+          "endMs": 557
+        },
+        {
+          "text": "has",
+          "startMs": 557,
+          "endMs": 729
+        },
+        {
+          "text": "to",
+          "startMs": 729,
+          "endMs": 867
+        },
+        {
+          "text": "drive",
+          "startMs": 867,
+          "endMs": 1108
+        },
+        {
+          "text": "it.",
+          "startMs": 1108,
+          "endMs": 1245
+        },
+        {
+          "text": "Breanne",
+          "startMs": 1570,
+          "endMs": 1909
+        },
+        {
+          "text": "Rohloff",
+          "startMs": 1909,
+          "endMs": 2247
+        },
+        {
+          "text": "was",
+          "startMs": 2247,
+          "endMs": 2435
+        },
+        {
+          "text": "training",
+          "startMs": 2435,
+          "endMs": 2810
+        },
+        {
+          "text": "at",
+          "startMs": 2810,
+          "endMs": 2961
+        },
+        {
+          "text": "twenty-two,",
+          "startMs": 2961,
+          "endMs": 3411
+        },
+        {
+          "text": "straight",
+          "startMs": 3524,
+          "endMs": 3900
+        },
+        {
+          "text": "out",
+          "startMs": 3900,
+          "endMs": 4088
+        },
+        {
+          "text": "of",
+          "startMs": 4088,
+          "endMs": 4238
+        },
+        {
+          "text": "college.",
+          "startMs": 4238,
+          "endMs": 4576
+        }
+      ],
+      "durationMs": 4836
+    },
+    {
+      "type": "doc",
+      "bite": "videos/artemis-crawler-driver/media/bite-massive.mp4",
+      "emphasis": [
+        "massive"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/bree-back.mp4",
+            "start": 0.5,
+            "who": "Breanne Rohloff",
+            "role": "Crawler driver",
+            "whoY": 1080
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/a3-men.mp4",
+            "on": "being",
+            "start": 0.5,
+            "steady": true
+          }
+        ]
+      },
+      "gain": 0.639,
+      "audio": "videos/artemis-crawler-driver/media/bite-massive.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 60
+        },
+        {
+          "text": "just",
+          "startMs": 60,
+          "endMs": 140
+        },
+        {
+          "text": "remember",
+          "startMs": 140,
+          "endMs": 340
+        },
+        {
+          "text": "looking",
+          "startMs": 340,
+          "endMs": 620
+        },
+        {
+          "text": "at",
+          "startMs": 620,
+          "endMs": 860
+        },
+        {
+          "text": "it",
+          "startMs": 860,
+          "endMs": 1000
+        },
+        {
+          "text": "and",
+          "startMs": 1000,
+          "endMs": 1100
+        },
+        {
+          "text": "being",
+          "startMs": 1100,
+          "endMs": 1360
+        },
+        {
+          "text": "like,",
+          "startMs": 1360,
+          "endMs": 1620
+        },
+        {
+          "text": "this",
+          "startMs": 1740,
+          "endMs": 2180
+        },
+        {
+          "text": "is",
+          "startMs": 2180,
+          "endMs": 2560
+        },
+        {
+          "text": "massive.",
+          "startMs": 2560,
+          "endMs": 3340
+        }
+      ],
+      "durationMs": 3600,
+      "narration": "I just remember looking at it and being like, this is massive."
+    },
+    {
+      "type": "doc",
+      "narration": "More than six million pounds. And most of it is still from the nineteen sixties.",
+      "emphasis": [
+        "still"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "count",
+            "src": "videos/artemis-crawler-driver/media/a3-flag.mp4",
+            "start": 0.3,
+            "from": 0,
+            "to": 6,
+            "on2": "six",
+            "suffix": "MILLION LB",
+            "hide": [
+              "six",
+              "million",
+              "pounds"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/old-track.mp4",
+            "on": "And",
+            "start": 0.3,
+            "look": "film",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/old-cab.mp4",
+            "on": "from",
+            "start": 0.3,
+            "look": "film",
+            "big": [
+              {
+                "t": "1960s",
+                "on": "nineteen",
+                "hide": [
+                  "nineteen",
+                  "sixties"
+                ]
+              }
+            ],
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|More than six million pounds. And most of it is still from the nineteen sixties.|None",
+      "audio": "videos/artemis-crawler-driver/scene-05.mp3",
+      "words": [
+        {
+          "text": "More",
+          "startMs": 40,
+          "endMs": 262
+        },
+        {
+          "text": "than",
+          "startMs": 262,
+          "endMs": 485
+        },
+        {
+          "text": "six",
+          "startMs": 485,
+          "endMs": 670
+        },
+        {
+          "text": "million",
+          "startMs": 670,
+          "endMs": 1004
+        },
+        {
+          "text": "pounds.",
+          "startMs": 1004,
+          "endMs": 1301
+        },
+        {
+          "text": "And",
+          "startMs": 1631,
+          "endMs": 1820
+        },
+        {
+          "text": "most",
+          "startMs": 1820,
+          "endMs": 2048
+        },
+        {
+          "text": "of",
+          "startMs": 2048,
+          "endMs": 2200
+        },
+        {
+          "text": "it",
+          "startMs": 2200,
+          "endMs": 2352
+        },
+        {
+          "text": "is",
+          "startMs": 2352,
+          "endMs": 2503
+        },
+        {
+          "text": "still",
+          "startMs": 2503,
+          "endMs": 2769
+        },
+        {
+          "text": "from",
+          "startMs": 2769,
+          "endMs": 2996
+        },
+        {
+          "text": "the",
+          "startMs": 2996,
+          "endMs": 3186
+        },
+        {
+          "text": "nineteen",
+          "startMs": 3186,
+          "endMs": 3565
+        },
+        {
+          "text": "sixties.",
+          "startMs": 3565,
+          "endMs": 3907
+        }
+      ],
+      "durationMs": 4167
+    },
+    {
+      "type": "doc",
+      "narration": "John Giles managed the crawlers. Ask him what it burns.",
+      "emphasis": [
+        "burns"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/giles.mp4",
+            "start": 0.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/engine.mp4",
+            "on": "Ask",
+            "start": 1.5
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|John Giles managed the crawlers. Ask him what it burns.|None",
+      "audio": "videos/artemis-crawler-driver/scene-06.mp3",
+      "words": [
+        {
+          "text": "John",
+          "startMs": 40,
+          "endMs": 306
+        },
+        {
+          "text": "Giles",
+          "startMs": 306,
+          "endMs": 616
+        },
+        {
+          "text": "managed",
+          "startMs": 616,
+          "endMs": 1014
+        },
+        {
+          "text": "the",
+          "startMs": 1014,
+          "endMs": 1236
+        },
+        {
+          "text": "crawlers.",
+          "startMs": 1236,
+          "endMs": 1679
+        },
+        {
+          "text": "Ask",
+          "startMs": 2009,
+          "endMs": 2178
+        },
+        {
+          "text": "him",
+          "startMs": 2178,
+          "endMs": 2347
+        },
+        {
+          "text": "what",
+          "startMs": 2347,
+          "endMs": 2550
+        },
+        {
+          "text": "it",
+          "startMs": 2550,
+          "endMs": 2685
+        },
+        {
+          "text": "burns.",
+          "startMs": 2685,
+          "endMs": 2921
+        }
+      ],
+      "durationMs": 3181
+    },
+    {
+      "type": "doc",
+      "bite": "videos/artemis-crawler-driver/media/bite-gallon.mp4",
+      "emphasis": [
+        "lots"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/a3-flag.mp4",
+            "start": 1.8,
+            "who": "John Giles",
+            "role": "NASA crawler manager",
+            "whoY": 1080
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/sparks.mp4",
+            "on": "miles",
+            "start": 0.5
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/a3-spray.mp4",
+            "on": "really",
+            "start": 0.3,
+            "big": [
+              {
+                "t": "32 FEET",
+                "on": "32",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "gain": 0.73,
+      "audio": "videos/artemis-crawler-driver/media/bite-gallon.mp4",
+      "words": [
+        {
+          "text": "I",
+          "startMs": 0,
+          "endMs": 80
+        },
+        {
+          "text": "like",
+          "startMs": 80,
+          "endMs": 240
+        },
+        {
+          "text": "to",
+          "startMs": 240,
+          "endMs": 340
+        },
+        {
+          "text": "say",
+          "startMs": 340,
+          "endMs": 500
+        },
+        {
+          "text": "we",
+          "startMs": 500,
+          "endMs": 640
+        },
+        {
+          "text": "get",
+          "startMs": 640,
+          "endMs": 800
+        },
+        {
+          "text": "lots",
+          "startMs": 800,
+          "endMs": 1020
+        },
+        {
+          "text": "of",
+          "startMs": 1020,
+          "endMs": 1240
+        },
+        {
+          "text": "miles",
+          "startMs": 1240,
+          "endMs": 1580
+        },
+        {
+          "text": "per",
+          "startMs": 1580,
+          "endMs": 2000
+        },
+        {
+          "text": "gallon,",
+          "startMs": 2000,
+          "endMs": 2300
+        },
+        {
+          "text": "but",
+          "startMs": 2520,
+          "endMs": 2580
+        },
+        {
+          "text": "it's",
+          "startMs": 2580,
+          "endMs": 2800
+        },
+        {
+          "text": "really",
+          "startMs": 2800,
+          "endMs": 2940
+        },
+        {
+          "text": "only",
+          "startMs": 2940,
+          "endMs": 3200
+        },
+        {
+          "text": "32",
+          "startMs": 3200,
+          "endMs": 3780
+        },
+        {
+          "text": "feet",
+          "startMs": 3780,
+          "endMs": 4200
+        },
+        {
+          "text": "per",
+          "startMs": 4200,
+          "endMs": 4600
+        },
+        {
+          "text": "gallon.",
+          "startMs": 4600,
+          "endMs": 4840
+        }
+      ],
+      "durationMs": 5167,
+      "narration": "I like to say we get lots of miles per gallon, but it's really only 32 feet per gallon."
+    },
+    {
+      "type": "doc",
+      "narration": "But the most stressful part? The end. It's a hill... with a rocket on top.",
+      "emphasis": [
+        "stressful"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/knob.mp4",
+            "start": 0.3,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/slope.mp4",
+            "on": "The",
+            "start": 0.5,
+            "steady": true,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "A HILL",
+                "on": "hill",
+                "hide": [
+                  "hill"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/a3-banner.mp4",
+            "on": "with",
+            "start": 0
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|But the most stressful part? The end. It's a hill... with a rocket on top.|None",
+      "audio": "videos/artemis-crawler-driver/scene-08.mp3",
+      "words": [
+        {
+          "text": "But",
+          "startMs": 40,
+          "endMs": 201
+        },
+        {
+          "text": "the",
+          "startMs": 201,
+          "endMs": 362
+        },
+        {
+          "text": "most",
+          "startMs": 362,
+          "endMs": 555
+        },
+        {
+          "text": "stressful",
+          "startMs": 555,
+          "endMs": 910
+        },
+        {
+          "text": "part?",
+          "startMs": 910,
+          "endMs": 1103
+        },
+        {
+          "text": "The",
+          "startMs": 1433,
+          "endMs": 1593
+        },
+        {
+          "text": "end.",
+          "startMs": 1593,
+          "endMs": 1753
+        },
+        {
+          "text": "It's",
+          "startMs": 2078,
+          "endMs": 2282
+        },
+        {
+          "text": "a",
+          "startMs": 2282,
+          "endMs": 2385
+        },
+        {
+          "text": "hill...",
+          "startMs": 2385,
+          "endMs": 2589
+        },
+        {
+          "text": "with",
+          "startMs": 2759,
+          "endMs": 2964
+        },
+        {
+          "text": "a",
+          "startMs": 2964,
+          "endMs": 3066
+        },
+        {
+          "text": "rocket",
+          "startMs": 3066,
+          "endMs": 3339
+        },
+        {
+          "text": "on",
+          "startMs": 3339,
+          "endMs": 3475
+        },
+        {
+          "text": "top.",
+          "startMs": 3475,
+          "endMs": 3645
+        }
+      ],
+      "durationMs": 3905
+    },
+    {
+      "type": "doc",
+      "bite": "videos/artemis-crawler-driver/media/bite-back.mp4",
+      "emphasis": [
+        "lose"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/old-saturn.mp4",
+            "start": 0.2,
+            "who": "John Giles",
+            "role": "NASA crawler manager",
+            "whoY": 1080,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/bree-down.mp4",
+            "on": "then",
+            "start": 2.6,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/a3-cab.mp4",
+            "on": "could",
+            "start": 3.0,
+            "steady": true,
+            "big": [
+              {
+                "t": "BACKWARDS",
+                "on": "backwards",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "gain": 0.592,
+      "audio": "videos/artemis-crawler-driver/media/bite-back.mp4",
+      "words": [
+        {
+          "text": "If",
+          "startMs": 0,
+          "endMs": 320
+        },
+        {
+          "text": "we",
+          "startMs": 320,
+          "endMs": 520
+        },
+        {
+          "text": "were",
+          "startMs": 520,
+          "endMs": 700
+        },
+        {
+          "text": "to",
+          "startMs": 700,
+          "endMs": 820
+        },
+        {
+          "text": "go",
+          "startMs": 820,
+          "endMs": 1040
+        },
+        {
+          "text": "up",
+          "startMs": 1040,
+          "endMs": 1280
+        },
+        {
+          "text": "that",
+          "startMs": 1280,
+          "endMs": 1600
+        },
+        {
+          "text": "ramp",
+          "startMs": 1600,
+          "endMs": 1960
+        },
+        {
+          "text": "and",
+          "startMs": 1960,
+          "endMs": 2380
+        },
+        {
+          "text": "then",
+          "startMs": 2380,
+          "endMs": 2520
+        },
+        {
+          "text": "lose",
+          "startMs": 2520,
+          "endMs": 2760
+        },
+        {
+          "text": "power",
+          "startMs": 2760,
+          "endMs": 3160
+        },
+        {
+          "text": "for",
+          "startMs": 3160,
+          "endMs": 3380
+        },
+        {
+          "text": "some",
+          "startMs": 3380,
+          "endMs": 3600
+        },
+        {
+          "text": "reason,",
+          "startMs": 3600,
+          "endMs": 3980
+        },
+        {
+          "text": "we",
+          "startMs": 4380,
+          "endMs": 4540
+        },
+        {
+          "text": "could",
+          "startMs": 4540,
+          "endMs": 4740
+        },
+        {
+          "text": "roll",
+          "startMs": 4740,
+          "endMs": 5000
+        },
+        {
+          "text": "backwards.",
+          "startMs": 5000,
+          "endMs": 5340
+        }
+      ],
+      "durationMs": 5600,
+      "narration": "If we were to go up that ramp and then lose power for some reason, we could roll backwards."
+    },
+    {
+      "type": "doc",
+      "narration": "So how does the rocket stay upright? The crawler tilts with the hill... and giant hydraulic legs keep the top level.",
+      "emphasis": [
+        "upright",
+        "hydraulic"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/a3-road.mp4",
+            "start": 0.3,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/a3-track.mp4",
+            "on": "crawler",
+            "start": 2.2
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/piston.mp4",
+            "on": "giant",
+            "start": 0.2,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/level.mp4",
+            "on": "keep",
+            "start": 0.9,
+            "big": [
+              {
+                "t": "LEVEL",
+                "on": "level"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So how does the rocket stay upright? The crawler tilts with the hill... and giant hydraulic legs keep the top level.|None",
+      "audio": "videos/artemis-crawler-driver/scene-10.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 184
+        },
+        {
+          "text": "how",
+          "startMs": 184,
+          "endMs": 364
+        },
+        {
+          "text": "does",
+          "startMs": 364,
+          "endMs": 579
+        },
+        {
+          "text": "the",
+          "startMs": 579,
+          "endMs": 759
+        },
+        {
+          "text": "rocket",
+          "startMs": 759,
+          "endMs": 1046
+        },
+        {
+          "text": "stay",
+          "startMs": 1046,
+          "endMs": 1262
+        },
+        {
+          "text": "upright?",
+          "startMs": 1262,
+          "endMs": 1585
+        },
+        {
+          "text": "The",
+          "startMs": 1901,
+          "endMs": 2110
+        },
+        {
+          "text": "crawler",
+          "startMs": 2110,
+          "endMs": 2487
+        },
+        {
+          "text": "tilts",
+          "startMs": 2487,
+          "endMs": 2780
+        },
+        {
+          "text": "with",
+          "startMs": 2780,
+          "endMs": 3031
+        },
+        {
+          "text": "the",
+          "startMs": 3031,
+          "endMs": 3240
+        },
+        {
+          "text": "hill...",
+          "startMs": 3240,
+          "endMs": 3492
+        },
+        {
+          "text": "and",
+          "startMs": 3701,
+          "endMs": 3910
+        },
+        {
+          "text": "giant",
+          "startMs": 3910,
+          "endMs": 4203
+        },
+        {
+          "text": "hydraulic",
+          "startMs": 4203,
+          "endMs": 4664
+        },
+        {
+          "text": "legs",
+          "startMs": 4664,
+          "endMs": 4915
+        },
+        {
+          "text": "keep",
+          "startMs": 4915,
+          "endMs": 5166
+        },
+        {
+          "text": "the",
+          "startMs": 5166,
+          "endMs": 5376
+        },
+        {
+          "text": "top",
+          "startMs": 5376,
+          "endMs": 5585
+        },
+        {
+          "text": "level.",
+          "startMs": 5585,
+          "endMs": 5878
+        }
+      ],
+      "durationMs": 6138
+    },
+    {
+      "type": "doc",
+      "narration": "And on that hill, one day... a tortoise came out of its burrow.",
+      "emphasis": [
+        "tortoise"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/slope.mp4",
+            "start": 2.8,
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/t-hole.mp4",
+            "on": "one",
+            "start": 0.2,
+            "steady": true
+          },
+          {
+            "kind": "photo",
+            "src": "videos/artemis-crawler-driver/media/ksc-2014-2917.jpg",
+            "on": "tortoise",
+            "focus": "42% 50%",
+            "move": "left"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And on that hill, one day... a tortoise came out of its burrow.|None",
+      "audio": "videos/artemis-crawler-driver/scene-11.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 40,
+          "endMs": 220
+        },
+        {
+          "text": "on",
+          "startMs": 220,
+          "endMs": 365
+        },
+        {
+          "text": "that",
+          "startMs": 365,
+          "endMs": 582
+        },
+        {
+          "text": "hill,",
+          "startMs": 582,
+          "endMs": 799
+        },
+        {
+          "text": "one",
+          "startMs": 907,
+          "endMs": 1088
+        },
+        {
+          "text": "day...",
+          "startMs": 1088,
+          "endMs": 1268
+        },
+        {
+          "text": "a",
+          "startMs": 1449,
+          "endMs": 1557
+        },
+        {
+          "text": "tortoise",
+          "startMs": 1557,
+          "endMs": 1919
+        },
+        {
+          "text": "came",
+          "startMs": 1919,
+          "endMs": 2136
+        },
+        {
+          "text": "out",
+          "startMs": 2136,
+          "endMs": 2316
+        },
+        {
+          "text": "of",
+          "startMs": 2316,
+          "endMs": 2461
+        },
+        {
+          "text": "its",
+          "startMs": 2461,
+          "endMs": 2641
+        },
+        {
+          "text": "burrow.",
+          "startMs": 2641,
+          "endMs": 2930
+        }
+      ],
+      "durationMs": 3190
+    },
+    {
+      "type": "doc",
+      "bite": "videos/artemis-crawler-driver/media/bite-tortoise.mp4",
+      "emphasis": [
+        "true"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/t-walk.mp4",
+            "start": 0.5,
+            "steady": true,
+            "who": "John Giles",
+            "role": "NASA crawler manager",
+            "whoY": 1080
+          },
+          {
+            "kind": "board",
+            "board": "race",
+            "on": "tortoise",
+            "cam": [
+              {
+                "to": "tortoise",
+                "zoom": 1.7
+              },
+              {
+                "on": "us",
+                "to": [
+                  540,
+                  800
+                ],
+                "zoom": 1.0
+              }
+            ],
+            "strings": [
+              {
+                "from": "tortoise",
+                "to": "pad",
+                "on": "beat"
+              }
+            ],
+            "ring": "tortoise"
+          }
+        ]
+      },
+      "gain": 0.568,
+      "audio": "videos/artemis-crawler-driver/media/bite-tortoise.mp4",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 0,
+          "endMs": 300
+        },
+        {
+          "text": "this",
+          "startMs": 300,
+          "endMs": 1020
+        },
+        {
+          "text": "is",
+          "startMs": 1020,
+          "endMs": 1180
+        },
+        {
+          "text": "a",
+          "startMs": 1180,
+          "endMs": 1340
+        },
+        {
+          "text": "true",
+          "startMs": 1340,
+          "endMs": 1440
+        },
+        {
+          "text": "statement,",
+          "startMs": 1440,
+          "endMs": 1820
+        },
+        {
+          "text": "the",
+          "startMs": 2020,
+          "endMs": 2140
+        },
+        {
+          "text": "tortoise",
+          "startMs": 2140,
+          "endMs": 2780
+        },
+        {
+          "text": "beat",
+          "startMs": 2780,
+          "endMs": 3380
+        },
+        {
+          "text": "us",
+          "startMs": 3380,
+          "endMs": 3620
+        },
+        {
+          "text": "to",
+          "startMs": 3620,
+          "endMs": 3820
+        },
+        {
+          "text": "the",
+          "startMs": 3820,
+          "endMs": 3940
+        },
+        {
+          "text": "top",
+          "startMs": 3940,
+          "endMs": 4160
+        },
+        {
+          "text": "of",
+          "startMs": 4160,
+          "endMs": 4300
+        },
+        {
+          "text": "the",
+          "startMs": 4300,
+          "endMs": 4400
+        },
+        {
+          "text": "pad.",
+          "startMs": 4400,
+          "endMs": 4720
+        }
+      ],
+      "durationMs": 4967,
+      "narration": "And this is a true statement, the tortoise beat us to the top of the pad."
+    },
+    {
+      "type": "doc",
+      "narration": "So if you ever feel slow... every Moon rocket starts out slower than you walk.",
+      "emphasis": [
+        "slower"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/sunset.mp4",
+            "start": 0.3,
+            "steady": true
+          },
+          {
+            "kind": "letters",
+            "src": "videos/artemis-crawler-driver/media/shoes.mp4",
+            "on": "slower",
+            "start": 3.0,
+            "lines": [
+              "SLOWER",
+              "THAN YOU"
+            ],
+            "on2": [
+              "slower",
+              "than"
+            ],
+            "hide": [
+              "slower",
+              "than"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So if you ever feel slow... every Moon rocket starts out slower than you walk.|None",
+      "audio": "videos/artemis-crawler-driver/scene-13.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 33,
+          "endMs": 197
+        },
+        {
+          "text": "if",
+          "startMs": 197,
+          "endMs": 362
+        },
+        {
+          "text": "you",
+          "startMs": 362,
+          "endMs": 567
+        },
+        {
+          "text": "ever",
+          "startMs": 567,
+          "endMs": 814
+        },
+        {
+          "text": "feel",
+          "startMs": 814,
+          "endMs": 1061
+        },
+        {
+          "text": "slow...",
+          "startMs": 1061,
+          "endMs": 1307
+        },
+        {
+          "text": "every",
+          "startMs": 1513,
+          "endMs": 1801
+        },
+        {
+          "text": "Moon",
+          "startMs": 1801,
+          "endMs": 2047
+        },
+        {
+          "text": "rocket",
+          "startMs": 2047,
+          "endMs": 2376
+        },
+        {
+          "text": "starts",
+          "startMs": 2376,
+          "endMs": 2705
+        },
+        {
+          "text": "out",
+          "startMs": 2705,
+          "endMs": 2911
+        },
+        {
+          "text": "slower",
+          "startMs": 2911,
+          "endMs": 3240
+        },
+        {
+          "text": "than",
+          "startMs": 3240,
+          "endMs": 3487
+        },
+        {
+          "text": "you",
+          "startMs": 3487,
+          "endMs": 3692
+        },
+        {
+          "text": "walk.",
+          "startMs": 3692,
+          "endMs": 3939
+        }
+      ],
+      "durationMs": 4199
+    },
+    {
+      "type": "doc",
+      "narration": "Tortoise or rocket? Comment your pick. Hit like for the tortoise. And subscribe... because this rocket still has to fly.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "split",
+            "srcs": [
+              "videos/artemis-crawler-driver/media/t-walk.mp4",
+              "videos/artemis-crawler-driver/media/a3-front.mp4"
+            ],
+            "labels": [
+              "Tortoise",
+              "Rocket"
+            ],
+            "starts": [
+              2.6,
+              0.2
+            ],
+            "focuses": [
+              "50% 85%",
+              "50% 80%"
+            ]
+          },
+          {
+            "kind": "cta",
+            "src": "videos/artemis-crawler-driver/media/a3-door.mp4",
+            "start": 0,
+            "comment": [
+              "Team tortoise!",
+              "Comment"
+            ],
+            "like": "like",
+            "subscribe": "subscribe",
+            "on": "Comment"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/a3-leave.mp4",
+            "on": "because",
+            "start": 1.0
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Tortoise or rocket? Comment your pick. Hit like for the tortoise. And subscribe... because this rocket still has to fly.|None",
+      "audio": "videos/artemis-crawler-driver/scene-14.mp3",
+      "words": [
+        {
+          "text": "Tortoise",
+          "startMs": 31,
+          "endMs": 438
+        },
+        {
+          "text": "or",
+          "startMs": 438,
+          "endMs": 600
+        },
+        {
+          "text": "rocket?",
+          "startMs": 600,
+          "endMs": 925
+        },
+        {
+          "text": "Comment",
+          "startMs": 1245,
+          "endMs": 1527
+        },
+        {
+          "text": "your",
+          "startMs": 1527,
+          "endMs": 1715
+        },
+        {
+          "text": "pick.",
+          "startMs": 1715,
+          "endMs": 1903
+        },
+        {
+          "text": "Hit",
+          "startMs": 2233,
+          "endMs": 2386
+        },
+        {
+          "text": "like",
+          "startMs": 2386,
+          "endMs": 2570
+        },
+        {
+          "text": "for",
+          "startMs": 2570,
+          "endMs": 2723
+        },
+        {
+          "text": "the",
+          "startMs": 2723,
+          "endMs": 2876
+        },
+        {
+          "text": "tortoise.",
+          "startMs": 2876,
+          "endMs": 3182
+        },
+        {
+          "text": "And",
+          "startMs": 3507,
+          "endMs": 3711
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 3711,
+          "endMs": 4159
+        },
+        {
+          "text": "because",
+          "startMs": 4363,
+          "endMs": 4730
+        },
+        {
+          "text": "this",
+          "startMs": 4730,
+          "endMs": 4974
+        },
+        {
+          "text": "rocket",
+          "startMs": 4974,
+          "endMs": 5300
+        },
+        {
+          "text": "still",
+          "startMs": 5300,
+          "endMs": 5586
+        },
+        {
+          "text": "has",
+          "startMs": 5586,
+          "endMs": 5789
+        },
+        {
+          "text": "to",
+          "startMs": 5789,
+          "endMs": 5952
+        },
+        {
+          "text": "fly.",
+          "startMs": 5952,
+          "endMs": 6156
+        }
+      ],
+      "durationMs": 6416
+    },
+    {
+      "type": "doc",
+      "narration": "And if anyone says slow never wins, tell them...",
+      "emphasis": [],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/artemis-crawler-driver/media/ksc-2014-2851.jpg",
+            "focus": "50% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "video",
+            "src": "videos/artemis-crawler-driver/media/duel.mp4",
+            "on": "wins",
+            "steady": true,
+            "instant": true,
+            "bigPos": "middle",
+            "big": [
+              {
+                "t": "TORTOISE 1",
+                "hide": []
+              },
+              {
+                "t": "NASA 0",
+                "color": "red",
+                "hide": []
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|And if anyone says slow never wins, tell them...|40",
+      "audio": "videos/artemis-crawler-driver/scene-15.mp3",
+      "words": [
+        {
+          "text": "And",
+          "startMs": 40,
+          "endMs": 218
+        },
+        {
+          "text": "if",
+          "startMs": 218,
+          "endMs": 359
+        },
+        {
+          "text": "anyone",
+          "startMs": 359,
+          "endMs": 643
+        },
+        {
+          "text": "says",
+          "startMs": 643,
+          "endMs": 855
+        },
+        {
+          "text": "slow",
+          "startMs": 855,
+          "endMs": 1068
+        },
+        {
+          "text": "never",
+          "startMs": 1068,
+          "endMs": 1316
+        },
+        {
+          "text": "wins,",
+          "startMs": 1316,
+          "endMs": 1529
+        },
+        {
+          "text": "tell",
+          "startMs": 1635,
+          "endMs": 1848
+        },
+        {
+          "text": "them...",
+          "startMs": 1848,
+          "endMs": 2060
+        }
+      ],
+      "durationMs": 2100
+    }
+  ]
+}
