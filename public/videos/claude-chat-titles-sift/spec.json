@@ -1,0 +1,1644 @@
+{
+  "slug": "claude-chat-titles-sift",
+  "title": "Claude sent private chat titles to an outside company",
+  "style": "doc",
+  "status": "rendered",
+  "kind": "news",
+  "theme": "ember",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "Claude, the AI from Anthropic, sent private chat titles to an outside company called Sift.\n\nIt ran from June 2024 to December 2026 on Claude's website and desktop app. AI researcher David Bellamy found it in a file the app left on a Mac. Anthropic says full conversations were not shared and that it \"shouldn't have sent\" the data. Sift says it does not train AI on the titles, and Anthropic says they are being deleted. What to do: update the phone app, reload open Claude tabs and restart Claude Desktop.\n\nWould you still trust it?\n\n#claude #anthropic #sift #privacy #technews #shorts\nDavid Bellamy is shown as an illustration; the dogs and the 1955 film are symbols, and the server rooms are not Anthropic's.\nFootage: Huge Conversations, Anthropic, BCTV, NVIDIA, \"The Gossip\" (1955, Prelinger Archives) via Internet Archive.\n\nPhotos & footage: Department for Science, Innovation and Technology (CC BY 2.0); Santeri Viinamäki (CC BY-SA 4.0); TechCrunch (CC BY 2.0), via Wikimedia Commons",
+  "source": {
+    "title": "Chat titles and location data erroneously shared with our fraud prevention provider (Anthropic)",
+    "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+  },
+  "thumbnail": {
+    "text": "CLAUDE SENT OUT YOUR CHAT TITLES",
+    "highlight": [
+      "SENT"
+    ],
+    "src": "videos/claude-chat-titles-sift/media/cover.jpg"
+  },
+  "boards": {
+    "case": {
+      "items": [
+        {
+          "id": "claude",
+          "kind": "photo",
+          "name": "CLAUDE",
+          "x": 540,
+          "y": 560,
+          "w": 380,
+          "h": 460,
+          "rot": -2,
+          "src": "videos/claude-chat-titles-sift/media/p-claude.jpg"
+        },
+        {
+          "id": "chats",
+          "kind": "logo",
+          "name": "YOUR CHATS",
+          "x": 215,
+          "y": 1000,
+          "w": 340,
+          "h": 170,
+          "rot": -4
+        },
+        {
+          "id": "sift",
+          "kind": "logo",
+          "name": "SIFT",
+          "x": 865,
+          "y": 1000,
+          "w": 340,
+          "h": 190,
+          "rot": 4,
+          "color": "#1d4ed8"
+        },
+        {
+          "id": "dario",
+          "kind": "photo",
+          "name": "D. AMODEI",
+          "x": 60,
+          "y": 420,
+          "rot": 4,
+          "src": "videos/claude-chat-titles-sift/media/p-dario.jpg"
+        },
+        {
+          "id": "anthropic",
+          "kind": "logo",
+          "src": "logos/anthropic.svg",
+          "x": 1010,
+          "y": 330,
+          "w": 320,
+          "h": 170,
+          "rot": 3
+        },
+        {
+          "id": "bellamy",
+          "kind": "photo",
+          "name": "D. BELLAMY",
+          "x": 540,
+          "y": 1130,
+          "rot": 2,
+          "initials": "DB"
+        }
+      ],
+      "strings": [
+        {
+          "from": "dario",
+          "to": "claude"
+        },
+        {
+          "from": "anthropic",
+          "to": "claude"
+        }
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Claude sent private chat titles to another company.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/dog-look.mp4",
+            "start": 0.2,
+            "steady": true,
+            "instant": true,
+            "hit": true,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "CLAUDE SENT"
+              },
+              {
+                "t": "CHAT TITLES"
+              },
+              {
+                "t": "TO OUTSIDERS",
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/june-title.mp4",
+            "on": "titles",
+            "steady": true,
+            "circle": {
+              "x": 29,
+              "y": 26.5,
+              "w": 42,
+              "h": 7
+            }
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/goss-lean.mp4",
+            "on": "another",
+            "look": "film",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Claude sent private chat titles to another company.|None",
+      "audio": "videos/claude-chat-titles-sift/scene-01.mp3",
+      "words": [
+        {
+          "text": "Claude",
+          "startMs": 31,
+          "endMs": 356
+        },
+        {
+          "text": "sent",
+          "startMs": 356,
+          "endMs": 599
+        },
+        {
+          "text": "private",
+          "startMs": 599,
+          "endMs": 965
+        },
+        {
+          "text": "chat",
+          "startMs": 965,
+          "endMs": 1208
+        },
+        {
+          "text": "titles",
+          "startMs": 1208,
+          "endMs": 1533
+        },
+        {
+          "text": "to",
+          "startMs": 1533,
+          "endMs": 1695
+        },
+        {
+          "text": "another",
+          "startMs": 1695,
+          "endMs": 2060
+        },
+        {
+          "text": "company.",
+          "startMs": 2060,
+          "endMs": 2425
+        }
+      ],
+      "durationMs": 2685
+    },
+    {
+      "type": "doc",
+      "narration": "For two and a half years. Now listen to how its own boss describes it.",
+      "emphasis": [
+        "boss"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "count",
+            "src": "videos/claude-chat-titles-sift/media/teal.mp4",
+            "from": 2024,
+            "to": 2026,
+            "on2": "years"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/claude-chat-titles-sift/media/dario-a.jpg",
+            "focus": "50% 20%",
+            "on": "Now",
+            "move": "in"
+          },
+          {
+            "kind": "photo",
+            "src": "videos/claude-chat-titles-sift/media/dario-b.jpg",
+            "focus": "75% 40%",
+            "on": "boss",
+            "move": "in"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|For two and a half years. Now listen to how its own boss describes it.|None",
+      "audio": "videos/claude-chat-titles-sift/scene-02.mp3",
+      "words": [
+        {
+          "text": "For",
+          "startMs": 40,
+          "endMs": 189
+        },
+        {
+          "text": "two",
+          "startMs": 189,
+          "endMs": 337
+        },
+        {
+          "text": "and",
+          "startMs": 337,
+          "endMs": 486
+        },
+        {
+          "text": "a",
+          "startMs": 486,
+          "endMs": 575
+        },
+        {
+          "text": "half",
+          "startMs": 575,
+          "endMs": 753
+        },
+        {
+          "text": "years.",
+          "startMs": 753,
+          "endMs": 960
+        },
+        {
+          "text": "Now",
+          "startMs": 1290,
+          "endMs": 1478
+        },
+        {
+          "text": "listen",
+          "startMs": 1478,
+          "endMs": 1780
+        },
+        {
+          "text": "to",
+          "startMs": 1780,
+          "endMs": 1930
+        },
+        {
+          "text": "how",
+          "startMs": 1930,
+          "endMs": 2118
+        },
+        {
+          "text": "its",
+          "startMs": 2118,
+          "endMs": 2306
+        },
+        {
+          "text": "own",
+          "startMs": 2306,
+          "endMs": 2495
+        },
+        {
+          "text": "boss",
+          "startMs": 2495,
+          "endMs": 2720
+        },
+        {
+          "text": "describes",
+          "startMs": 2720,
+          "endMs": 3134
+        },
+        {
+          "text": "it.",
+          "startMs": 3134,
+          "endMs": 3285
+        }
+      ],
+      "durationMs": 3545
+    },
+    {
+      "type": "doc",
+      "bite": "videos/claude-chat-titles-sift/media/bite-dog.mp4",
+      "emphasis": [
+        "loyal"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/bite-dog.mp4",
+            "who": "Dario Amodei",
+            "role": "Anthropic CEO",
+            "whoY": 1130
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/dog-head.mp4",
+            "on": "golden",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/bite-dog.mp4",
+            "start": 4.95,
+            "on": "Claude"
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/dog-white.mp4",
+            "on": "it's",
+            "steady": true
+          }
+        ]
+      },
+      "gain": 0.611,
+      "audio": "videos/claude-chat-titles-sift/media/bite-dog.mp4",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 0,
+          "endMs": 380
+        },
+        {
+          "text": "mental",
+          "startMs": 380,
+          "endMs": 760
+        },
+        {
+          "text": "image",
+          "startMs": 760,
+          "endMs": 1080
+        },
+        {
+          "text": "I",
+          "startMs": 1080,
+          "endMs": 1260
+        },
+        {
+          "text": "have",
+          "startMs": 1260,
+          "endMs": 1460
+        },
+        {
+          "text": "in",
+          "startMs": 1460,
+          "endMs": 1580
+        },
+        {
+          "text": "my",
+          "startMs": 1580,
+          "endMs": 1700
+        },
+        {
+          "text": "head",
+          "startMs": 1700,
+          "endMs": 1900
+        },
+        {
+          "text": "of",
+          "startMs": 1900,
+          "endMs": 2060
+        },
+        {
+          "text": "Claude",
+          "startMs": 2060,
+          "endMs": 2360
+        },
+        {
+          "text": "is",
+          "startMs": 2360,
+          "endMs": 3120
+        },
+        {
+          "text": "a",
+          "startMs": 3120,
+          "endMs": 3420
+        },
+        {
+          "text": "golden",
+          "startMs": 3420,
+          "endMs": 3720
+        },
+        {
+          "text": "retriever",
+          "startMs": 3720,
+          "endMs": 4300
+        },
+        {
+          "text": "because",
+          "startMs": 4300,
+          "endMs": 4960
+        },
+        {
+          "text": "Claude",
+          "startMs": 4960,
+          "endMs": 5800
+        },
+        {
+          "text": "is",
+          "startMs": 5800,
+          "endMs": 6080
+        },
+        {
+          "text": "very",
+          "startMs": 6080,
+          "endMs": 6260
+        },
+        {
+          "text": "friendly,",
+          "startMs": 6260,
+          "endMs": 6660
+        },
+        {
+          "text": "it's",
+          "startMs": 7240,
+          "endMs": 7360
+        },
+        {
+          "text": "very",
+          "startMs": 7360,
+          "endMs": 7540
+        },
+        {
+          "text": "loyal.",
+          "startMs": 7540,
+          "endMs": 7820
+        }
+      ],
+      "durationMs": 8000,
+      "narration": "The mental image I have in my head of Claude is a golden retriever because Claude is very friendly, it's very loyal."
+    },
+    {
+      "type": "doc",
+      "narration": "Loyal? Then why was it fetching your titles... for somebody else?",
+      "emphasis": [
+        "somebody"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/pup-bite.mp4",
+            "steady": true,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "LOYAL?",
+                "on": "Loyal",
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/june-untitled.mp4",
+            "on": "fetching",
+            "steady": true,
+            "circle": {
+              "x": 77,
+              "y": 26,
+              "w": 42,
+              "h": 7
+            }
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/goss-laugh.mp4",
+            "on": "somebody",
+            "look": "film",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Loyal? Then why was it fetching your titles... for somebody else?|None",
+      "audio": "videos/claude-chat-titles-sift/scene-04.mp3",
+      "words": [
+        {
+          "text": "Loyal?",
+          "startMs": 40,
+          "endMs": 306
+        },
+        {
+          "text": "Then",
+          "startMs": 628,
+          "endMs": 863
+        },
+        {
+          "text": "why",
+          "startMs": 863,
+          "endMs": 1060
+        },
+        {
+          "text": "was",
+          "startMs": 1060,
+          "endMs": 1256
+        },
+        {
+          "text": "it",
+          "startMs": 1256,
+          "endMs": 1413
+        },
+        {
+          "text": "fetching",
+          "startMs": 1413,
+          "endMs": 1806
+        },
+        {
+          "text": "your",
+          "startMs": 1806,
+          "endMs": 2042
+        },
+        {
+          "text": "titles...",
+          "startMs": 2042,
+          "endMs": 2356
+        },
+        {
+          "text": "for",
+          "startMs": 2553,
+          "endMs": 2749
+        },
+        {
+          "text": "somebody",
+          "startMs": 2749,
+          "endMs": 3142
+        },
+        {
+          "text": "else?",
+          "startMs": 3142,
+          "endMs": 3378
+        }
+      ],
+      "durationMs": 3638
+    },
+    {
+      "type": "doc",
+      "narration": "That somebody is Sift. Its job is hunting fake accounts and fraud.",
+      "emphasis": [
+        "fraud"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "case",
+            "cam": [
+              {
+                "to": "claude",
+                "zoom": 1.5
+              },
+              {
+                "to": "sift",
+                "zoom": 1.55,
+                "on": "Sift"
+              }
+            ],
+            "strings": [
+              {
+                "from": "chats",
+                "to": "claude"
+              },
+              {
+                "from": "claude",
+                "to": "sift",
+                "on": "somebody"
+              }
+            ],
+            "ring": "sift"
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/yellow.mp4",
+            "on": "hunting",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|That somebody is Sift. Its job is hunting fake accounts and fraud.|None",
+      "audio": "videos/claude-chat-titles-sift/scene-05.mp3",
+      "words": [
+        {
+          "text": "That",
+          "startMs": 40,
+          "endMs": 244
+        },
+        {
+          "text": "somebody",
+          "startMs": 244,
+          "endMs": 583
+        },
+        {
+          "text": "is",
+          "startMs": 583,
+          "endMs": 719
+        },
+        {
+          "text": "Sift.",
+          "startMs": 719,
+          "endMs": 922
+        },
+        {
+          "text": "Its",
+          "startMs": 1251,
+          "endMs": 1446
+        },
+        {
+          "text": "job",
+          "startMs": 1446,
+          "endMs": 1641
+        },
+        {
+          "text": "is",
+          "startMs": 1641,
+          "endMs": 1798
+        },
+        {
+          "text": "hunting",
+          "startMs": 1798,
+          "endMs": 2149
+        },
+        {
+          "text": "fake",
+          "startMs": 2149,
+          "endMs": 2383
+        },
+        {
+          "text": "accounts",
+          "startMs": 2383,
+          "endMs": 2774
+        },
+        {
+          "text": "and",
+          "startMs": 2774,
+          "endMs": 2969
+        },
+        {
+          "text": "fraud.",
+          "startMs": 2969,
+          "endMs": 3242
+        }
+      ],
+      "durationMs": 3502
+    },
+    {
+      "type": "doc",
+      "narration": "Researcher David Bellamy caught it, in a file the app left on a Mac.",
+      "emphasis": [
+        "file"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "dossier",
+            "nobody": true,
+            "seed": 10,
+            "cardTitle": "WHO CAUGHT IT",
+            "cardTop": 930,
+            "card": [
+              [
+                "Name",
+                "David Bellamy",
+                "David"
+              ],
+              [
+                "Job",
+                "AI researcher",
+                "Bellamy"
+              ]
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/cooked.mp4",
+            "on": "file",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Researcher David Bellamy caught it, in a file the app left on a Mac.|None",
+      "audio": "videos/claude-chat-titles-sift/scene-06.mp3",
+      "words": [
+        {
+          "text": "Researcher",
+          "startMs": 40,
+          "endMs": 529
+        },
+        {
+          "text": "David",
+          "startMs": 529,
+          "endMs": 815
+        },
+        {
+          "text": "Bellamy",
+          "startMs": 815,
+          "endMs": 1182
+        },
+        {
+          "text": "caught",
+          "startMs": 1182,
+          "endMs": 1508
+        },
+        {
+          "text": "it,",
+          "startMs": 1508,
+          "endMs": 1672
+        },
+        {
+          "text": "in",
+          "startMs": 1794,
+          "endMs": 1957
+        },
+        {
+          "text": "a",
+          "startMs": 1957,
+          "endMs": 2080
+        },
+        {
+          "text": "file",
+          "startMs": 2080,
+          "endMs": 2325
+        },
+        {
+          "text": "the",
+          "startMs": 2325,
+          "endMs": 2529
+        },
+        {
+          "text": "app",
+          "startMs": 2529,
+          "endMs": 2733
+        },
+        {
+          "text": "left",
+          "startMs": 2733,
+          "endMs": 2977
+        },
+        {
+          "text": "on",
+          "startMs": 2977,
+          "endMs": 3141
+        },
+        {
+          "text": "a",
+          "startMs": 3141,
+          "endMs": 3263
+        },
+        {
+          "text": "Mac.",
+          "startMs": 3263,
+          "endMs": 3467
+        }
+      ],
+      "durationMs": 3727
+    },
+    {
+      "type": "doc",
+      "narration": "Inside: the title of a private chat. About a health problem.",
+      "emphasis": [
+        "health"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/goss-write.mp4",
+            "look": "film",
+            "steady": true
+          },
+          {
+            "kind": "quote",
+            "on": "title",
+            "source": "Chat title sent to Sift",
+            "text": "B12 and pins and needles relief",
+            "highlight": "pins and needles"
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Inside: the title of a private chat. About a health problem.|None",
+      "audio": "videos/claude-chat-titles-sift/scene-07.mp3",
+      "words": [
+        {
+          "text": "Inside:",
+          "startMs": 40,
+          "endMs": 383
+        },
+        {
+          "text": "the",
+          "startMs": 512,
+          "endMs": 726
+        },
+        {
+          "text": "title",
+          "startMs": 726,
+          "endMs": 1027
+        },
+        {
+          "text": "of",
+          "startMs": 1027,
+          "endMs": 1198
+        },
+        {
+          "text": "a",
+          "startMs": 1198,
+          "endMs": 1327
+        },
+        {
+          "text": "private",
+          "startMs": 1327,
+          "endMs": 1713
+        },
+        {
+          "text": "chat.",
+          "startMs": 1713,
+          "endMs": 1971
+        },
+        {
+          "text": "About",
+          "startMs": 2301,
+          "endMs": 2531
+        },
+        {
+          "text": "a",
+          "startMs": 2531,
+          "endMs": 2630
+        },
+        {
+          "text": "health",
+          "startMs": 2630,
+          "endMs": 2893
+        },
+        {
+          "text": "problem.",
+          "startMs": 2893,
+          "endMs": 3188
+        }
+      ],
+      "durationMs": 3448
+    },
+    {
+      "type": "doc",
+      "narration": "So... did your whole conversation go too?",
+      "emphasis": [
+        "whole"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/june-type.mp4",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/techs.mp4",
+            "on": "conversation",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So... did your whole conversation go too?|None",
+      "audio": "videos/claude-chat-titles-sift/scene-08.mp3",
+      "words": [
+        {
+          "text": "So...",
+          "startMs": 40,
+          "endMs": 194
+        },
+        {
+          "text": "did",
+          "startMs": 388,
+          "endMs": 582
+        },
+        {
+          "text": "your",
+          "startMs": 582,
+          "endMs": 814
+        },
+        {
+          "text": "whole",
+          "startMs": 814,
+          "endMs": 1085
+        },
+        {
+          "text": "conversation",
+          "startMs": 1085,
+          "endMs": 1628
+        },
+        {
+          "text": "go",
+          "startMs": 1628,
+          "endMs": 1782
+        },
+        {
+          "text": "too?",
+          "startMs": 1782,
+          "endMs": 1976
+        }
+      ],
+      "durationMs": 2236
+    },
+    {
+      "type": "doc",
+      "narration": "Anthropic says no. But a title can repeat your exact words. And some phones may have sent their location.",
+      "emphasis": [
+        "exact",
+        "location"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/claude-chat-titles-sift/media/anth-a.jpg",
+            "focus": "44% 50%",
+            "move": "in",
+            "bigPos": "bottom",
+            "bigPad": 720,
+            "big": [
+              {
+                "t": "NO",
+                "on": "no"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/june-title.mp4",
+            "on": "But",
+            "steady": true,
+            "circle": {
+              "x": 29,
+              "y": 26.5,
+              "w": 42,
+              "h": 7
+            }
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/goss-tell.mp4",
+            "on": "exact",
+            "look": "film",
+            "steady": true
+          },
+          {
+            "kind": "photo",
+            "src": "videos/claude-chat-titles-sift/media/phone-map.jpg",
+            "on": "And",
+            "move": "in"
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/gold.mp4",
+            "on": "sent",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Anthropic says no. But a title can repeat your exact words. And some phones may have sent their location.|None",
+      "audio": "videos/claude-chat-titles-sift/scene-09.mp3",
+      "words": [
+        {
+          "text": "Anthropic",
+          "startMs": 40,
+          "endMs": 484
+        },
+        {
+          "text": "says",
+          "startMs": 484,
+          "endMs": 726
+        },
+        {
+          "text": "no.",
+          "startMs": 726,
+          "endMs": 888
+        },
+        {
+          "text": "But",
+          "startMs": 1218,
+          "endMs": 1421
+        },
+        {
+          "text": "a",
+          "startMs": 1421,
+          "endMs": 1543
+        },
+        {
+          "text": "title",
+          "startMs": 1543,
+          "endMs": 1827
+        },
+        {
+          "text": "can",
+          "startMs": 1827,
+          "endMs": 2030
+        },
+        {
+          "text": "repeat",
+          "startMs": 2030,
+          "endMs": 2355
+        },
+        {
+          "text": "your",
+          "startMs": 2355,
+          "endMs": 2599
+        },
+        {
+          "text": "exact",
+          "startMs": 2599,
+          "endMs": 2883
+        },
+        {
+          "text": "words.",
+          "startMs": 2883,
+          "endMs": 3167
+        },
+        {
+          "text": "And",
+          "startMs": 3497,
+          "endMs": 3679
+        },
+        {
+          "text": "some",
+          "startMs": 3679,
+          "endMs": 3898
+        },
+        {
+          "text": "phones",
+          "startMs": 3898,
+          "endMs": 4190
+        },
+        {
+          "text": "may",
+          "startMs": 4190,
+          "endMs": 4373
+        },
+        {
+          "text": "have",
+          "startMs": 4373,
+          "endMs": 4592
+        },
+        {
+          "text": "sent",
+          "startMs": 4592,
+          "endMs": 4811
+        },
+        {
+          "text": "their",
+          "startMs": 4811,
+          "endMs": 5066
+        },
+        {
+          "text": "location.",
+          "startMs": 5066,
+          "endMs": 5431
+        }
+      ],
+      "durationMs": 5691
+    },
+    {
+      "type": "doc",
+      "narration": "Its own verdict? Sift doesn't need all this data, and we shouldn't have sent it.",
+      "emphasis": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "photo",
+            "src": "videos/claude-chat-titles-sift/media/anth-b.jpg",
+            "focus": "30% 50%",
+            "move": "in"
+          },
+          {
+            "kind": "quote",
+            "on": "Sift",
+            "source": "Anthropic",
+            "text": "Sift doesn't need all this data, and we shouldn't have sent it.",
+            "highlight": "we shouldn't have sent it",
+            "hide": [
+              "Sift",
+              "doesn't",
+              "need",
+              "all",
+              "this",
+              "data",
+              "and",
+              "we",
+              "shouldn't",
+              "have",
+              "sent",
+              "it"
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Its own verdict? Sift doesn't need all this data, and we shouldn't have sent it.|None",
+      "audio": "videos/claude-chat-titles-sift/scene-10.mp3",
+      "words": [
+        {
+          "text": "Its",
+          "startMs": 36,
+          "endMs": 233
+        },
+        {
+          "text": "own",
+          "startMs": 233,
+          "endMs": 430
+        },
+        {
+          "text": "verdict?",
+          "startMs": 430,
+          "endMs": 785
+        },
+        {
+          "text": "Sift",
+          "startMs": 1115,
+          "endMs": 1322
+        },
+        {
+          "text": "doesn't",
+          "startMs": 1322,
+          "endMs": 1633
+        },
+        {
+          "text": "need",
+          "startMs": 1633,
+          "endMs": 1840
+        },
+        {
+          "text": "all",
+          "startMs": 1840,
+          "endMs": 2013
+        },
+        {
+          "text": "this",
+          "startMs": 2013,
+          "endMs": 2220
+        },
+        {
+          "text": "data,",
+          "startMs": 2220,
+          "endMs": 2427
+        },
+        {
+          "text": "and",
+          "startMs": 2530,
+          "endMs": 2703
+        },
+        {
+          "text": "we",
+          "startMs": 2703,
+          "endMs": 2841
+        },
+        {
+          "text": "shouldn't",
+          "startMs": 2841,
+          "endMs": 3220
+        },
+        {
+          "text": "have",
+          "startMs": 3220,
+          "endMs": 3428
+        },
+        {
+          "text": "sent",
+          "startMs": 3428,
+          "endMs": 3635
+        },
+        {
+          "text": "it.",
+          "startMs": 3635,
+          "endMs": 3773
+        }
+      ],
+      "durationMs": 4033
+    },
+    {
+      "type": "doc",
+      "narration": "Sift says it doesn't train AI on them. And Anthropic says they're being deleted.",
+      "emphasis": [
+        "deleted"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "board",
+            "board": "case",
+            "cam": [
+              {
+                "to": "sift",
+                "zoom": 1.5
+              },
+              {
+                "to": [
+                  540,
+                  960
+                ],
+                "zoom": 0.82,
+                "on": "And"
+              }
+            ],
+            "strings": [
+              {
+                "from": "chats",
+                "to": "claude"
+              },
+              {
+                "from": "claude",
+                "to": "sift"
+              },
+              {
+                "from": "bellamy",
+                "to": "sift",
+                "on": "And"
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/dog-sleep.mp4",
+            "on": "being",
+            "steady": true
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Sift says it doesn't train AI on them. And Anthropic says they're being deleted.|None",
+      "audio": "videos/claude-chat-titles-sift/scene-11.mp3",
+      "words": [
+        {
+          "text": "Sift",
+          "startMs": 40,
+          "endMs": 262
+        },
+        {
+          "text": "says",
+          "startMs": 262,
+          "endMs": 483
+        },
+        {
+          "text": "it",
+          "startMs": 483,
+          "endMs": 631
+        },
+        {
+          "text": "doesn't",
+          "startMs": 631,
+          "endMs": 963
+        },
+        {
+          "text": "train",
+          "startMs": 963,
+          "endMs": 1221
+        },
+        {
+          "text": "AI",
+          "startMs": 1221,
+          "endMs": 1369
+        },
+        {
+          "text": "on",
+          "startMs": 1369,
+          "endMs": 1517
+        },
+        {
+          "text": "them.",
+          "startMs": 1517,
+          "endMs": 1738
+        },
+        {
+          "text": "And",
+          "startMs": 2067,
+          "endMs": 2248
+        },
+        {
+          "text": "Anthropic",
+          "startMs": 2248,
+          "endMs": 2644
+        },
+        {
+          "text": "says",
+          "startMs": 2644,
+          "endMs": 2860
+        },
+        {
+          "text": "they're",
+          "startMs": 2860,
+          "endMs": 3184
+        },
+        {
+          "text": "being",
+          "startMs": 3184,
+          "endMs": 3436
+        },
+        {
+          "text": "deleted.",
+          "startMs": 3436,
+          "endMs": 3761
+        }
+      ],
+      "durationMs": 4021
+    },
+    {
+      "type": "doc",
+      "narration": "So remember: the secret isn't always in the letter. Sometimes, it's written on the envelope.",
+      "emphasis": [
+        "secret"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/goss-lean.mp4",
+            "start": 0.8,
+            "look": "film",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/goss-write.mp4",
+            "start": 1.6,
+            "on": "isn't",
+            "look": "film",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/goss-face.mp4",
+            "on": "Sometimes",
+            "look": "film",
+            "steady": true,
+            "bigPos": "bottom",
+            "bigPad": 690,
+            "big": [
+              {
+                "t": "ON THE",
+                "on": "on"
+              },
+              {
+                "t": "ENVELOPE",
+                "on": "envelope",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So remember: the secret isn't always in the letter. Sometimes, it's written on the envelope.|None",
+      "audio": "videos/claude-chat-titles-sift/scene-12.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 38,
+          "endMs": 202
+        },
+        {
+          "text": "remember:",
+          "startMs": 202,
+          "endMs": 611
+        },
+        {
+          "text": "the",
+          "startMs": 734,
+          "endMs": 938
+        },
+        {
+          "text": "secret",
+          "startMs": 938,
+          "endMs": 1266
+        },
+        {
+          "text": "isn't",
+          "startMs": 1266,
+          "endMs": 1552
+        },
+        {
+          "text": "always",
+          "startMs": 1552,
+          "endMs": 1879
+        },
+        {
+          "text": "in",
+          "startMs": 1879,
+          "endMs": 2043
+        },
+        {
+          "text": "the",
+          "startMs": 2043,
+          "endMs": 2247
+        },
+        {
+          "text": "letter.",
+          "startMs": 2247,
+          "endMs": 2575
+        },
+        {
+          "text": "Sometimes,",
+          "startMs": 2905,
+          "endMs": 3329
+        },
+        {
+          "text": "it's",
+          "startMs": 3444,
+          "endMs": 3675
+        },
+        {
+          "text": "written",
+          "startMs": 3675,
+          "endMs": 4022
+        },
+        {
+          "text": "on",
+          "startMs": 4022,
+          "endMs": 4176
+        },
+        {
+          "text": "the",
+          "startMs": 4176,
+          "endMs": 4369
+        },
+        {
+          "text": "envelope.",
+          "startMs": 4369,
+          "endMs": 4754
+        }
+      ],
+      "durationMs": 5014
+    },
+    {
+      "type": "doc",
+      "tail_ms": 40,
+      "narration": "Hit like if you'd have missed it too. Subscribe for the next one. And comment yes or no: would you still trust it... now that you know",
+      "emphasis": [
+        "trust"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/claude-chat-titles-sift/media/pup-paw.mp4",
+            "like": "like",
+            "subscribe": "Subscribe",
+            "comment": [
+              "yes or no?",
+              "comment"
+            ],
+            "lift": 2.8
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/pup-bite.mp4",
+            "start": 1.5,
+            "on": "would",
+            "steady": true
+          },
+          {
+            "kind": "video",
+            "src": "videos/claude-chat-titles-sift/media/dog-look.mp4",
+            "start": 0.2,
+            "on": "now",
+            "steady": true,
+            "instant": true,
+            "bigPos": "top",
+            "transition": "flash",
+            "big": [
+              {
+                "t": "CLAUDE SENT"
+              },
+              {
+                "t": "CHAT TITLES"
+              },
+              {
+                "t": "TO OUTSIDERS",
+                "color": "red"
+              }
+            ]
+          }
+        ]
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Hit like if you'd have missed it too. Subscribe for the next one. And comment yes or no: would you still trust it... now that you know|40",
+      "audio": "videos/claude-chat-titles-sift/scene-13.mp3",
+      "words": [
+        {
+          "text": "Hit",
+          "startMs": 40,
+          "endMs": 181
+        },
+        {
+          "text": "like",
+          "startMs": 181,
+          "endMs": 350
+        },
+        {
+          "text": "if",
+          "startMs": 350,
+          "endMs": 462
+        },
+        {
+          "text": "you'd",
+          "startMs": 462,
+          "endMs": 659
+        },
+        {
+          "text": "have",
+          "startMs": 659,
+          "endMs": 827
+        },
+        {
+          "text": "missed",
+          "startMs": 827,
+          "endMs": 1052
+        },
+        {
+          "text": "it",
+          "startMs": 1052,
+          "endMs": 1165
+        },
+        {
+          "text": "too.",
+          "startMs": 1165,
+          "endMs": 1305
+        },
+        {
+          "text": "Subscribe",
+          "startMs": 1635,
+          "endMs": 2039
+        },
+        {
+          "text": "for",
+          "startMs": 2039,
+          "endMs": 2222
+        },
+        {
+          "text": "the",
+          "startMs": 2222,
+          "endMs": 2406
+        },
+        {
+          "text": "next",
+          "startMs": 2406,
+          "endMs": 2627
+        },
+        {
+          "text": "one.",
+          "startMs": 2627,
+          "endMs": 2810
+        },
+        {
+          "text": "And",
+          "startMs": 3140,
+          "endMs": 3327
+        },
+        {
+          "text": "comment",
+          "startMs": 3327,
+          "endMs": 3664
+        },
+        {
+          "text": "yes",
+          "startMs": 3664,
+          "endMs": 3851
+        },
+        {
+          "text": "or",
+          "startMs": 3851,
+          "endMs": 4000
+        },
+        {
+          "text": "no:",
+          "startMs": 4000,
+          "endMs": 4150
+        },
+        {
+          "text": "would",
+          "startMs": 4262,
+          "endMs": 4524
+        },
+        {
+          "text": "you",
+          "startMs": 4524,
+          "endMs": 4711
+        },
+        {
+          "text": "still",
+          "startMs": 4711,
+          "endMs": 4972
+        },
+        {
+          "text": "trust",
+          "startMs": 4972,
+          "endMs": 5234
+        },
+        {
+          "text": "it...",
+          "startMs": 5234,
+          "endMs": 5384
+        },
+        {
+          "text": "now",
+          "startMs": 5571,
+          "endMs": 5758
+        },
+        {
+          "text": "that",
+          "startMs": 5758,
+          "endMs": 5982
+        },
+        {
+          "text": "you",
+          "startMs": 5982,
+          "endMs": 6169
+        },
+        {
+          "text": "know",
+          "startMs": 6169,
+          "endMs": 6393
+        }
+      ],
+      "durationMs": 6433
+    }
+  ]
+}
