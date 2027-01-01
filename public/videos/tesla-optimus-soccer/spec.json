@@ -1,0 +1,1736 @@
+{
+  "slug": "tesla-optimus-soccer",
+  "title": "Tesla Optimus plays soccer. People see a human in a suit",
+  "style": "doc",
+  "look": "reel",
+  "kind": "news",
+  "status": "rendered",
+  "theme": "ocean",
+  "brand": {
+    "name": "TechWhyz"
+  },
+  "caption": "Tesla's Optimus Gen 3 robots play soccer so well that thousands of people think there are humans inside.\n\nTesla says the robots are fully autonomous, with no remote control. Nobody outside Tesla has verified that. And there is a reason people doubt it: in 2021, Elon Musk's first \"Tesla Bot\" on stage was a dancer in a bodysuit.\n\nRobot or person in a suit? What's your verdict?\n\n#tesla #optimus #elonmusk #robots #technews #shorts\nFootage: Tesla, The Wall Street Journal. Some shots show earlier Optimus versions.",
+  "source": {
+    "title": "Tesla AI Chief Mocks Theory That Optimus Soccer Video Shows Humans",
+    "link": "https://eletric-vehicles.com/tesla/tesla-ai-chief-laughs-off-claims-optimus-video-shows-humans-in-suits/"
+  },
+  "thumbnail": {
+    "text": "HUMAN OR ROBOT?",
+    "highlight": [
+      "HUMAN"
+    ],
+    "src": "videos/tesla-optimus-soccer/media/cover.jpg"
+  },
+  "scenes": [
+    {
+      "type": "doc",
+      "narration": "Thousands of people think Tesla's Optimus is a costume.",
+      "emphasis": [
+        "costume"
+      ],
+      "red": [
+        "costume"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/open.mp4",
+            "start": 0,
+            "zoom": 1.02,
+            "push": 0.06,
+            "lift": 1.4,
+            "instant": true,
+            "bigPos": "top",
+            "big": [
+              {
+                "t": "TESLA OPTIMUS"
+              },
+              {
+                "t": "HUMAN INSIDE?",
+                "color": "red"
+              }
+            ],
+            "hide": [
+              "thousands",
+              "of",
+              "people",
+              "think"
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/sprint.mp4",
+            "on": "Optimus",
+            "start": 0.05,
+            "lift": 1.3,
+            "shake": true
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Thousands of people think Tesla's Optimus is a costume.|None",
+      "audio": "videos/tesla-optimus-soccer/scene-01.mp3",
+      "words": [
+        {
+          "text": "Thousands",
+          "startMs": 40,
+          "endMs": 522
+        },
+        {
+          "text": "of",
+          "startMs": 522,
+          "endMs": 697
+        },
+        {
+          "text": "people",
+          "startMs": 697,
+          "endMs": 1048
+        },
+        {
+          "text": "think",
+          "startMs": 1048,
+          "endMs": 1354
+        },
+        {
+          "text": "Tesla's",
+          "startMs": 1354,
+          "endMs": 1748
+        },
+        {
+          "text": "Optimus",
+          "startMs": 1748,
+          "endMs": 2143
+        },
+        {
+          "text": "is",
+          "startMs": 2143,
+          "endMs": 2318
+        },
+        {
+          "text": "a",
+          "startMs": 2318,
+          "endMs": 2449
+        },
+        {
+          "text": "costume.",
+          "startMs": 2449,
+          "endMs": 2843
+        }
+      ],
+      "durationMs": 3103
+    },
+    {
+      "type": "doc",
+      "narration": "Look closely. Is that a person in a suit... or a machine?",
+      "emphasis": [
+        "closely"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/charge.mp4",
+            "start": 0,
+            "lift": 1.35
+          },
+          {
+            "kind": "choice",
+            "on": "person",
+            "a": {
+              "src": "videos/tesla-optimus-soccer/media/sofa.mp4",
+              "start": 0,
+              "shift": -34,
+              "t": "PERSON?",
+              "on": "person"
+            },
+            "b": {
+              "src": "videos/tesla-optimus-soccer/media/dribble.mp4",
+              "start": 0,
+              "shift": -40,
+              "t": "MACHINE?",
+              "on": "machine"
+            },
+            "hide": [
+              "person",
+              "in",
+              "a",
+              "suit",
+              "or",
+              "machine"
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Look closely. Is that a person in a suit... or a machine?|None",
+      "audio": "videos/tesla-optimus-soccer/scene-02.mp3",
+      "words": [
+        {
+          "text": "Look",
+          "startMs": 40,
+          "endMs": 248
+        },
+        {
+          "text": "closely.",
+          "startMs": 248,
+          "endMs": 561
+        },
+        {
+          "text": "Is",
+          "startMs": 883,
+          "endMs": 1021
+        },
+        {
+          "text": "that",
+          "startMs": 1021,
+          "endMs": 1227
+        },
+        {
+          "text": "a",
+          "startMs": 1227,
+          "endMs": 1330
+        },
+        {
+          "text": "person",
+          "startMs": 1330,
+          "endMs": 1605
+        },
+        {
+          "text": "in",
+          "startMs": 1605,
+          "endMs": 1742
+        },
+        {
+          "text": "a",
+          "startMs": 1742,
+          "endMs": 1845
+        },
+        {
+          "text": "suit...",
+          "startMs": 1845,
+          "endMs": 2051
+        },
+        {
+          "text": "or",
+          "startMs": 2223,
+          "endMs": 2361
+        },
+        {
+          "text": "a",
+          "startMs": 2361,
+          "endMs": 2464
+        },
+        {
+          "text": "machine?",
+          "startMs": 2464,
+          "endMs": 2773
+        }
+      ],
+      "durationMs": 3033
+    },
+    {
+      "type": "doc",
+      "narration": "One of Tesla's engineers was at the test. His answer?",
+      "emphasis": [
+        "answer"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/crowd.mp4",
+            "start": 0,
+            "lift": 1.35,
+            "hud": {
+              "x": 50,
+              "y": 50,
+              "w": 84,
+              "h": 34,
+              "label": "PALO ALTO, CALIFORNIA"
+            }
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/bench.mp4",
+            "on": "His",
+            "start": 0
+          }
+        ],
+        "cap": {
+          "y": 1480,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|One of Tesla's engineers was at the test. His answer?|None",
+      "audio": "videos/tesla-optimus-soccer/scene-03.mp3",
+      "words": [
+        {
+          "text": "One",
+          "startMs": 40,
+          "endMs": 226
+        },
+        {
+          "text": "of",
+          "startMs": 226,
+          "endMs": 375
+        },
+        {
+          "text": "Tesla's",
+          "startMs": 375,
+          "endMs": 709
+        },
+        {
+          "text": "engineers",
+          "startMs": 709,
+          "endMs": 1118
+        },
+        {
+          "text": "was",
+          "startMs": 1118,
+          "endMs": 1304
+        },
+        {
+          "text": "at",
+          "startMs": 1304,
+          "endMs": 1452
+        },
+        {
+          "text": "the",
+          "startMs": 1452,
+          "endMs": 1638
+        },
+        {
+          "text": "test.",
+          "startMs": 1638,
+          "endMs": 1861
+        },
+        {
+          "text": "His",
+          "startMs": 2191,
+          "endMs": 2370
+        },
+        {
+          "text": "answer?",
+          "startMs": 2370,
+          "endMs": 2655
+        }
+      ],
+      "durationMs": 2915
+    },
+    {
+      "type": "doc",
+      "bite": "videos/tesla-optimus-soccer/media/bite-philip.mp4",
+      "emphasis": [
+        "autonomous"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/philip.mp4",
+            "start": 0.3,
+            "who": "Philip",
+            "role": "Tesla Optimus engineer",
+            "push": 0.04
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/bite-philip.mp4",
+            "on": "fully",
+            "start": 1.16,
+            "lift": 1.4
+          }
+        ],
+        "cap": {
+          "y": 1450,
+          "align": "center"
+        }
+      },
+      "gain": 0.659,
+      "audio": "videos/tesla-optimus-soccer/media/bite-philip.mp4",
+      "words": [
+        {
+          "text": "Everything",
+          "startMs": 0,
+          "endMs": 380
+        },
+        {
+          "text": "you",
+          "startMs": 380,
+          "endMs": 540
+        },
+        {
+          "text": "see",
+          "startMs": 540,
+          "endMs": 720
+        },
+        {
+          "text": "here",
+          "startMs": 720,
+          "endMs": 980
+        },
+        {
+          "text": "is",
+          "startMs": 980,
+          "endMs": 1160
+        },
+        {
+          "text": "fully",
+          "startMs": 1160,
+          "endMs": 1400
+        },
+        {
+          "text": "autonomous",
+          "startMs": 1400,
+          "endMs": 1860
+        },
+        {
+          "text": "with",
+          "startMs": 1860,
+          "endMs": 2180
+        },
+        {
+          "text": "no",
+          "startMs": 2180,
+          "endMs": 2400
+        },
+        {
+          "text": "teleop.",
+          "startMs": 2400,
+          "endMs": 2860
+        }
+      ],
+      "durationMs": 3067,
+      "narration": "Everything you see here is fully autonomous with no teleop."
+    },
+    {
+      "type": "doc",
+      "narration": "Teleop means a human driving it from far away. So why do so many people still not buy it?",
+      "emphasis": [
+        "human"
+      ],
+      "red": [
+        "not"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/hand.mp4",
+            "start": 0
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/masks.mp4",
+            "on": "driving",
+            "start": 1.05,
+            "lift": 1.3
+          },
+          {
+            "kind": "headline",
+            "on": "So",
+            "source": "Gizmodo",
+            "date": "Dec 31, 2026",
+            "text": "Tesla's Robot Soccer Promo Addresses Criticism, Raises More Questions",
+            "highlight": "Raises More Questions"
+          }
+        ],
+        "cap": {
+          "y": 1480,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Teleop means a human driving it from far away. So why do so many people still not buy it?|None",
+      "audio": "videos/tesla-optimus-soccer/scene-05.mp3",
+      "words": [
+        {
+          "text": "Teleop",
+          "startMs": 26,
+          "endMs": 353
+        },
+        {
+          "text": "means",
+          "startMs": 353,
+          "endMs": 640
+        },
+        {
+          "text": "a",
+          "startMs": 640,
+          "endMs": 763
+        },
+        {
+          "text": "human",
+          "startMs": 763,
+          "endMs": 1049
+        },
+        {
+          "text": "driving",
+          "startMs": 1049,
+          "endMs": 1418
+        },
+        {
+          "text": "it",
+          "startMs": 1418,
+          "endMs": 1581
+        },
+        {
+          "text": "from",
+          "startMs": 1581,
+          "endMs": 1827
+        },
+        {
+          "text": "far",
+          "startMs": 1827,
+          "endMs": 2032
+        },
+        {
+          "text": "away.",
+          "startMs": 2032,
+          "endMs": 2277
+        },
+        {
+          "text": "So",
+          "startMs": 2607,
+          "endMs": 2756
+        },
+        {
+          "text": "why",
+          "startMs": 2756,
+          "endMs": 2942
+        },
+        {
+          "text": "do",
+          "startMs": 2942,
+          "endMs": 3091
+        },
+        {
+          "text": "so",
+          "startMs": 3091,
+          "endMs": 3241
+        },
+        {
+          "text": "many",
+          "startMs": 3241,
+          "endMs": 3464
+        },
+        {
+          "text": "people",
+          "startMs": 3464,
+          "endMs": 3763
+        },
+        {
+          "text": "still",
+          "startMs": 3763,
+          "endMs": 4024
+        },
+        {
+          "text": "not",
+          "startMs": 4024,
+          "endMs": 4210
+        },
+        {
+          "text": "buy",
+          "startMs": 4210,
+          "endMs": 4397
+        },
+        {
+          "text": "it?",
+          "startMs": 4397,
+          "endMs": 4546
+        }
+      ],
+      "durationMs": 4806
+    },
+    {
+      "type": "doc",
+      "narration": "Because in twenty twenty-one, Tesla's first robot on stage... was a person in a suit.",
+      "emphasis": [
+        "first"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/profile.mp4",
+            "start": 0,
+            "tint": "bw",
+            "bigPos": "bottom",
+            "hide": [
+              "in",
+              "twenty",
+              "twenty-one"
+            ],
+            "big": [
+              {
+                "t": "2021",
+                "on": "twenty",
+                "hide": [
+                  "twenty",
+                  "twentyone",
+                  "in"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/dance1.mp4",
+            "on": "was",
+            "start": 0.7,
+            "hide": [
+              "was",
+              "a",
+              "person",
+              "in",
+              "a",
+              "suit"
+            ],
+            "bigPos": "bottom",
+            "big": [
+              {
+                "t": "A PERSON",
+                "on": "person"
+              },
+              {
+                "t": "IN A SUIT.",
+                "on": "suit",
+                "color": "red"
+              }
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Because in twenty twenty-one, Tesla's first robot on stage... was a person in a suit.|None",
+      "audio": "videos/tesla-optimus-soccer/scene-06.mp3",
+      "words": [
+        {
+          "text": "Because",
+          "startMs": 37,
+          "endMs": 431
+        },
+        {
+          "text": "in",
+          "startMs": 431,
+          "endMs": 605
+        },
+        {
+          "text": "twenty",
+          "startMs": 605,
+          "endMs": 955
+        },
+        {
+          "text": "twenty-one,",
+          "startMs": 955,
+          "endMs": 1479
+        },
+        {
+          "text": "Tesla's",
+          "startMs": 1610,
+          "endMs": 2004
+        },
+        {
+          "text": "first",
+          "startMs": 2004,
+          "endMs": 2310
+        },
+        {
+          "text": "robot",
+          "startMs": 2310,
+          "endMs": 2616
+        },
+        {
+          "text": "on",
+          "startMs": 2616,
+          "endMs": 2790
+        },
+        {
+          "text": "stage...",
+          "startMs": 2790,
+          "endMs": 3096
+        },
+        {
+          "text": "was",
+          "startMs": 3315,
+          "endMs": 3533
+        },
+        {
+          "text": "a",
+          "startMs": 3533,
+          "endMs": 3664
+        },
+        {
+          "text": "person",
+          "startMs": 3664,
+          "endMs": 4014
+        },
+        {
+          "text": "in",
+          "startMs": 4014,
+          "endMs": 4189
+        },
+        {
+          "text": "a",
+          "startMs": 4189,
+          "endMs": 4320
+        },
+        {
+          "text": "suit.",
+          "startMs": 4320,
+          "endMs": 4582
+        }
+      ],
+      "durationMs": 4842
+    },
+    {
+      "type": "doc",
+      "narration": "Elon Musk stood next to a dancer. A year later, the real robot took a few slow steps. He had a reason.",
+      "emphasis": [
+        "reason"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/stage.mp4",
+            "start": 0,
+            "lift": 1.9,
+            "zoom": 1.0
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/dance2.mp4",
+            "on": "dancer",
+            "start": 0.6
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/first22.mp4",
+            "on": "year",
+            "start": 0,
+            "bigPos": "bottom",
+            "big": [
+              {
+                "t": "2022",
+                "on": "year",
+                "hide": [
+                  "year"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/walk22.mp4",
+            "on": "slow",
+            "start": 0
+          }
+        ],
+        "cap": {
+          "y": 1480,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Elon Musk stood next to a dancer. A year later, the real robot took a few slow steps. He had a reason.|None",
+      "audio": "videos/tesla-optimus-soccer/scene-07.mp3",
+      "words": [
+        {
+          "text": "Elon",
+          "startMs": 31,
+          "endMs": 277
+        },
+        {
+          "text": "Musk",
+          "startMs": 277,
+          "endMs": 523
+        },
+        {
+          "text": "stood",
+          "startMs": 523,
+          "endMs": 811
+        },
+        {
+          "text": "next",
+          "startMs": 811,
+          "endMs": 1057
+        },
+        {
+          "text": "to",
+          "startMs": 1057,
+          "endMs": 1221
+        },
+        {
+          "text": "a",
+          "startMs": 1221,
+          "endMs": 1344
+        },
+        {
+          "text": "dancer.",
+          "startMs": 1344,
+          "endMs": 1672
+        },
+        {
+          "text": "A",
+          "startMs": 2002,
+          "endMs": 2127
+        },
+        {
+          "text": "year",
+          "startMs": 2127,
+          "endMs": 2377
+        },
+        {
+          "text": "later,",
+          "startMs": 2377,
+          "endMs": 2668
+        },
+        {
+          "text": "the",
+          "startMs": 2793,
+          "endMs": 3001
+        },
+        {
+          "text": "real",
+          "startMs": 3001,
+          "endMs": 3251
+        },
+        {
+          "text": "robot",
+          "startMs": 3251,
+          "endMs": 3543
+        },
+        {
+          "text": "took",
+          "startMs": 3543,
+          "endMs": 3792
+        },
+        {
+          "text": "a",
+          "startMs": 3792,
+          "endMs": 3917
+        },
+        {
+          "text": "few",
+          "startMs": 3917,
+          "endMs": 4125
+        },
+        {
+          "text": "slow",
+          "startMs": 4125,
+          "endMs": 4375
+        },
+        {
+          "text": "steps.",
+          "startMs": 4375,
+          "endMs": 4666
+        },
+        {
+          "text": "He",
+          "startMs": 4996,
+          "endMs": 5127
+        },
+        {
+          "text": "had",
+          "startMs": 5127,
+          "endMs": 5290
+        },
+        {
+          "text": "a",
+          "startMs": 5290,
+          "endMs": 5388
+        },
+        {
+          "text": "reason.",
+          "startMs": 5388,
+          "endMs": 5649
+        }
+      ],
+      "durationMs": 5909
+    },
+    {
+      "type": "doc",
+      "bite": "videos/tesla-optimus-soccer/media/bite-musk.mp4",
+      "emphasis": [
+        "more"
+      ],
+      "red": [
+        "fall"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/bite-musk.mp4",
+            "start": 0,
+            "lift": 1.35,
+            "hud": {
+              "x": 50,
+              "y": 40,
+              "w": 82,
+              "h": 56,
+              "label": "ELON MUSK SPEAKING, 2022"
+            }
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/bite-musk.mp4",
+            "on": "its",
+            "start": 3.82,
+            "lift": 1.7,
+            "who": "Elon Musk",
+            "role": "Tesla CEO, 2022"
+          }
+        ],
+        "cap": {
+          "y": 1480,
+          "align": "center"
+        }
+      },
+      "gain": 0.708,
+      "audio": "videos/tesla-optimus-soccer/media/bite-musk.mp4",
+      "words": [
+        {
+          "text": "The",
+          "startMs": 0,
+          "endMs": 140
+        },
+        {
+          "text": "robot",
+          "startMs": 140,
+          "endMs": 320
+        },
+        {
+          "text": "can",
+          "startMs": 320,
+          "endMs": 520
+        },
+        {
+          "text": "actually",
+          "startMs": 520,
+          "endMs": 780
+        },
+        {
+          "text": "do",
+          "startMs": 780,
+          "endMs": 1040
+        },
+        {
+          "text": "a",
+          "startMs": 1040,
+          "endMs": 1240
+        },
+        {
+          "text": "lot",
+          "startMs": 1240,
+          "endMs": 1360
+        },
+        {
+          "text": "more",
+          "startMs": 1360,
+          "endMs": 1500
+        },
+        {
+          "text": "than",
+          "startMs": 1500,
+          "endMs": 1660
+        },
+        {
+          "text": "we",
+          "startMs": 1660,
+          "endMs": 1760
+        },
+        {
+          "text": "just",
+          "startMs": 1760,
+          "endMs": 1960
+        },
+        {
+          "text": "showed",
+          "startMs": 1960,
+          "endMs": 2260
+        },
+        {
+          "text": "you.",
+          "startMs": 2260,
+          "endMs": 2440
+        },
+        {
+          "text": "We",
+          "startMs": 2540,
+          "endMs": 2600
+        },
+        {
+          "text": "just",
+          "startMs": 2600,
+          "endMs": 2740
+        },
+        {
+          "text": "didn't",
+          "startMs": 2740,
+          "endMs": 2960
+        },
+        {
+          "text": "want",
+          "startMs": 2960,
+          "endMs": 3080
+        },
+        {
+          "text": "it",
+          "startMs": 3080,
+          "endMs": 3200
+        },
+        {
+          "text": "to",
+          "startMs": 3200,
+          "endMs": 3300
+        },
+        {
+          "text": "fall",
+          "startMs": 3300,
+          "endMs": 3540
+        },
+        {
+          "text": "on",
+          "startMs": 3540,
+          "endMs": 3780
+        },
+        {
+          "text": "its",
+          "startMs": 3780,
+          "endMs": 3940
+        },
+        {
+          "text": "face.",
+          "startMs": 3940,
+          "endMs": 4240
+        }
+      ],
+      "durationMs": 5000,
+      "narration": "The robot can actually do a lot more than we just showed you. We just didn't want it to fall on its face."
+    },
+    {
+      "type": "doc",
+      "narration": "So how do you prove a robot is not a person? Tesla's AI chief offered no proof. He said thank you.",
+      "emphasis": [
+        "prove"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/bust.mp4",
+            "start": 0,
+            "hud": {
+              "x": 50,
+              "y": 34,
+              "w": 60,
+              "h": 38,
+              "label": "ANYONE IN THERE?"
+            }
+          },
+          {
+            "kind": "quote",
+            "on": "Tesla's",
+            "source": "Ashok Elluswamy, Tesla AI, on X",
+            "text": "Thank you! We could not have hoped for better praise.",
+            "highlight": "better praise"
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|So how do you prove a robot is not a person? Tesla's AI chief offered no proof. He said thank you.|None",
+      "audio": "videos/tesla-optimus-soccer/scene-09.mp3",
+      "words": [
+        {
+          "text": "So",
+          "startMs": 40,
+          "endMs": 192
+        },
+        {
+          "text": "how",
+          "startMs": 192,
+          "endMs": 382
+        },
+        {
+          "text": "do",
+          "startMs": 382,
+          "endMs": 534
+        },
+        {
+          "text": "you",
+          "startMs": 534,
+          "endMs": 724
+        },
+        {
+          "text": "prove",
+          "startMs": 724,
+          "endMs": 990
+        },
+        {
+          "text": "a",
+          "startMs": 990,
+          "endMs": 1104
+        },
+        {
+          "text": "robot",
+          "startMs": 1104,
+          "endMs": 1370
+        },
+        {
+          "text": "is",
+          "startMs": 1370,
+          "endMs": 1522
+        },
+        {
+          "text": "not",
+          "startMs": 1522,
+          "endMs": 1712
+        },
+        {
+          "text": "a",
+          "startMs": 1712,
+          "endMs": 1826
+        },
+        {
+          "text": "person?",
+          "startMs": 1826,
+          "endMs": 2130
+        },
+        {
+          "text": "Tesla's",
+          "startMs": 2458,
+          "endMs": 2868
+        },
+        {
+          "text": "AI",
+          "startMs": 2868,
+          "endMs": 3050
+        },
+        {
+          "text": "chief",
+          "startMs": 3050,
+          "endMs": 3369
+        },
+        {
+          "text": "offered",
+          "startMs": 3369,
+          "endMs": 3779
+        },
+        {
+          "text": "no",
+          "startMs": 3779,
+          "endMs": 3961
+        },
+        {
+          "text": "proof.",
+          "startMs": 3961,
+          "endMs": 4279
+        },
+        {
+          "text": "He",
+          "startMs": 4609,
+          "endMs": 4739
+        },
+        {
+          "text": "said",
+          "startMs": 4739,
+          "endMs": 4932
+        },
+        {
+          "text": "thank",
+          "startMs": 4932,
+          "endMs": 5158
+        },
+        {
+          "text": "you.",
+          "startMs": 5158,
+          "endMs": 5320
+        }
+      ],
+      "durationMs": 5580
+    },
+    {
+      "type": "doc",
+      "narration": "Nobody outside Tesla has verified it. But watch this apple. It reaches... misses... and tries again.",
+      "emphasis": [
+        "Nobody"
+      ],
+      "red": [
+        "misses"
+      ],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/lineup.mp4",
+            "start": 0,
+            "lift": 1.5
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/apple-miss.mp4",
+            "on": "watch",
+            "start": 0,
+            "push": 0.03
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/apple-get.mp4",
+            "on": "tries",
+            "start": 1.5
+          }
+        ],
+        "cap": {
+          "y": 250,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Nobody outside Tesla has verified it. But watch this apple. It reaches... misses... and tries again.|None",
+      "audio": "videos/tesla-optimus-soccer/scene-10.mp3",
+      "words": [
+        {
+          "text": "Nobody",
+          "startMs": 40,
+          "endMs": 416
+        },
+        {
+          "text": "outside",
+          "startMs": 416,
+          "endMs": 839
+        },
+        {
+          "text": "Tesla",
+          "startMs": 839,
+          "endMs": 1168
+        },
+        {
+          "text": "has",
+          "startMs": 1168,
+          "endMs": 1403
+        },
+        {
+          "text": "verified",
+          "startMs": 1403,
+          "endMs": 1873
+        },
+        {
+          "text": "it.",
+          "startMs": 1873,
+          "endMs": 2061
+        },
+        {
+          "text": "But",
+          "startMs": 2391,
+          "endMs": 2566
+        },
+        {
+          "text": "watch",
+          "startMs": 2566,
+          "endMs": 2811
+        },
+        {
+          "text": "this",
+          "startMs": 2811,
+          "endMs": 3020
+        },
+        {
+          "text": "apple.",
+          "startMs": 3020,
+          "endMs": 3265
+        },
+        {
+          "text": "It",
+          "startMs": 3586,
+          "endMs": 3740
+        },
+        {
+          "text": "reaches...",
+          "startMs": 3740,
+          "endMs": 4086
+        },
+        {
+          "text": "misses...",
+          "startMs": 4279,
+          "endMs": 4587
+        },
+        {
+          "text": "and",
+          "startMs": 4779,
+          "endMs": 4972
+        },
+        {
+          "text": "tries",
+          "startMs": 4972,
+          "endMs": 5241
+        },
+        {
+          "text": "again.",
+          "startMs": 5241,
+          "endMs": 5511
+        }
+      ],
+      "durationMs": 5771
+    },
+    {
+      "type": "doc",
+      "narration": "Robots used to have to prove they could pass as human. This one has to prove it isn't.",
+      "emphasis": [
+        "human"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/first22.mp4",
+            "start": 1.2,
+            "tint": "bw"
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/gold.mp4",
+            "on": "pass",
+            "start": 0
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/goal.mp4",
+            "on": "This",
+            "hide": [
+              "it",
+              "isn't"
+            ],
+            "start": 0,
+            "lift": 1.4,
+            "bigPos": "bottom",
+            "big": [
+              {
+                "t": "PROVE",
+                "on": "prove"
+              },
+              {
+                "t": "IT ISN'T.",
+                "on": "isn't",
+                "color": "red"
+              }
+            ]
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Robots used to have to prove they could pass as human. This one has to prove it isn't.|None",
+      "audio": "videos/tesla-optimus-soccer/scene-11.mp3",
+      "words": [
+        {
+          "text": "Robots",
+          "startMs": 40,
+          "endMs": 331
+        },
+        {
+          "text": "used",
+          "startMs": 331,
+          "endMs": 549
+        },
+        {
+          "text": "to",
+          "startMs": 549,
+          "endMs": 694
+        },
+        {
+          "text": "have",
+          "startMs": 694,
+          "endMs": 912
+        },
+        {
+          "text": "to",
+          "startMs": 912,
+          "endMs": 1058
+        },
+        {
+          "text": "prove",
+          "startMs": 1058,
+          "endMs": 1312
+        },
+        {
+          "text": "they",
+          "startMs": 1312,
+          "endMs": 1530
+        },
+        {
+          "text": "could",
+          "startMs": 1530,
+          "endMs": 1784
+        },
+        {
+          "text": "pass",
+          "startMs": 1784,
+          "endMs": 2002
+        },
+        {
+          "text": "as",
+          "startMs": 2002,
+          "endMs": 2148
+        },
+        {
+          "text": "human.",
+          "startMs": 2148,
+          "endMs": 2402
+        },
+        {
+          "text": "This",
+          "startMs": 2732,
+          "endMs": 2941
+        },
+        {
+          "text": "one",
+          "startMs": 2941,
+          "endMs": 3115
+        },
+        {
+          "text": "has",
+          "startMs": 3115,
+          "endMs": 3288
+        },
+        {
+          "text": "to",
+          "startMs": 3288,
+          "endMs": 3427
+        },
+        {
+          "text": "prove",
+          "startMs": 3427,
+          "endMs": 3671
+        },
+        {
+          "text": "it",
+          "startMs": 3671,
+          "endMs": 3810
+        },
+        {
+          "text": "isn't.",
+          "startMs": 3810,
+          "endMs": 4053
+        }
+      ],
+      "durationMs": 4313
+    },
+    {
+      "type": "doc",
+      "narration": "Robot or person? Comment your verdict. Hit like if you looked twice. And subscribe... because Musk says it could play at FIFA elite level within about a year.",
+      "emphasis": [
+        "verdict"
+      ],
+      "red": [],
+      "props": {
+        "shots": [
+          {
+            "kind": "cta",
+            "src": "videos/tesla-optimus-soccer/media/slow.mp4",
+            "start": 0,
+            "comment": [
+              "Person. 100% a person",
+              "Comment"
+            ],
+            "like": "like",
+            "subscribe": "subscribe",
+            "push": 0.12
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/sprint.mp4",
+            "on": "Musk",
+            "start": 0,
+            "lift": 1.3
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/charge.mp4",
+            "on": "FIFA",
+            "start": 0,
+            "lift": 1.35,
+            "bigPos": "bottom",
+            "big": [
+              {
+                "t": "FIFA LEVEL?",
+                "on": "FIFA",
+                "hide": [
+                  "fifa",
+                  "level"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/dribble.mp4",
+            "on": "within",
+            "start": 0.9,
+            "lift": 1.35
+          }
+        ],
+        "cap": {
+          "y": 1480,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Robot or person? Comment your verdict. Hit like if you looked twice. And subscribe... because Musk says it could play at FIFA elite level within about a year.|None",
+      "audio": "videos/tesla-optimus-soccer/scene-12.mp3",
+      "words": [
+        {
+          "text": "Robot",
+          "startMs": 40,
+          "endMs": 364
+        },
+        {
+          "text": "or",
+          "startMs": 364,
+          "endMs": 550
+        },
+        {
+          "text": "person?",
+          "startMs": 550,
+          "endMs": 921
+        },
+        {
+          "text": "Comment",
+          "startMs": 1251,
+          "endMs": 1565
+        },
+        {
+          "text": "your",
+          "startMs": 1565,
+          "endMs": 1775
+        },
+        {
+          "text": "verdict.",
+          "startMs": 1775,
+          "endMs": 2090
+        },
+        {
+          "text": "Hit",
+          "startMs": 2420,
+          "endMs": 2574
+        },
+        {
+          "text": "like",
+          "startMs": 2574,
+          "endMs": 2760
+        },
+        {
+          "text": "if",
+          "startMs": 2760,
+          "endMs": 2884
+        },
+        {
+          "text": "you",
+          "startMs": 2884,
+          "endMs": 3039
+        },
+        {
+          "text": "looked",
+          "startMs": 3039,
+          "endMs": 3286
+        },
+        {
+          "text": "twice.",
+          "startMs": 3286,
+          "endMs": 3503
+        },
+        {
+          "text": "And",
+          "startMs": 3833,
+          "endMs": 4035
+        },
+        {
+          "text": "subscribe...",
+          "startMs": 4035,
+          "endMs": 4478
+        },
+        {
+          "text": "because",
+          "startMs": 4680,
+          "endMs": 5043
+        },
+        {
+          "text": "Musk",
+          "startMs": 5043,
+          "endMs": 5285
+        },
+        {
+          "text": "says",
+          "startMs": 5285,
+          "endMs": 5527
+        },
+        {
+          "text": "it",
+          "startMs": 5527,
+          "endMs": 5689
+        },
+        {
+          "text": "could",
+          "startMs": 5689,
+          "endMs": 5971
+        },
+        {
+          "text": "play",
+          "startMs": 5971,
+          "endMs": 6213
+        },
+        {
+          "text": "at",
+          "startMs": 6213,
+          "endMs": 6374
+        },
+        {
+          "text": "FIFA",
+          "startMs": 6374,
+          "endMs": 6616
+        },
+        {
+          "text": "elite",
+          "startMs": 6616,
+          "endMs": 6899
+        },
+        {
+          "text": "level",
+          "startMs": 6899,
+          "endMs": 7181
+        },
+        {
+          "text": "within",
+          "startMs": 7181,
+          "endMs": 7504
+        },
+        {
+          "text": "about",
+          "startMs": 7504,
+          "endMs": 7786
+        },
+        {
+          "text": "a",
+          "startMs": 7786,
+          "endMs": 7907
+        },
+        {
+          "text": "year.",
+          "startMs": 7907,
+          "endMs": 8149
+        }
+      ],
+      "durationMs": 8409
+    },
+    {
+      "type": "doc",
+      "narration": "Now send this to the friend who still can't tell, because",
+      "emphasis": [
+        "friend"
+      ],
+      "red": [],
+      "tail_ms": 40,
+      "props": {
+        "shots": [
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/bust.mp4",
+            "start": 0.6
+          },
+          {
+            "kind": "video",
+            "src": "videos/tesla-optimus-soccer/media/open.mp4",
+            "on": "still",
+            "start": 0,
+            "zoom": 1.02,
+            "push": 0.02,
+            "lift": 1.4
+          }
+        ],
+        "cap": {
+          "y": 1420,
+          "align": "center"
+        }
+      },
+      "voiced": "steady1||kokoro|af_heart|1.05|+0Hz|Now send this to the friend who still can't tell, because|40",
+      "audio": "videos/tesla-optimus-soccer/scene-13.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 40,
+          "endMs": 236
+        },
+        {
+          "text": "send",
+          "startMs": 236,
+          "endMs": 470
+        },
+        {
+          "text": "this",
+          "startMs": 470,
+          "endMs": 705
+        },
+        {
+          "text": "to",
+          "startMs": 705,
+          "endMs": 861
+        },
+        {
+          "text": "the",
+          "startMs": 861,
+          "endMs": 1056
+        },
+        {
+          "text": "friend",
+          "startMs": 1056,
+          "endMs": 1369
+        },
+        {
+          "text": "who",
+          "startMs": 1369,
+          "endMs": 1565
+        },
+        {
+          "text": "still",
+          "startMs": 1565,
+          "endMs": 1838
+        },
+        {
+          "text": "can't",
+          "startMs": 1838,
+          "endMs": 2112
+        },
+        {
+          "text": "tell,",
+          "startMs": 2112,
+          "endMs": 2346
+        },
+        {
+          "text": "because",
+          "startMs": 2464,
+          "endMs": 2815
+        }
+      ],
+      "durationMs": 2855
+    }
+  ]
+}
