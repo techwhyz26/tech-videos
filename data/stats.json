@@ -1,7 +1,28 @@
 {
- "at": "2026-12-31T20:11+00:00",
+ "at": "2027-01-01T20:26+00:00",
  "instagram": {
   "videos": [
+   {
+    "when": "2027-01-01T16:42:28+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "NASA's X-59 supersonic jet has no front window, and test pilot Jim \"Clue\" Less f",
+    "link": "https://www.instagram.com/reel/DhqQU8Pulkp/"
+   },
+   {
+    "when": "2027-01-01T08:09:29+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "Sam Altman, the OpenAI CEO behind ChatGPT, wants a US agency that can limit how ",
+    "link": "https://www.instagram.com/reel/DhpVri-TXcx/"
+   },
+   {
+    "when": "2027-01-01T00:25:16+0000",
+    "likes": 1,
+    "comments": 0,
+    "caption": "Amazon blocked Meta's Muse AI shopping agent, then let in Instinct, the startup ",
+    "link": "https://www.instagram.com/reel/DhoggvnBPf2/"
+   },
    {
     "when": "2026-12-31T18:22:18+0000",
     "likes": 1,
@@ -18,7 +39,7 @@
    },
    {
     "when": "2026-12-31T02:35:10+0000",
-    "likes": 1,
+    "likes": 2,
     "comments": 0,
     "caption": "Most smoke alarms hide a tiny speck of radioactive americium. It never looks for",
     "link": "https://www.instagram.com/reel/DhmKmYlpV-V/"
@@ -330,51 +351,39 @@
     "comments": 0,
     "caption": "A Berkeley and Stanford team made cement in about twenty seconds inside a microw",
     "link": "https://www.instagram.com/reel/Dgn_PFWhGMw/"
-   },
-   {
-    "when": "2026-12-05T23:42:48+0000",
-    "likes": 5,
-    "comments": 0,
-    "caption": "Anthropic says unreleased Claude models helped find a new quantum attack on latt",
-    "link": "https://www.instagram.com/reel/Dgle9xrziTU/"
-   },
-   {
-    "when": "2026-12-04T23:13:41+0000",
-    "likes": 4,
-    "comments": 0,
-    "caption": "A small team and an AI found a possible dwarf planet hiding in Rubin Observatory",
-    "link": "https://www.instagram.com/reel/Dgi23vYBUcr/"
-   },
-   {
-    "when": "2026-11-29T23:03:33+0000",
-    "likes": 4,
-    "comments": 0,
-    "caption": "Five AI model files on Hugging Face hid malware: a poisoned chat template that g",
-    "link": "https://www.instagram.com/reel/DgV9tLnpZcS/"
    }
   ],
   "account": {
    "id": "17841454266463531",
    "followers_count": 2,
-   "media_count": 57,
+   "media_count": 60,
    "username": "tech.whyz"
   },
-  "insights_missing": "Instagram 18132099934876477/insights: (#10) Application does not have permission for this action"
+  "insights_missing": "Instagram 17887095813628907/insights: (#10) Application does not have permission for this action"
  },
  "youtube": {
   "channel": {
-   "viewCount": "13456",
-   "subscriberCount": "14",
+   "viewCount": "14689",
+   "subscriberCount": "15",
    "hiddenSubscriberCount": false,
-   "videoCount": "44"
+   "videoCount": "45"
   },
   "videos": [
+   {
+    "id": "yT42urYW3uE",
+    "status": "public",
+    "when": "2026-12-31T21:00:07Z",
+    "title": "NASA's X-59 has no front window. Its pilot is \"Clue\" Less",
+    "views": 1153,
+    "likes": 36,
+    "comments": 0
+   },
    {
     "id": "yiRr1w7dX5g",
     "status": "public",
     "when": "2026-12-30T14:23:36Z",
     "title": "Gemini code stolen at Christmas. Google's been here before",
-    "views": 42,
+    "views": 95,
     "likes": 0,
     "comments": 0
    },
@@ -383,16 +392,7 @@
     "status": "public",
     "when": "2026-12-30T14:22:30Z",
     "title": "Meta's AI chief, on tape: \"Humans are so stupid\"",
-    "views": 34,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "yT42urYW3uE",
-    "status": "private",
-    "when": "2026-12-30T14:17:49Z",
-    "title": "NASA's X-59 has no front window. Its pilot is \"Clue\" Less",
-    "views": 0,
+    "views": 64,
     "likes": 0,
     "comments": 0
    },
@@ -401,7 +401,7 @@
     "status": "public",
     "when": "2026-12-29T01:00:06Z",
     "title": "SpaceX caught both halves of Starship, a day apart",
-    "views": 844,
+    "views": 845,
     "likes": 39,
     "comments": 1
    },
@@ -410,7 +410,7 @@
     "status": "public",
     "when": "2026-12-28T10:36:47Z",
     "title": "US strikes Cuba: did the F-35s ever enter its airspace?",
-    "views": 1320,
+    "views": 1322,
     "likes": 29,
     "comments": 6
    },
@@ -419,7 +419,7 @@
     "status": "public",
     "when": "2026-12-28T06:34:50Z",
     "title": "Elon Musk: AI beats you at everything in 2027. Or not?",
-    "views": 1367,
+    "views": 1373,
     "likes": 9,
     "comments": 4
    },
@@ -428,7 +428,7 @@
     "status": "public",
     "when": "2026-12-28T02:00:33Z",
     "title": "Jeff Bezos' rocket blew up. Then investors gave him $10B",
-    "views": 409,
+    "views": 410,
     "likes": 4,
     "comments": 2
    },
@@ -437,7 +437,7 @@
     "status": "public",
     "when": "2026-12-27T23:00:39Z",
     "title": "Anthropic faced 861 staged AI attacks. Staff flagged zero",
-    "views": 104,
+    "views": 105,
     "likes": 0,
     "comments": 0
    },
@@ -455,7 +455,7 @@
     "status": "public",
     "when": "2026-12-27T10:48:30Z",
     "title": "Netflix bought the World Cup. Its Tyson stream froze",
-    "views": 622,
+    "views": 625,
     "likes": 9,
     "comments": 0
    },
@@ -473,8 +473,8 @@
     "status": "public",
     "when": "2026-12-27T01:00:29Z",
     "title": "Apple Watch can rewind the last 15 seconds of talk",
-    "views": 89,
-    "likes": 1,
+    "views": 94,
+    "likes": 2,
     "comments": 0
    },
    {
@@ -509,7 +509,7 @@
     "status": "public",
     "when": "2026-12-26T04:00:19Z",
     "title": "OpenAI's new AI guessed phone PINs it never saw",
-    "views": 144,
+    "views": 145,
     "likes": 1,
     "comments": 0
    },
@@ -527,7 +527,7 @@
     "status": "public",
     "when": "2026-12-25T21:00:09Z",
     "title": "Slate truck: the Bezos-backed pickup with no paint",
-    "views": 157,
+    "views": 158,
     "likes": 2,
     "comments": 0
    },
@@ -581,7 +581,7 @@
     "status": "public",
     "when": "2026-12-19T17:00:09Z",
     "title": "Jack Clark says the AI singularity started this summer",
-    "views": 1130,
+    "views": 1133,
     "likes": 14,
     "comments": 2
    },
@@ -689,7 +689,7 @@
     "status": "public",
     "when": "2026-12-07T23:00:36Z",
     "title": "Google's new translator talks in your ear while they speak",
-    "views": 97,
+    "views": 99,
     "likes": 2,
     "comments": 0
    },
@@ -795,14 +795,14 @@
   ],
   "retention": {
    "G5wI8yQ4O6E": {
-    "views": 1380,
-    "avg_view_pct": 84.74,
+    "views": 1381,
+    "avg_view_pct": 84.76,
     "avg_view_sec": 27
    },
    "8FY7fMyK1n4": {
-    "views": 1362,
-    "avg_view_pct": 86.18,
-    "avg_view_sec": 56
+    "views": 1369,
+    "avg_view_pct": 86.13,
+    "avg_view_sec": 55
    },
    "TFuFsL3diQk": {
     "views": 1322,
@@ -811,7 +811,7 @@
    },
    "crhtko7V8gI": {
     "views": 1209,
-    "avg_view_pct": 119.43,
+    "avg_view_pct": 119.39,
     "avg_view_sec": 39
    },
    "rX15Ywr4M4o": {
@@ -820,32 +820,32 @@
     "avg_view_sec": 25
    },
    "WN6ZxuovwRA": {
-    "views": 1128,
+    "views": 1130,
     "avg_view_pct": 58.53,
     "avg_view_sec": 32
    },
    "MFJHjx-E4IA": {
-    "views": 1049,
-    "avg_view_pct": 74.98,
-    "avg_view_sec": 29
+    "views": 1048,
+    "avg_view_pct": 75.07,
+    "avg_view_sec": 30
    },
    "iR-KB3ev07M": {
-    "views": 898,
-    "avg_view_pct": 61.31999999999999,
+    "views": 895,
+    "avg_view_pct": 61.4,
     "avg_view_sec": 23
    },
    "RtlEeuz2XtA": {
-    "views": 748,
-    "avg_view_pct": 63,
-    "avg_view_sec": 44
+    "views": 854,
+    "avg_view_pct": 66.19,
+    "avg_view_sec": 46
    },
    "i2eUJ8MT4L8": {
-    "views": 620,
-    "avg_view_pct": 56.56,
+    "views": 623,
+    "avg_view_pct": 56.46,
     "avg_view_sec": 29
    },
    "21athvD9Gjo": {
-    "views": 415,
+    "views": 410,
     "avg_view_pct": 66.79,
     "avg_view_sec": 26
    },
@@ -860,8 +860,8 @@
     "avg_view_sec": 21
    },
    "80jEmNvceg8": {
-    "views": 154,
-    "avg_view_pct": 72.14,
+    "views": 157,
+    "avg_view_pct": 71.28,
     "avg_view_sec": 23
    },
    "xnRBQMxLq24": {
@@ -875,12 +875,12 @@
     "avg_view_sec": 123
    },
    "ltSP9xFlq3k": {
-    "views": 105,
+    "views": 104,
     "avg_view_pct": 52.73,
     "avg_view_sec": 19
    },
    "ir_rslIckOg": {
-    "views": 96,
+    "views": 97,
     "avg_view_pct": 41.16,
     "avg_view_sec": 27
    },
@@ -920,9 +920,9 @@
     "avg_view_sec": 19
    },
    "1tANEAjqi7Q": {
-    "views": 49,
-    "avg_view_pct": 79.26,
-    "avg_view_sec": 26
+    "views": 50,
+    "avg_view_pct": 75.97,
+    "avg_view_sec": 25
    },
    "KMFJGPy_K50": {
     "views": 48,
@@ -933,6 +933,16 @@
     "views": 48,
     "avg_view_pct": 52.14,
     "avg_view_sec": 38
+   },
+   "yiRr1w7dX5g": {
+    "views": 41,
+    "avg_view_pct": 56.14,
+    "avg_view_sec": 40
+   },
+   "H7qqSrHvV0E": {
+    "views": 30,
+    "avg_view_pct": 61.64000000000001,
+    "avg_view_sec": 32
    },
    "sHG3AqJSQEg": {
     "views": 29,
@@ -950,9 +960,9 @@
     "avg_view_sec": 14
    },
    "uyoBVO8us78": {
-    "views": 17,
-    "avg_view_pct": 40.65,
-    "avg_view_sec": 13
+    "views": 20,
+    "avg_view_pct": 37.07,
+    "avg_view_sec": 12
    },
    "-rN0IvgPs_g": {
     "views": 12,
@@ -1008,7 +1018,7 @@
   "countries": [
    [
     "US",
-    5483
+    5557
    ],
    [
     "IN",
